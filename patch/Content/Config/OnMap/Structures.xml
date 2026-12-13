@@ -2,12 +2,12 @@
   <Plants>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                               -->
-    <!--      Logging Camp             -->
+    <!--      伐木营地             -->
     <!--                               -->
     <structure>
       <ID>STRUCTURE_LOGGING_CAMP_1</ID>
       <name>TEXT.Name.Structure.LoggingCamp</name>
-      <description>伐木营由[LOGGER:S]在[森林|FOREST]中[建造|CONSTRUCT]，从所在及相邻地块[采收|HARVEST][TIMBER]。伐木营最终会耗尽所在[地块|TILE]的可用[TIMBER]；届时营地停工，[森林|FOREST]也会退化为[BRUSH-LEAFY]。[BLANK-LINE]长期来看，伐木营的效率低于[WOOD-COLLECTOR:S]；若附近只有少量[森林|FOREST]地块，通常不宜建造。</description>
+      <description>伐木营地由[LOGGER:S]在[森林|FOREST]中[建造|CONSTRUCT]，从所在及相邻地块[采收|HARVEST][TIMBER]。伐木营地最终会耗尽所在[地块|TILE]的可用[TIMBER]；届时营地停工，[森林|FOREST]也会退化为[BRUSH-LEAFY]。[BLANK-LINE]长期来看，伐木营地的效率低于[WOOD-COLLECTOR:S]；若附近只有少量[森林|FOREST]地块，通常不宜建造。</description>
       <texturePath>Images/Structures/Harvesters/LoggingCamp</texturePath>
       <sketchPath>Images/Structures/Harvesters/LoggingCamp_Sketch</sketchPath>
       <valuePriorityID>LOW-</valuePriorityID>
@@ -25,36 +25,36 @@
         <toTerrainID>TERRAIN_BRUSH_PINE</toTerrainID>
         <convertsWhenExhausted>true</convertsWhenExhausted>
       </terrainConversion>
-      <!-- Structure -->
+      <!-- 建筑 -->
       <pillagedTexturePath>Images/Structures/Other/_Generic_Pillaged_Structure</pillagedTexturePath>
-      <!--<offlineTexturePath>Images/Structures/Harvesters/LoggingCamp_Offline</offlineTexturePath>-->
+      <!-- 已停用的纹理示例指定伐木营地停工时的外观。 -->
       <offlineTexturePath>Images/Structures/Harvesters/LoggingCamp</offlineTexturePath>
       <requiredResidentUnitID>UNIT_LOGGER</requiredResidentUnitID>
       <requiredHarvestableResourceID>RESOURCE_TIMBER</requiredHarvestableResourceID>
       <cannotBeAdjacent>true</cannotBeAdjacent>
-      <!-- Apprentice Properties -->
+      <!-- 学徒效果 -->
       <!--<perApprentice>
 				<property>
 					<propertyID>RESOURCE_PRODUCTION</propertyID>
 					<num>4</num>
 					<resourceID>RESOURCE_TIMBER</resourceID>
-					<fromDescription>Apprentice</fromDescription>
+					<fromDescription>学徒</fromDescription>
 				</property>
 			</perApprentice>-->
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>10</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Vision -->
+      <!-- 视野 -->
       <visionRadius>0</visionRadius>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Grows -->
+      <!-- 生长与资源耗竭 -->
       <exhaustsResource>true</exhaustsResource>
       <exhaustedPropStructureID>STRUCTURE_WRECKAGE</exhaustedPropStructureID>
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -106,37 +106,37 @@
 				<toTerrainID>TERRAIN_BRUSH_PINE</toTerrainID>
 				<convertsWhenExhausted>true</convertsWhenExhausted>
 			</terrainConversion>-->
-      <!-- Structure -->
+      <!-- 建筑 -->
       <pillagedTexturePath>Images/Structures/Other/_Generic_Pillaged_Structure</pillagedTexturePath>
       <offlineTexturePath>Images/Structures/Harvesters/LoggingCamp_Offline_2</offlineTexturePath>
       <requiredResidentUnitID>UNIT_LOGGER</requiredResidentUnitID>
       <requiredHarvestableResourceID>RESOURCE_TIMBER</requiredHarvestableResourceID>
       <cannotBeAdjacent>true</cannotBeAdjacent>
-      <!-- Apprentice Properties -->
+      <!-- 学徒效果 -->
       <perApprentice>
         <property>
           <propertyID>RESOURCE_PRODUCTION</propertyID>
           <num>8</num>
           <resourceID>RESOURCE_TIMBER</resourceID>
-          <fromDescription>Apprentice</fromDescription>
+          <fromDescription>学徒</fromDescription>
         </property>
       </perApprentice>
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>10</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Vision -->
+      <!-- 视野 -->
       <visionRadius>0</visionRadius>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
-      <!--<mustHaveUnitToTrainID>UNIT_TIMBER_LORD</mustHaveUnitToTrainID>-->
+      <!-- 已停用的训练条件示例要求拥有林业主管；这个职业未在游戏中注册。 -->
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Grows -->
+      <!-- 生长与资源耗竭 -->
       <!--<growthRateMod>-50</growthRateMod>-->
       <!--<exhaustsResource>true</exhaustsResource>
 			<exhaustedPropStructureID>STRUCTURE_WRECKAGE</exhaustedPropStructureID>-->
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -182,7 +182,7 @@
     </structure>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                               -->
-    <!--      Wheat Farm               -->
+    <!--      小麦农场               -->
     <!--                               -->
     <structure>
       <ID>STRUCTURE_WHEAT_FARM_1</ID>
@@ -190,7 +190,7 @@
       <description>小麦农场是由[FARMER:S][建造|CONSTRUCT]、用于[采收|HARVEST][WHEAT]的[建筑|STRUCTURE]；但在[寒冷|COLD]月份或受[天气|WEATHER]影响时无法生产。</description>
       <texturePath>Images/Structures/Harvesters/Farm_Wheat</texturePath>
       <sketchPath>Images/Structures/Harvesters/Farm__Sketch</sketchPath>
-      <!-- New Texture when on Certain Terrain Types -->
+      <!-- 位于特定地形时使用的替代纹理 -->
       <terrainTexturePath>
         <terrainID>TERRAIN_COLD_FERTILE</terrainID>
         <texturePath>Images/Structures/Harvesters/Farm_Wheat_Winter</texturePath>
@@ -224,7 +224,7 @@
         <toTerrainID>TERRAIN_DRY</toTerrainID>
         <convertsWhenExhausted>true</convertsWhenExhausted>
       </terrainConversion>
-      <!-- Structure -->
+      <!-- 建筑 -->
       <pillagedTexturePath>Images/Structures/Harvesters/Farm__Pillaged</pillagedTexturePath>
       <offlineTexturePath>Images/Structures/Harvesters/Farm__Offline</offlineTexturePath>
       <requiredResidentUnitID>UNIT_FARMER</requiredResidentUnitID>
@@ -233,24 +233,24 @@
       <requiredOrDepositTypes>
         <depositTypeID>DEPOSIT_TYPE_WHEAT</depositTypeID>
       </requiredOrDepositTypes>
-      <!-- Apprentice Properties -->
+      <!-- 学徒效果 -->
       <!--<perApprentice>
 				<property>
 					<propertyID>RESOURCE_PRODUCTION</propertyID>
 					<num>5</num>
 					<resourceID>RESOURCE_WHEAT</resourceID>
-					<fromDescription>Apprentice</fromDescription>
+					<fromDescription>学徒</fromDescription>
 				</property>
 			</perApprentice>-->
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>8</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Vision -->
+      <!-- 视野 -->
       <visionRadius>0</visionRadius>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Grows -->
+      <!-- 生长与资源耗竭 -->
       <exhaustsResource>true</exhaustsResource>
       <exhaustedPropStructureID>STRUCTURE_WRECKAGE</exhaustedPropStructureID>
       <cannotGrowOn>
@@ -261,9 +261,9 @@
         <terrainID>TERRAIN_SCORCHED</terrainID>
         <terrainID>TERRAIN_FLOODED</terrainID>
       </cannotGrowOn>
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -333,7 +333,7 @@
       <description>小麦种植园是由[FARMER:S][建造|CONSTRUCT]、用于[采收|HARVEST][WHEAT]的[建筑|STRUCTURE]；但在[寒冷|COLD]月份或受[天气|WEATHER]影响时无法生产。[BLANK-LINE]与[WHEAT-FARM-1]不同，该建筑不会[耗竭|DEGRADE]所在位置的[资源点|DEPOSIT]。以[STONE-BLOCKS]建造的建筑还可安排[学徒|APPRENTICE]，大幅提高[产出|PRODUCE]。</description>
       <texturePath>Images/Structures/Harvesters/Farm_Wheat_2</texturePath>
       <sketchPath>Images/Structures/Harvesters/Farm__Sketch</sketchPath>
-      <!-- New Texture when on Certain Terrain Types -->
+      <!-- 位于特定地形时使用的替代纹理 -->
       <terrainTexturePath>
         <terrainID>TERRAIN_COLD_FERTILE</terrainID>
         <texturePath>Images/Structures/Harvesters/Farm_Wheat_Winter_2</texturePath>
@@ -360,7 +360,7 @@
       </terrainTexturePath>
       <valuePriorityID>LOW-</valuePriorityID>
       <harvestedResourceID>RESOURCE_WHEAT</harvestedResourceID>
-      <!-- < DISABLED FOR STONE STRUCTURES harvestablePercentAfterDegradingOnce>50</harvestablePercentAfterDegradingOnce>
+      <!-- < 石制建筑已停用此项 harvestablePercentAfterDegradingOnce>50</harvestablePercentAfterDegradingOnce>
 			<outputPercentAfterDegrading>50</outputPercentAfterDegrading>
 
 			<terrainConversion>
@@ -368,7 +368,7 @@
 				<toTerrainID>TERRAIN_DRY</toTerrainID>
 				<convertsWhenExhausted>true</convertsWhenExhausted>
 			</terrainConversion>-->
-      <!-- Structure -->
+      <!-- 建筑 -->
       <pillagedTexturePath>Images/Structures/Harvesters/Farm__Pillaged</pillagedTexturePath>
       <offlineTexturePath>Images/Structures/Harvesters/Farm__Offline_2</offlineTexturePath>
       <requiredResidentUnitID>UNIT_FARMER</requiredResidentUnitID>
@@ -377,25 +377,25 @@
       <requiredOrDepositTypes>
         <depositTypeID>DEPOSIT_TYPE_WHEAT</depositTypeID>
       </requiredOrDepositTypes>
-      <!-- Apprentice Properties -->
+      <!-- 学徒效果 -->
       <perApprentice>
         <property>
           <propertyID>RESOURCE_PRODUCTION</propertyID>
           <num>10</num>
           <resourceID>RESOURCE_WHEAT</resourceID>
-          <fromDescription>Apprentice</fromDescription>
+          <fromDescription>学徒</fromDescription>
         </property>
       </perApprentice>
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>8</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Vision -->
+      <!-- 视野 -->
       <visionRadius>0</visionRadius>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
-      <!--<mustHaveUnitToTrainID>UNIT_FARM_OVERSEER</mustHaveUnitToTrainID>-->
+      <!-- 已停用的训练条件示例要求拥有农场监工；这个职业未在游戏中注册。 -->
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Grows -->
+      <!-- 生长与资源耗竭 -->
       <!--<exhaustsResource>true</exhaustsResource>
 
 			<exhaustedPropStructureID>STRUCTURE_WRECKAGE</exhaustedPropStructureID>
@@ -408,9 +408,9 @@
 				<terrainID>TERRAIN_SCORCHED</terrainID>
 				<terrainID>TERRAIN_FLOODED</terrainID>
 			</cannotGrowOn>-->
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -480,7 +480,7 @@
     </structure>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                               -->
-    <!--      Barley Farm              -->
+    <!--      大麦农场              -->
     <!--                               -->
     <structure>
       <ID>STRUCTURE_BARLEY_FARM_1</ID>
@@ -488,7 +488,7 @@
       <description>大麦农场是由[FARMER:S][建造|CONSTRUCT]、用于[采收|HARVEST][BARLEY]的[建筑|STRUCTURE]；但所在[地块|TILE]处于[寒冷|COLD]状态或受[天气|WEATHER]影响时无法生产。</description>
       <texturePath>Images/Structures/Harvesters/Farm_Barley</texturePath>
       <sketchPath>Images/Structures/Harvesters/Farm__Sketch</sketchPath>
-      <!-- New Texture when on Certain Terrain Types -->
+      <!-- 位于特定地形时使用的替代纹理 -->
       <terrainTexturePath>
         <terrainID>TERRAIN_COLD_FERTILE</terrainID>
         <texturePath>Images/Structures/Harvesters/Farm_Barley_Winter</texturePath>
@@ -522,7 +522,7 @@
         <toTerrainID>TERRAIN_DRY</toTerrainID>
         <convertsWhenExhausted>true</convertsWhenExhausted>
       </terrainConversion>
-      <!-- Structure -->
+      <!-- 建筑 -->
       <pillagedTexturePath>Images/Structures/Harvesters/Farm__Pillaged</pillagedTexturePath>
       <offlineTexturePath>Images/Structures/Harvesters/Farm__Offline</offlineTexturePath>
       <requiredResidentUnitID>UNIT_FARMER</requiredResidentUnitID>
@@ -531,24 +531,24 @@
       <requiredOrDepositTypes>
         <depositTypeID>DEPOSIT_TYPE_BARLEY</depositTypeID>
       </requiredOrDepositTypes>
-      <!-- Apprentice Properties -->
+      <!-- 学徒效果 -->
       <!--<perApprentice>
 				<property>
 					<propertyID>RESOURCE_PRODUCTION</propertyID>
 					<num>3</num>
 					<resourceID>RESOURCE_BARLEY</resourceID>
-					<fromDescription>Apprentice</fromDescription>
+					<fromDescription>学徒</fromDescription>
 				</property>
 			</perApprentice>-->
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>8</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Vision -->
+      <!-- 视野 -->
       <visionRadius>0</visionRadius>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Grows -->
+      <!-- 生长与资源耗竭 -->
       <exhaustsResource>true</exhaustsResource>
       <exhaustedPropStructureID>STRUCTURE_WRECKAGE</exhaustedPropStructureID>
       <cannotGrowOn>
@@ -559,9 +559,9 @@
         <terrainID>TERRAIN_SCORCHED</terrainID>
         <terrainID>TERRAIN_FLOODED</terrainID>
       </cannotGrowOn>
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -627,7 +627,7 @@
       <description>大麦种植园是由[FARMER:S][建造|CONSTRUCT]、用于[采收|HARVEST][BARLEY]的[建筑|STRUCTURE]；但所在[地块|TILE]处于[寒冷|COLD]状态或受[天气|WEATHER]影响时无法生产。[BLANK-LINE]与[BARLEY-FARM-1]不同，该建筑不会[耗竭|DEGRADE]所在位置的[资源点|DEPOSIT]。以[STONE-BLOCKS]建造的建筑还可安排[学徒|APPRENTICE]，大幅提高[产出|PRODUCE]。</description>
       <texturePath>Images/Structures/Harvesters/Farm_Barley_2</texturePath>
       <sketchPath>Images/Structures/Harvesters/Farm__Sketch</sketchPath>
-      <!-- New Texture when on Certain Terrain Types -->
+      <!-- 位于特定地形时使用的替代纹理 -->
       <terrainTexturePath>
         <terrainID>TERRAIN_COLD_FERTILE</terrainID>
         <texturePath>Images/Structures/Harvesters/Farm_Barley_Winter_2</texturePath>
@@ -654,7 +654,7 @@
       </terrainTexturePath>
       <valuePriorityID>LOW-</valuePriorityID>
       <harvestedResourceID>RESOURCE_BARLEY</harvestedResourceID>
-      <!-- < DISABLED FOR STONE STRUCTURES harvestablePercentAfterDegradingOnce>50</harvestablePercentAfterDegradingOnce>
+      <!-- < 石制建筑已停用此项 harvestablePercentAfterDegradingOnce>50</harvestablePercentAfterDegradingOnce>
 			<outputPercentAfterDegrading>50</outputPercentAfterDegrading>
 
 			<terrainConversion>
@@ -662,7 +662,7 @@
 				<toTerrainID>TERRAIN_DRY</toTerrainID>
 				<convertsWhenExhausted>true</convertsWhenExhausted>
 			</terrainConversion>-->
-      <!-- Structure -->
+      <!-- 建筑 -->
       <pillagedTexturePath>Images/Structures/Harvesters/Farm__Pillaged</pillagedTexturePath>
       <offlineTexturePath>Images/Structures/Harvesters/Farm__Offline_2</offlineTexturePath>
       <requiredResidentUnitID>UNIT_FARMER</requiredResidentUnitID>
@@ -671,25 +671,25 @@
       <requiredOrDepositTypes>
         <depositTypeID>DEPOSIT_TYPE_BARLEY</depositTypeID>
       </requiredOrDepositTypes>
-      <!-- Apprentice Properties -->
+      <!-- 学徒效果 -->
       <perApprentice>
         <property>
           <propertyID>RESOURCE_PRODUCTION</propertyID>
           <num>10</num>
           <resourceID>RESOURCE_BARLEY</resourceID>
-          <fromDescription>Apprentice</fromDescription>
+          <fromDescription>学徒</fromDescription>
         </property>
       </perApprentice>
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>8</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Vision -->
+      <!-- 视野 -->
       <visionRadius>0</visionRadius>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
-      <!--<mustHaveUnitToTrainID>UNIT_FARM_OVERSEER</mustHaveUnitToTrainID>-->
+      <!-- 已停用的训练条件示例要求拥有农场监工；这个职业未在游戏中注册。 -->
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Grows -->
+      <!-- 生长与资源耗竭 -->
       <!--<exhaustsResource>true</exhaustsResource>
 
 			<exhaustedPropStructureID>STRUCTURE_WRECKAGE</exhaustedPropStructureID>
@@ -702,9 +702,9 @@
 				<terrainID>TERRAIN_SCORCHED</terrainID>
 				<terrainID>TERRAIN_FLOODED</terrainID>
 			</cannotGrowOn>-->
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -770,7 +770,7 @@
     </structure>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                               -->
-    <!--      Orchard                  -->
+    <!--      果园                  -->
     <!--                               -->
     <structure>
       <ID>STRUCTURE_FRUIT_FARM_1</ID>
@@ -778,7 +778,7 @@
       <description>果园是由[FARMER:S][建造|CONSTRUCT]、用于[采收|HARVEST][FRUIT]的[建筑|STRUCTURE]；但在[寒冷|COLD]月份或受[天气|WEATHER]影响时无法生产。[BLANK-LINE]果园不能建在[DEPOSIT-BERRIES:S]上；只有[GATHERER:S]能[采收|HARVEST]它们。</description>
       <texturePath>Images/Structures/Harvesters/Farm_Fruit</texturePath>
       <sketchPath>Images/Structures/Harvesters/Farm__Sketch</sketchPath>
-      <!-- New Texture when on Certain Terrain Types -->
+      <!-- 位于特定地形时使用的替代纹理 -->
       <terrainTexturePath>
         <terrainID>TERRAIN_COLD_FERTILE</terrainID>
         <texturePath>Images/Structures/Harvesters/Farm_Fruit_Winter</texturePath>
@@ -812,7 +812,7 @@
         <toTerrainID>TERRAIN_DRY</toTerrainID>
         <convertsWhenExhausted>true</convertsWhenExhausted>
       </terrainConversion>
-      <!-- Structure -->
+      <!-- 建筑 -->
       <pillagedTexturePath>Images/Structures/Harvesters/Farm__Pillaged</pillagedTexturePath>
       <offlineTexturePath>Images/Structures/Harvesters/Farm__Offline</offlineTexturePath>
       <requiredResidentUnitID>UNIT_FARMER</requiredResidentUnitID>
@@ -821,24 +821,24 @@
       <requiredOrDepositTypes>
         <depositTypeID>DEPOSIT_TYPE_FRUIT_TREES</depositTypeID>
       </requiredOrDepositTypes>
-      <!-- Apprentice Properties -->
+      <!-- 学徒效果 -->
       <!--<perApprentice>
 				<property>
 					<propertyID>RESOURCE_PRODUCTION</propertyID>
 					<num>4</num>
 					<resourceID>RESOURCE_FRUIT</resourceID>
-					<fromDescription>Apprentice</fromDescription>
+					<fromDescription>学徒</fromDescription>
 				</property>
 			</perApprentice>-->
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>8</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Vision -->
+      <!-- 视野 -->
       <visionRadius>0</visionRadius>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Grows -->
+      <!-- 生长与资源耗竭 -->
       <exhaustsResource>true</exhaustsResource>
       <exhaustedPropStructureID>STRUCTURE_WRECKAGE</exhaustedPropStructureID>
       <cannotGrowOn>
@@ -849,9 +849,9 @@
         <terrainID>TERRAIN_SCORCHED</terrainID>
         <terrainID>TERRAIN_FLOODED</terrainID>
       </cannotGrowOn>
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -914,10 +914,10 @@
     <structure>
       <ID>STRUCTURE_FRUIT_FARM_2</ID>
       <name>TEXT.Name.Structure.Orchard2</name>
-      <description>果树种植园是由[FARMER:S][建造|CONSTRUCT]、用于[采收|HARVEST][FRUIT]的[建筑|STRUCTURE]；但在[寒冷|COLD]月份或受[天气|WEATHER]影响时无法生产。[BLANK-LINE]与[FRUIT-FARM-1]不同，该建筑不会[耗竭|DEGRADE]所在位置的[资源点|DEPOSIT]。以[STONE-BLOCKS]建造的建筑还可安排[学徒|APPRENTICE]，大幅提高[产出|PRODUCE]。[BLANK-LINE]果园不能建在[DEPOSIT-BERRIES:S]上；只有[GATHERER:S]能[采收|HARVEST]它们。</description>
+      <description>水果种植园是由[FARMER:S][建造|CONSTRUCT]、用于[采收|HARVEST][FRUIT]的[建筑|STRUCTURE]；但在[寒冷|COLD]月份或受[天气|WEATHER]影响时无法生产。[BLANK-LINE]与[FRUIT-FARM-1]不同，该建筑不会[耗竭|DEGRADE]所在位置的[资源点|DEPOSIT]。以[STONE-BLOCKS]建造的建筑还可安排[学徒|APPRENTICE]，大幅提高[产出|PRODUCE]。[BLANK-LINE]果园不能建在[DEPOSIT-BERRIES:S]上；只有[GATHERER:S]能[采收|HARVEST]它们。</description>
       <texturePath>Images/Structures/Harvesters/Farm_Fruit_2</texturePath>
       <sketchPath>Images/Structures/Harvesters/Farm__Sketch</sketchPath>
-      <!-- New Texture when on Certain Terrain Types -->
+      <!-- 位于特定地形时使用的替代纹理 -->
       <terrainTexturePath>
         <terrainID>TERRAIN_COLD_FERTILE</terrainID>
         <texturePath>Images/Structures/Harvesters/Farm_Fruit_Winter_2</texturePath>
@@ -944,7 +944,7 @@
       </terrainTexturePath>
       <valuePriorityID>LOW-</valuePriorityID>
       <harvestedResourceID>RESOURCE_FRUIT</harvestedResourceID>
-      <!-- < DISABLED FOR STONE STRUCTURES harvestablePercentAfterDegradingOnce>50</harvestablePercentAfterDegradingOnce>
+      <!-- < 石制建筑已停用此项 harvestablePercentAfterDegradingOnce>50</harvestablePercentAfterDegradingOnce>
 			<outputPercentAfterDegrading>50</outputPercentAfterDegrading>
 
 			<terrainConversion>
@@ -952,7 +952,7 @@
 				<toTerrainID>TERRAIN_DRY</toTerrainID>
 				<convertsWhenExhausted>true</convertsWhenExhausted>
 			</terrainConversion>-->
-      <!-- Structure -->
+      <!-- 建筑 -->
       <pillagedTexturePath>Images/Structures/Harvesters/Farm__Pillaged</pillagedTexturePath>
       <offlineTexturePath>Images/Structures/Harvesters/Farm__Offline_2</offlineTexturePath>
       <requiredResidentUnitID>UNIT_FARMER</requiredResidentUnitID>
@@ -961,25 +961,25 @@
       <requiredOrDepositTypes>
         <depositTypeID>DEPOSIT_TYPE_FRUIT_TREES</depositTypeID>
       </requiredOrDepositTypes>
-      <!-- Apprentice Properties -->
+      <!-- 学徒效果 -->
       <perApprentice>
         <property>
           <propertyID>RESOURCE_PRODUCTION</propertyID>
           <num>10</num>
           <resourceID>RESOURCE_FRUIT</resourceID>
-          <fromDescription>Apprentice</fromDescription>
+          <fromDescription>学徒</fromDescription>
         </property>
       </perApprentice>
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>8</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Vision -->
+      <!-- 视野 -->
       <visionRadius>0</visionRadius>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
-      <!--<mustHaveUnitToTrainID>UNIT_FARM_OVERSEER</mustHaveUnitToTrainID>-->
+      <!-- 已停用的训练条件示例要求拥有农场监工；这个职业未在游戏中注册。 -->
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Grows -->
+      <!-- 生长与资源耗竭 -->
       <!--<exhaustsResource>true</exhaustsResource>
 
 			<exhaustedPropStructureID>STRUCTURE_WRECKAGE</exhaustedPropStructureID>
@@ -992,9 +992,9 @@
 				<terrainID>TERRAIN_SCORCHED</terrainID>
 				<terrainID>TERRAIN_FLOODED</terrainID>
 			</cannotGrowOn>-->
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -1060,7 +1060,7 @@
     </structure>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                               -->
-    <!--      Vineyard                 -->
+    <!--      葡萄园                 -->
     <!--                               -->
     <structure>
       <ID>STRUCTURE_VINEYARD_1</ID>
@@ -1068,7 +1068,7 @@
       <description>葡萄园是由[FARMER:S][建造|CONSTRUCT]、用于[采收|HARVEST][GRAPES]的[建筑|STRUCTURE]；但所在[地块|TILE]处于[寒冷|COLD]状态或受[天气|WEATHER]影响时无法生产。</description>
       <texturePath>Images/Structures/Harvesters/Farm_Grapes</texturePath>
       <sketchPath>Images/Structures/Harvesters/Farm__Sketch</sketchPath>
-      <!-- New Texture when on Certain Terrain Types -->
+      <!-- 位于特定地形时使用的替代纹理 -->
       <terrainTexturePath>
         <terrainID>TERRAIN_COLD_FERTILE</terrainID>
         <texturePath>Images/Structures/Harvesters/Farm_Grapes_Winter</texturePath>
@@ -1102,7 +1102,7 @@
         <toTerrainID>TERRAIN_DRY</toTerrainID>
         <convertsWhenExhausted>true</convertsWhenExhausted>
       </terrainConversion>
-      <!-- Structure -->
+      <!-- 建筑 -->
       <pillagedTexturePath>Images/Structures/Harvesters/Farm__Pillaged</pillagedTexturePath>
       <offlineTexturePath>Images/Structures/Harvesters/Farm__Offline</offlineTexturePath>
       <requiredResidentUnitID>UNIT_FARMER</requiredResidentUnitID>
@@ -1111,24 +1111,24 @@
       <requiredOrDepositTypes>
         <depositTypeID>DEPOSIT_TYPE_GRAPES</depositTypeID>
       </requiredOrDepositTypes>
-      <!-- Apprentice Properties -->
+      <!-- 学徒效果 -->
       <!--<perApprentice>
 				<property>
 					<propertyID>RESOURCE_PRODUCTION</propertyID>
 					<num>3</num>
 					<resourceID>RESOURCE_GRAPES</resourceID>
-					<fromDescription>Apprentice</fromDescription>
+					<fromDescription>学徒</fromDescription>
 				</property>
 			</perApprentice>-->
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>8</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Vision -->
+      <!-- 视野 -->
       <visionRadius>0</visionRadius>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Grows -->
+      <!-- 生长与资源耗竭 -->
       <exhaustsResource>true</exhaustsResource>
       <exhaustedPropStructureID>STRUCTURE_WRECKAGE</exhaustedPropStructureID>
       <cannotGrowOn>
@@ -1139,9 +1139,9 @@
         <terrainID>TERRAIN_SCORCHED</terrainID>
         <terrainID>TERRAIN_FLOODED</terrainID>
       </cannotGrowOn>
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -1207,7 +1207,7 @@
       <description>葡萄种植园是由[FARMER:S][建造|CONSTRUCT]、用于[采收|HARVEST][GRAPES]的[建筑|STRUCTURE]；但所在[地块|TILE]处于[寒冷|COLD]状态或受[天气|WEATHER]影响时无法生产。[BLANK-LINE]与[VINEYARD-1]不同，该建筑不会[耗竭|DEGRADE]所在位置的[资源点|DEPOSIT]。以[STONE-BLOCKS]建造的建筑还可安排[学徒|APPRENTICE]，大幅提高[产出|PRODUCE]。</description>
       <texturePath>Images/Structures/Harvesters/Farm_Grapes_2</texturePath>
       <sketchPath>Images/Structures/Harvesters/Farm__Sketch</sketchPath>
-      <!-- New Texture when on Certain Terrain Types -->
+      <!-- 位于特定地形时使用的替代纹理 -->
       <terrainTexturePath>
         <terrainID>TERRAIN_COLD_FERTILE</terrainID>
         <texturePath>Images/Structures/Harvesters/Farm_Grapes_Winter_2</texturePath>
@@ -1234,7 +1234,7 @@
       </terrainTexturePath>
       <valuePriorityID>LOW-</valuePriorityID>
       <harvestedResourceID>RESOURCE_GRAPES</harvestedResourceID>
-      <!-- < DISABLED FOR STONE STRUCTURES harvestablePercentAfterDegradingOnce>50</harvestablePercentAfterDegradingOnce>
+      <!-- < 石制建筑已停用此项 harvestablePercentAfterDegradingOnce>50</harvestablePercentAfterDegradingOnce>
 			<outputPercentAfterDegrading>50</outputPercentAfterDegrading>
 
 			<terrainConversion>
@@ -1242,7 +1242,7 @@
 				<toTerrainID>TERRAIN_DRY</toTerrainID>
 				<convertsWhenExhausted>true</convertsWhenExhausted>
 			</terrainConversion>-->
-      <!-- Structure -->
+      <!-- 建筑 -->
       <pillagedTexturePath>Images/Structures/Harvesters/Farm__Pillaged</pillagedTexturePath>
       <offlineTexturePath>Images/Structures/Harvesters/Farm__Offline_2</offlineTexturePath>
       <requiredResidentUnitID>UNIT_FARMER</requiredResidentUnitID>
@@ -1251,25 +1251,25 @@
       <requiredOrDepositTypes>
         <depositTypeID>DEPOSIT_TYPE_GRAPES</depositTypeID>
       </requiredOrDepositTypes>
-      <!-- Apprentice Properties -->
+      <!-- 学徒效果 -->
       <perApprentice>
         <property>
           <propertyID>RESOURCE_PRODUCTION</propertyID>
           <num>10</num>
           <resourceID>RESOURCE_GRAPES</resourceID>
-          <fromDescription>Apprentice</fromDescription>
+          <fromDescription>学徒</fromDescription>
         </property>
       </perApprentice>
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>8</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Vision -->
+      <!-- 视野 -->
       <visionRadius>0</visionRadius>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
-      <!--<mustHaveUnitToTrainID>UNIT_FARM_OVERSEER</mustHaveUnitToTrainID>-->
+      <!-- 已停用的训练条件示例要求拥有农场监工；这个职业未在游戏中注册。 -->
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Grows -->
+      <!-- 生长与资源耗竭 -->
       <!--<exhaustsResource>true</exhaustsResource>
 
 			<exhaustedPropStructureID>STRUCTURE_WRECKAGE</exhaustedPropStructureID>
@@ -1282,9 +1282,9 @@
 				<terrainID>TERRAIN_SCORCHED</terrainID>
 				<terrainID>TERRAIN_FLOODED</terrainID>
 			</cannotGrowOn>-->
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -1350,7 +1350,7 @@
     </structure>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                               -->
-    <!--      Olive Farm               -->
+    <!--      橄榄农场               -->
     <!--                               -->
     <structure>
       <ID>STRUCTURE_OLIVE_FARM_1</ID>
@@ -1358,7 +1358,7 @@
       <description>橄榄农场是由[FARMER:S][建造|CONSTRUCT]、用于[采收|HARVEST][OLIVES]的[建筑|STRUCTURE]；但所在[地块|TILE]处于[寒冷|COLD]状态或受[天气|WEATHER]影响时无法生产。</description>
       <texturePath>Images/Structures/Harvesters/Farm_Olives</texturePath>
       <sketchPath>Images/Structures/Harvesters/Farm__Sketch</sketchPath>
-      <!-- New Texture when on Certain Terrain Types -->
+      <!-- 位于特定地形时使用的替代纹理 -->
       <terrainTexturePath>
         <terrainID>TERRAIN_COLD_FERTILE</terrainID>
         <texturePath>Images/Structures/Harvesters/Farm_Olives_Winter</texturePath>
@@ -1392,7 +1392,7 @@
         <toTerrainID>TERRAIN_DRY</toTerrainID>
         <convertsWhenExhausted>true</convertsWhenExhausted>
       </terrainConversion>
-      <!-- Structure -->
+      <!-- 建筑 -->
       <pillagedTexturePath>Images/Structures/Harvesters/Farm__Pillaged</pillagedTexturePath>
       <offlineTexturePath>Images/Structures/Harvesters/Farm__Offline</offlineTexturePath>
       <requiredResidentUnitID>UNIT_FARMER</requiredResidentUnitID>
@@ -1401,24 +1401,24 @@
       <requiredOrDepositTypes>
         <depositTypeID>DEPOSIT_TYPE_OLIVES</depositTypeID>
       </requiredOrDepositTypes>
-      <!-- Apprentice Properties -->
+      <!-- 学徒效果 -->
       <!--<perApprentice>
 				<property>
 					<propertyID>RESOURCE_PRODUCTION</propertyID>
 					<num>3</num>
 					<resourceID>RESOURCE_OLIVES</resourceID>
-					<fromDescription>Apprentice</fromDescription>
+					<fromDescription>学徒</fromDescription>
 				</property>
 			</perApprentice>-->
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>8</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Vision -->
+      <!-- 视野 -->
       <visionRadius>0</visionRadius>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Grows -->
+      <!-- 生长与资源耗竭 -->
       <exhaustsResource>true</exhaustsResource>
       <exhaustedPropStructureID>STRUCTURE_WRECKAGE</exhaustedPropStructureID>
       <cannotGrowOn>
@@ -1429,9 +1429,9 @@
         <terrainID>TERRAIN_SCORCHED</terrainID>
         <terrainID>TERRAIN_FLOODED</terrainID>
       </cannotGrowOn>
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -1494,10 +1494,10 @@
     <structure>
       <ID>STRUCTURE_OLIVE_FARM_2</ID>
       <name>TEXT.Name.Structure.OliveFarm2</name>
-      <description>橄榄庄园是由[FARMER:S][建造|CONSTRUCT]、用于[采收|HARVEST][OLIVES]的[建筑|STRUCTURE]；但所在[地块|TILE]处于[寒冷|COLD]状态或受[天气|WEATHER]影响时无法生产。[BLANK-LINE]与[OLIVE-FARM-1]不同，该建筑不会[耗竭|DEGRADE]所在位置的[资源点|DEPOSIT]。以[STONE-BLOCKS]建造的建筑还可安排[学徒|APPRENTICE]，大幅提高[产出|PRODUCE]。</description>
+      <description>橄榄种植园是由[FARMER:S][建造|CONSTRUCT]、用于[采收|HARVEST][OLIVES]的[建筑|STRUCTURE]；但所在[地块|TILE]处于[寒冷|COLD]状态或受[天气|WEATHER]影响时无法生产。[BLANK-LINE]与[OLIVE-FARM-1]不同，该建筑不会[耗竭|DEGRADE]所在位置的[资源点|DEPOSIT]。以[STONE-BLOCKS]建造的建筑还可安排[学徒|APPRENTICE]，大幅提高[产出|PRODUCE]。</description>
       <texturePath>Images/Structures/Harvesters/Farm_Olives_2</texturePath>
       <sketchPath>Images/Structures/Harvesters/Farm__Sketch</sketchPath>
-      <!-- New Texture when on Certain Terrain Types -->
+      <!-- 位于特定地形时使用的替代纹理 -->
       <terrainTexturePath>
         <terrainID>TERRAIN_COLD_FERTILE</terrainID>
         <texturePath>Images/Structures/Harvesters/Farm_Olives_Winter_2</texturePath>
@@ -1524,7 +1524,7 @@
       </terrainTexturePath>
       <valuePriorityID>LOW-</valuePriorityID>
       <harvestedResourceID>RESOURCE_OLIVES</harvestedResourceID>
-      <!-- < DISABLED FOR STONE STRUCTURES harvestablePercentAfterDegradingOnce>50</harvestablePercentAfterDegradingOnce>
+      <!-- < 石制建筑已停用此项 harvestablePercentAfterDegradingOnce>50</harvestablePercentAfterDegradingOnce>
 			<outputPercentAfterDegrading>50</outputPercentAfterDegrading>
 
 			<terrainConversion>
@@ -1532,7 +1532,7 @@
 				<toTerrainID>TERRAIN_DRY</toTerrainID>
 				<convertsWhenExhausted>true</convertsWhenExhausted>
 			</terrainConversion>-->
-      <!-- Structure -->
+      <!-- 建筑 -->
       <pillagedTexturePath>Images/Structures/Harvesters/Farm__Pillaged</pillagedTexturePath>
       <offlineTexturePath>Images/Structures/Harvesters/Farm__Offline_2</offlineTexturePath>
       <requiredResidentUnitID>UNIT_FARMER</requiredResidentUnitID>
@@ -1541,25 +1541,25 @@
       <requiredOrDepositTypes>
         <depositTypeID>DEPOSIT_TYPE_OLIVES</depositTypeID>
       </requiredOrDepositTypes>
-      <!-- Apprentice Properties -->
+      <!-- 学徒效果 -->
       <perApprentice>
         <property>
           <propertyID>RESOURCE_PRODUCTION</propertyID>
           <num>10</num>
           <resourceID>RESOURCE_OLIVES</resourceID>
-          <fromDescription>Apprentice</fromDescription>
+          <fromDescription>学徒</fromDescription>
         </property>
       </perApprentice>
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>8</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Vision -->
+      <!-- 视野 -->
       <visionRadius>0</visionRadius>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
-      <!--<mustHaveUnitToTrainID>UNIT_FARM_OVERSEER</mustHaveUnitToTrainID>-->
+      <!-- 已停用的训练条件示例要求拥有农场监工；这个职业未在游戏中注册。 -->
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Grows -->
+      <!-- 生长与资源耗竭 -->
       <!--<exhaustsResource>true</exhaustsResource>
 
 			<exhaustedPropStructureID>STRUCTURE_WRECKAGE</exhaustedPropStructureID>
@@ -1572,9 +1572,9 @@
 				<terrainID>TERRAIN_SCORCHED</terrainID>
 				<terrainID>TERRAIN_FLOODED</terrainID>
 			</cannotGrowOn>-->
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -1640,7 +1640,7 @@
     </structure>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                               -->
-    <!--      Flax Farm                -->
+    <!--      亚麻农场                -->
     <!--                               -->
     <structure>
       <ID>STRUCTURE_FLAX_FARM_1</ID>
@@ -1648,7 +1648,7 @@
       <description>亚麻农场是由[FARMER:S][建造|CONSTRUCT]、用于[采收|HARVEST][FLAX]的[建筑|STRUCTURE]；但所在[地块|TILE]处于[寒冷|COLD]状态或受[天气|WEATHER]影响时无法生产。</description>
       <texturePath>Images/Structures/Harvesters/Farm_Flax</texturePath>
       <sketchPath>Images/Structures/Harvesters/Farm__Sketch</sketchPath>
-      <!-- New Texture when on Certain Terrain Types -->
+      <!-- 位于特定地形时使用的替代纹理 -->
       <terrainTexturePath>
         <terrainID>TERRAIN_COLD_FERTILE</terrainID>
         <texturePath>Images/Structures/Harvesters/Farm_Flax_Winter</texturePath>
@@ -1682,7 +1682,7 @@
         <toTerrainID>TERRAIN_DRY</toTerrainID>
         <convertsWhenExhausted>true</convertsWhenExhausted>
       </terrainConversion>
-      <!-- Structure -->
+      <!-- 建筑 -->
       <pillagedTexturePath>Images/Structures/Harvesters/Farm__Pillaged</pillagedTexturePath>
       <offlineTexturePath>Images/Structures/Harvesters/Farm__Offline</offlineTexturePath>
       <requiredResidentUnitID>UNIT_FARMER</requiredResidentUnitID>
@@ -1691,24 +1691,24 @@
       <requiredOrDepositTypes>
         <depositTypeID>DEPOSIT_TYPE_FLAX</depositTypeID>
       </requiredOrDepositTypes>
-      <!-- Apprentice Properties -->
+      <!-- 学徒效果 -->
       <!--<perApprentice>
 				<property>
 					<propertyID>RESOURCE_PRODUCTION</propertyID>
 					<num>3</num>
 					<resourceID>RESOURCE_FLAX</resourceID>
-					<fromDescription>Apprentice</fromDescription>
+					<fromDescription>学徒</fromDescription>
 				</property>
 			</perApprentice>-->
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>8</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Vision -->
+      <!-- 视野 -->
       <visionRadius>0</visionRadius>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Grows -->
+      <!-- 生长与资源耗竭 -->
       <exhaustsResource>true</exhaustsResource>
       <exhaustedPropStructureID>STRUCTURE_WRECKAGE</exhaustedPropStructureID>
       <cannotGrowOn>
@@ -1719,9 +1719,9 @@
         <terrainID>TERRAIN_SCORCHED</terrainID>
         <terrainID>TERRAIN_FLOODED</terrainID>
       </cannotGrowOn>
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -1787,7 +1787,7 @@
       <description>亚麻种植园是由[FARMER:S][建造|CONSTRUCT]、用于[采收|HARVEST][FLAX]的[建筑|STRUCTURE]；但所在[地块|TILE]处于[寒冷|COLD]状态或受[天气|WEATHER]影响时无法生产。[BLANK-LINE]与[FLAX-FARM-1]不同，该建筑不会[耗竭|DEGRADE]所在位置的[资源点|DEPOSIT]。以[STONE-BLOCKS]建造的建筑还可安排[学徒|APPRENTICE]，大幅提高[产出|PRODUCE]。</description>
       <texturePath>Images/Structures/Harvesters/Farm_Flax_2</texturePath>
       <sketchPath>Images/Structures/Harvesters/Farm__Sketch</sketchPath>
-      <!-- New Texture when on Certain Terrain Types -->
+      <!-- 位于特定地形时使用的替代纹理 -->
       <terrainTexturePath>
         <terrainID>TERRAIN_COLD_FERTILE</terrainID>
         <texturePath>Images/Structures/Harvesters/Farm_Flax_Winter_2</texturePath>
@@ -1814,7 +1814,7 @@
       </terrainTexturePath>
       <valuePriorityID>LOW-</valuePriorityID>
       <harvestedResourceID>RESOURCE_FLAX</harvestedResourceID>
-      <!-- < DISABLED FOR STONE STRUCTURES harvestablePercentAfterDegradingOnce>50</harvestablePercentAfterDegradingOnce>
+      <!-- < 石制建筑已停用此项 harvestablePercentAfterDegradingOnce>50</harvestablePercentAfterDegradingOnce>
 			<outputPercentAfterDegrading>50</outputPercentAfterDegrading>
 
 			<terrainConversion>
@@ -1822,7 +1822,7 @@
 				<toTerrainID>TERRAIN_DRY</toTerrainID>
 				<convertsWhenExhausted>true</convertsWhenExhausted>
 			</terrainConversion>-->
-      <!-- Structure -->
+      <!-- 建筑 -->
       <pillagedTexturePath>Images/Structures/Harvesters/Farm__Pillaged</pillagedTexturePath>
       <offlineTexturePath>Images/Structures/Harvesters/Farm__Offline_2</offlineTexturePath>
       <requiredResidentUnitID>UNIT_FARMER</requiredResidentUnitID>
@@ -1831,25 +1831,25 @@
       <requiredOrDepositTypes>
         <depositTypeID>DEPOSIT_TYPE_FLAX</depositTypeID>
       </requiredOrDepositTypes>
-      <!-- Apprentice Properties -->
+      <!-- 学徒效果 -->
       <perApprentice>
         <property>
           <propertyID>RESOURCE_PRODUCTION</propertyID>
           <num>10</num>
           <resourceID>RESOURCE_FLAX</resourceID>
-          <fromDescription>Apprentice</fromDescription>
+          <fromDescription>学徒</fromDescription>
         </property>
       </perApprentice>
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>8</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Vision -->
+      <!-- 视野 -->
       <visionRadius>0</visionRadius>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
-      <!--<mustHaveUnitToTrainID>UNIT_FARM_OVERSEER</mustHaveUnitToTrainID>-->
+      <!-- 已停用的训练条件示例要求拥有农场监工；这个职业未在游戏中注册。 -->
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Grows -->
+      <!-- 生长与资源耗竭 -->
       <!--<exhaustsResource>true</exhaustsResource>
 
 			<exhaustedPropStructureID>STRUCTURE_WRECKAGE</exhaustedPropStructureID>
@@ -1862,9 +1862,9 @@
 				<terrainID>TERRAIN_SCORCHED</terrainID>
 				<terrainID>TERRAIN_FLOODED</terrainID>
 			</cannotGrowOn>-->
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -1932,15 +1932,15 @@
   <Animals>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                               -->
-    <!--      Apiary                   -->
+    <!--      蜂房                   -->
     <!--                               -->
     <structure>
       <ID>STRUCTURE_APIARY_1</ID>
       <name>TEXT.Name.Structure.Apiary</name>
-      <description>养蜂场是由[FARMER:S][建造|CONSTRUCT]、用于[采收|HARVEST][HONEY]的[建筑|STRUCTURE]；但所在[地块|TILE]处于[寒冷|COLD]状态或受[天气|WEATHER]影响时无法生产。</description>
+      <description>蜂房是由[FARMER:S][建造|CONSTRUCT]、用于[采收|HARVEST][HONEY]的[建筑|STRUCTURE]；但所在[地块|TILE]处于[寒冷|COLD]状态或受[天气|WEATHER]影响时无法生产。</description>
       <texturePath>Images/Structures/Harvesters/Apiary</texturePath>
       <sketchPath>Images/Deposits/Sketches/_Special</sketchPath>
-      <!-- New Texture when on Certain Terrain Types -->
+      <!-- 位于特定地形时使用的替代纹理 -->
       <terrainTexturePath>
         <terrainID>TERRAIN_COLD_FERTILE</terrainID>
         <texturePath>Images/Structures/Harvesters/Apiary</texturePath>
@@ -1969,7 +1969,7 @@
       <harvestedResourceID>RESOURCE_HONEY</harvestedResourceID>
       <harvestablePercentAfterDegradingOnce>100</harvestablePercentAfterDegradingOnce>
       <outputPercentAfterDegrading>50</outputPercentAfterDegrading>
-      <!-- Structure -->
+      <!-- 建筑 -->
       <pillagedTexturePath>Images/Structures/Other/_Generic_Pillaged_Structure</pillagedTexturePath>
       <offlineTexturePath>Images/Structures/Harvesters/Apiary</offlineTexturePath>
       <requiredResidentUnitID>UNIT_FARMER</requiredResidentUnitID>
@@ -1978,24 +1978,24 @@
       <requiredOrDepositTypes>
         <depositTypeID>DEPOSIT_TYPE_BEEHIVE</depositTypeID>
       </requiredOrDepositTypes>
-      <!-- Apprentice Properties -->
+      <!-- 学徒效果 -->
       <!--<perApprentice>
 				<property>
 					<propertyID>RESOURCE_PRODUCTION</propertyID>
 					<num>3</num>
 					<resourceID>RESOURCE_HONEY</resourceID>
-					<fromDescription>Apprentice</fromDescription>
+					<fromDescription>学徒</fromDescription>
 				</property>
 			</perApprentice>-->
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>8</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Vision -->
+      <!-- 视野 -->
       <visionRadius>0</visionRadius>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Grows -->
+      <!-- 生长与资源耗竭 -->
       <exhaustsResource>true</exhaustsResource>
       <exhaustedPropStructureID>STRUCTURE_WRECKAGE</exhaustedPropStructureID>
       <cannotGrowOn>
@@ -2006,9 +2006,9 @@
         <terrainID>TERRAIN_SCORCHED</terrainID>
         <terrainID>TERRAIN_FLOODED</terrainID>
       </cannotGrowOn>
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -2071,10 +2071,10 @@
     <structure>
       <ID>STRUCTURE_APIARY_2</ID>
       <name>TEXT.Name.Structure.Apiary2</name>
-      <description>蜂蜜种植园是由[FARMER:S][建造|CONSTRUCT]、用于[采收|HARVEST][HONEY]的[建筑|STRUCTURE]；但所在[地块|TILE]处于[寒冷|COLD]状态或受[天气|WEATHER]影响时无法生产。[BLANK-LINE]与[APIARY-1]不同，该建筑不会[耗竭|DEGRADE]所在位置的[资源点|DEPOSIT]。以[STONE-BLOCKS]建造的建筑还可安排[学徒|APPRENTICE]，大幅提高[产出|PRODUCE]。</description>
+      <description>养蜂庄园是由[FARMER:S][建造|CONSTRUCT]、用于[采收|HARVEST][HONEY]的[建筑|STRUCTURE]；但所在[地块|TILE]处于[寒冷|COLD]状态或受[天气|WEATHER]影响时无法生产。[BLANK-LINE]与[APIARY-1]不同，该建筑不会[耗竭|DEGRADE]所在位置的[资源点|DEPOSIT]。以[STONE-BLOCKS]建造的建筑还可安排[学徒|APPRENTICE]，大幅提高[产出|PRODUCE]。</description>
       <texturePath>Images/Structures/Harvesters/Apiary_2</texturePath>
       <sketchPath>Images/Deposits/Sketches/_Special</sketchPath>
-      <!-- New Texture when on Certain Terrain Types -->
+      <!-- 位于特定地形时使用的替代纹理 -->
       <terrainTexturePath>
         <terrainID>TERRAIN_COLD_FERTILE</terrainID>
         <texturePath>Images/Structures/Harvesters/Apiary_Winter_2</texturePath>
@@ -2101,9 +2101,9 @@
       </terrainTexturePath>
       <valuePriorityID>LOW-</valuePriorityID>
       <harvestedResourceID>RESOURCE_HONEY</harvestedResourceID>
-      <!-- < DISABLED FOR STONE STRUCTURES harvestablePercentAfterDegradingOnce>50</harvestablePercentAfterDegradingOnce>
+      <!-- < 石制建筑已停用此项 harvestablePercentAfterDegradingOnce>50</harvestablePercentAfterDegradingOnce>
 			<outputPercentAfterDegrading>50</outputPercentAfterDegrading>-->
-      <!-- Structure -->
+      <!-- 建筑 -->
       <pillagedTexturePath>Images/Structures/Other/_Generic_Pillaged_Structure</pillagedTexturePath>
       <offlineTexturePath>Images/Structures/Harvesters/Apiary_Offline_2</offlineTexturePath>
       <requiredResidentUnitID>UNIT_FARMER</requiredResidentUnitID>
@@ -2112,25 +2112,25 @@
       <requiredOrDepositTypes>
         <depositTypeID>DEPOSIT_TYPE_BEEHIVE</depositTypeID>
       </requiredOrDepositTypes>
-      <!-- Apprentice Properties -->
+      <!-- 学徒效果 -->
       <perApprentice>
         <property>
           <propertyID>RESOURCE_PRODUCTION</propertyID>
           <num>10</num>
           <resourceID>RESOURCE_HONEY</resourceID>
-          <fromDescription>Apprentice</fromDescription>
+          <fromDescription>学徒</fromDescription>
         </property>
       </perApprentice>
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>8</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Vision -->
+      <!-- 视野 -->
       <visionRadius>0</visionRadius>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
-      <!--<mustHaveUnitToTrainID>UNIT_FARM_OVERSEER</mustHaveUnitToTrainID>-->
+      <!-- 已停用的训练条件示例要求拥有农场监工；这个职业未在游戏中注册。 -->
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Grows -->
+      <!-- 生长与资源耗竭 -->
       <!--<exhaustsResource>true</exhaustsResource>
 
 			<exhaustedPropStructureID>STRUCTURE_WRECKAGE</exhaustedPropStructureID>
@@ -2143,9 +2143,9 @@
 				<terrainID>TERRAIN_SCORCHED</terrainID>
 				<terrainID>TERRAIN_FLOODED</terrainID>
 			</cannotGrowOn>-->
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -2211,7 +2211,7 @@
     </structure>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                               -->
-    <!--      Cattle Pasture           -->
+    <!--      牛牧场           -->
     <!--                               -->
     <structure>
       <ID>STRUCTURE_CATTLE_PASTURE_1</ID>
@@ -2221,7 +2221,7 @@
       <sketchPath>Images/Deposits/Sketches/_Special</sketchPath>
       <valuePriorityID>VERY_LOW+</valuePriorityID>
       <harvestedResourceID>RESOURCE_CATTLE</harvestedResourceID>
-      <!-- Structure -->
+      <!-- 建筑 -->
       <conditionalTexture>
         <onDepositTypeID>DEPOSIT_TYPE_AUROCHS</onDepositTypeID>
         <texturePath>Images/Structures/Harvesters/Pasture_Aurochs</texturePath>
@@ -2238,32 +2238,32 @@
       <invalidTerrainID>TERRAIN_BRUSH_PINE</invalidTerrainID>
       <immediatelyAddHarvestToStockpile>true</immediatelyAddHarvestToStockpile>
       <hideResourceDeposit>true</hideResourceDeposit>
-      <!-- Required Deposit Types (on Tile) -->
+      <!-- 所在地块所需的资源点类型 -->
       <requiredOrDepositTypes>
         <depositTypeID>DEPOSIT_TYPE_CATTLE</depositTypeID>
         <depositTypeID>DEPOSIT_TYPE_AUROCHS</depositTypeID>
       </requiredOrDepositTypes>
-      <!-- Apprentice Properties -->
+      <!-- 学徒效果 -->
       <!--<perApprentice>
 				<property>
 					<propertyID>RESOURCE_HARVEST_QUANTITY</propertyID>
 					<percent>50</percent>
 					<resourceID>RESOURCE_CATTLE</resourceID>
-					<fromDescription>Apprentice</fromDescription>
+					<fromDescription>学徒</fromDescription>
 				</property>
 			</perApprentice>-->
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>8</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Grows -->
+      <!-- 生长与资源耗竭 -->
       <exhaustsResource>true</exhaustsResource>
       <exhaustedPropStructureID>STRUCTURE_WRECKAGE</exhaustedPropStructureID>
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -2298,7 +2298,7 @@
       <sketchPath>Images/Deposits/Sketches/_Special</sketchPath>
       <valuePriorityID>VERY_LOW+</valuePriorityID>
       <harvestedResourceID>RESOURCE_CATTLE</harvestedResourceID>
-      <!-- Structure -->
+      <!-- 建筑 -->
       <conditionalTexture>
         <onDepositTypeID>DEPOSIT_TYPE_AUROCHS</onDepositTypeID>
         <texturePath>Images/Structures/Harvesters/Pasture_Aurochs_2</texturePath>
@@ -2315,33 +2315,33 @@
       <invalidTerrainID>TERRAIN_BRUSH_PINE</invalidTerrainID>
       <immediatelyAddHarvestToStockpile>true</immediatelyAddHarvestToStockpile>
       <hideResourceDeposit>true</hideResourceDeposit>
-      <!-- Required Deposit Types (on Tile) -->
+      <!-- 所在地块所需的资源点类型 -->
       <requiredOrDepositTypes>
         <depositTypeID>DEPOSIT_TYPE_CATTLE</depositTypeID>
         <depositTypeID>DEPOSIT_TYPE_AUROCHS</depositTypeID>
       </requiredOrDepositTypes>
-      <!-- Apprentice Properties -->
+      <!-- 学徒效果 -->
       <perApprentice>
         <property>
           <propertyID>RESOURCE_HARVEST_QUANTITY</propertyID>
           <percent>100</percent>
           <resourceID>RESOURCE_CATTLE</resourceID>
-          <fromDescription>Apprentice</fromDescription>
+          <fromDescription>学徒</fromDescription>
         </property>
       </perApprentice>
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>8</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
-      <!--<mustHaveUnitToTrainID>UNIT_PASTURE_OVERSEER</mustHaveUnitToTrainID>-->
+      <!-- 已停用的训练条件示例要求拥有牧场监工；这个职业未在游戏中注册。 -->
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Grows -->
+      <!-- 生长与资源耗竭 -->
       <exhaustsResource>true</exhaustsResource>
       <exhaustedPropStructureID>STRUCTURE_WRECKAGE</exhaustedPropStructureID>
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -2372,7 +2372,7 @@
           <pillageReward>20</pillageReward>
         </resource>
       </resources>
-      <!-- Harvest Quantity -->
+      <!-- 采收数量 -->
       <property>
         <propertyID>RESOURCE_HARVEST_QUANTITY</propertyID>
         <percent>200</percent>
@@ -2382,7 +2382,7 @@
     </structure>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                               -->
-    <!--      Sheep Pasture            -->
+    <!--      羊牧场            -->
     <!--                               -->
     <structure>
       <ID>STRUCTURE_SHEEP_PASTURE_1</ID>
@@ -2392,7 +2392,7 @@
       <sketchPath>Images/Deposits/Sketches/_Special</sketchPath>
       <valuePriorityID>VERY_LOW+</valuePriorityID>
       <harvestedResourceID>RESOURCE_SHEEP</harvestedResourceID>
-      <!-- Structure -->
+      <!-- 建筑 -->
       <pillagedTexturePath>Images/Structures/Harvesters/Pasture__Pillaged</pillagedTexturePath>
       <offlineTexturePath>Images/Structures/Harvesters/Pasture_Sheep</offlineTexturePath>
       <requiredResidentUnitID>UNIT_RANCHER</requiredResidentUnitID>
@@ -2405,31 +2405,31 @@
       <invalidTerrainID>TERRAIN_BRUSH_PINE</invalidTerrainID>
       <immediatelyAddHarvestToStockpile>true</immediatelyAddHarvestToStockpile>
       <hideResourceDeposit>true</hideResourceDeposit>
-      <!-- Required Deposit Types (on Tile) -->
+      <!-- 所在地块所需的资源点类型 -->
       <requiredOrDepositTypes>
         <depositTypeID>DEPOSIT_TYPE_SHEEP</depositTypeID>
       </requiredOrDepositTypes>
-      <!-- Apprentice Properties -->
+      <!-- 学徒效果 -->
       <!--<perApprentice>
 				<property>
 					<propertyID>RESOURCE_HARVEST_QUANTITY</propertyID>
 					<percent>50</percent>
 					<resourceID>RESOURCE_SHEEP</resourceID>
-					<fromDescription>Apprentice</fromDescription>
+					<fromDescription>学徒</fromDescription>
 				</property>
 			</perApprentice>-->
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>8</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Grows -->
+      <!-- 生长与资源耗竭 -->
       <exhaustsResource>true</exhaustsResource>
       <exhaustedPropStructureID>STRUCTURE_WRECKAGE</exhaustedPropStructureID>
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -2464,7 +2464,7 @@
       <sketchPath>Images/Deposits/Sketches/_Special</sketchPath>
       <valuePriorityID>VERY_LOW+</valuePriorityID>
       <harvestedResourceID>RESOURCE_SHEEP</harvestedResourceID>
-      <!-- Structure -->
+      <!-- 建筑 -->
       <pillagedTexturePath>Images/Structures/Harvesters/Pasture__Pillaged</pillagedTexturePath>
       <offlineTexturePath>Images/Structures/Harvesters/Pasture__Offline_2</offlineTexturePath>
       <requiredResidentUnitID>UNIT_RANCHER</requiredResidentUnitID>
@@ -2477,32 +2477,32 @@
       <invalidTerrainID>TERRAIN_BRUSH_PINE</invalidTerrainID>
       <immediatelyAddHarvestToStockpile>true</immediatelyAddHarvestToStockpile>
       <hideResourceDeposit>true</hideResourceDeposit>
-      <!-- Required Deposit Types (on Tile) -->
+      <!-- 所在地块所需的资源点类型 -->
       <requiredOrDepositTypes>
         <depositTypeID>DEPOSIT_TYPE_SHEEP</depositTypeID>
       </requiredOrDepositTypes>
-      <!-- Apprentice Properties -->
+      <!-- 学徒效果 -->
       <perApprentice>
         <property>
           <propertyID>RESOURCE_HARVEST_QUANTITY</propertyID>
           <percent>100</percent>
           <resourceID>RESOURCE_SHEEP</resourceID>
-          <fromDescription>Apprentice</fromDescription>
+          <fromDescription>学徒</fromDescription>
         </property>
       </perApprentice>
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>8</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
-      <!--<mustHaveUnitToTrainID>UNIT_PASTURE_OVERSEER</mustHaveUnitToTrainID>-->
+      <!-- 已停用的训练条件示例要求拥有牧场监工；这个职业未在游戏中注册。 -->
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Grows -->
+      <!-- 生长与资源耗竭 -->
       <exhaustsResource>true</exhaustsResource>
       <exhaustedPropStructureID>STRUCTURE_WRECKAGE</exhaustedPropStructureID>
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -2533,7 +2533,7 @@
           <pillageReward>20</pillageReward>
         </resource>
       </resources>
-      <!-- Harvest Quantity -->
+      <!-- 采收数量 -->
       <property>
         <propertyID>RESOURCE_HARVEST_QUANTITY</propertyID>
         <percent>200</percent>
@@ -2543,7 +2543,7 @@
     </structure>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                               -->
-    <!--      Pig Pasture              -->
+    <!--      猪牧场              -->
     <!--                               -->
     <structure>
       <ID>STRUCTURE_PIG_PASTURE_1</ID>
@@ -2558,31 +2558,31 @@
       <requiredResidentUnitID>UNIT_RANCHER</requiredResidentUnitID>
       <immediatelyAddHarvestToStockpile>true</immediatelyAddHarvestToStockpile>
       <hideResourceDeposit>true</hideResourceDeposit>
-      <!-- Required Deposit Types (on Tile) -->
+      <!-- 所在地块所需的资源点类型 -->
       <requiredOrDepositTypes>
         <depositTypeID>DEPOSIT_TYPE_PIGS</depositTypeID>
       </requiredOrDepositTypes>
-      <!-- Apprentice Properties -->
+      <!-- 学徒效果 -->
       <!--<perApprentice>
 				<property>
 					<propertyID>RESOURCE_HARVEST_QUANTITY</propertyID>
 					<percent>50</percent>
 					<resourceID>RESOURCE_PIGS</resourceID>
-					<fromDescription>Apprentice</fromDescription>
+					<fromDescription>学徒</fromDescription>
 				</property>
 			</perApprentice>-->
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>8</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Grows -->
+      <!-- 生长与资源耗竭 -->
       <exhaustsResource>true</exhaustsResource>
       <exhaustedPropStructureID>STRUCTURE_WRECKAGE</exhaustedPropStructureID>
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -2622,32 +2622,32 @@
       <requiredResidentUnitID>UNIT_RANCHER</requiredResidentUnitID>
       <immediatelyAddHarvestToStockpile>true</immediatelyAddHarvestToStockpile>
       <hideResourceDeposit>true</hideResourceDeposit>
-      <!-- Required Deposit Types (on Tile) -->
+      <!-- 所在地块所需的资源点类型 -->
       <requiredOrDepositTypes>
         <depositTypeID>DEPOSIT_TYPE_PIGS</depositTypeID>
       </requiredOrDepositTypes>
-      <!-- Apprentice Properties -->
+      <!-- 学徒效果 -->
       <perApprentice>
         <property>
           <propertyID>RESOURCE_HARVEST_QUANTITY</propertyID>
           <percent>100</percent>
           <resourceID>RESOURCE_PIGS</resourceID>
-          <fromDescription>Apprentice</fromDescription>
+          <fromDescription>学徒</fromDescription>
         </property>
       </perApprentice>
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>8</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
-      <!--<mustHaveUnitToTrainID>UNIT_PASTURE_OVERSEER</mustHaveUnitToTrainID>-->
+      <!-- 已停用的训练条件示例要求拥有牧场监工；这个职业未在游戏中注册。 -->
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Grows -->
+      <!-- 生长与资源耗竭 -->
       <exhaustsResource>true</exhaustsResource>
       <exhaustedPropStructureID>STRUCTURE_WRECKAGE</exhaustedPropStructureID>
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -2678,7 +2678,7 @@
           <pillageReward>20</pillageReward>
         </resource>
       </resources>
-      <!-- Harvest Quantity -->
+      <!-- 采收数量 -->
       <property>
         <propertyID>RESOURCE_HARVEST_QUANTITY</propertyID>
         <percent>200</percent>
@@ -2688,7 +2688,7 @@
     </structure>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                               -->
-    <!--      Horse Pasture            -->
+    <!--      马牧场            -->
     <!--                               -->
     <structure>
       <ID>STRUCTURE_HORSE_PASTURE_1</ID>
@@ -2714,32 +2714,32 @@
       <invalidTerrainID>TERRAIN_BRUSH_PINE</invalidTerrainID>
       <immediatelyAddHarvestToStockpile>true</immediatelyAddHarvestToStockpile>
       <hideResourceDeposit>true</hideResourceDeposit>
-      <!-- Required Deposit Types (on Tile) -->
+      <!-- 所在地块所需的资源点类型 -->
       <requiredOrDepositTypes>
         <depositTypeID>DEPOSIT_TYPE_HORSES</depositTypeID>
         <depositTypeID>DEPOSIT_TYPE_PUREBREDS</depositTypeID>
       </requiredOrDepositTypes>
-      <!-- Apprentice Properties -->
+      <!-- 学徒效果 -->
       <!--<perApprentice>
 				<property>
 					<propertyID>RESOURCE_HARVEST_QUANTITY</propertyID>
 					<percent>50</percent>
 					<resourceID>RESOURCE_HORSES</resourceID>
-					<fromDescription>Apprentice</fromDescription>
+					<fromDescription>学徒</fromDescription>
 				</property>
 			</perApprentice>-->
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>8</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Grows -->
+      <!-- 生长与资源耗竭 -->
       <exhaustsResource>true</exhaustsResource>
       <exhaustedPropStructureID>STRUCTURE_WRECKAGE</exhaustedPropStructureID>
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -2790,33 +2790,33 @@
       <invalidTerrainID>TERRAIN_BRUSH_PINE</invalidTerrainID>
       <immediatelyAddHarvestToStockpile>true</immediatelyAddHarvestToStockpile>
       <hideResourceDeposit>true</hideResourceDeposit>
-      <!-- Required Deposit Types (on Tile) -->
+      <!-- 所在地块所需的资源点类型 -->
       <requiredOrDepositTypes>
         <depositTypeID>DEPOSIT_TYPE_HORSES</depositTypeID>
         <depositTypeID>DEPOSIT_TYPE_PUREBREDS</depositTypeID>
       </requiredOrDepositTypes>
-      <!-- Apprentice Properties -->
+      <!-- 学徒效果 -->
       <perApprentice>
         <property>
           <propertyID>RESOURCE_HARVEST_QUANTITY</propertyID>
           <percent>100</percent>
           <resourceID>RESOURCE_HORSES</resourceID>
-          <fromDescription>Apprentice</fromDescription>
+          <fromDescription>学徒</fromDescription>
         </property>
       </perApprentice>
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>8</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
-      <!--<mustHaveUnitToTrainID>UNIT_PASTURE_OVERSEER</mustHaveUnitToTrainID>-->
+      <!-- 已停用的训练条件示例要求拥有牧场监工；这个职业未在游戏中注册。 -->
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Grows -->
+      <!-- 生长与资源耗竭 -->
       <exhaustsResource>true</exhaustsResource>
       <exhaustedPropStructureID>STRUCTURE_WRECKAGE</exhaustedPropStructureID>
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -2847,7 +2847,7 @@
           <pillageReward>20</pillageReward>
         </resource>
       </resources>
-      <!-- Harvest Quantity -->
+      <!-- 采收数量 -->
       <property>
         <propertyID>RESOURCE_HARVEST_QUANTITY</propertyID>
         <percent>200</percent>
@@ -2859,7 +2859,7 @@
   <Minerals>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                               -->
-    <!--      Gold Mine                -->
+    <!--      金矿                -->
     <!--                               -->
     <structure>
       <ID>STRUCTURE_GOLD_MINE_1</ID>
@@ -2871,36 +2871,36 @@
       <harvestedResourceID>RESOURCE_TREASURE</harvestedResourceID>
       <harvestablePercentAfterDegradingOnce>100</harvestablePercentAfterDegradingOnce>
       <outputPercentAfterDegrading>50</outputPercentAfterDegrading>
-      <!-- Structure -->
+      <!-- 建筑 -->
       <pillagedTexturePath>Images/Structures/Harvesters/Mine__Pillaged</pillagedTexturePath>
       <offlineTexturePath>Images/Structures/Harvesters/Mine_Gold</offlineTexturePath>
       <requiredResidentUnitID>UNIT_MINER</requiredResidentUnitID>
       <hideResourceDeposit>true</hideResourceDeposit>
-      <!-- Required Deposit Types (on Tile) -->
+      <!-- 所在地块所需的资源点类型 -->
       <requiredOrDepositTypes>
         <depositTypeID>DEPOSIT_TYPE_GOLD</depositTypeID>
       </requiredOrDepositTypes>
-      <!-- Apprentice Properties -->
+      <!-- 学徒效果 -->
       <!--<perApprentice>
 				<property>
 					<propertyID>RESOURCE_PRODUCTION</propertyID>
 					<num>6</num>
 					<resourceID>RESOURCE_TREASURE</resourceID>
-					<fromDescription>Apprentice</fromDescription>
+					<fromDescription>学徒</fromDescription>
 				</property>
 			</perApprentice>-->
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>12</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Grows -->
+      <!-- 生长与资源耗竭 -->
       <exhaustsResource>true</exhaustsResource>
       <exhaustedPropStructureID>STRUCTURE_WRECKAGE</exhaustedPropStructureID>
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -2938,45 +2938,45 @@
     <structure>
       <ID>STRUCTURE_GOLD_MINE_2</ID>
       <name>TEXT.Name.Structure.GoldMine2</name>
-      <description>金矿井是由[MINER:S][建造|CONSTRUCT]、用于[采收|HARVEST]大量[TREASURE]的[建筑|STRUCTURE]，价值很高。[BLANK-LINE]与[GOLD-MINE-1]不同，该建筑不会[耗竭|DEGRADE]所在位置的[资源点|DEPOSIT]。以[STONE-BLOCKS]建造的建筑还可安排[学徒|APPRENTICE]，大幅提高[产出|PRODUCE]。</description>
+      <description>金矿竖井是由[MINER:S][建造|CONSTRUCT]、用于[采收|HARVEST]大量[TREASURE]的[建筑|STRUCTURE]，价值很高。[BLANK-LINE]与[GOLD-MINE-1]不同，该建筑不会[耗竭|DEGRADE]所在位置的[资源点|DEPOSIT]。以[STONE-BLOCKS]建造的建筑还可安排[学徒|APPRENTICE]，大幅提高[产出|PRODUCE]。</description>
       <texturePath>Images/Structures/Harvesters/Mine_Gold_2</texturePath>
       <sketchPath>Images/Structures/Harvesters/Mine__Sketch</sketchPath>
       <valuePriorityID>LOW-</valuePriorityID>
       <harvestedResourceID>RESOURCE_TREASURE</harvestedResourceID>
-      <!-- < DISABLED FOR STONE STRUCTURES harvestablePercentAfterDegradingOnce>50</harvestablePercentAfterDegradingOnce>
+      <!-- < 石制建筑已停用此项 harvestablePercentAfterDegradingOnce>50</harvestablePercentAfterDegradingOnce>
 			<outputPercentAfterDegrading>50</outputPercentAfterDegrading>-->
-      <!-- Structure -->
+      <!-- 建筑 -->
       <pillagedTexturePath>Images/Structures/Harvesters/Mine__Pillaged</pillagedTexturePath>
       <offlineTexturePath>Images/Structures/Harvesters/Mine__Offline_2</offlineTexturePath>
       <requiredResidentUnitID>UNIT_MINER</requiredResidentUnitID>
       <hideResourceDeposit>true</hideResourceDeposit>
-      <!-- Required Deposit Types (on Tile) -->
+      <!-- 所在地块所需的资源点类型 -->
       <requiredOrDepositTypes>
         <depositTypeID>DEPOSIT_TYPE_GOLD</depositTypeID>
       </requiredOrDepositTypes>
-      <!-- Apprentice Properties -->
+      <!-- 学徒效果 -->
       <perApprentice>
         <property>
           <propertyID>RESOURCE_PRODUCTION</propertyID>
           <num>10</num>
           <resourceID>RESOURCE_TREASURE</resourceID>
-          <fromDescription>Apprentice</fromDescription>
+          <fromDescription>学徒</fromDescription>
         </property>
       </perApprentice>
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>12</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
-      <!--<mustHaveUnitToTrainID>UNIT_MINE_OVERSEER</mustHaveUnitToTrainID>-->
+      <!-- 已停用的训练条件示例要求拥有矿场监工；这个职业未在游戏中注册。 -->
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Grows -->
+      <!-- 生长与资源耗竭 -->
       <!--<exhaustsResource>true</exhaustsResource>
 
 			<exhaustedPropStructureID>STRUCTURE_WRECKAGE</exhaustedPropStructureID>-->
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -3017,7 +3017,7 @@
     </structure>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                               -->
-    <!--      Gem Mine                 -->
+    <!--      宝石矿                 -->
     <!--                               -->
     <structure>
       <ID>STRUCTURE_GEM_MINE_1</ID>
@@ -3029,36 +3029,36 @@
       <harvestedResourceID>RESOURCE_TREASURE</harvestedResourceID>
       <harvestablePercentAfterDegradingOnce>100</harvestablePercentAfterDegradingOnce>
       <outputPercentAfterDegrading>50</outputPercentAfterDegrading>
-      <!-- Structure -->
+      <!-- 建筑 -->
       <pillagedTexturePath>Images/Structures/Harvesters/Mine__Pillaged</pillagedTexturePath>
       <offlineTexturePath>Images/Structures/Harvesters/Mine_Gems</offlineTexturePath>
       <requiredResidentUnitID>UNIT_MINER</requiredResidentUnitID>
       <hideResourceDeposit>true</hideResourceDeposit>
-      <!-- Required Deposit Types (on Tile) -->
+      <!-- 所在地块所需的资源点类型 -->
       <requiredOrDepositTypes>
         <depositTypeID>DEPOSIT_TYPE_GEMS</depositTypeID>
       </requiredOrDepositTypes>
-      <!-- Apprentice Properties -->
+      <!-- 学徒效果 -->
       <!--<perApprentice>
 				<property>
 					<propertyID>RESOURCE_PRODUCTION</propertyID>
 					<num>8</num>
 					<resourceID>RESOURCE_TREASURE</resourceID>
-					<fromDescription>Apprentice</fromDescription>
+					<fromDescription>学徒</fromDescription>
 				</property>
 			</perApprentice>-->
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>12</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Grows -->
+      <!-- 生长与资源耗竭 -->
       <exhaustsResource>true</exhaustsResource>
       <exhaustedPropStructureID>STRUCTURE_WRECKAGE</exhaustedPropStructureID>
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -3096,45 +3096,45 @@
     <structure>
       <ID>STRUCTURE_GEM_MINE_2</ID>
       <name>TEXT.Name.Structure.GemMine2</name>
-      <description>宝石矿井是由[MINER:S][建造|CONSTRUCT]、用于[采收|HARVEST]巨量[TREASURE]的[建筑|STRUCTURE]，价值极高。[BLANK-LINE]与[GEM-MINE-1]不同，该建筑不会[耗竭|DEGRADE]所在位置的[资源点|DEPOSIT]。以[STONE-BLOCKS]建造的建筑还可安排[学徒|APPRENTICE]，大幅提高[产出|PRODUCE]。</description>
+      <description>宝石矿竖井是由[MINER:S][建造|CONSTRUCT]、用于[采收|HARVEST]巨量[TREASURE]的[建筑|STRUCTURE]，价值极高。[BLANK-LINE]与[GEM-MINE-1]不同，该建筑不会[耗竭|DEGRADE]所在位置的[资源点|DEPOSIT]。以[STONE-BLOCKS]建造的建筑还可安排[学徒|APPRENTICE]，大幅提高[产出|PRODUCE]。</description>
       <texturePath>Images/Structures/Harvesters/Mine_Gems_2</texturePath>
       <sketchPath>Images/Structures/Harvesters/Mine__Sketch</sketchPath>
       <valuePriorityID>LOW-</valuePriorityID>
       <harvestedResourceID>RESOURCE_TREASURE</harvestedResourceID>
-      <!-- < DISABLED FOR STONE STRUCTURES harvestablePercentAfterDegradingOnce>50</harvestablePercentAfterDegradingOnce>
+      <!-- < 石制建筑已停用此项 harvestablePercentAfterDegradingOnce>50</harvestablePercentAfterDegradingOnce>
 			<outputPercentAfterDegrading>50</outputPercentAfterDegrading>-->
-      <!-- Structure -->
+      <!-- 建筑 -->
       <pillagedTexturePath>Images/Structures/Harvesters/Mine__Pillaged</pillagedTexturePath>
       <offlineTexturePath>Images/Structures/Harvesters/Mine__Offline_2</offlineTexturePath>
       <requiredResidentUnitID>UNIT_MINER</requiredResidentUnitID>
       <hideResourceDeposit>true</hideResourceDeposit>
-      <!-- Required Deposit Types (on Tile) -->
+      <!-- 所在地块所需的资源点类型 -->
       <requiredOrDepositTypes>
         <depositTypeID>DEPOSIT_TYPE_GEMS</depositTypeID>
       </requiredOrDepositTypes>
-      <!-- Apprentice Properties -->
+      <!-- 学徒效果 -->
       <perApprentice>
         <property>
           <propertyID>RESOURCE_PRODUCTION</propertyID>
           <num>15</num>
           <resourceID>RESOURCE_TREASURE</resourceID>
-          <fromDescription>Apprentice</fromDescription>
+          <fromDescription>学徒</fromDescription>
         </property>
       </perApprentice>
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>12</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
-      <!--<mustHaveUnitToTrainID>UNIT_MINE_OVERSEER</mustHaveUnitToTrainID>-->
+      <!-- 已停用的训练条件示例要求拥有矿场监工；这个职业未在游戏中注册。 -->
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Grows -->
+      <!-- 生长与资源耗竭 -->
       <!--<exhaustsResource>true</exhaustsResource>
 
 			<exhaustedPropStructureID>STRUCTURE_WRECKAGE</exhaustedPropStructureID>-->
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -3175,7 +3175,7 @@
     </structure>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                               -->
-    <!--      Meteorite Mine           -->
+    <!--      陨铁矿场           -->
     <!--                               -->
     <structure>
       <ID>STRUCTURE_MINE_METEORITE</ID>
@@ -3189,31 +3189,31 @@
       <offlineTexturePath>Images/Structures/Harvesters/Mine_Iron</offlineTexturePath>
       <requiredResidentUnitID>UNIT_MINER</requiredResidentUnitID>
       <hideResourceDeposit>true</hideResourceDeposit>
-      <!-- Required Deposit Types (on Tile) -->
+      <!-- 所在地块所需的资源点类型 -->
       <requiredOrDepositTypes>
         <depositTypeID>DEPOSIT_TYPE_METEORITE</depositTypeID>
       </requiredOrDepositTypes>
-      <!-- Apprentice Properties -->
+      <!-- 学徒效果 -->
       <!--<perApprentice>
         <property>
           <propertyID>RESOURCE_PRODUCTION</propertyID>
           <num>5</num>
           <resourceID>RESOURCE_IRON</resourceID>
-          <fromDescription>Apprentice</fromDescription>
+          <fromDescription>学徒</fromDescription>
         </property>
       </perApprentice>-->
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>12</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Grows -->
+      <!-- 生长与资源耗竭 -->
       <exhaustsResource>true</exhaustsResource>
       <exhaustedPropStructureID>STRUCTURE_WRECKAGE</exhaustedPropStructureID>
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -3249,7 +3249,7 @@
     </structure>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                               -->
-    <!--      Iron Mine                -->
+    <!--      铁矿                -->
     <!--                               -->
     <structure>
       <ID>STRUCTURE_IRON_MINE_1</ID>
@@ -3261,36 +3261,36 @@
       <harvestedResourceID>RESOURCE_IRON</harvestedResourceID>
       <harvestablePercentAfterDegradingOnce>100</harvestablePercentAfterDegradingOnce>
       <outputPercentAfterDegrading>50</outputPercentAfterDegrading>
-      <!-- Structure -->
+      <!-- 建筑 -->
       <pillagedTexturePath>Images/Structures/Harvesters/Mine__Pillaged</pillagedTexturePath>
       <offlineTexturePath>Images/Structures/Harvesters/Mine_Iron</offlineTexturePath>
       <requiredResidentUnitID>UNIT_MINER</requiredResidentUnitID>
       <hideResourceDeposit>true</hideResourceDeposit>
-      <!-- Required Deposit Types (on Tile) -->
+      <!-- 所在地块所需的资源点类型 -->
       <requiredOrDepositTypes>
         <depositTypeID>DEPOSIT_TYPE_IRON</depositTypeID>
       </requiredOrDepositTypes>
-      <!-- Apprentice Properties -->
+      <!-- 学徒效果 -->
       <!--<perApprentice>
 				<property>
 					<propertyID>RESOURCE_PRODUCTION</propertyID>
 					<num>3</num>
 					<resourceID>RESOURCE_IRON</resourceID>
-					<fromDescription>Apprentice</fromDescription>
+					<fromDescription>学徒</fromDescription>
 				</property>
 			</perApprentice>-->
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>12</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Grows -->
+      <!-- 生长与资源耗竭 -->
       <exhaustsResource>true</exhaustsResource>
       <exhaustedPropStructureID>STRUCTURE_WRECKAGE</exhaustedPropStructureID>
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -3333,45 +3333,45 @@
     <structure>
       <ID>STRUCTURE_IRON_MINE_2</ID>
       <name>TEXT.Name.Structure.IronMine2</name>
-      <description>铁矿井是由[MINER:S][建造|CONSTRUCT]、用于[采收|HARVEST][IRON]的[建筑|STRUCTURE]。铁可精炼为[TOOLS]、[WEAPONS]及其他资源，用于将[氏族|CLAN][训练|TRAIN]或升级为[战士|WARRIOR][职业|PROFESSION]。[BLANK-LINE]与[IRON-MINE-1]不同，该建筑不会[耗竭|DEGRADE]所在位置的[资源点|DEPOSIT]。以[STONE-BLOCKS]建造的建筑还可安排[学徒|APPRENTICE]，大幅提高[产出|PRODUCE]。</description>
+      <description>铁矿竖井是由[MINER:S][建造|CONSTRUCT]、用于[采收|HARVEST][IRON]的[建筑|STRUCTURE]。铁可精炼为[TOOLS]、[WEAPONS]及其他资源，用于将[氏族|CLAN][训练|TRAIN]或升级为[战士|WARRIOR][职业|PROFESSION]。[BLANK-LINE]与[IRON-MINE-1]不同，该建筑不会[耗竭|DEGRADE]所在位置的[资源点|DEPOSIT]。以[STONE-BLOCKS]建造的建筑还可安排[学徒|APPRENTICE]，大幅提高[产出|PRODUCE]。</description>
       <texturePath>Images/Structures/Harvesters/Mine_Iron_2</texturePath>
       <sketchPath>Images/Structures/Harvesters/Mine__Sketch</sketchPath>
       <valuePriorityID>LOW-</valuePriorityID>
       <harvestedResourceID>RESOURCE_IRON</harvestedResourceID>
-      <!-- < DISABLED FOR STONE STRUCTURES harvestablePercentAfterDegradingOnce>50</harvestablePercentAfterDegradingOnce>
+      <!-- < 石制建筑已停用此项 harvestablePercentAfterDegradingOnce>50</harvestablePercentAfterDegradingOnce>
 			<outputPercentAfterDegrading>50</outputPercentAfterDegrading>-->
-      <!-- Structure -->
+      <!-- 建筑 -->
       <pillagedTexturePath>Images/Structures/Harvesters/Mine__Pillaged</pillagedTexturePath>
       <offlineTexturePath>Images/Structures/Harvesters/Mine__Offline_2</offlineTexturePath>
       <requiredResidentUnitID>UNIT_MINER</requiredResidentUnitID>
       <hideResourceDeposit>true</hideResourceDeposit>
-      <!-- Required Deposit Types (on Tile) -->
+      <!-- 所在地块所需的资源点类型 -->
       <requiredOrDepositTypes>
         <depositTypeID>DEPOSIT_TYPE_IRON</depositTypeID>
       </requiredOrDepositTypes>
-      <!-- Apprentice Properties -->
+      <!-- 学徒效果 -->
       <perApprentice>
         <property>
           <propertyID>RESOURCE_PRODUCTION</propertyID>
           <num>10</num>
           <resourceID>RESOURCE_IRON</resourceID>
-          <fromDescription>Apprentice</fromDescription>
+          <fromDescription>学徒</fromDescription>
         </property>
       </perApprentice>
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>12</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
-      <!--<mustHaveUnitToTrainID>UNIT_MINE_OVERSEER</mustHaveUnitToTrainID>-->
+      <!-- 已停用的训练条件示例要求拥有矿场监工；这个职业未在游戏中注册。 -->
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Grows -->
+      <!-- 生长与资源耗竭 -->
       <!--<exhaustsResource>true</exhaustsResource>
 
 			<exhaustedPropStructureID>STRUCTURE_WRECKAGE</exhaustedPropStructureID>-->
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -3417,7 +3417,7 @@
     </structure>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                               -->
-    <!--      Stone Quarry             -->
+    <!--      采石场             -->
     <!--                               -->
     <structure>
       <ID>STRUCTURE_STONE_QUARRY_1</ID>
@@ -3429,36 +3429,36 @@
       <harvestedResourceID>RESOURCE_STONE</harvestedResourceID>
       <harvestablePercentAfterDegradingOnce>100</harvestablePercentAfterDegradingOnce>
       <outputPercentAfterDegrading>50</outputPercentAfterDegrading>
-      <!-- Structure -->
+      <!-- 建筑 -->
       <pillagedTexturePath>Images/Structures/Other/_Generic_Pillaged_Structure</pillagedTexturePath>
       <offlineTexturePath>Images/Structures/Harvesters/Quarry</offlineTexturePath>
       <requiredResidentUnitID>UNIT_MINER</requiredResidentUnitID>
       <hideResourceDeposit>true</hideResourceDeposit>
-      <!-- Required Deposit Types (on Tile) -->
+      <!-- 所在地块所需的资源点类型 -->
       <requiredOrDepositTypes>
         <depositTypeID>DEPOSIT_TYPE_STONE</depositTypeID>
       </requiredOrDepositTypes>
-      <!-- Apprentice Properties -->
+      <!-- 学徒效果 -->
       <!--<perApprentice>
 				<property>
 					<propertyID>RESOURCE_PRODUCTION</propertyID>
 					<num>3</num>
 					<resourceID>RESOURCE_STONE</resourceID>
-					<fromDescription>Apprentice</fromDescription>
+					<fromDescription>学徒</fromDescription>
 				</property>
 			</perApprentice>-->
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>7</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Grows -->
+      <!-- 生长与资源耗竭 -->
       <exhaustsResource>true</exhaustsResource>
       <exhaustedPropStructureID>STRUCTURE_WRECKAGE</exhaustedPropStructureID>
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -3501,45 +3501,45 @@
     <structure>
       <ID>STRUCTURE_STONE_QUARRY_2</ID>
       <name>TEXT.Name.Structure.StoneQuarry2</name>
-      <description>采石矿井是由[MINER:S][建造|CONSTRUCT]、用于[采收|HARVEST][STONE]的[建筑|STRUCTURE]。石料可用于[建造|CONSTRUCT]高级[建筑|STRUCTURE]，其产出远高于以[TIMBER]建造的同类设施。[BLANK-LINE]与[STONE-QUARRY-1]不同，该建筑不会[耗竭|DEGRADE]所在位置的[资源点|DEPOSIT]。以[STONE-BLOCKS]建造的建筑还可安排[学徒|APPRENTICE]，大幅提高[产出|PRODUCE]。</description>
+      <description>采石竖井是由[MINER:S][建造|CONSTRUCT]、用于[采收|HARVEST][STONE]的[建筑|STRUCTURE]。石料可用于[建造|CONSTRUCT]高级[建筑|STRUCTURE]，其产出远高于以[TIMBER]建造的同类设施。[BLANK-LINE]与[STONE-QUARRY-1]不同，该建筑不会[耗竭|DEGRADE]所在位置的[资源点|DEPOSIT]。以[STONE-BLOCKS]建造的建筑还可安排[学徒|APPRENTICE]，大幅提高[产出|PRODUCE]。</description>
       <texturePath>Images/Structures/Harvesters/Quarry_2</texturePath>
       <sketchPath>Images/Deposits/Sketches/_Special</sketchPath>
       <valuePriorityID>LOW-</valuePriorityID>
       <harvestedResourceID>RESOURCE_STONE</harvestedResourceID>
-      <!-- < DISABLED FOR STONE STRUCTURES harvestablePercentAfterDegradingOnce>50</harvestablePercentAfterDegradingOnce>
+      <!-- < 石制建筑已停用此项 harvestablePercentAfterDegradingOnce>50</harvestablePercentAfterDegradingOnce>
 			<outputPercentAfterDegrading>50</outputPercentAfterDegrading>-->
-      <!-- Structure -->
+      <!-- 建筑 -->
       <pillagedTexturePath>Images/Structures/Other/_Generic_Pillaged_Structure</pillagedTexturePath>
       <offlineTexturePath>Images/Structures/Harvesters/Quarry_Offline_2</offlineTexturePath>
       <requiredResidentUnitID>UNIT_MINER</requiredResidentUnitID>
       <hideResourceDeposit>true</hideResourceDeposit>
-      <!-- Required Deposit Types (on Tile) -->
+      <!-- 所在地块所需的资源点类型 -->
       <requiredOrDepositTypes>
         <depositTypeID>DEPOSIT_TYPE_STONE</depositTypeID>
       </requiredOrDepositTypes>
-      <!-- Apprentice Properties -->
+      <!-- 学徒效果 -->
       <perApprentice>
         <property>
           <propertyID>RESOURCE_PRODUCTION</propertyID>
           <num>10</num>
           <resourceID>RESOURCE_STONE</resourceID>
-          <fromDescription>Apprentice</fromDescription>
+          <fromDescription>学徒</fromDescription>
         </property>
       </perApprentice>
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>7</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
-      <!--<mustHaveUnitToTrainID>UNIT_MINE_OVERSEER</mustHaveUnitToTrainID>-->
+      <!-- 已停用的训练条件示例要求拥有矿场监工；这个职业未在游戏中注册。 -->
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Grows -->
+      <!-- 生长与资源耗竭 -->
       <!--<exhaustsResource>true</exhaustsResource>
 
 			<exhaustedPropStructureID>STRUCTURE_WRECKAGE</exhaustedPropStructureID>-->
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -3585,7 +3585,7 @@
     </structure>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                               -->
-    <!--      Coal Mine                -->
+    <!--      煤矿                -->
     <!--                               -->
     <structure>
       <ID>STRUCTURE_COAL_MINE_1</ID>
@@ -3597,36 +3597,36 @@
       <harvestedResourceID>RESOURCE_COAL</harvestedResourceID>
       <harvestablePercentAfterDegradingOnce>100</harvestablePercentAfterDegradingOnce>
       <outputPercentAfterDegrading>50</outputPercentAfterDegrading>
-      <!-- Structure -->
+      <!-- 建筑 -->
       <pillagedTexturePath>Images/Structures/Harvesters/Mine__Pillaged</pillagedTexturePath>
       <offlineTexturePath>Images/Structures/Harvesters/Mine_Coal</offlineTexturePath>
       <requiredResidentUnitID>UNIT_MINER</requiredResidentUnitID>
       <hideResourceDeposit>true</hideResourceDeposit>
-      <!-- Required Deposit Types (on Tile) -->
+      <!-- 所在地块所需的资源点类型 -->
       <requiredOrDepositTypes>
         <depositTypeID>DEPOSIT_TYPE_COAL</depositTypeID>
       </requiredOrDepositTypes>
-      <!-- Apprentice Properties -->
+      <!-- 学徒效果 -->
       <!--<perApprentice>
 				<property>
 					<propertyID>RESOURCE_PRODUCTION</propertyID>
 					<num>3</num>
 					<resourceID>RESOURCE_COAL</resourceID>
-					<fromDescription>Apprentice</fromDescription>
+					<fromDescription>学徒</fromDescription>
 				</property>
 			</perApprentice>-->
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>12</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Grows -->
+      <!-- 生长与资源耗竭 -->
       <exhaustsResource>true</exhaustsResource>
       <exhaustedPropStructureID>STRUCTURE_WRECKAGE</exhaustedPropStructureID>
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -3669,45 +3669,45 @@
     <structure>
       <ID>STRUCTURE_COAL_MINE_2</ID>
       <name>TEXT.Name.Structure.CoalMine2</name>
-      <description>煤矿井是由[MINER:S][建造|CONSTRUCT]、用于[采收|HARVEST][COAL]的[建筑|STRUCTURE]。煤可由[STEELMAKER]与[IRON]一同炼成[STEEL]，也有其他用途，例如供[BAKER]使用。[BLANK-LINE]与[COAL-MINE-1]不同，该建筑不会[耗竭|DEGRADE]所在位置的[资源点|DEPOSIT]。以[STONE-BLOCKS]建造的建筑还可安排[学徒|APPRENTICE]，大幅提高[产出|PRODUCE]。</description>
+      <description>煤矿竖井是由[MINER:S][建造|CONSTRUCT]、用于[采收|HARVEST][COAL]的[建筑|STRUCTURE]。煤可由[STEELMAKER]与[IRON]一同炼成[STEEL]，也有其他用途，例如供[BAKER]使用。[BLANK-LINE]与[COAL-MINE-1]不同，该建筑不会[耗竭|DEGRADE]所在位置的[资源点|DEPOSIT]。以[STONE-BLOCKS]建造的建筑还可安排[学徒|APPRENTICE]，大幅提高[产出|PRODUCE]。</description>
       <texturePath>Images/Structures/Harvesters/Mine_Coal_2</texturePath>
       <sketchPath>Images/Structures/Harvesters/Mine__Sketch</sketchPath>
       <valuePriorityID>LOW-</valuePriorityID>
       <harvestedResourceID>RESOURCE_COAL</harvestedResourceID>
-      <!-- < DISABLED FOR STONE STRUCTURES harvestablePercentAfterDegradingOnce>50</harvestablePercentAfterDegradingOnce>
+      <!-- < 石制建筑已停用此项 harvestablePercentAfterDegradingOnce>50</harvestablePercentAfterDegradingOnce>
 			<outputPercentAfterDegrading>50</outputPercentAfterDegrading>-->
-      <!-- Structure -->
+      <!-- 建筑 -->
       <pillagedTexturePath>Images/Structures/Harvesters/Mine__Pillaged</pillagedTexturePath>
       <offlineTexturePath>Images/Structures/Harvesters/Mine__Offline_2</offlineTexturePath>
       <requiredResidentUnitID>UNIT_MINER</requiredResidentUnitID>
       <hideResourceDeposit>true</hideResourceDeposit>
-      <!-- Required Deposit Types (on Tile) -->
+      <!-- 所在地块所需的资源点类型 -->
       <requiredOrDepositTypes>
         <depositTypeID>DEPOSIT_TYPE_COAL</depositTypeID>
       </requiredOrDepositTypes>
-      <!-- Apprentice Properties -->
+      <!-- 学徒效果 -->
       <perApprentice>
         <property>
           <propertyID>RESOURCE_PRODUCTION</propertyID>
           <num>10</num>
           <resourceID>RESOURCE_COAL</resourceID>
-          <fromDescription>Apprentice</fromDescription>
+          <fromDescription>学徒</fromDescription>
         </property>
       </perApprentice>
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>12</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
-      <!--<mustHaveUnitToTrainID>UNIT_MINE_OVERSEER</mustHaveUnitToTrainID>-->
+      <!-- 已停用的训练条件示例要求拥有矿场监工；这个职业未在游戏中注册。 -->
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Grows -->
+      <!-- 生长与资源耗竭 -->
       <!--<exhaustsResource>true</exhaustsResource>
 
 			<exhaustedPropStructureID>STRUCTURE_WRECKAGE</exhaustedPropStructureID>-->
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -3753,7 +3753,7 @@
     </structure>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                               -->
-    <!--      Peat Mine                -->
+    <!--      泥炭矿                -->
     <!--                               -->
     <structure>
       <ID>STRUCTURE_PEAT_MINE_1</ID>
@@ -3765,36 +3765,36 @@
       <harvestedResourceID>RESOURCE_COAL</harvestedResourceID>
       <harvestablePercentAfterDegradingOnce>100</harvestablePercentAfterDegradingOnce>
       <outputPercentAfterDegrading>50</outputPercentAfterDegrading>
-      <!-- Structure -->
+      <!-- 建筑 -->
       <pillagedTexturePath>Images/Structures/Harvesters/Mine__Pillaged</pillagedTexturePath>
       <offlineTexturePath>Images/Structures/Harvesters/Mine_Peat</offlineTexturePath>
       <requiredResidentUnitID>UNIT_MINER</requiredResidentUnitID>
       <hideResourceDeposit>true</hideResourceDeposit>
-      <!-- Required Deposit Types (on Tile) -->
+      <!-- 所在地块所需的资源点类型 -->
       <requiredOrDepositTypes>
         <depositTypeID>DEPOSIT_TYPE_PEAT</depositTypeID>
       </requiredOrDepositTypes>
-      <!-- Apprentice Properties -->
+      <!-- 学徒效果 -->
       <!--<perApprentice>
 				<property>
 					<propertyID>RESOURCE_PRODUCTION</propertyID>
 					<num>2</num>
 					<resourceID>RESOURCE_COAL</resourceID>
-					<fromDescription>Apprentice</fromDescription>
+					<fromDescription>学徒</fromDescription>
 				</property>
 			</perApprentice>-->
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>12</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Grows -->
+      <!-- 生长与资源耗竭 -->
       <exhaustsResource>true</exhaustsResource>
       <exhaustedPropStructureID>STRUCTURE_WRECKAGE</exhaustedPropStructureID>
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -3837,45 +3837,45 @@
     <structure>
       <ID>STRUCTURE_PEAT_MINE_2</ID>
       <name>TEXT.Name.Structure.PeatMine2</name>
-      <description>泥炭矿井是由[MINER:S][建造|CONSTRUCT]、用于[采收|HARVEST]少量[COAL]的[建筑|STRUCTURE]。煤可由[STEELMAKER]与[IRON]一同炼成[STEEL]，也有其他用途，例如供[BAKER]使用。[BLANK-LINE]与[PEAT-MINE-1]不同，该建筑不会[耗竭|DEGRADE]所在位置的[资源点|DEPOSIT]。以[STONE-BLOCKS]建造的建筑还可安排[学徒|APPRENTICE]，大幅提高[产出|PRODUCE]。</description>
+      <description>泥炭矿竖井是由[MINER:S][建造|CONSTRUCT]、用于[采收|HARVEST]少量[COAL]的[建筑|STRUCTURE]。煤可由[STEELMAKER]与[IRON]一同炼成[STEEL]，也有其他用途，例如供[BAKER]使用。[BLANK-LINE]与[PEAT-MINE-1]不同，该建筑不会[耗竭|DEGRADE]所在位置的[资源点|DEPOSIT]。以[STONE-BLOCKS]建造的建筑还可安排[学徒|APPRENTICE]，大幅提高[产出|PRODUCE]。</description>
       <texturePath>Images/Structures/Harvesters/Mine_Peat_2</texturePath>
       <sketchPath>Images/Structures/Harvesters/Mine__Sketch</sketchPath>
       <valuePriorityID>LOW-</valuePriorityID>
       <harvestedResourceID>RESOURCE_COAL</harvestedResourceID>
-      <!-- < DISABLED FOR STONE STRUCTURES harvestablePercentAfterDegradingOnce>50</harvestablePercentAfterDegradingOnce>
+      <!-- < 石制建筑已停用此项 harvestablePercentAfterDegradingOnce>50</harvestablePercentAfterDegradingOnce>
 			<outputPercentAfterDegrading>50</outputPercentAfterDegrading>-->
-      <!-- Structure -->
+      <!-- 建筑 -->
       <pillagedTexturePath>Images/Structures/Harvesters/Mine__Pillaged</pillagedTexturePath>
       <offlineTexturePath>Images/Structures/Harvesters/Mine__Offline_2</offlineTexturePath>
       <requiredResidentUnitID>UNIT_MINER</requiredResidentUnitID>
       <hideResourceDeposit>true</hideResourceDeposit>
-      <!-- Required Deposit Types (on Tile) -->
+      <!-- 所在地块所需的资源点类型 -->
       <requiredOrDepositTypes>
         <depositTypeID>DEPOSIT_TYPE_PEAT</depositTypeID>
       </requiredOrDepositTypes>
-      <!-- Apprentice Properties -->
+      <!-- 学徒效果 -->
       <perApprentice>
         <property>
           <propertyID>RESOURCE_PRODUCTION</propertyID>
           <num>8</num>
           <resourceID>RESOURCE_COAL</resourceID>
-          <fromDescription>Apprentice</fromDescription>
+          <fromDescription>学徒</fromDescription>
         </property>
       </perApprentice>
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>12</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
-      <!--<mustHaveUnitToTrainID>UNIT_MINE_OVERSEER</mustHaveUnitToTrainID>-->
+      <!-- 已停用的训练条件示例要求拥有矿场监工；这个职业未在游戏中注册。 -->
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Grows -->
+      <!-- 生长与资源耗竭 -->
       <!--<exhaustsResource>true</exhaustsResource>
 
 			<exhaustedPropStructureID>STRUCTURE_WRECKAGE</exhaustedPropStructureID>-->
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -3921,7 +3921,7 @@
     </structure>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                               -->
-    <!--      Salt Mine                -->
+    <!--      盐矿                -->
     <!--                               -->
     <structure>
       <ID>STRUCTURE_SALT_MINE_1</ID>
@@ -3933,36 +3933,36 @@
       <harvestedResourceID>RESOURCE_SALT</harvestedResourceID>
       <harvestablePercentAfterDegradingOnce>100</harvestablePercentAfterDegradingOnce>
       <outputPercentAfterDegrading>50</outputPercentAfterDegrading>
-      <!-- Structure -->
+      <!-- 建筑 -->
       <pillagedTexturePath>Images/Structures/Harvesters/Mine__Pillaged</pillagedTexturePath>
       <offlineTexturePath>Images/Structures/Harvesters/Mine_Salt</offlineTexturePath>
       <requiredResidentUnitID>UNIT_MINER</requiredResidentUnitID>
       <hideResourceDeposit>true</hideResourceDeposit>
-      <!-- Required Deposit Types (on Tile) -->
+      <!-- 所在地块所需的资源点类型 -->
       <requiredOrDepositTypes>
         <depositTypeID>DEPOSIT_TYPE_SALT</depositTypeID>
       </requiredOrDepositTypes>
-      <!-- Apprentice Properties -->
+      <!-- 学徒效果 -->
       <!--<perApprentice>
 				<property>
 					<propertyID>RESOURCE_PRODUCTION</propertyID>
 					<num>3</num>
 					<resourceID>RESOURCE_SALT</resourceID>
-					<fromDescription>Apprentice</fromDescription>
+					<fromDescription>学徒</fromDescription>
 				</property>
 			</perApprentice>-->
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>12</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Grows -->
+      <!-- 生长与资源耗竭 -->
       <exhaustsResource>true</exhaustsResource>
       <exhaustedPropStructureID>STRUCTURE_WRECKAGE</exhaustedPropStructureID>
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -4005,45 +4005,45 @@
     <structure>
       <ID>STRUCTURE_SALT_MINE_2</ID>
       <name>TEXT.Name.Structure.SaltMine2</name>
-      <description>盐矿井是由[MINER:S][建造|CONSTRUCT]、用于[采收|HARVEST][SALT]的[建筑|STRUCTURE]。盐用途广泛且价值不菲，可出售给[商队|CARAVAN]，也可用于提高[FOOD]产出。[BLANK-LINE]与[SALT-MINE-1]不同，该建筑不会[耗竭|DEGRADE]所在位置的[资源点|DEPOSIT]。以[STONE-BLOCKS]建造的建筑还可安排[学徒|APPRENTICE]，大幅提高[产出|PRODUCE]。</description>
+      <description>盐矿竖井是由[MINER:S][建造|CONSTRUCT]、用于[采收|HARVEST][SALT]的[建筑|STRUCTURE]。盐用途广泛且价值不菲，可出售给[商队|CARAVAN]，也可用于提高[FOOD]产出。[BLANK-LINE]与[SALT-MINE-1]不同，该建筑不会[耗竭|DEGRADE]所在位置的[资源点|DEPOSIT]。以[STONE-BLOCKS]建造的建筑还可安排[学徒|APPRENTICE]，大幅提高[产出|PRODUCE]。</description>
       <texturePath>Images/Structures/Harvesters/Mine_Salt_2</texturePath>
       <sketchPath>Images/Structures/Harvesters/Mine__Sketch</sketchPath>
       <valuePriorityID>LOW-</valuePriorityID>
       <harvestedResourceID>RESOURCE_SALT</harvestedResourceID>
-      <!-- < DISABLED FOR STONE STRUCTURES harvestablePercentAfterDegradingOnce>50</harvestablePercentAfterDegradingOnce>
+      <!-- < 石制建筑已停用此项 harvestablePercentAfterDegradingOnce>50</harvestablePercentAfterDegradingOnce>
 			<outputPercentAfterDegrading>50</outputPercentAfterDegrading>-->
-      <!-- Structure -->
+      <!-- 建筑 -->
       <pillagedTexturePath>Images/Structures/Harvesters/Mine__Pillaged</pillagedTexturePath>
       <offlineTexturePath>Images/Structures/Harvesters/Mine__Offline_2</offlineTexturePath>
       <requiredResidentUnitID>UNIT_MINER</requiredResidentUnitID>
       <hideResourceDeposit>true</hideResourceDeposit>
-      <!-- Required Deposit Types (on Tile) -->
+      <!-- 所在地块所需的资源点类型 -->
       <requiredOrDepositTypes>
         <depositTypeID>DEPOSIT_TYPE_SALT</depositTypeID>
       </requiredOrDepositTypes>
-      <!-- Apprentice Properties -->
+      <!-- 学徒效果 -->
       <perApprentice>
         <property>
           <propertyID>RESOURCE_PRODUCTION</propertyID>
           <num>10</num>
           <resourceID>RESOURCE_SALT</resourceID>
-          <fromDescription>Apprentice</fromDescription>
+          <fromDescription>学徒</fromDescription>
         </property>
       </perApprentice>
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>12</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
-      <!--<mustHaveUnitToTrainID>UNIT_MINE_OVERSEER</mustHaveUnitToTrainID>-->
+      <!-- 已停用的训练条件示例要求拥有矿场监工；这个职业未在游戏中注册。 -->
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Grows -->
+      <!-- 生长与资源耗竭 -->
       <!--<exhaustsResource>true</exhaustsResource>
 
 			<exhaustedPropStructureID>STRUCTURE_WRECKAGE</exhaustedPropStructureID>-->
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -4091,7 +4091,7 @@
   <Other>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                               -->
-    <!--      Trading Post             -->
+    <!--      贸易站             -->
     <!--                               -->
     <structure>
       <ID>STRUCTURE_TRADING_POST_1</ID>
@@ -4100,30 +4100,30 @@
       <texturePath>Images/Structures/Other/TradingPost</texturePath>
       <sketchPath>Images/Deposits/Sketches/_Special</sketchPath>
       <valuePriorityID>LOW-</valuePriorityID>
-      <!-- Structure -->
+      <!-- 建筑 -->
       <pillagedTexturePath>Images/Structures/Other/_Generic_Pillaged_Structure</pillagedTexturePath>
-      <!--<offlineTexturePath>Images/Structures/Other/TradingPost_Offline</offlineTexturePath>-->
+      <!-- 已停用的纹理示例指定贸易站停工时的外观。 -->
       <requiredResidentUnitID>UNIT_TRADER</requiredResidentUnitID>
       <cannotBeAdjacent>true</cannotBeAdjacent>
       <requiresRiverJunction>true</requiresRiverJunction>
-      <!-- Apprentice Properties -->
+      <!-- 学徒效果 -->
       <!--<perApprentice>
 				<property>
 					<propertyID>RESOURCE_PRODUCTION</propertyID>
 					<num>6</num>
 					<resourceID>RESOURCE_TREASURE</resourceID>
-					<fromDescription>Apprentice</fromDescription>
+					<fromDescription>学徒</fromDescription>
 				</property>
 			</perApprentice>-->
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>12</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -4157,35 +4157,35 @@
     <structure>
       <ID>STRUCTURE_TRADING_POST_2</ID>
       <name>TEXT.Name.Structure.TradingPost2</name>
-      <description>贸易站仓库[产出|PRODUCE]巨量[TREASURE]。只有[TRADER:S]能在两条[小河|RIVER]交汇处，或小河注入大型[水域|WATER]的[地块|TILE]上[建造|CONSTRUCT]贸易站；贸易站之间不能相邻。以[STONE-BLOCKS]建造的建筑还可安排[学徒|APPRENTICE]，大幅提高[产出|PRODUCE]。</description>
+      <description>贸易仓站[产出|PRODUCE]巨量[TREASURE]。只有[TRADER:S]能在两条[小河|RIVER]交汇处，或小河注入大型[水域|WATER]的[地块|TILE]上[建造|CONSTRUCT]贸易仓站；贸易仓站之间不能相邻。以[STONE-BLOCKS]建造的建筑还可安排[学徒|APPRENTICE]，大幅提高[产出|PRODUCE]。</description>
       <texturePath>Images/Structures/Other/TradingPost_2</texturePath>
       <sketchPath>Images/Deposits/Sketches/_Special</sketchPath>
       <valuePriorityID>LOW-</valuePriorityID>
-      <!-- Structure -->
+      <!-- 建筑 -->
       <pillagedTexturePath>Images/Structures/Other/_Generic_Pillaged_Structure</pillagedTexturePath>
-      <!--<offlineTexturePath>Images/Structures/Other/TradingPost_Offline</offlineTexturePath>-->
+      <!-- 已停用的纹理示例指定贸易站停工时的外观。 -->
       <requiredResidentUnitID>UNIT_TRADER</requiredResidentUnitID>
       <cannotBeAdjacent>true</cannotBeAdjacent>
       <requiresRiverJunction>true</requiresRiverJunction>
-      <!-- Apprentice Properties -->
+      <!-- 学徒效果 -->
       <perApprentice>
         <property>
           <propertyID>RESOURCE_PRODUCTION</propertyID>
           <num>15</num>
           <resourceID>RESOURCE_TREASURE</resourceID>
-          <fromDescription>Apprentice</fromDescription>
+          <fromDescription>学徒</fromDescription>
         </property>
       </perApprentice>
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>12</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
-      <!--<mustHaveUnitToTrainID>UNIT_TRADE_OVERSEER</mustHaveUnitToTrainID>-->
+      <!-- 已停用的训练条件示例要求拥有贸易监工；这个职业未在游戏中注册。 -->
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -4222,7 +4222,7 @@
     </structure>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                               -->
-    <!--      Supply Depot             -->
+    <!--      补给站             -->
     <!--                               -->
     <structure>
       <ID>STRUCTURE_SUPPLY_DEPOT</ID>
@@ -4232,19 +4232,19 @@
       <sketchPath>Images/Deposits/Sketches/_Special</sketchPath>
       <valuePriorityID>MEDIUM</valuePriorityID>
       <pillagedTexturePath>Images/Structures/Other/_Generic_Pillaged_Structure</pillagedTexturePath>
-      <!-- Structure -->
+      <!-- 建筑 -->
       <canAbandon>false</canAbandon>
       <mustBeBuiltWithinControl>false</mustBeBuiltWithinControl>
       <mustBeBuiltOnSupply>true</mustBeBuiltOnSupply>
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>4</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -4259,7 +4259,7 @@
           <pillageReward>10</pillageReward>
         </resource>
       </resources>
-      <!-- Supply -->
+      <!-- 补给 -->
       <property>
         <propertyID>SUPPLY_CARRIED</propertyID>
         <num>2</num>
@@ -4273,7 +4273,7 @@
     </structure>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                               -->
-    <!--      Watchtower               -->
+    <!--      瞭望塔               -->
     <!--                               -->
     <structure>
       <ID>STRUCTURE_WATCHTOWER</ID>
@@ -4282,30 +4282,30 @@
       <texturePath>Images/Structures/Other/Watchtower</texturePath>
       <sketchPath>Images/Deposits/Sketches/_Special</sketchPath>
       <valuePriorityID>MEDIUM</valuePriorityID>
-      <!-- Structure -->
+      <!-- 建筑 -->
       <pillagedTexturePath>Images/Structures/Other/_Generic_Pillaged_Structure</pillagedTexturePath>
       <requiredResidentUnitID>UNIT_WATCHMAN</requiredResidentUnitID>
       <mustBeBuiltWithinControl>false</mustBeBuiltWithinControl>
       <!--<maxDistanceFromCity>3</maxDistanceFromCity>-->
-      <!-- Apprentice Properties -->
+      <!-- 学徒效果 -->
       <perApprentice>
         <property>
           <propertyID>RESOURCE_PRODUCTION</propertyID>
           <num>20</num>
           <resourceID>RESOURCE_FAME</resourceID>
-          <fromDescription>Apprentice</fromDescription>
+          <fromDescription>学徒</fromDescription>
         </property>
       </perApprentice>
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>4</selectionAnimationOffset>
       <controlRange>3</controlRange>
       <!--<controlMaxRangeFromCity>3</controlMaxRangeFromCity>-->
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -4333,39 +4333,39 @@
     </structure>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                               -->
-    <!--      Fort                     -->
+    <!--      堡垒                     -->
     <!--                               -->
     <structure>
       <ID>STRUCTURE_FORT</ID>
       <name>TEXT.Name.Structure.Fort</name>
-      <description>要塞将派系的[控制|CONTROL]范围延伸 2 个[地块|TILE]，使驻扎其中的[战士|WARRIOR][防御|DEFENSE]翻倍；安排[学徒|APPRENTICE]后还可[产出|PRODUCE][FAME]。</description>
+      <description>堡垒将派系的[控制|CONTROL]范围延伸 2 个[地块|TILE]，使驻扎其中的[战士|WARRIOR][防御|DEFENSE]翻倍；安排[学徒|APPRENTICE]后还可[产出|PRODUCE][FAME]。</description>
       <texturePath>Images/Structures/Other/BarbarianFort</texturePath>
       <sketchPath>Images/Deposits/Sketches/_Special</sketchPath>
       <valuePriorityID>MEDIUM</valuePriorityID>
-      <!-- Structure -->
+      <!-- 建筑 -->
       <pillagedTexturePath>Images/Structures/Other/_Generic_Pillaged_Structure</pillagedTexturePath>
       <requiredResidentUnitID>UNIT_WATCHMAN</requiredResidentUnitID>
       <mustBeBuiltWithinControl>false</mustBeBuiltWithinControl>
       <!--<maxDistanceFromCity>3</maxDistanceFromCity>-->
-      <!-- Apprentice Properties -->
+      <!-- 学徒效果 -->
       <perApprentice>
         <property>
           <propertyID>RESOURCE_PRODUCTION</propertyID>
           <num>20</num>
           <resourceID>RESOURCE_FAME</resourceID>
-          <fromDescription>Apprentice</fromDescription>
+          <fromDescription>学徒</fromDescription>
         </property>
       </perApprentice>
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>4</selectionAnimationOffset>
       <controlRange>2</controlRange>
       <tileDefenseOverride>100</tileDefenseOverride>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -4388,39 +4388,39 @@
     </structure>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                               -->
-    <!--      Roman Fort               -->
+    <!--      罗马堡垒               -->
     <!--                               -->
     <structure>
       <ID>STRUCTURE_ROMAN_FORT</ID>
       <name>TEXT.Name.Structure.RomanFort</name>
-      <description>罗马要塞将派系的[控制|CONTROL]范围延伸 2 个[地块|TILE]，使驻扎其中的[战士|WARRIOR][防御|DEFENSE]增至三倍；安排[学徒|APPRENTICE]后还可[产出|PRODUCE][FAME]。</description>
+      <description>罗马堡垒将派系的[控制|CONTROL]范围延伸 2 个[地块|TILE]，使驻扎其中的[战士|WARRIOR][防御|DEFENSE]增至三倍；安排[学徒|APPRENTICE]后还可[产出|PRODUCE][FAME]。</description>
       <texturePath>Images/Structures/Other/RomanFort</texturePath>
       <sketchPath>Images/Deposits/Sketches/_Special</sketchPath>
       <valuePriorityID>MEDIUM</valuePriorityID>
-      <!-- Structure -->
+      <!-- 建筑 -->
       <pillagedTexturePath>Images/Structures/Other/_Generic_Pillaged_Structure</pillagedTexturePath>
       <requiredResidentUnitID>UNIT_WATCHMAN</requiredResidentUnitID>
       <mustBeBuiltWithinControl>false</mustBeBuiltWithinControl>
       <!--<maxDistanceFromCity>3</maxDistanceFromCity>-->
-      <!-- Apprentice Properties -->
+      <!-- 学徒效果 -->
       <perApprentice>
         <property>
           <propertyID>RESOURCE_PRODUCTION</propertyID>
           <num>20</num>
           <resourceID>RESOURCE_FAME</resourceID>
-          <fromDescription>Apprentice</fromDescription>
+          <fromDescription>学徒</fromDescription>
         </property>
       </perApprentice>
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>4</selectionAnimationOffset>
       <controlRange>2</controlRange>
       <tileDefenseOverride>200</tileDefenseOverride>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
       <buildTurnDelay>2</buildTurnDelay>
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -4445,44 +4445,44 @@
   <Cities>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                               -->
-    <!--      Settlement               -->
+    <!--      聚落               -->
     <!--                               -->
     <structure>
       <ID>STRUCTURE_SETTLEMENT</ID>
       <name>TEXT.Name.Structure.Settlement</name>
-      <description>定居点是迁徙部族的家园。定居点在[打包|PACKED]后可以在地图上[移动|MOVE-POINT]，并容纳可被[训练|TRAIN]为各类[职业|PROFESSION]的[氏族|CLAN]。</description>
-      <!-- Art -->
+      <description>定居点是迁徙部族的家园。你可以[训练|TRAIN]定居点内的[氏族|CLAN]，让他们掌握不同的[职业|PROFESSION]。定居点[打包|PACKED]后即可在地图上[移动|MOVE-POINT]。</description>
+      <!-- 美术资源 -->
       <portraitPath>Images\Units\Pioneer\Portrait</portraitPath>
       <texturePath>Images/Structures/Other/Settlement</texturePath>
       <sketchPath>Images/Structures/Other/Settlement_Sketch</sketchPath>
       <!--<terrainTexturePath>-->
       <!--<terrainID>TERRAIN_SNOW</terrainID>-->
-      <!--<texturePath>Images/Structures/Other/Settlement_Winter</texturePath>-->
+      <!-- 已停用的纹理示例指定定居点的冬季外观。 -->
       <!--</terrainTexturePath>-->
       <!--<terrainTexturePath>-->
       <!--<terrainID>TERRAIN_BLIZZARD</terrainID>-->
-      <!--<texturePath>Images/Structures/Other/Settlement_Winter</texturePath>-->
+      <!-- 已停用的纹理示例指定定居点的冬季外观。 -->
       <!--</terrainTexturePath>-->
       <valuePriorityID>MEDIUM</valuePriorityID>
       <pillagedTexturePath>Images/Structures/Other/Settlement_Pillaged</pillagedTexturePath>
       <kingdomFoundedTexturePath>Images/Structures/Other/Settlement_3</kingdomFoundedTexturePath>
       <packedUpAnimationPath>Animations/Units/Pioneer</packedUpAnimationPath>
-      <!-- Structure -->
+      <!-- 建筑 -->
       <isCity>true</isCity>
       <canAbandon>false</canAbandon>
       <!--<mustBeBuiltWithinControl>false</mustBeBuiltWithinControl>-->
       <requiresGarrisonWhileOccupied>true</requiresGarrisonWhileOccupied>
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>12</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Vision -->
+      <!-- 视野 -->
       <visionRadius>3</visionRadius>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
       <pillageDuration>2</pillageDuration>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -4497,7 +4497,7 @@
           </onRiver>-->
         </resource>
       </resources>
-      <!-- Movable -->
+      <!-- 可移动 -->
       <property>
         <propertyID>MOVES</propertyID>
         <num>5</num>
@@ -4507,7 +4507,7 @@
         <num>2</num>
         <fromDescription>先天</fromDescription>
       </property>
-      <!-- Supply -->
+      <!-- 补给 -->
       <property>
         <propertyID>SUPPLY_MIN_ON_TILE</propertyID>
         <num>5</num>
@@ -4521,19 +4521,19 @@
     </structure>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                               -->
-    <!--      Roman City               -->
+    <!--      罗马城市               -->
     <!--                               -->
     <structure>
       <ID>STRUCTURE_CITY</ID>
       <name>TEXT.Name.Structure.RomanCity</name>
       <description>少数仍存的罗马文明据点之一。[NEWLINE]攻占它十分困难，但成功后可免费选择[学会|LEARN]一种[职业|PROFESSION]！罗马城市还会产出可观的[TREASURE]。</description>
-      <!-- Art -->
+      <!-- 美术资源 -->
       <texturePath>Images/Structures/Other/RomanCity</texturePath>
       <sketchPath>Images/Structures/Other/RomanCity_Sketch</sketchPath>
       <valuePriorityID>MEDIUM</valuePriorityID>
       <pillagedTexturePath>Images/Structures/Other/RomanCity_Pillaged</pillagedTexturePath>
       <whenCapitalTexturePath>Images/Structures/Other/RomanCity_2</whenCapitalTexturePath>
-      <!-- Structure -->
+      <!-- 建筑 -->
       <isCity>true</isCity>
       <canAbandon>false</canAbandon>
       <!--<mustBeBuiltWithinControl>false</mustBeBuiltWithinControl>-->
@@ -4546,18 +4546,18 @@
       <invalidTerrainID>TERRAIN_BRUSH_LEAFY</invalidTerrainID>
       <invalidTerrainID>TERRAIN_FOREST_PINE</invalidTerrainID>
       <invalidTerrainID>TERRAIN_BRUSH_PINE</invalidTerrainID>
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>12</selectionAnimationOffset>
       <controlRange>5</controlRange>
       <tileDefenseOverride>50</tileDefenseOverride>
-      <!-- Vision -->
+      <!-- 视野 -->
       <visionRadius>1</visionRadius>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <notDestroyedAfterPillage>true</notDestroyedAfterPillage>
       <pillageDuration>2</pillageDuration>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -4573,7 +4573,7 @@
           </onRiver>-->
         </resource>
       </resources>
-      <!-- Supply -->
+      <!-- 补给 -->
       <property>
         <propertyID>SUPPLY_MIN_ON_TILE</propertyID>
         <num>10</num>
@@ -4589,7 +4589,7 @@
   <Bandits>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                               -->
-    <!--      Bandit Camp              -->
+    <!--      强盗营地              -->
     <!--                               -->
     <structure>
       <ID>STRUCTURE_BANDIT_CAMP</ID>
@@ -4605,17 +4605,17 @@
       <invalidTerrainID>TERRAIN_BARREN</invalidTerrainID>
       <invalidTerrainID>TERRAIN_BRUSH_LEAFY</invalidTerrainID>
       <invalidTerrainID>TERRAIN_BRUSH_PINE</invalidTerrainID>
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>4</selectionAnimationOffset>
       <!--<controlRange>3</controlRange>-->
-      <!-- Vision -->
+      <!-- 视野 -->
       <visionRadius>2</visionRadius>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <mustBePillaged>true</mustBePillaged>
       <pillagePropStructureID>STRUCTURE_BURNING_WRECKAGE</pillagePropStructureID>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -4638,7 +4638,7 @@
           <pillageReward>1</pillageReward>
         </resource>
       </resources>
-      <!-- Supply -->
+      <!-- 补给 -->
       <property>
         <propertyID>SUPPLY_MIN_ON_TILE</propertyID>
         <num>1</num>
@@ -4646,7 +4646,7 @@
     </structure>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                               -->
-    <!--      Bandit Fort              -->
+    <!--      强盗堡垒              -->
     <!--                               -->
     <structure>
       <ID>STRUCTURE_BANDIT_FORT</ID>
@@ -4662,17 +4662,17 @@
       <invalidTerrainID>TERRAIN_BARREN</invalidTerrainID>
       <invalidTerrainID>TERRAIN_BRUSH_LEAFY</invalidTerrainID>
       <invalidTerrainID>TERRAIN_BRUSH_PINE</invalidTerrainID>
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>4</selectionAnimationOffset>
       <!--<controlRange>3</controlRange>-->
-      <!-- Vision -->
+      <!-- 视野 -->
       <visionRadius>2</visionRadius>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <mustBePillaged>true</mustBePillaged>
       <pillagePropStructureID>STRUCTURE_BURNING_WRECKAGE</pillagePropStructureID>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -4695,7 +4695,7 @@
           <pillageReward>2</pillageReward>
         </resource>
       </resources>
-      <!-- Supply -->
+      <!-- 补给 -->
       <property>
         <propertyID>SUPPLY_MIN_ON_TILE</propertyID>
         <num>4</num>
@@ -4703,7 +4703,7 @@
     </structure>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                               -->
-    <!--      Slave Camp               -->
+    <!--      奴隶营地               -->
     <!--                               -->
     <structure>
       <ID>STRUCTURE_SLAVE_CAMP</ID>
@@ -4718,15 +4718,15 @@
       <invalidTerrainID>TERRAIN_BARREN</invalidTerrainID>
       <invalidTerrainID>TERRAIN_BRUSH_LEAFY</invalidTerrainID>
       <invalidTerrainID>TERRAIN_BRUSH_PINE</invalidTerrainID>
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>4</selectionAnimationOffset>
       <!--<controlRange>3</controlRange>-->
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <mustBePillaged>true</mustBePillaged>
       <pillagePropStructureID>STRUCTURE_BURNING_WRECKAGE</pillagePropStructureID>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -4754,7 +4754,7 @@
   <Neutral>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                               -->
-    <!--      Monastery                -->
+    <!--      修道院                -->
     <!--                               -->
     <structure>
       <ID>STRUCTURE_MONASTERY</ID>
@@ -4777,16 +4777,16 @@
       <invalidTerrainID>TERRAIN_BARREN</invalidTerrainID>
       <invalidTerrainID>TERRAIN_BRUSH_LEAFY</invalidTerrainID>
       <invalidTerrainID>TERRAIN_BRUSH_PINE</invalidTerrainID>
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>8</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <mustBePillaged>true</mustBePillaged>
       <pillagingIsSinful>true</pillagingIsSinful>
       <pillagePropStructureID>STRUCTURE_BURNING_WRECKAGE</pillagePropStructureID>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -4812,12 +4812,12 @@
     </structure>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                               -->
-    <!--      Ancient Shrine           -->
+    <!--      古代圣祠           -->
     <!--                               -->
     <structure>
       <ID>STRUCTURE_ANCIENT_SHRINE</ID>
       <name>TEXT.Name.Structure.AncientShrine</name>
-      <description>古老圣祠是远祖建立的沉思与礼拜场所。[NEWLINE]其感召力可使相邻[氏族|CLAN]在一回合内恢复全部[士气|MORALE]。[劫掠|PILLAGE]圣祠可获得[TIMBER]，但会损害你的[FAME]。</description>
+      <description>古代圣祠是远祖建立的沉思与礼拜场所。[NEWLINE]其感召力可使相邻[氏族|CLAN]在一回合内恢复全部[士气|MORALE]。[劫掠|PILLAGE]圣祠可获得[TIMBER]，但会损害你的[FAME]。</description>
       <texturePath>Images/Structures/Other/AncientShrine</texturePath>
       <sketchPath>Images/Deposits/Sketches/_Special</sketchPath>
       <terrainTexturePath>
@@ -4831,15 +4831,15 @@
       <valuePriorityID>LOW-</valuePriorityID>
       <adjacentExtraMoraleRecoveryMod>1000</adjacentExtraMoraleRecoveryMod>
       <pillagedTexturePath>Images/Structures/Other/_Generic_Pillaged_Structure</pillagedTexturePath>
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>-10</selectionAnimationOffset>
       <controlRange>2</controlRange>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <mustBePillaged>true</mustBePillaged>
       <pillagePropStructureID>STRUCTURE_BURNING_WRECKAGE</pillagePropStructureID>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -4860,7 +4860,7 @@
     </structure>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                               -->
-    <!--      Destroyed Bridge         -->
+    <!--      毁坏的桥         -->
     <!--                               -->
     <structure>
       <ID>STRUCTURE_DESTROYED_BRIDGE</ID>
@@ -4869,14 +4869,14 @@
       <texturePath>Images/TEMP</texturePath>
       <sketchPath>Images/Deposits/Sketches/_Special</sketchPath>
       <valuePriorityID>LOW-</valuePriorityID>
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>8</selectionAnimationOffset>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <mustBePillaged>true</mustBePillaged>
       <pillagePropStructureID>STRUCTURE_PILLAGED_BRIDGE</pillagePropStructureID>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -4887,7 +4887,7 @@
     </structure>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                               -->
-    <!--      Pillaged Bridge          -->
+    <!--      被劫掠的桥          -->
     <!--                               -->
     <structure>
       <ID>STRUCTURE_PILLAGED_BRIDGE</ID>
@@ -4895,16 +4895,16 @@
       <description>毁坏的桥梁是一项昔日宏伟罗马工程的残迹。[NEWLINE][劫掠|PILLAGE]它通常可获得少量[STONE]，但这座桥已被搜刮一空。</description>
       <texturePath>Images/TEMP</texturePath>
       <sketchPath>Images/Deposits/Sketches/_Special</sketchPath>
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>8</selectionAnimationOffset>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <cannotPillage>true</cannotPillage>
     </structure>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                               -->
-    <!--      Roman Dam                -->
+    <!--      罗马水坝                -->
     <!--                               -->
     <structure>
       <ID>STRUCTURE_ROMAN_DAM</ID>
@@ -4914,14 +4914,14 @@
       <sketchPath>Images/Deposits/Sketches/_Special</sketchPath>
       <valuePriorityID>LOW-</valuePriorityID>
       <permanentFloodTiles>3</permanentFloodTiles>
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>8</selectionAnimationOffset>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <mustBePillaged>true</mustBePillaged>
       <pillagePropStructureID>STRUCTURE_PILLAGED_ROMAN_DAM</pillagePropStructureID>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resources>
         <resource>
           <!-- ************ -->
@@ -4932,7 +4932,7 @@
     </structure>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                               -->
-    <!--      Pillaged Roman Dam       -->
+    <!--      被劫掠的罗马水坝       -->
     <!--                               -->
     <structure>
       <ID>STRUCTURE_PILLAGED_ROMAN_DAM</ID>
@@ -4940,18 +4940,18 @@
       <description>罗马水坝是为灌溉而建造人工湖的宏伟工程。[NEWLINE][劫掠|PILLAGE]它通常可获得大量[STONE]，但这座水坝已被搜刮一空。</description>
       <texturePath>Images/TEMP</texturePath>
       <sketchPath>Images/Deposits/Sketches/_Special</sketchPath>
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>8</selectionAnimationOffset>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <cannotPillage>true</cannotPillage>
     </structure>
   </Neutral>
   <Props>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                               -->
-    <!--      Burning Wreckage         -->
+    <!--      燃烧残骸         -->
     <!--                               -->
     <structure>
       <ID>STRUCTURE_BURNING_WRECKAGE</ID>
@@ -4959,19 +4959,19 @@
       <description>一座刚被摧毁、仍在燃烧的[建筑|STRUCTURE]残骸。</description>
       <texturePath>Images/Structures/Other/Wreckage_Burning</texturePath>
       <sketchPath>Images/Structures/Other/Wreckage_Sketch</sketchPath>
-      <!-- Transform -->
+      <!-- 转变 -->
       <transformPropStructureID>STRUCTURE_WRECKAGE</transformPropStructureID>
       <transformPropDuration>2</transformPropDuration>
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>10</selectionAnimationOffset>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <cannotPillage>true</cannotPillage>
     </structure>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                               -->
-    <!--      Wreckage                 -->
+    <!--      残骸                 -->
     <!--                               -->
     <structure>
       <ID>STRUCTURE_WRECKAGE</ID>
@@ -4979,13 +4979,13 @@
       <description>一座昔日尚可使用的[建筑|STRUCTURE]如今留下的残骸。</description>
       <texturePath>Images/Structures/Other/Wreckage</texturePath>
       <sketchPath>Images/Structures/Other/Wreckage_Sketch</sketchPath>
-      <!-- Transform -->
+      <!-- 转变 -->
       <transformPropDuration>36</transformPropDuration>
-      <!-- MapObject -->
+      <!-- 地图对象 -->
       <selectionAnimationOffset>10</selectionAnimationOffset>
-      <!-- Buildable -->
+      <!-- 建造或训练条件 -->
       <isBuildable>false</isBuildable>
-      <!-- Pillagable -->
+      <!-- 劫掠规则 -->
       <cannotPillage>true</cannotPillage>
     </structure>
   </Props>

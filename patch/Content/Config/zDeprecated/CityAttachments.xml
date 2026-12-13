@@ -1,0 +1,32 @@
+<cityAttachments>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*               木墙              *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <cityAttachment>
+    <ID>ATTACHMENT_TIMBER_WALLS</ID>
+    <name>木制城墙</name>
+    <description>木制城墙能大幅减少防守单位在战斗中损失的士气，但建有木墙的聚落无法再迁移。</description>
+    <cityImmobilized>true</cityImmobilized>
+    <!-- 建造或训练条件 -->
+    <isBuildable>false</isBuildable>
+    <!-- 资源 -->
+    <resources>
+      <resource>
+        <ID>RESOURCE_TIMBER</ID>
+        <buildCost>20</buildCost>
+      </resource>
+    </resources>
+    <!-- 补给 -->
+    <property>
+      <propertyID>FREE_SUPPLY_ON_TILE</propertyID>
+      <num>1</num>
+    </property>
+    <!-- 同一地块防守时的士气损失修正 -->
+    <property>
+      <propertyID>SAME_TILE_DEFENSE_MORALE_LOSS_MOD</propertyID>
+      <percent>-50</percent>
+    </property>
+  </cityAttachment>
+</cityAttachments>

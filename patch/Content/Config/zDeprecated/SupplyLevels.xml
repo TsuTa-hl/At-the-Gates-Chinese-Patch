@@ -1,0 +1,27 @@
+<supplyLevels>
+  <supplyLevel>
+    <ID>SUPPLYLEVEL_0</ID>
+    <name>0级</name>
+    <description>待补充</description>
+  </supplyLevel>
+  <supplyLevel>
+    <ID>SUPPLYLEVEL_1</ID>
+    <name>1级</name>
+    <description>待补充</description>
+  </supplyLevel>
+  <supplyLevel>
+    <ID>SUPPLYLEVEL_2</ID>
+    <name>2级</name>
+    <description>待补充</description>
+  </supplyLevel>
+  <supplyLevel>
+    <ID>SUPPLYLEVEL_3</ID>
+    <name>3级</name>
+    <description>待补充</description>
+  </supplyLevel>
+  <supplyLevel>
+    <ID>SUPPLYLEVEL_4</ID>
+    <name>4级</name>
+    <description>待补充</description>
+  </supplyLevel>
+</supplyLevels>

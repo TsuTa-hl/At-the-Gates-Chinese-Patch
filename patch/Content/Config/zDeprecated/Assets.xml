@@ -1,0 +1,93 @@
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<!--~                                         ~-->
+<!--~                                         ~-->
+<!--~                                         ~-->
+<!--~               已弃用                ~-->
+<!--~                                         ~-->
+<!--~                                         ~-->
+<!--~                                         ~-->
+<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+<assets>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*               步兵                *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <asset>
+    <ID>ASSET_INFANTRY</ID>
+    <name>步兵</name>
+    <description>待补充</description>
+    <shortName>步兵</shortName>
+    <hiddenDangerPercent>75</hiddenDangerPercent>
+  </asset>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*                骑兵                *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <asset>
+    <ID>ASSET_CAVALRY</ID>
+    <name>骑兵</name>
+    <description>待补充</description>
+    <shortName>骑兵</shortName>
+    <hiddenDangerPercent>25</hiddenDangerPercent>
+  </asset>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*                 围攻                 *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <asset>
+    <ID>ASSET_SIEGE</ID>
+    <name>攻城</name>
+    <description>待补充</description>
+    <shortName>攻城</shortName>
+  </asset>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*                 海军                 *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <asset>
+    <ID>ASSET_NAVAL</ID>
+    <name>海军</name>
+    <description>待补充</description>
+    <shortName>海军</shortName>
+  </asset>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*             建造              *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <asset>
+    <ID>ASSET_CONSTRUCTION</ID>
+    <name>建造</name>
+    <description>待补充</description>
+    <shortName>建造</shortName>
+    <forConstruction>true</forConstruction>
+  </asset>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*              探索              *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <asset>
+    <ID>ASSET_EXPLORATION</ID>
+    <name>探索</name>
+    <description>待补充</description>
+    <shortName>探索</shortName>
+    <forExploration>true</forExploration>
+  </asset>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*               勘查               *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <asset>
+    <ID>ASSET_SURVEYING</ID>
+    <name>勘测</name>
+    <description>待补充</description>
+    <shortName>勘测</shortName>
+    <forSurveying>true</forSurveying>
+  </asset>
+</assets>

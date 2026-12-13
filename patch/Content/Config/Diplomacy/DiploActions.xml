@@ -1,0 +1,19 @@
+<diploActions>
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                 -->
+	<!--           宣战           -->
+	<!--                                 -->
+	<diploAction>
+		<ID>DIPLO_ACTION_DECLARE_WAR</ID>
+		<name>TEXT.Name.DiploAction.DeclareWar</name>
+		<description>TEXT.Description.DiploAction.DeclareWar</description>
+		
+		
+	</diploAction>
+
+
+
+</diploActions>

@@ -1,0 +1,165 @@
+<startingProfessionSlots>
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                               说明                              -->
+	<!--                                                                  -->
+
+	<!--
+
+
+			不同条目可以有相同的标识和职业。配合 numCopiesAllowed 与 weight，可让电脑玩家发展出不同的经济，而不是每局都有四个铁匠却没有武器匠。
+
+每个条目可包含任意多个 upgradeIfTechKnown 区块，按需要升级职业。
+
+权重指引
+10：普通一阶职业的默认权重，例如铁匠。
+20：普通二阶职业的默认权重，例如工具匠。
+40：普通三阶职业的默认权重，例如工具制造者。
+
+每提高一阶，权重应大致翻倍。高度专门化的职业应有极高权重。建议每个分组都让权重最高的条目排在最前。
+				
+	-->
+	
+	
+	
+	
+	
+	
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                                                                  -->
+	<!--                            工具                                -->
+	<!--                                                                  -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+	<startingProfessionSlot>
+		<ID>SLOT_TOOL_MAKER_1</ID>
+		
+		<numCopiesAllowed>1</numCopiesAllowed>
+		<requiredDevCategoryID>KNOWLEDGE</requiredDevCategoryID>
+		<requiredDevCategoryLevel>2</requiredDevCategoryLevel>
+		<requirement>
+			<resourceID>RESOURCE_IRON</resourceID>
+			<numPerTurn100>100</numPerTurn100>
+		</requirement>
+		<weight>10</weight>
+		<!--
+		<upgradeIfTechKnown>
+			<ID>UNIT_TOOLSMITH</ID>
+			<techID>UNIT_TOOLSMITH</techID>
+			<weight>1</weight>
+		</upgradeIfTechKnown>
+		<upgradeIfTechKnown>
+			<ID>UNIT_TOOL_CRAFTER</ID>
+			<techID>UNIT_TOOL_CRAFTER</techID>
+			<weight>2</weight>
+		</upgradeIfTechKnown>
+		-->
+		<professionID>UNIT_BLACKSMITH</professionID>
+	</startingProfessionSlot>
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<startingProfessionSlot>
+		<ID>SLOT_TOOL_MAKER_2</ID>
+		
+		<numCopiesAllowed>1</numCopiesAllowed>
+		<requiredDevCategoryID>KNOWLEDGE</requiredDevCategoryID>
+		<requiredDevCategoryLevel>4</requiredDevCategoryLevel>
+		<requirement>
+			<resourceID>RESOURCE_IRON</resourceID>
+			<numPerTurn100>400</numPerTurn100>
+		</requirement>
+		<weight>20</weight>
+		<professionID>UNIT_TOOLSMITH</professionID>
+	</startingProfessionSlot>
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+	<startingProfessionSlot>
+		<ID>SLOT_TOOL_MAKER_3</ID>
+
+		<numCopiesAllowed>1</numCopiesAllowed>
+		<requiredDevCategoryID>KNOWLEDGE</requiredDevCategoryID>
+		<requiredDevCategoryLevel>5</requiredDevCategoryLevel>
+		<requirement>
+			<resourceID>RESOURCE_IRON</resourceID>
+			<numPerTurn100>1500</numPerTurn100>
+		</requirement>
+		<weight>40</weight>
+		<professionID>UNIT_TOOL_CRAFTER</professionID>
+	</startingProfessionSlot>-->
+
+
+
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                                                                  -->
+	<!--                            武器                               -->
+	<!--                                                                  -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+
+	<startingProfessionSlot>
+		<ID>SLOT_WEAPON_MAKER_1</ID>
+
+		<numCopiesAllowed>1</numCopiesAllowed>
+		<requiredDevCategoryID>KNOWLEDGE</requiredDevCategoryID>
+		<requiredDevCategoryLevel>2</requiredDevCategoryLevel>
+		<requirement>
+			<resourceID>RESOURCE_IRON</resourceID>
+			<numPerTurn100>100</numPerTurn100>
+		</requirement>
+		<weight>10</weight>
+		<professionID>UNIT_WEAPONSMITH</professionID>
+	</startingProfessionSlot>
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<startingProfessionSlot>
+		<ID>SLOT_WEAPON_MAKER_2</ID>
+
+		<numCopiesAllowed>1</numCopiesAllowed>
+		<requiredDevCategoryID>KNOWLEDGE</requiredDevCategoryID>
+		<requiredDevCategoryLevel>4</requiredDevCategoryLevel>
+		<requirement>
+			<resourceID>RESOURCE_IRON</resourceID>
+			<numPerTurn100>400</numPerTurn100>
+		</requirement>
+		<weight>20</weight>
+		<professionID>UNIT_BLADESMITH</professionID>
+	</startingProfessionSlot>
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+	<startingProfessionSlot>
+		<ID>SLOT_WEAPON_MAKER_3</ID>
+
+		<numCopiesAllowed>1</numCopiesAllowed>
+		<requiredDevCategoryID>KNOWLEDGE</requiredDevCategoryID>
+		<requiredDevCategoryLevel>5</requiredDevCategoryLevel>
+		<requirement>
+			<resourceID>RESOURCE_IRON</resourceID>
+			<numPerTurn100>1500</numPerTurn100>
+		</requirement>
+		<weight>40</weight>
+		<professionID>UNIT_WEAPON_CRAFTER</professionID>
+	</startingProfessionSlot>-->
+
+
+
+
+
+
+</startingProfessionSlots>

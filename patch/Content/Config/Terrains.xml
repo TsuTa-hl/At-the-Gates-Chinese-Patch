@@ -1,0 +1,2625 @@
+<!-- 更改图层顺序后，请一并更新 MapConstants.xml！ -->
+
+
+<tiles>
+
+
+
+	<!--*****************************************-->
+	<!--*                                       *-->
+	<!--*              深水               *-->
+	<!--*                                       *-->
+	<!--*****************************************-->
+
+	<tile>
+		<ID>TERRAIN_DEEP_WATER</ID>
+		<name>TEXT.Name.Terrain.DeepWater</name>
+		<description>TEXT.Description.Terrain.DeepWater</description>
+		<portraitPath>SpriteSheets/BaseTerrainSpriteSheet|Water_Deep</portraitPath>
+		<fontIcon>94</fontIcon>
+		<!--<fontIcon>108</fontIcon>-->
+
+		<!-- 美术资源 -->
+		<layer>13</layer>
+
+		<fillTexturePath>SpriteSheets/FillSpriteSheet|Water_Deep</fillTexturePath>
+
+		<textureSets>
+			<textureSet>
+				<path texture="SpriteSheets/BaseTerrainSpriteSheet|Water_Deep" />
+				<path value="SpriteSheets/BaseTerrainSpriteSheet|Water_Deep" flip="V" />
+				<path value="SpriteSheets/BaseTerrainSpriteSheet|Water_Deep" flip="H" />
+				<path value="SpriteSheets/BaseTerrainSpriteSheet|Water_Deep" flip="B" />
+				<path value="SpriteSheets/BaseTerrainSpriteSheet|Water_Deep_2" />
+				<path value="SpriteSheets/BaseTerrainSpriteSheet|Water_Deep_2" flip="V" />
+				<path value="SpriteSheets/BaseTerrainSpriteSheet|Water_Deep_2" flip="H" />
+				<path value="SpriteSheets/BaseTerrainSpriteSheet|Water_Deep_2" flip="B" />
+			</textureSet>
+		</textureSets>
+
+		<!-- 游戏规则 -->
+		<isWater>true</isWater>
+		<walkable>false</walkable>
+
+		<noSeasons>true</noSeasons>
+
+		<!-- 地图生成 -->
+		<isBaseTerrain>true</isBaseTerrain>
+</tile>
+
+
+
+	<!--*****************************************-->
+	<!--*                                       *-->
+	<!--*            浅水              *-->
+	<!--*                                       *-->
+	<!--*****************************************-->
+
+	<tile>
+		<ID>TERRAIN_SHALLOW_WATER</ID>
+		<name>TEXT.Name.Terrain.ShallowWater</name>
+		<description>TEXT.Description.Terrain.ShallowWater</description>
+		<portraitPath>SpriteSheets/BaseTerrainSpriteSheet|Water_Shallow</portraitPath>
+		<fontIcon>94</fontIcon>
+		<!--<fontIcon>109</fontIcon>-->
+
+		<!-- 美术资源 -->
+		<layer>1</layer>
+
+		<fillTexturePath>SpriteSheets/FillSpriteSheet|Water_Shallow</fillTexturePath>
+
+		<textureSets>
+			<textureSet>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Water_Shallow</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Water_Shallow</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Water_Shallow</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Water_Shallow</path>
+
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Water_Shallow</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Water_Shallow</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Water_Shallow</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Water_Shallow</path>
+
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Water_Shallow</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Water_Shallow</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Water_Shallow</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Water_Shallow</path>
+
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Water_Shallow</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Water_Shallow</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Water_Shallow</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Water_Shallow</path>
+			</textureSet>
+		</textureSets>
+
+		<!-- 地形转变 -->
+		<transforms>
+			<terrainTransform>
+				<terrainID>TERRAIN_ICE</terrainID>
+				<underTemperature>15</underTemperature>
+			</terrainTransform>
+		</transforms>
+
+		<!-- 游戏规则 -->
+		<isWater>true</isWater>
+
+		<movementCost>1</movementCost>
+
+		<!-- 地图生成 -->
+		<continentPhase_IsEdgeTerrain>true</continentPhase_IsEdgeTerrain>
+</tile>
+
+
+
+
+
+
+
+
+
+
+	<!--*****************************************-->
+	<!--*                                       *-->
+	<!--*                山地               *-->
+	<!--*                                       *-->
+	<!--*****************************************-->
+
+	<tile>
+		<ID>TERRAIN_MOUNTAIN</ID>
+		<name>TEXT.Name.Terrain.Mountain</name>
+		<description>TEXT.Description.Terrain.Mountain</description>
+		<portraitPath>SpriteSheets/ForestMountainSpriteSheet|Mountain_1</portraitPath>
+		<fontIcon>94</fontIcon>
+		<!--<fontIcon>110</fontIcon>-->
+
+		<!-- 美术资源 -->
+		<layer>12</layer>
+
+		<fillTexturePath>SpriteSheets/FillSpriteSheet|Mountain</fillTexturePath>
+
+		<hintedTextures>
+			<path>SpriteSheets/ForestMountainSpriteSheet|Mountain_1_Sketch</path>
+			<path>SpriteSheets/ForestMountainSpriteSheet|Mountain_2_Sketch</path>
+			<path>SpriteSheets/ForestMountainSpriteSheet|Mountain_3_Sketch</path>
+			<path>SpriteSheets/ForestMountainSpriteSheet|Mountain_4_Sketch</path>
+			<path>SpriteSheets/ForestMountainSpriteSheet|Mountain_5_Sketch</path>
+		</hintedTextures>
+
+		<textureSets>
+			<default>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Mountain_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Mountain_2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Mountain_3</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Mountain_4</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Mountain_5</path>
+			</default>
+			<textureSet name="CLIMATE_DESERT">
+				<path>SpriteSheets/ForestMountainSpriteSheet|Mountain_Warm_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Mountain_Warm_2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Mountain_Warm_3</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Mountain_Warm_4</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Mountain_Warm_5</path>
+			</textureSet>
+			<textureSet name="SNOWY">
+				<path>SpriteSheets/ForestMountainSpriteSheet|Mountain_Snow_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Mountain_Snow_2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Mountain_Snow_3</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Mountain_Snow_4</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Mountain_Snow_5</path>
+			</textureSet>
+		</textureSets>
+
+		<!-- 地形转变 -->
+		<transforms>
+			<textureTransform>
+				<textureSet>SNOWY</textureSet>
+				<fillTexturePath>SpriteSheets/FillSpriteSheet|Mountain_Snow</fillTexturePath>
+				<underTemperature>18</underTemperature>
+			</textureTransform>
+
+			<!--<terrainTransform>
+        <terrainID>TERRAIN_BLIZZARD</terrainID>
+        <fillTexturePath>SpriteSheets/FillSpriteSheet|Mountain_Snow</fillTexturePath>
+        <underTemperature>15</underTemperature>
+      </terrainTransform>-->
+		</transforms>
+
+		<!-- 游戏规则 -->
+		<walkable>false</walkable>
+
+		<visibilityCost>20</visibilityCost>
+		<visibilityBonus>10</visibilityBonus>
+
+		<!-- 地图生成 -->
+		<isHeightTerrain>true</isHeightTerrain>
+		<noBaseTerrain>true</noBaseTerrain>
+
+		<mapPercent>4</mapPercent>
+		<percentAdjacentToContinent>80</percentAdjacentToContinent>
+
+		<isNexus>true</isNexus>
+		<nexusTilesPer10000>8</nexusTilesPer10000>
+
+		<chainChance>75</chainChance>
+		<chainMinLength>4</chainMinLength>
+		<chainMaxLength>20</chainMaxLength>
+
+		<terrainToInterruptID>TERRAIN_HILL</terrainToInterruptID>
+		<interruptChance>25</interruptChance>
+
+		<continentPhase_Order>1</continentPhase_Order>
+
+		<!-- 地图生成：气候 -->
+		<!-- 已停用的示例指定山地采用相邻地格的沙漠气候。这个气候类型未在游戏中注册。 -->
+	</tile>
+
+
+
+	<!--*****************************************-->
+	<!--*                                       *-->
+	<!--*                 丘陵                  *-->
+	<!--*                                       *-->
+	<!--*****************************************-->
+
+	<tile>
+		<ID>TERRAIN_HILL</ID>
+		<name>TEXT.Name.Terrain.Hill</name>
+		<description>TEXT.Description.Terrain.Hill</description>
+		<portraitPath>SpriteSheets/HillsSpriteSheet|Hill_Fertile_1</portraitPath>
+		<fontIcon>94</fontIcon>
+		<!--<fontIcon>111</fontIcon>-->
+
+		<!-- 美术资源 -->
+		<layer>7</layer>
+
+		<texturePath>SpriteSheets/HillsSpriteSheet|Hill_Fertile_1</texturePath>
+
+		<textureSets>
+			<!--<default>
+        <path>SpriteSheets/HillsSpriteSheet|Hill_Fertile_1</path>
+      </default>-->
+			<textureSet name="TERRAIN_FERTILE">
+				<path>SpriteSheets/HillsSpriteSheet|Hill_Fertile_1</path>
+				<path>SpriteSheets/HillsSpriteSheet|Hill_Fertile_2</path>
+			</textureSet>
+			<textureSet name="TERRAIN_DRY">
+				<path>SpriteSheets/HillsSpriteSheet|Hill_Dry_1</path>
+				<path>SpriteSheets/HillsSpriteSheet|Hill_Dry_2</path>
+			</textureSet>
+			<textureSet name="TERRAIN_DESERT">
+				<path>SpriteSheets/HillsSpriteSheet|Hill_Desert_1</path>
+				<path>SpriteSheets/HillsSpriteSheet|Hill_Desert_2</path>
+			</textureSet>
+			<textureSet name="TERRAIN_BARREN">
+				<path>SpriteSheets/HillsSpriteSheet|Hill_Barren_1</path>
+				<path>SpriteSheets/HillsSpriteSheet|Hill_Barren_2</path>
+			</textureSet>
+			<textureSet name="TERRAIN_BLIZZARD">
+				<path>SpriteSheets/HillsSpriteSheet|Hill_Snow_1</path>
+				<path>SpriteSheets/HillsSpriteSheet|Hill_Snow_2</path>
+			</textureSet>
+			<textureSet name="TERRAIN_SNOW">
+				<path>SpriteSheets/HillsSpriteSheet|Hill_Snow_1</path>
+				<path>SpriteSheets/HillsSpriteSheet|Hill_Snow_2</path>
+			</textureSet>
+			<textureSet name="TERRAIN_SCORCHED">
+				<path>SpriteSheets/HillsSpriteSheet|Hill_Scorched_1</path>
+				<path>SpriteSheets/HillsSpriteSheet|Hill_Scorched_2</path>
+			</textureSet>
+
+			<textureSet name="TERRAIN_COLD_FERTILE">
+				<path>SpriteSheets/HillsSpriteSheet|Hill_Cold_Fertile_1</path>
+				<path>SpriteSheets/HillsSpriteSheet|Hill_Cold_Fertile_2</path>
+			</textureSet>
+			<textureSet name="TERRAIN_COLD_DRY">
+				<path>SpriteSheets/HillsSpriteSheet|Hill_Cold_Dry_1</path>
+				<path>SpriteSheets/HillsSpriteSheet|Hill_Cold_Dry_2</path>
+			</textureSet>
+			<textureSet name="TERRAIN_COLD_DESERT">
+				<path>SpriteSheets/HillsSpriteSheet|Hill_Cold_Desert_1</path>
+				<path>SpriteSheets/HillsSpriteSheet|Hill_Cold_Desert_2</path>
+			</textureSet>
+		</textureSets>
+
+		<!-- 游戏规则 -->
+		<movementCost>1</movementCost>
+
+		<orGroupSupplyChange>-1</orGroupSupplyChange>
+		<maxTileSupply>1</maxTileSupply>
+
+		<visibilityCost>2</visibilityCost>
+		<visibilityBonus>2</visibilityBonus>
+
+		<defenseBonus>25</defenseBonus>
+
+		<cannotFlood>true</cannotFlood>
+
+		<maxStartingZonePercent>50</maxStartingZonePercent>
+
+		<!-- 地图生成 -->
+		<isHeightTerrain>true</isHeightTerrain>
+
+		<mapPercent>7</mapPercent>
+		<percentAdjacentToPrevious>75</percentAdjacentToPrevious>
+		<percentAdjacentToContinent>10</percentAdjacentToContinent>
+
+		<isNexus>true</isNexus>
+		<nexusTilesPer10000>20</nexusTilesPer10000>
+
+		<chainChance>80</chainChance>
+		<chainMinLength>6</chainMinLength>
+		<chainMaxLength>12</chainMaxLength>
+
+		<terrainToInterruptID>TERRAIN_DRY</terrainToInterruptID>
+		<interruptChance>50</interruptChance>
+
+		<continentPhase_Order>2</continentPhase_Order>
+	</tile>
+
+
+
+
+
+
+
+
+
+
+	<!--*****************************************-->
+	<!--*                                       *-->
+	<!--*                肥沃                *-->
+	<!--*                                       *-->
+	<!--*****************************************-->
+
+	<tile>
+		<ID>TERRAIN_FERTILE</ID>
+		<name>TEXT.Name.Terrain.Fertile</name>
+		<description>TEXT.Description.Terrain.Fertile</description>
+		<portraitPath>SpriteSheets/BaseTerrainSpriteSheet|Fertile_1</portraitPath>
+		<fontIcon>94</fontIcon>
+		<!--<fontIcon>112</fontIcon>-->
+
+		<!-- 美术资源 -->
+		<layer>4</layer>
+
+		<fillTexturePath>SpriteSheets/FillSpriteSheet|Fertile</fillTexturePath>
+
+		<textureSets>
+			<textureSet>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Fertile_1</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Fertile_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Fertile_1</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Fertile_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Fertile_1</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Fertile_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Fertile_1</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Fertile_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Fertile_1</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Fertile_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Fertile_1</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Fertile_1</path>
+
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Fertile_2</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Fertile_2</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Fertile_2</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Fertile_2</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Fertile_2</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Fertile_2</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Fertile_2</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Fertile_2</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Fertile_2</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Fertile_2</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Fertile_2</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Fertile_2</path>
+
+
+			</textureSet>
+
+		</textureSets>
+
+		<!-- 地形转变 -->
+		<transforms>
+
+			<!--<terrainTransform>
+        <terrainID>TERRAIN_SCORCHED</terrainID>
+        <overTemperature>90</overTemperature>
+        <underRainfall>50</underRainfall>
+      </terrainTransform>
+      <terrainTransform>
+        <terrainID>TERRAIN_SCORCHED</terrainID>
+        <overTemperature>97</overTemperature>
+        <underRainfall>65</underRainfall>
+      </terrainTransform>
+
+      <terrainTransform>
+        <terrainID>TERRAIN_BLIZZARD</terrainID>
+        <underTemperature>15</underTemperature>
+      </terrainTransform>-->
+			<terrainTransform>
+				<terrainID>TERRAIN_SNOW</terrainID>
+				<underTemperature>19</underTemperature>
+			</terrainTransform>
+			<terrainTransform>
+				<terrainID>TERRAIN_COLD_FERTILE</terrainID>
+				<underTemperature>40</underTemperature>
+			</terrainTransform>
+
+		</transforms>
+
+		<!-- 游戏规则 -->
+		<movementCost>1</movementCost>
+
+		<supply>3</supply>
+
+		<!-- 地图生成 -->
+		<romanCapitalNumRequiredInZone>5</romanCapitalNumRequiredInZone>
+
+		<climatePlacementOrder>1</climatePlacementOrder>
+
+		<climatePlacements>
+
+			<!-- 多雨 -->
+			<option>
+				<overRainfall>60</overRainfall>
+			</option>
+			<option>
+				<overRainfall>50</overRainfall>
+				<underSummerTemperature>90</underSummerTemperature>
+				<randChance>90</randChance>
+			</option>
+			<option>
+				<overRainfall>48</overRainfall>
+				<underSummerTemperature>90</underSummerTemperature>
+				<randChance>50</randChance>
+			</option>
+			<option>
+				<overRainfall>45</overRainfall>
+				<underSummerTemperature>90</underSummerTemperature>
+				<randChance>10</randChance>
+			</option>
+
+			<!-- 河流 -->
+			<option>
+				<riverRequired>true</riverRequired>
+				<underSummerTemperature>93</underSummerTemperature>
+				<overRainfall>50</overRainfall>
+			</option>
+			<option>
+				<riverRequired>true</riverRequired>
+				<underSummerTemperature>93</underSummerTemperature>
+				<overRainfall>40</overRainfall>
+				<randChance>90</randChance>
+			</option>
+			<option>
+				<riverRequired>true</riverRequired>
+				<underSummerTemperature>93</underSummerTemperature>
+				<overRainfall>30</overRainfall>
+				<randChance>10</randChance>
+			</option>
+
+			<!-- 毗邻河流 -->
+			<option>
+				<adjacentRiverCount>4</adjacentRiverCount>
+				<overSummerTemperature>62</overSummerTemperature>
+				<underSummerTemperature>93</underSummerTemperature>
+				<overRainfall>40</overRainfall>
+			</option>
+			<option>
+				<adjacentRiverCount>3</adjacentRiverCount>
+				<overSummerTemperature>62</overSummerTemperature>
+				<underSummerTemperature>93</underSummerTemperature>
+				<overRainfall>40</overRainfall>
+				<randChance>50</randChance>
+			</option>
+
+		</climatePlacements>
+	</tile>
+
+
+
+	<!--*****************************************-->
+	<!--*                                       *-->
+	<!--*                  干燥                  *-->
+	<!--*                                       *-->
+	<!--*****************************************-->
+
+	<tile>
+		<ID>TERRAIN_DRY</ID>
+		<name>TEXT.Name.Terrain.Dry</name>
+		<description>TEXT.Description.Terrain.Dry</description>
+		<portraitPath>SpriteSheets/BaseTerrainSpriteSheet|Dry_1</portraitPath>
+		<fontIcon>94</fontIcon>
+		<!--<fontIcon>113</fontIcon>-->
+
+		<!-- 美术资源 -->
+		<layer>3</layer>
+
+		<fillTexturePath>SpriteSheets/FillSpriteSheet|Dry</fillTexturePath>
+
+		<textureSets>
+			<textureSet>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Dry_1</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Dry_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Dry_1</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Dry_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Dry_1</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Dry_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Dry_1</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Dry_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Dry_1</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Dry_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Dry_1</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Dry_1</path>
+
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Dry_1</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Dry_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Dry_1</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Dry_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Dry_1</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Dry_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Dry_1</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Dry_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Dry_1</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Dry_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Dry_1</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Dry_1</path>
+			</textureSet>
+		</textureSets>
+
+		<!-- 地形转变 -->
+		<transforms>
+
+			<!--<terrainTransform>
+        <terrainID>TERRAIN_SCORCHED</terrainID>
+        <overTemperature>90</overTemperature>
+        <underRainfall>50</underRainfall>
+      </terrainTransform>
+      <terrainTransform>
+        <terrainID>TERRAIN_SCORCHED</terrainID>
+        <overTemperature>97</overTemperature>
+        <underRainfall>65</underRainfall>
+      </terrainTransform>
+
+      <terrainTransform>
+        <terrainID>TERRAIN_BLIZZARD</terrainID>
+        <underTemperature>15</underTemperature>
+      </terrainTransform>-->
+			<terrainTransform>
+				<terrainID>TERRAIN_SNOW</terrainID>
+				<underTemperature>19</underTemperature>
+			</terrainTransform>
+			<terrainTransform>
+				<terrainID>TERRAIN_COLD_DRY</terrainID>
+				<underTemperature>40</underTemperature>
+			</terrainTransform>
+
+		</transforms>
+
+		<!-- 游戏规则 -->
+		<movementCost>1</movementCost>
+
+		<supply>2</supply>
+
+		<!-- 地图生成 -->
+		<isDefaultHeightTerrain>true</isDefaultHeightTerrain>
+
+		<mapPercent>37</mapPercent>
+		<percentAdjacentToContinent>78</percentAdjacentToContinent>
+
+		<adjacentToContinentBlobChance>100</adjacentToContinentBlobChance>
+
+		<invalidTerrains>
+			<terrainID>TERRAIN_MOUNTAIN</terrainID>
+		</invalidTerrains>
+
+		<continentPhase_Order>3</continentPhase_Order>
+	</tile>
+
+
+
+	<!--*****************************************-->
+	<!--*                                       *-->
+	<!--*                 沙漠                *-->
+	<!--*                                       *-->
+	<!--*****************************************-->
+
+	<tile>
+		<ID>TERRAIN_DESERT</ID>
+		<name>TEXT.Name.Terrain.Desert</name>
+		<description>TEXT.Description.Terrain.Desert</description>
+		<portraitPath>SpriteSheets/BaseTerrainSpriteSheet|Desert_1</portraitPath>
+		<fontIcon>94</fontIcon>
+		<!--<fontIcon>114</fontIcon>-->
+
+		<!-- 美术资源 -->
+		<layer>5</layer>
+
+		<fillTexturePath>SpriteSheets/FillSpriteSheet|Desert</fillTexturePath>
+
+		<textureSets>
+			<textureSet>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Desert_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Desert_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Desert_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Desert_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Desert_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Desert_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Desert_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Desert_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Desert_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Desert_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Desert_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Desert_1</path>
+
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Desert_2</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Desert_2</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Desert_2</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Desert_2</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Desert_2</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Desert_2</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Desert_2</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Desert_2</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Desert_2</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Desert_2</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Desert_2</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Desert_2</path>
+			</textureSet>
+		</textureSets>
+
+		<!-- 地形转变 -->
+		<transforms>
+			<terrainTransform>
+				<terrainID>TERRAIN_COLD_DESERT</terrainID>
+				<underTemperature>40</underTemperature>
+			</terrainTransform>
+		</transforms>
+
+		<!-- 游戏规则 -->
+		<movementCost>1</movementCost>
+
+		<supply>0</supply>
+
+		<!-- 地图生成：气候 -->
+		<climatePlacementOrder>2</climatePlacementOrder>
+
+		<climatePlacements>
+			<option>
+				<underRainfall>50</underRainfall>
+				<overSummerTemperature>96</overSummerTemperature>
+			</option>
+			<option>
+				<underRainfall>30</underRainfall>
+				<overSummerTemperature>90</overSummerTemperature>
+			</option>
+			<option>
+				<underRainfall>5</underRainfall>
+				<overSummerTemperature>85</overSummerTemperature>
+			</option>
+		</climatePlacements>
+	</tile>
+
+
+
+	<!--*****************************************-->
+	<!--*                                       *-->
+	<!--*                 沼泽                 *-->
+	<!--*                                       *-->
+	<!--*****************************************-->
+
+	<tile>
+		<ID>TERRAIN_MARSH</ID>
+		<name>TEXT.Name.Terrain.Marsh</name>
+		<description>TEXT.Description.Terrain.Marsh</description>
+		<portraitPath>SpriteSheets/BaseTerrainSpriteSheet|Marsh_1</portraitPath>
+		<fontIcon>94</fontIcon>
+		<!--<fontIcon>115</fontIcon>-->
+
+		<!-- 美术资源 -->
+		<layer>5</layer>
+
+		<fillTexturePath>SpriteSheets/FillSpriteSheet|Marsh</fillTexturePath>
+
+		<textureSets>
+			<textureSet>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Marsh_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Marsh_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Marsh_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Marsh_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Marsh_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Marsh_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Marsh_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Marsh_1</path>
+
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Marsh_2</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Marsh_2</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Marsh_2</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Marsh_2</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Marsh_2</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Marsh_2</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Marsh_2</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Marsh_2</path>
+
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Marsh_3</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Marsh_3</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Marsh_3</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Marsh_3</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Marsh_3</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Marsh_3</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Marsh_3</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Marsh_3</path>
+			</textureSet>
+		</textureSets>
+
+		<!-- 地形转变 -->
+		<transforms>
+			<!--<terrainTransform>
+        <terrainID>TERRAIN_BLIZZARD</terrainID>
+        <underTemperature>15</underTemperature>
+      </terrainTransform>-->
+
+			<terrainTransform>
+				<terrainID>TERRAIN_SNOW</terrainID>
+				<underTemperature>19</underTemperature>
+			</terrainTransform>
+
+			<terrainTransform>
+				<terrainID>TERRAIN_COLD_MARSH</terrainID>
+				<underTemperature>40</underTemperature>
+			</terrainTransform>
+		</transforms>
+
+		<!-- 游戏规则 -->
+		<movementCost>1</movementCost>
+		<extraTurnsToEnter>1</extraTurnsToEnter>
+
+		<supply>1</supply>
+
+		<defenseBonus>-25</defenseBonus>
+
+		<!-- 地图生成：气候 -->
+		<climatePlacementOrder>4</climatePlacementOrder>
+
+		<climatePlacements>
+			<option>
+				<underElevation>-5</underElevation>
+				<overRainfall>40</overRainfall>
+			</option>
+			<option>
+				<underElevation>-4</underElevation>
+				<overRainfall>40</overRainfall>
+				<randChance>50</randChance>
+			</option>
+			<option>
+				<underElevation>-3</underElevation>
+				<overRainfall>40</overRainfall>
+				<randChance>10</randChance>
+			</option>
+		</climatePlacements>
+	</tile>
+
+
+
+	<!--*****************************************-->
+	<!--*                                       *-->
+	<!--*                 荒地                *-->
+	<!--*                                       *-->
+	<!--*****************************************-->
+
+	<tile>
+		<ID>TERRAIN_BARREN</ID>
+		<name>TEXT.Name.Terrain.Tundra</name>
+		<description>TEXT.Description.Terrain.Cold</description>
+		<portraitPath>SpriteSheets/BaseTerrainSpriteSheet|Barren_1</portraitPath>
+		<fontIcon>94</fontIcon>
+		<!--<fontIcon>116</fontIcon>-->
+
+		<!-- 美术资源 -->
+		<layer>5</layer>
+
+		<fillTexturePath>SpriteSheets/FillSpriteSheet|Barren</fillTexturePath>
+
+		<textureSets>
+			<textureSet>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Barren_1</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Barren_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Barren_1</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Barren_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Barren_1</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Barren_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Barren_1</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Barren_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Barren_1</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Barren_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Barren_1</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Barren_1</path>
+
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Barren_1</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Barren_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Barren_1</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Barren_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Barren_1</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Barren_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Barren_1</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Barren_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Barren_1</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Barren_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Barren_1</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Barren_1</path>
+
+			</textureSet>
+		</textureSets>
+
+		<!-- 地形转变 -->
+		<transforms>
+			<!--<terrainTransform>
+        <terrainID>TERRAIN_BLIZZARD</terrainID>
+        <underTemperature>15</underTemperature>
+      </terrainTransform>-->
+
+			<terrainTransform>
+				<terrainID>TERRAIN_SNOW</terrainID>
+				<underTemperature>19</underTemperature>
+			</terrainTransform>
+		</transforms>
+
+		<!-- 游戏规则 -->
+		<movementCost>1</movementCost>
+
+		<supply>1</supply>
+
+		<!-- 地图生成：气候 -->
+		<climatePlacementOrder>3</climatePlacementOrder>
+
+		<climatePlacements>
+			<option>
+				<underSummerTemperature>60</underSummerTemperature>
+			</option>
+		</climatePlacements>
+	</tile>
+
+
+
+
+
+
+
+
+
+
+
+	<!--*****************************************-->
+	<!--*                                       *-->
+	<!--*             阔叶林            *-->
+	<!--*                                       *-->
+	<!--*****************************************-->
+
+	<tile>
+		<ID>TERRAIN_FOREST_LEAFY</ID>
+		<name>TEXT.Name.Terrain.Forest</name>
+		<description>TEXT.Description.Terrain.Forest</description>
+		<portraitPath>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_NoLeaves_Light</portraitPath>
+		<fontIcon>94</fontIcon>
+		<!--<fontIcon>117</fontIcon>-->
+
+		<!-- 美术资源 -->
+		<layer>12</layer>
+
+		<textureSets>
+			<default>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_NoLeaves_Light</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_NoLeaves_Light2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_NoLeaves_Light3</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_NoLeaves_Light</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_NoLeaves_Light2</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_NoLeaves_Light3</path>
+			</default>
+
+			<textureSet name="TERRAIN_FERTILE">
+				<!-- 已停用的树木动画测试示例。旧写法会把动画序列名当作资源路径。 -->
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Fertile</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Fertile2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Fertile3</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Fertile</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Fertile2</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Fertile3</path>
+			</textureSet>
+			<textureSet name="TERRAIN_DRY">
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Dry</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Dry2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Dry3</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Dry</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Dry2</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Dry3</path>
+			</textureSet>
+
+			<textureSet name="TERRAIN_SNOW">
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Snow</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Snow2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Snow3</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Snow</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Snow2</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Snow3</path>
+			</textureSet>
+			<textureSet name="TERRAIN_BLIZZARD">
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Blizzard</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Blizzard2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Blizzard3</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Blizzard</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Blizzard2</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Blizzard3</path>
+			</textureSet>
+			<textureSet name="TERRAIN_SCORCHED">
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_NoLeaves_Light</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_NoLeaves_Light2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_NoLeaves_Light3</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_NoLeaves_Light</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_NoLeaves_Light2</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_NoLeaves_Light3</path>
+			</textureSet>
+
+			<textureSet name="TERRAIN_COLD_FERTILE">
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Cold_NoLeaves_Dark</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Cold_NoLeaves_Dark2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Cold_NoLeaves_Dark3</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Cold_NoLeaves_Dark</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Cold_NoLeaves_Dark2</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Cold_NoLeaves_Dark3</path>
+			</textureSet>
+			<textureSet name="TERRAIN_COLD_DRY">
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Cold_NoLeaves_Light</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Cold_NoLeaves_Light2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Cold_NoLeaves_Light3</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Cold_NoLeaves_Light</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Cold_NoLeaves_Light2</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Cold_NoLeaves_Light3</path>
+			</textureSet>
+
+			<textureSet name="AUTUMN_EARLY_FERTILE">
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Autumn_Early_Fertile</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Autumn_Early_Fertile2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Autumn_Early_Fertile3</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Autumn_Early_Fertile</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Autumn_Early_Fertile2</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Autumn_Early_Fertile3</path>
+			</textureSet>
+			<textureSet name="AUTUMN_EARLY_DRY">
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Autumn_Early_Dry</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Autumn_Early_Dry2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Autumn_Early_Dry3</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Autumn_Early_Dry</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Autumn_Early_Dry2</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Autumn_Early_Dry3</path>
+			</textureSet>
+			<textureSet name="AUTUMN_LATE_FERTILE">
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Autumn_Late_Fertile</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Autumn_Late_Fertile2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Autumn_Late_Fertile3</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Autumn_Late_Fertile</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Autumn_Late_Fertile2</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Autumn_Late_Fertile3</path>
+			</textureSet>
+			<textureSet name="AUTUMN_LATE_DRY">
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Autumn_Late_Dry</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Autumn_Late_Dry2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Autumn_Late_Dry3</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Autumn_Late_Dry</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Autumn_Late_Dry2</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Autumn_Late_Dry3</path>
+			</textureSet>
+			<textureSet name="AUTUMN_COLD_FERTILE">
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Autumn_Cold_Fertile</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Autumn_Cold_Fertile2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Autumn_Cold_Fertile3</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Autumn_Cold_Fertile</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Autumn_Cold_Fertile2</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Autumn_Cold_Fertile3</path>
+			</textureSet>
+			<textureSet name="AUTUMN_COLD_DRY">
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Autumn_Cold_Dry</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Autumn_Cold_Dry2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Autumn_Cold_Dry3</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Autumn_Cold_Dry</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Autumn_Cold_Dry2</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_Autumn_Cold_Dry3</path>
+			</textureSet>
+		</textureSets>
+
+		<!-- 地形转变 -->
+		<transforms>
+
+			<!-- 深色秋树 -->
+			<textureTransform>
+				<textureSet>AUTUMN_COLD_FERTILE</textureSet>
+				<overTemperature>36</overTemperature>
+				<underTemperature>50</underTemperature>
+				<requiredTerrainID>TERRAIN_COLD_FERTILE</requiredTerrainID>
+				<validMonths>
+					<month>Late August</month>
+					<month>Early September</month>
+					<month>Late September</month>
+					<month>Early October</month>
+					<month>Late October</month>
+					<month>Early November</month>
+					<month>Late November</month>
+					<month>Early December</month>
+					<month>Late December</month>
+				</validMonths>
+			</textureTransform>
+			<textureTransform>
+				<textureSet>AUTUMN_COLD_DRY</textureSet>
+				<overTemperature>36</overTemperature>
+				<underTemperature>50</underTemperature>
+				<requiredTerrainID>TERRAIN_COLD_DRY</requiredTerrainID>
+				<validMonths>
+					<month>Late August</month>
+					<month>Early September</month>
+					<month>Late September</month>
+					<month>Early October</month>
+					<month>Late October</month>
+					<month>Early November</month>
+					<month>Late November</month>
+					<month>Early December</month>
+					<month>Late December</month>
+				</validMonths>
+			</textureTransform>
+
+			<!-- 鲜艳秋树 -->
+			<textureTransform>
+				<textureSet>AUTUMN_LATE_FERTILE</textureSet>
+				<underTemperature>45</underTemperature>
+				<underWinterTemperature>40</underWinterTemperature>
+				<requiredTerrainID>TERRAIN_FERTILE</requiredTerrainID>
+				<validMonths>
+					<month>Late August</month>
+					<month>Early September</month>
+					<month>Late September</month>
+					<month>Early October</month>
+					<month>Late October</month>
+					<month>Early November</month>
+					<month>Late November</month>
+					<month>Early December</month>
+					<month>Late December</month>
+				</validMonths>
+			</textureTransform>
+			<textureTransform>
+				<textureSet>AUTUMN_LATE_DRY</textureSet>
+				<underTemperature>45</underTemperature>
+				<underWinterTemperature>40</underWinterTemperature>
+				<requiredTerrainID>TERRAIN_DRY</requiredTerrainID>
+				<validMonths>
+					<month>Late August</month>
+					<month>Early September</month>
+					<month>Late September</month>
+					<month>Early October</month>
+					<month>Late October</month>
+					<month>Early November</month>
+					<month>Late November</month>
+					<month>Early December</month>
+					<month>Late December</month>
+				</validMonths>
+			</textureTransform>
+
+			<!-- 初秋树木 -->
+			<textureTransform>
+				<textureSet>AUTUMN_EARLY_FERTILE</textureSet>
+				<underTemperature>52</underTemperature>
+				<underWinterTemperature>40</underWinterTemperature>
+				<requiredTerrainID>TERRAIN_FERTILE</requiredTerrainID>
+				<validMonths>
+					<month>Late August</month>
+					<month>Early September</month>
+					<month>Late September</month>
+					<month>Early October</month>
+					<month>Late October</month>
+					<month>Early November</month>
+					<month>Late November</month>
+					<month>Early December</month>
+					<month>Late December</month>
+				</validMonths>
+			</textureTransform>
+			<textureTransform>
+				<textureSet>AUTUMN_EARLY_DRY</textureSet>
+				<underTemperature>52</underTemperature>
+				<underWinterTemperature>40</underWinterTemperature>
+				<requiredTerrainID>TERRAIN_DRY</requiredTerrainID>
+				<validMonths>
+					<month>Late August</month>
+					<month>Early September</month>
+					<month>Late September</month>
+					<month>Early October</month>
+					<month>Late October</month>
+					<month>Early November</month>
+					<month>Late November</month>
+					<month>Early December</month>
+					<month>Late December</month>
+				</validMonths>
+			</textureTransform>
+
+		</transforms>
+
+		<!-- 游戏规则 -->
+		<movementCost>6666</movementCost>
+
+		<orGroupSupplyChange>-1</orGroupSupplyChange>
+		<maxTileSupply>1</maxTileSupply>
+
+		<visibilityCost>2</visibilityCost>
+
+		<defenseBonus>25</defenseBonus>
+
+		<cannotFlood>true</cannotFlood>
+
+		<resourceID>RESOURCE_TIMBER</resourceID>
+		<resourceQuantity>24</resourceQuantity>
+
+		<!-- 地图生成 -->
+		<isVegetationTerrain>true</isVegetationTerrain>
+
+		<invalidTerrains>
+			<terrainID>TERRAIN_MARSH</terrainID>
+		</invalidTerrains>
+
+		<climatePlacementOrder>7</climatePlacementOrder>
+
+		<climatePlacements>
+
+			<!-- 降雨频繁 -->
+			<option>
+				<overRainfall>72</overRainfall>
+				<overSummerTemperature>65</overSummerTemperature>
+				<underSummerTemperature>92</underSummerTemperature>
+				<randChance>90</randChance>
+			</option>
+
+			<!-- 地势较高且不太干燥 -->
+			<option>
+				<overElevation>10</overElevation>
+				<overRainfall>40</overRainfall>
+				<overSummerTemperature>65</overSummerTemperature>
+				<underSummerTemperature>85</underSummerTemperature>
+			</option>
+
+			<!-- 河岸 -->
+			<option>
+				<riverRequired>true</riverRequired>
+				<underElevation>0</underElevation>
+				<overSummerTemperature>65</overSummerTemperature>
+				<underSummerTemperature>90</underSummerTemperature>
+				<randChance>90</randChance>
+			</option>
+
+		</climatePlacements>
+	</tile>
+
+
+
+	<!--*****************************************-->
+	<!--*                                       *-->
+	<!--*            松林              *-->
+	<!--*                                       *-->
+	<!--*****************************************-->
+
+	<tile>
+		<ID>TERRAIN_FOREST_PINE</ID>
+		<name>TEXT.Name.Terrain.Forest</name>
+		<description>TEXT.Description.Terrain.Forest</description>
+		<portraitPath>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Fertile_1</portraitPath>
+		<fontIcon>94</fontIcon>
+		<!--<fontIcon>117</fontIcon>-->
+
+		<!-- 美术资源 -->
+		<layer>12</layer>
+
+		<textureSets>
+			<default>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Fertile_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Fertile_2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Fertile_3</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Fertile_4</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Fertile_3</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Fertile_4</path>
+			</default>
+
+			<textureSet name="TERRAIN_FERTILE">
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Fertile_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Fertile_2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Fertile_3</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Fertile_4</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Fertile_3</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Fertile_4</path>
+			</textureSet>
+			<textureSet name="TERRAIN_DRY">
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Dry_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Dry_2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Dry_3</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Dry_4</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Dry_3</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Dry_4</path>
+			</textureSet>
+			<textureSet name="TERRAIN_BARREN">
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Barren_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Barren_2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Barren_3</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Barren_4</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Barren_3</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Barren_4</path>
+			</textureSet>
+
+			<textureSet name="TERRAIN_SNOW">
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Snow_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Snow_2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Snow_3</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Snow_4</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Snow_3</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Snow_4</path>
+			</textureSet>
+			<textureSet name="TERRAIN_BLIZZARD">
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Blizzard_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Blizzard_2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Blizzard_3</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Blizzard_4</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Blizzard_3</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Blizzard_4</path>
+			</textureSet>
+			<textureSet name="TERRAIN_SCORCHED">
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_NoLeaves_Light</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_NoLeaves_Light</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_NoLeaves_Light</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_NoLeaves_Light</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_NoLeaves_Light</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_NoLeaves_Light</path>
+			</textureSet>
+
+			<textureSet name="TERRAIN_COLD_FERTILE">
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Cold_Fertile_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Cold_Fertile_2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Cold_Fertile_3</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Cold_Fertile_4</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Cold_Fertile_3</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Cold_Fertile_4</path>
+			</textureSet>
+			<textureSet name="TERRAIN_COLD_DRY">
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Cold_Dry_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Cold_Dry_2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Cold_Dry_3</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Cold_Dry_4</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Cold_Dry_3</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Dense_Cold_Dry_4</path>
+			</textureSet>
+		</textureSets>
+
+		<!-- 游戏规则 -->
+		<movementCost>6666</movementCost>
+
+		<orGroupSupplyChange>-1</orGroupSupplyChange>
+		<maxTileSupply>1</maxTileSupply>
+
+		<visibilityCost>2</visibilityCost>
+
+		<defenseBonus>25</defenseBonus>
+
+		<cannotFlood>true</cannotFlood>
+
+		<resourceID>RESOURCE_TIMBER</resourceID>
+		<resourceQuantity>24</resourceQuantity>
+
+		<!-- 地图生成 -->
+		<isVegetationTerrain>true</isVegetationTerrain>
+
+		<invalidTerrains>
+			<terrainID>TERRAIN_MARSH</terrainID>
+		</invalidTerrains>
+
+		<climatePlacementOrder>8</climatePlacementOrder>
+
+		<climatePlacements>
+
+			<!-- 地势较高，多雨而不过热 -->
+			<option>
+				<overElevation>16</overElevation>
+				<overRainfall>25</overRainfall>
+				<overSummerTemperature>65</overSummerTemperature>
+				<underSummerTemperature>85</underSummerTemperature>
+			</option>
+
+			<!-- 地势较高，略多雨而不过热 -->
+			<option>
+				<overElevation>12</overElevation>
+				<overRainfall>40</overRainfall>
+				<overSummerTemperature>65</overSummerTemperature>
+				<underSummerTemperature>85</underSummerTemperature>
+				<randChance>25</randChance>
+			</option>
+
+			<!-- 地势较高且凉爽 -->
+			<option>
+				<overElevation>16</overElevation>
+				<underSummerTemperature>65</underSummerTemperature>
+			</option>
+
+			<!-- 寒冷但未结冰 -->
+			<option>
+				<overSummerTemperature>62</overSummerTemperature>
+				<underSummerTemperature>65</underSummerTemperature>
+			</option>
+
+			<!-- 寒冷但未结冰 -->
+			<option>
+				<overSummerTemperature>61</overSummerTemperature>
+				<underSummerTemperature>61</underSummerTemperature>
+				<randChance>25</randChance>
+			</option>
+
+		</climatePlacements>
+	</tile>
+
+
+
+	<!--*****************************************-->
+	<!--*                                       *-->
+	<!--*             阔叶灌木丛             *-->
+	<!--*                                       *-->
+	<!--*****************************************-->
+
+	<tile>
+		<ID>TERRAIN_BRUSH_LEAFY</ID>
+		<name>TEXT.Name.Terrain.Brush</name>
+		<description>TEXT.Description.Terrain.Brush</description>
+		<portraitPath>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_NoLeaves_Light</portraitPath>
+		<fontIcon>94</fontIcon>
+		<!--<fontIcon>118</fontIcon>-->
+
+		<!-- 美术资源 -->
+		<layer>12</layer>
+
+		<textureSets>
+			<default>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_NoLeaves_Light</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_NoLeaves_Light2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_NoLeaves_Light</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_NoLeaves_Light2</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_NoLeaves_Light</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_NoLeaves_Light2</path>
+			</default>
+
+			<textureSet name="TERRAIN_FERTILE">
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Fertile</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Fertile2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Fertile</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Fertile2</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Fertile</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Fertile2</path>
+			</textureSet>
+			<textureSet name="TERRAIN_DRY">
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Dry</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Dry2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Dry</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Dry2</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Dry</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Dry2</path>
+			</textureSet>
+
+			<textureSet name="TERRAIN_SNOW">
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Snow</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Snow2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Snow</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Snow2</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Snow</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Snow2</path>
+			</textureSet>
+			<textureSet name="TERRAIN_BLIZZARD">
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Blizzard</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Blizzard2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Blizzard</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Blizzard2</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Blizzard</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Blizzard2</path>
+			</textureSet>
+			<textureSet name="TERRAIN_SCORCHED">
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_NoLeaves_Light</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_NoLeaves_Light2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_NoLeaves_Light</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_NoLeaves_Light2</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_NoLeaves_Light</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_NoLeaves_Light2</path>
+			</textureSet>
+
+			<textureSet name="TERRAIN_COLD_FERTILE">
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Cold_NoLeaves_Dark</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Cold_NoLeaves_Dark2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Cold_NoLeaves_Dark</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Cold_NoLeaves_Dark2</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Cold_NoLeaves_Dark</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Cold_NoLeaves_Dark2</path>
+			</textureSet>
+			<textureSet name="TERRAIN_COLD_DRY">
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Cold_NoLeaves_Light</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Cold_NoLeaves_Light2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Cold_NoLeaves_Light</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Cold_NoLeaves_Light2</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Cold_NoLeaves_Light</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Cold_NoLeaves_Light2</path>
+			</textureSet>
+
+			<textureSet name="AUTUMN_EARLY_FERTILE">
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Autumn_Early_Fertile</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Autumn_Early_Fertile2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Autumn_Early_Fertile</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Autumn_Early_Fertile2</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Autumn_Early_Fertile</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Autumn_Early_Fertile2</path>
+			</textureSet>
+			<textureSet name="AUTUMN_EARLY_DRY">
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Autumn_Early_Fertile</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Autumn_Early_Fertile2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Autumn_Early_Fertile</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Autumn_Early_Fertile2</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Autumn_Early_Fertile</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Autumn_Early_Fertile2</path>
+			</textureSet>
+			<textureSet name="AUTUMN_LATE_FERTILE">
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Autumn_Late_Fertile</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Autumn_Late_Fertile2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Autumn_Late_Fertile</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Autumn_Late_Fertile2</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Autumn_Late_Fertile</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Autumn_Late_Fertile2</path>
+			</textureSet>
+			<textureSet name="AUTUMN_LATE_DRY">
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Autumn_Late_Fertile</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Autumn_Late_Fertile2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Autumn_Late_Fertile</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Autumn_Late_Fertile2</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Autumn_Late_Fertile</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Autumn_Late_Fertile2</path>
+			</textureSet>
+			<textureSet name="AUTUMN_COLD_FERTILE">
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Autumn_Cold_Fertile</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Autumn_Cold_Fertile2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Autumn_Cold_Fertile</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Autumn_Cold_Fertile2</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Autumn_Cold_Fertile</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Autumn_Cold_Fertile2</path>
+			</textureSet>
+			<textureSet name="AUTUMN_COLD_DRY">
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Autumn_Cold_Dry</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Autumn_Cold_Dry2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Autumn_Cold_Dry</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Autumn_Cold_Dry2</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Autumn_Cold_Dry</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Leafy_Brush_Autumn_Cold_Dry2</path>
+			</textureSet>
+		</textureSets>
+
+		<!-- 地形转变 -->
+		<transforms>
+
+			<!-- 深色秋树 -->
+			<textureTransform>
+				<textureSet>AUTUMN_COLD_FERTILE</textureSet>
+				<overTemperature>36</overTemperature>
+				<underTemperature>50</underTemperature>
+				<requiredTerrainID>TERRAIN_COLD_FERTILE</requiredTerrainID>
+				<validMonths>
+					<month>Late August</month>
+					<month>Early September</month>
+					<month>Late September</month>
+					<month>Early October</month>
+					<month>Late October</month>
+					<month>Early November</month>
+					<month>Late November</month>
+					<month>Early December</month>
+					<month>Late December</month>
+				</validMonths>
+			</textureTransform>
+			<textureTransform>
+				<textureSet>AUTUMN_COLD_DRY</textureSet>
+				<overTemperature>36</overTemperature>
+				<underTemperature>50</underTemperature>
+				<requiredTerrainID>TERRAIN_COLD_DRY</requiredTerrainID>
+				<validMonths>
+					<month>Late August</month>
+					<month>Early September</month>
+					<month>Late September</month>
+					<month>Early October</month>
+					<month>Late October</month>
+					<month>Early November</month>
+					<month>Late November</month>
+					<month>Early December</month>
+					<month>Late December</month>
+				</validMonths>
+			</textureTransform>
+
+			<!-- 鲜艳秋树 -->
+			<textureTransform>
+				<textureSet>AUTUMN_LATE_FERTILE</textureSet>
+				<underTemperature>45</underTemperature>
+				<underWinterTemperature>40</underWinterTemperature>
+				<requiredTerrainID>TERRAIN_FERTILE</requiredTerrainID>
+				<validMonths>
+					<month>Late August</month>
+					<month>Early September</month>
+					<month>Late September</month>
+					<month>Early October</month>
+					<month>Late October</month>
+					<month>Early November</month>
+					<month>Late November</month>
+					<month>Early December</month>
+					<month>Late December</month>
+				</validMonths>
+			</textureTransform>
+			<textureTransform>
+				<textureSet>AUTUMN_LATE_DRY</textureSet>
+				<underTemperature>45</underTemperature>
+				<underWinterTemperature>40</underWinterTemperature>
+				<requiredTerrainID>TERRAIN_DRY</requiredTerrainID>
+				<validMonths>
+					<month>Late August</month>
+					<month>Early September</month>
+					<month>Late September</month>
+					<month>Early October</month>
+					<month>Late October</month>
+					<month>Early November</month>
+					<month>Late November</month>
+					<month>Early December</month>
+					<month>Late December</month>
+				</validMonths>
+			</textureTransform>
+
+			<!-- 初秋树木 -->
+			<textureTransform>
+				<textureSet>AUTUMN_EARLY_FERTILE</textureSet>
+				<underTemperature>52</underTemperature>
+				<underWinterTemperature>40</underWinterTemperature>
+				<requiredTerrainID>TERRAIN_FERTILE</requiredTerrainID>
+				<validMonths>
+					<month>Late August</month>
+					<month>Early September</month>
+					<month>Late September</month>
+					<month>Early October</month>
+					<month>Late October</month>
+					<month>Early November</month>
+					<month>Late November</month>
+					<month>Early December</month>
+					<month>Late December</month>
+				</validMonths>
+			</textureTransform>
+			<textureTransform>
+				<textureSet>AUTUMN_EARLY_DRY</textureSet>
+				<underTemperature>52</underTemperature>
+				<underWinterTemperature>40</underWinterTemperature>
+				<requiredTerrainID>TERRAIN_DRY</requiredTerrainID>
+				<validMonths>
+					<month>Late August</month>
+					<month>Early September</month>
+					<month>Late September</month>
+					<month>Early October</month>
+					<month>Late October</month>
+					<month>Early November</month>
+					<month>Late November</month>
+					<month>Early December</month>
+					<month>Late December</month>
+				</validMonths>
+			</textureTransform>
+
+		</transforms>
+
+		<!-- 游戏规则 -->
+		<movementCost>1</movementCost>
+
+		<orGroupSupplyChange>-1</orGroupSupplyChange>
+		<maxTileSupply>1</maxTileSupply>
+
+		<visibilityCost>1</visibilityCost>
+
+		<defenseBonus>10</defenseBonus>
+
+		<!-- 地图生成 -->
+		<isVegetationTerrain>true</isVegetationTerrain>
+
+		<invalidTerrains>
+			<terrainID>TERRAIN_MARSH</terrainID>
+		</invalidTerrains>
+
+		<climatePlacementOrder>5</climatePlacementOrder>
+
+		<climatePlacements>
+
+			<!-- 降雨频繁 -->
+			<option>
+				<overRainfall>68</overRainfall>
+				<overSummerTemperature>60</overSummerTemperature>
+				<randChance>80</randChance>
+			</option>
+
+			<!-- 多雨 -->
+			<option>
+				<underRainfall>67</underRainfall>
+				<overRainfall>64</overRainfall>
+				<overSummerTemperature>60</overSummerTemperature>
+				<randChance>50</randChance>
+			</option>
+
+			<!-- 地势较高且不太干燥 -->
+			<option>
+				<overElevation>10</overElevation>
+				<overRainfall>30</overRainfall>
+				<overSummerTemperature>60</overSummerTemperature>
+				<underSummerTemperature>90</underSummerTemperature>
+			</option>
+
+			<!-- 河岸 -->
+			<option>
+				<riverRequired>true</riverRequired>
+				<underElevation>6</underElevation>
+				<overSummerTemperature>60</overSummerTemperature>
+				<underSummerTemperature>94</underSummerTemperature>
+				<randChance>90</randChance>
+			</option>
+
+			<!-- 高河岸 -->
+			<option>
+				<riverRequired>true</riverRequired>
+				<underElevation>10</underElevation>
+				<overSummerTemperature>60</overSummerTemperature>
+				<underSummerTemperature>94</underSummerTemperature>
+				<randChance>50</randChance>
+			</option>
+
+		</climatePlacements>
+	</tile>
+
+
+
+	<!--*****************************************-->
+	<!--*                                       *-->
+	<!--*             松树灌丛              *-->
+	<!--*                                       *-->
+	<!--*****************************************-->
+
+	<tile>
+		<ID>TERRAIN_BRUSH_PINE</ID>
+		<name>TEXT.Name.Terrain.Brush</name>
+		<description>TEXT.Description.Terrain.Brush</description>
+		<portraitPath>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Fertile_1</portraitPath>
+		<fontIcon>94</fontIcon>
+		<!--<fontIcon>118</fontIcon>-->
+
+		<!-- 美术资源 -->
+		<layer>12</layer>
+
+		<textureSets>
+			<default>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Fertile_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Fertile_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Fertile_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Fertile_2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Fertile_2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Fertile_2</path>
+			</default>
+
+			<textureSet name="TERRAIN_FERTILE">
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Fertile_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Fertile_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Fertile_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Fertile_2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Fertile_2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Fertile_2</path>
+			</textureSet>
+			<textureSet name="TERRAIN_DRY">
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Dry_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Dry_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Dry_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Dry_2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Dry_2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Dry_2</path>
+			</textureSet>
+			<textureSet name="TERRAIN_BARREN">
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Barren_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Barren_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Barren_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Barren_2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Barren_2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Barren_2</path>
+			</textureSet>
+
+			<textureSet name="TERRAIN_SNOW">
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Snow_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Snow_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Snow_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Snow_2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Snow_2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Snow_2</path>
+			</textureSet>
+			<textureSet name="TERRAIN_BLIZZARD">
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Blizzard_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Blizzard_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Blizzard_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Blizzard_2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Blizzard_2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Blizzard_2</path>
+			</textureSet>
+			<textureSet name="TERRAIN_SCORCHED">
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_NoLeaves_Light</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_NoLeaves_Light</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_NoLeaves_Light</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_NoLeaves_Light</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_NoLeaves_Light</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Leafy_Dense_NoLeaves_Light</path>
+			</textureSet>
+
+			<textureSet name="TERRAIN_COLD_FERTILE">
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Cold_Fertile_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Cold_Fertile_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Cold_Fertile_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Cold_Fertile_2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Cold_Fertile_2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Cold_Fertile_2</path>
+			</textureSet>
+			<textureSet name="TERRAIN_COLD_DRY">
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Cold_Dry_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Cold_Dry_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Cold_Dry_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Cold_Dry_2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Cold_Dry_2</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Pine_Brush_Cold_Dry_2</path>
+			</textureSet>
+		</textureSets>
+
+		<!-- 游戏规则 -->
+		<movementCost>1</movementCost>
+
+		<orGroupSupplyChange>-1</orGroupSupplyChange>
+		<maxTileSupply>1</maxTileSupply>
+
+		<visibilityCost>1</visibilityCost>
+
+		<defenseBonus>10</defenseBonus>
+
+		<!-- 地图生成 -->
+		<isVegetationTerrain>true</isVegetationTerrain>
+
+		<invalidTerrains>
+			<terrainID>TERRAIN_MARSH</terrainID>
+		</invalidTerrains>
+
+		<climatePlacementOrder>6</climatePlacementOrder>
+
+		<climatePlacements>
+
+			<!-- 地势较高，多雨而不过热 -->
+			<option>
+				<overElevation>14</overElevation>
+				<overRainfall>25</overRainfall>
+				<overSummerTemperature>60</overSummerTemperature>
+				<underSummerTemperature>85</underSummerTemperature>
+			</option>
+
+			<!-- 地势较高，略多雨而不过热 -->
+			<option>
+				<overElevation>12</overElevation>
+				<overRainfall>40</overRainfall>
+				<overSummerTemperature>65</overSummerTemperature>
+				<underSummerTemperature>85</underSummerTemperature>
+			</option>
+
+			<!-- 地势较高且凉爽 -->
+			<option>
+				<overElevation>14</overElevation>
+				<underSummerTemperature>65</underSummerTemperature>
+			</option>
+
+			<!-- 寒冷但未结冰 -->
+			<option>
+				<overSummerTemperature>60</overSummerTemperature>
+				<underSummerTemperature>61</underSummerTemperature>
+			</option>
+
+		</climatePlacements>
+	</tile>
+
+
+
+
+
+
+
+
+
+
+	<!--*****************************************-->
+	<!--*                                       *-->
+	<!--*            寒冷地形：肥沃             *-->
+	<!--*                                       *-->
+	<!--*****************************************-->
+
+	<tile>
+		<ID>TERRAIN_COLD_FERTILE</ID>
+		<name>TEXT.Name.Terrain.Cold</name>
+		<description>TEXT.Description.Terrain.Cold</description>
+		<portraitPath>SpriteSheets/BaseTerrainSpriteSheet|Cold_Fertile_1</portraitPath>
+		<fontIcon>94</fontIcon>
+		<!--<fontIcon>119</fontIcon>-->
+
+		<!-- 美术资源 -->
+		<layer>4</layer>
+
+		<fillTexturePath>SpriteSheets/FillSpriteSheet|Cold_Fertile</fillTexturePath>
+
+		<textureSets>
+			<textureSet>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Fertile_1</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Cold_Fertile_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Cold_Fertile_1</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Cold_Fertile_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Fertile_1</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Cold_Fertile_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Cold_Fertile_1</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Cold_Fertile_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Fertile_1</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Cold_Fertile_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Cold_Fertile_1</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Cold_Fertile_1</path>
+
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Fertile_2</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Cold_Fertile_2</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Cold_Fertile_2</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Cold_Fertile_2</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Fertile_2</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Cold_Fertile_2</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Cold_Fertile_2</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Cold_Fertile_2</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Fertile_2</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Cold_Fertile_2</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Cold_Fertile_2</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Cold_Fertile_2</path>
+			</textureSet>
+		</textureSets>
+
+		<!-- 游戏规则 -->
+		<movementCost>1</movementCost>
+
+		<supply>1</supply>
+
+    <!-- 地图编辑器 -->
+    <isPlaceableInEditor>false</isPlaceableInEditor>
+	</tile>
+
+
+
+	<!--*****************************************-->
+	<!--*                                       *-->
+	<!--*              寒冷地形：干燥               *-->
+	<!--*                                       *-->
+	<!--*****************************************-->
+
+	<tile>
+		<ID>TERRAIN_COLD_DRY</ID>
+		<name>TEXT.Name.Terrain.Cold</name>
+		<description>TEXT.Description.Terrain.Cold</description>
+		<portraitPath>SpriteSheets/BaseTerrainSpriteSheet|Cold_Dry_1</portraitPath>
+		<fontIcon>94</fontIcon>
+		<!--<fontIcon>119</fontIcon>-->
+
+		<!-- 美术资源 -->
+		<layer>3</layer>
+
+		<fillTexturePath>SpriteSheets/FillSpriteSheet|Cold_Dry</fillTexturePath>
+
+		<textureSets>
+			<textureSet>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Dry_1</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Cold_Dry_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Cold_Dry_1</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Cold_Dry_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Dry_1</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Cold_Dry_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Cold_Dry_1</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Cold_Dry_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Dry_1</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Cold_Dry_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Cold_Dry_1</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Cold_Dry_1</path>
+
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Dry_1</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Cold_Dry_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Cold_Dry_1</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Cold_Dry_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Dry_1</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Cold_Dry_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Cold_Dry_1</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Cold_Dry_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Dry_1</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Cold_Dry_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Cold_Dry_1</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Cold_Dry_1</path>
+			</textureSet>
+		</textureSets>
+
+		<!-- 游戏规则 -->
+		<movementCost>1</movementCost>
+
+		<supply>1</supply>
+
+    <!-- 地图编辑器 -->
+    <isPlaceableInEditor>false</isPlaceableInEditor>
+	</tile>
+
+
+
+	<!--*****************************************-->
+	<!--*                                       *-->
+	<!--*             寒冷地形：沙漠             *-->
+	<!--*                                       *-->
+	<!--*****************************************-->
+
+	<tile>
+		<ID>TERRAIN_COLD_DESERT</ID>
+		<name>TEXT.Name.Terrain.Cold</name>
+		<description>TEXT.Description.Terrain.Cold</description>
+		<portraitPath>SpriteSheets/BaseTerrainSpriteSheet|Cold_Desert_1</portraitPath>
+		<fontIcon>94</fontIcon>
+		<!--<fontIcon>119</fontIcon>-->
+
+		<!-- 美术资源 -->
+		<layer>5</layer>
+
+		<fillTexturePath>SpriteSheets/FillSpriteSheet|Cold_Desert</fillTexturePath>
+
+		<textureSets>
+			<textureSet>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Desert_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Desert_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Desert_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Desert_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Desert_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Desert_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Desert_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Desert_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Desert_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Desert_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Desert_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Desert_1</path>
+
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Desert_2</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Desert_2</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Desert_2</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Desert_2</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Desert_2</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Desert_2</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Desert_2</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Desert_2</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Desert_2</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Desert_2</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Desert_2</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Desert_2</path>
+			</textureSet>
+		</textureSets>
+
+		<!-- 游戏规则 -->
+		<movementCost>1</movementCost>
+
+		<supply>0</supply>
+
+    <!-- 地图编辑器 -->
+    <isPlaceableInEditor>false</isPlaceableInEditor>
+	</tile>
+
+
+
+	<!--*****************************************-->
+	<!--*                                       *-->
+	<!--*             寒冷地形：沼泽              *-->
+	<!--*                                       *-->
+	<!--*****************************************-->
+
+	<tile>
+		<ID>TERRAIN_COLD_MARSH</ID>
+		<name>TEXT.Name.Terrain.Cold</name>
+		<description>TEXT.Description.Terrain.Cold</description>
+		<portraitPath>SpriteSheets/BaseTerrainSpriteSheet|Cold_Marsh_1</portraitPath>
+		<fontIcon>94</fontIcon>
+		<!--<fontIcon>119</fontIcon>-->
+
+		<!-- 美术资源 -->
+		<layer>5</layer>
+
+		<fillTexturePath>SpriteSheets/FillSpriteSheet|Cold_Marsh</fillTexturePath>
+
+		<textureSets>
+			<textureSet>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Marsh_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Cold_Marsh_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Marsh_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Cold_Marsh_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Marsh_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Cold_Marsh_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Marsh_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Cold_Marsh_1</path>
+
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Marsh_2</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Cold_Marsh_2</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Marsh_2</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Cold_Marsh_2</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Marsh_2</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Cold_Marsh_2</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Marsh_2</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Cold_Marsh_2</path>
+
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Marsh_3</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Cold_Marsh_3</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Marsh_3</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Cold_Marsh_3</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Marsh_3</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Cold_Marsh_3</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Cold_Marsh_3</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Cold_Marsh_3</path>
+			</textureSet>
+		</textureSets>
+
+		<!-- 游戏规则 -->
+		<movementCost>1</movementCost>
+
+		<supply>0</supply>
+
+    <!-- 地图编辑器 -->
+    <isPlaceableInEditor>false</isPlaceableInEditor>
+	</tile>
+
+
+
+
+
+
+
+
+
+
+	<!--*****************************************-->
+	<!--*                                       *-->
+	<!--*                 积雪                  *-->
+	<!--*                                       *-->
+	<!--*****************************************-->
+
+	<tile>
+		<ID>TERRAIN_SNOW</ID>
+		<name>TEXT.Name.Terrain.Snow</name>
+		<description>TEXT.Description.Terrain.Snow</description>
+		<portraitPath>SpriteSheets/BaseTerrainSpriteSheet|Snow_1</portraitPath>
+		<fontIcon>94</fontIcon>
+		<!--<fontIcon>120</fontIcon>-->
+
+		<!-- 美术资源 -->
+		<layer>6</layer>
+
+		<fillTexturePath>SpriteSheets/FillSpriteSheet|Snow</fillTexturePath>
+
+		<textureSets>
+			<textureSet>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Snow_1</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Snow_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Snow_1</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Snow_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Snow_1</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Snow_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Snow_1</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Snow_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Snow_1</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Snow_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Snow_1</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Snow_1</path>
+
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Snow_2</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Snow_2</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Snow_2</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Snow_2</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Snow_2</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Snow_2</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Snow_2</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Snow_2</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Snow_2</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Snow_2</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Snow_2</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Snow_2</path>
+			</textureSet>
+
+			<textureSet name="TERRAIN_MOUNTAIN">
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+			</textureSet>
+		</textureSets>
+
+		<!-- 游戏规则 -->
+		<movementCost>2</movementCost>
+
+		<supply>0</supply>
+
+		<cannotFlood>true</cannotFlood>
+		<freezesRivers>true</freezesRivers>
+
+    <!-- 地图编辑器 -->
+    <isPlaceableInEditor>false</isPlaceableInEditor>
+	</tile>
+
+
+
+	<!--*****************************************-->
+	<!--*                                       *-->
+	<!--*               暴风雪                *-->
+	<!--*                                       *-->
+	<!--*****************************************-->
+
+	<tile>
+		<ID>TERRAIN_BLIZZARD</ID>
+		<name>TEXT.Name.Terrain.Blizzard</name>
+		<description>TEXT.Description.Terrain.Blizzard</description>
+		<portraitPath>SpriteSheets/BaseTerrainSpriteSheet|Snow_1</portraitPath>
+		<fontIcon>94</fontIcon>
+		<!--<fontIcon>121</fontIcon>-->
+
+		<!-- 美术资源 -->
+		<layer>6</layer>
+
+		<animatedOverlay>Animations/Tiles/Blizzard</animatedOverlay>
+
+		<fillTexturePath>SpriteSheets/FillSpriteSheet|Snow</fillTexturePath>
+
+		<textureSets>
+			<textureSet>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Snow_1</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Snow_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Snow_1</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Snow_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Snow_1</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Snow_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Snow_1</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Snow_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Snow_1</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Snow_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Snow_1</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Snow_1</path>
+
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Snow_2</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Snow_2</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Snow_2</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Snow_2</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Snow_2</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Snow_2</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Snow_2</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Snow_2</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Snow_2</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Snow_2</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Snow_2</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Snow_2</path>
+			</textureSet>
+
+			<textureSet name="TERRAIN_MOUNTAIN">
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+			</textureSet>
+		</textureSets>
+
+		<!-- 游戏规则 -->
+		<walkable>false</walkable>
+		<trapsInhabitants>true</trapsInhabitants>
+
+		<supply>0</supply>
+
+		<visibilityCost>2</visibilityCost>
+		<visibilityBonus>-2</visibilityBonus>
+
+		<cannotFlood>true</cannotFlood>
+		<freezesRivers>true</freezesRivers>
+
+    <!-- 地图编辑器 -->
+    <isPlaceableInEditor>false</isPlaceableInEditor>
+	</tile>
+
+
+
+	<!--*****************************************-->
+	<!--*                                       *-->
+	<!--*               焦土                *-->
+	<!--*                                       *-->
+	<!--*****************************************-->
+
+	<tile>
+		<ID>TERRAIN_SCORCHED</ID>
+		<name>TEXT.Name.Terrain.Scorched</name>
+		<description>TEXT.Description.Terrain.Scorched</description>
+		<portraitPath>SpriteSheets/BaseTerrainSpriteSheet|Scorched_1</portraitPath>
+		<fontIcon>94</fontIcon>
+		<!--<fontIcon>122</fontIcon>-->
+
+		<!-- 美术资源 -->
+		<layer>6</layer>
+
+		<fillTexturePath>SpriteSheets/FillSpriteSheet|Scorched</fillTexturePath>
+
+		<textureSets>
+			<textureSet>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Scorched_1</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Scorched_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Scorched_1</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Scorched_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Scorched_1</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Scorched_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Scorched_1</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Scorched_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Scorched_1</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Scorched_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Scorched_1</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Scorched_1</path>
+
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Scorched_1</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Scorched_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Scorched_1</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Scorched_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Scorched_1</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Scorched_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Scorched_1</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Scorched_1</path>
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Scorched_1</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Scorched_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Scorched_1</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Scorched_1</path>
+			</textureSet>
+		</textureSets>
+
+		<!-- 游戏规则 -->
+		<movementCost>1</movementCost>
+
+		<supply>0</supply>
+
+		<invalidTerrains>
+			<terrainID>TERRAIN_MOUNTAIN</terrainID>
+			<terrainID>TERRAIN_DESERT</terrainID>
+			<terrainID>TERRAIN_BARREN</terrainID>
+			<terrainID>TERRAIN_MARSH</terrainID>
+			<terrainID>TERRAIN_RAIN</terrainID>
+			<terrainID>TERRAIN_FLOODED</terrainID>
+		</invalidTerrains>
+
+    <!-- 地图编辑器 -->
+    <isPlaceableInEditor>false</isPlaceableInEditor>
+	</tile>
+
+
+
+
+
+
+
+
+
+
+	<!--*****************************************-->
+	<!--*                                       *-->
+	<!--*                 雨                  *-->
+	<!--*                                       *-->
+	<!--*****************************************-->
+
+	<tile>
+		<ID>TERRAIN_RAIN</ID>
+		<name>TEXT.Name.Terrain.Rain</name>
+		<description>TEXT.Description.Terrain.Rain</description>
+		<portraitPath>SpriteSheets/BaseTerrainSpriteSheet|Flooded_1</portraitPath>
+		<fontIcon>94</fontIcon>
+		<!--<fontIcon>123</fontIcon>-->
+
+		<!-- 美术资源 -->
+		<layer>11</layer>
+
+		<animatedOverlay>Animations/Tiles/Rain</animatedOverlay>
+
+		<textureSets>
+			<textureSet>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+				<path>Images/Empty</path>
+			</textureSet>
+		</textureSets>
+
+		<!-- 游戏规则 -->
+		<movementCost>1</movementCost>
+
+		<visibilityCost>1</visibilityCost>
+		<visibilityBonus>-2</visibilityBonus>
+
+		<invalidTerrains>
+			<terrainID>TERRAIN_DESERT</terrainID>
+			<terrainID>TERRAIN_SCORCHED</terrainID>
+		</invalidTerrains>
+
+    <!-- 地图编辑器 -->
+    <isPlaceableInEditor>false</isPlaceableInEditor>
+	</tile>
+
+
+
+	<!--*****************************************-->
+	<!--*                                       *-->
+	<!--*               被淹地形                 *-->
+	<!--*                                       *-->
+	<!--*****************************************-->
+
+	<tile>
+		<ID>TERRAIN_FLOODED</ID>
+		<name>TEXT.Name.Terrain.Flooded</name>
+		<description>TEXT.Description.Terrain.Flooded</description>
+		<portraitPath>SpriteSheets/BaseTerrainSpriteSheet|Flooded_1</portraitPath>
+		<fontIcon>94</fontIcon>
+		<!--<fontIcon>124</fontIcon>-->
+
+		<!-- 美术资源 -->
+		<layer>11</layer>
+
+		<animatedOverlay>Animations/Tiles/Rain</animatedOverlay>
+
+		<textureSets>
+			<textureSet name="default">
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Flooded_1</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Flooded_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Flooded_1</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Flooded_1</path>
+
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Flooded_2</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Flooded_2</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Flooded_2</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Flooded_2</path>
+
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Flooded_1</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Flooded_1</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Flooded_1</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Flooded_1</path>
+
+				<path>SpriteSheets/BaseTerrainSpriteSheet|Flooded_2</path>
+				<path flip="vertical">SpriteSheets/BaseTerrainSpriteSheet|Flooded_2</path>
+				<path flip="horizontal">SpriteSheets/BaseTerrainSpriteSheet|Flooded_2</path>
+				<path flip="both">SpriteSheets/BaseTerrainSpriteSheet|Flooded_2</path>
+			</textureSet>
+		</textureSets>
+
+		<!-- 游戏规则 -->
+		<walkable>false</walkable>
+
+		<visibilityCost>1</visibilityCost>
+		<visibilityBonus>-2</visibilityBonus>
+		
+		<trapsInhabitants>true</trapsInhabitants>
+
+		<supply>0</supply>
+
+		<invalidTerrains>
+			<terrainID>TERRAIN_MOUNTAIN</terrainID>
+			<terrainID>TERRAIN_HILL</terrainID>
+			<terrainID>TERRAIN_FOREST_LEAFY</terrainID>
+			<terrainID>TERRAIN_FOREST_PINE</terrainID>
+			<terrainID>TERRAIN_SCORCHED</terrainID>
+			<terrainID>TERRAIN_BLIZZARD</terrainID>
+		</invalidTerrains>
+
+    <!-- 地图编辑器 -->
+    <isPlaceableInEditor>false</isPlaceableInEditor>
+	</tile>
+
+
+
+	<!--*****************************************-->
+	<!--*                                       *-->
+	<!--*                 冰                   *-->
+	<!--*                                       *-->
+	<!--*****************************************-->
+
+	<tile>
+		<ID>TERRAIN_ICE</ID>
+		<name>TEXT.Name.Terrain.Ice</name>
+		<description>TEXT.Description.Terrain.Ice</description>
+		<portraitPath>SpriteSheets/ForestMountainSpriteSheet|Ice_1</portraitPath>
+		<fontIcon>94</fontIcon>
+		<!--<fontIcon>125</fontIcon>-->
+
+		<!-- 美术资源 -->
+		<layer>12</layer>
+
+		<textureSets>
+			<textureSet>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Ice_1</path>
+				<path flip="vertical">SpriteSheets/ForestMountainSpriteSheet|Ice_1</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Ice_1</path>
+				<path flip="both">SpriteSheets/ForestMountainSpriteSheet|Ice_1</path>
+
+				<path>SpriteSheets/ForestMountainSpriteSheet|Ice_2</path>
+				<path flip="vertical">SpriteSheets/ForestMountainSpriteSheet|Ice_2</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Ice_2</path>
+				<path flip="both">SpriteSheets/ForestMountainSpriteSheet|Ice_2</path>
+
+				<path>SpriteSheets/ForestMountainSpriteSheet|Ice_3</path>
+				<path flip="vertical">SpriteSheets/ForestMountainSpriteSheet|Ice_3</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Ice_3</path>
+				<path flip="both">SpriteSheets/ForestMountainSpriteSheet|Ice_3</path>
+
+				<path>SpriteSheets/ForestMountainSpriteSheet|Ice_4</path>
+				<path flip="vertical">SpriteSheets/ForestMountainSpriteSheet|Ice_4</path>
+				<path flip="horizontal">SpriteSheets/ForestMountainSpriteSheet|Ice_4</path>
+				<path flip="both">SpriteSheets/ForestMountainSpriteSheet|Ice_4</path>
+			</textureSet>
+		</textureSets>
+
+		<!-- 游戏规则 -->
+		<walkable>false</walkable>
+		<trapsInhabitants>true</trapsInhabitants>
+
+    <!-- 地图编辑器 -->
+    <isPlaceableInEditor>false</isPlaceableInEditor>
+	</tile>
+
+
+
+
+
+
+
+
+
+
+	<!--*****************************************-->
+	<!--*                                       *-->
+	<!--*               火山                 *-->
+	<!--*                                       *-->
+	<!--*****************************************-->
+
+	<tile>
+		<ID>TERRAIN_VOLCANO_DORMANT</ID>
+		<name>TEXT.Name.Terrain.DormantVolcano</name>
+		<description>TEXT.Description.Terrain.DormantVolcano</description>
+		<portraitPath>SpriteSheets/ForestMountainSpriteSheet|Volcano_Dormant_1</portraitPath>
+
+		<!-- 美术资源 -->
+		<layer>12</layer>
+
+		<fillTexturePath>SpriteSheets/FillSpriteSheet|Mountain</fillTexturePath>
+
+		<textureSets>
+			<textureSet>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Volcano_Dormant_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Volcano_Dormant_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Volcano_Dormant_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Volcano_Dormant_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Volcano_Dormant_1</path>
+			</textureSet>
+		</textureSets>
+
+		<!-- 游戏规则 -->
+		<walkable>false</walkable>
+
+		<visibilityCost>20</visibilityCost>
+		<visibilityBonus>10</visibilityBonus>
+
+		<noSeasons>true</noSeasons>
+
+		<transformTerrainID>TERRAIN_VOLCANO_ACTIVE</transformTerrainID>
+		<transformOdds>400</transformOdds>
+
+		<!-- 地图生成 -->
+		<isHeightTerrain>true</isHeightTerrain>
+
+	</tile>
+
+
+
+	<!--*****************************************-->
+	<!--*                                       *-->
+	<!--*           火山：活跃            *-->
+	<!--*                                       *-->
+	<!--*****************************************-->
+
+	<tile>
+		<ID>TERRAIN_VOLCANO_ACTIVE</ID>
+		<name>TEXT.Name.Terrain.ActiveVolcano</name>
+		<description>TEXT.Description.Terrain.ActiveVolcano</description>
+		<portraitPath>SpriteSheets/ForestMountainSpriteSheet|Volcano_Active_1</portraitPath>
+
+		<!-- 美术资源 -->
+		<layer>12</layer>
+
+		<fillTexturePath>SpriteSheets/FillSpriteSheet|Mountain</fillTexturePath>
+
+		<textureSets>
+			<textureSet>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Volcano_Active_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Volcano_Active_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Volcano_Active_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Volcano_Active_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Volcano_Active_1</path>
+			</textureSet>
+		</textureSets>
+
+		<!-- 游戏规则 -->
+		<walkable>false</walkable>
+
+		<visibilityCost>20</visibilityCost>
+		<visibilityBonus>10</visibilityBonus>
+
+		<noSeasons>true</noSeasons>
+
+		<transformTerrainID>TERRAIN_VOLCANO_ERUPTED</transformTerrainID>
+		<transformOdds>50</transformOdds>
+
+		<!-- 地图生成 -->
+		<isHeightTerrain>true</isHeightTerrain>
+
+    <!-- 地图编辑器 -->
+    <isPlaceableInEditor>false</isPlaceableInEditor>
+	</tile>
+
+
+
+	<!--*****************************************-->
+	<!--*                                       *-->
+	<!--*           火山：已喷发           *-->
+	<!--*                                       *-->
+	<!--*****************************************-->
+
+	<tile>
+		<ID>TERRAIN_VOLCANO_ERUPTED</ID>
+		<name>TEXT.Name.Terrain.EruptedVolcano</name>
+		<description>TEXT.Description.Terrain.EruptedVolcano</description>
+		<portraitPath>SpriteSheets/ForestMountainSpriteSheet|Volcano_Erupted_1</portraitPath>
+
+		<!-- 美术资源 -->
+		<layer>12</layer>
+
+		<fillTexturePath>SpriteSheets/FillSpriteSheet|Mountain</fillTexturePath>
+
+		<textureSets>
+			<textureSet>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Volcano_Erupted_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Volcano_Erupted_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Volcano_Erupted_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Volcano_Erupted_1</path>
+				<path>SpriteSheets/ForestMountainSpriteSheet|Volcano_Erupted_1</path>
+			</textureSet>
+		</textureSets>
+
+		<!-- 游戏规则 -->
+		<walkable>false</walkable>
+
+		<visibilityCost>20</visibilityCost>
+		<visibilityBonus>10</visibilityBonus>
+
+		<noSeasons>true</noSeasons>
+
+		<transformTerrainID>TERRAIN_VOLCANO_DORMANT</transformTerrainID>
+		<transformOdds>10</transformOdds>
+
+		<!-- 地图生成 -->
+		<isHeightTerrain>true</isHeightTerrain>
+
+    <!-- 地图编辑器 -->
+    <isPlaceableInEditor>false</isPlaceableInEditor>
+	</tile>
+
+
+
+</tiles>

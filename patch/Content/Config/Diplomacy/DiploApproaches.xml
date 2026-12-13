@@ -1,0 +1,1225 @@
+
+<approachs>
+
+
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                   外交策略：正在交战                    -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<approach>
+		<ID>APPROACH_WAR_ACTIVE</ID>
+		<name>TEXT.Name.DiploApproach.War.Active</name>
+		<description>TEXT.Description.DiploApproach.War.Active</description>
+
+		<isEnemy>true</isEnemy>
+
+		<shouldDeclareWar>true</shouldDeclareWar>
+
+		<dialogueID>DIALOGUE_APPROACH_WAR_ACTIVE</dialogueID>
+
+
+		<invalidLeaders>
+			<ID>LEADER_WESTERN_ROME</ID>
+			<ID>LEADER_EASTERN_ROME</ID>
+		</invalidLeaders>
+
+
+		<weights>
+
+			<defaultWeight>0</defaultWeight>
+			
+			<weight_Approach>
+				<approachID>APPROACH_WAR_ACTIVE</approachID>
+				<value>100</value>
+			</weight_Approach>
+
+			<weight_Approach>
+				<approachID>APPROACH_WAR_PLANNING</approachID>
+				<value>100</value>
+			</weight_Approach>
+
+		</weights>
+
+	</approach>
+
+
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                  外交策略：筹划战争                   -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<approach>
+		<ID>APPROACH_WAR_PLANNING</ID>
+		<name>TEXT.Name.DiploApproach.War.Planning</name>
+		<description>TEXT.Description.DiploApproach.War.Planning</description>
+
+		<isAppearAsPrevious>true</isAppearAsPrevious>
+
+		<isEnemy>true</isEnemy>
+
+		<!--<dialogueID>DIALOGUE_APPROACH_WAR_PLANNING</dialogueID>-->
+
+
+		<invalidLeaders>
+			<ID>LEADER_WESTERN_ROME</ID>
+			<ID>LEADER_EASTERN_ROME</ID>
+		</invalidLeaders>
+
+
+		<weights>
+
+			<defaultWeight>0</defaultWeight>
+
+			
+			<weight_BasicCondition>
+				<otherEnemiesCount>4</otherEnemiesCount>
+				<mod>-10</mod>
+			</weight_BasicCondition>
+
+			<weight_BasicCondition>
+				<otherEnemiesCount>3</otherEnemiesCount>
+				<mod>-10</mod>
+			</weight_BasicCondition>
+
+			<weight_BasicCondition>
+				<otherEnemiesCount>2</otherEnemiesCount>
+				<mod>-10</mod>
+			</weight_BasicCondition>
+
+			<weight_BasicCondition>
+				<otherEnemiesCount>1</otherEnemiesCount>
+				<mod>-10</mod>
+			</weight_BasicCondition>
+			
+
+			<weight_Approach>
+				<approachID>APPROACH_ENEMY</approachID>
+				<value>40</value>
+			</weight_Approach>
+
+			<weight_Approach>
+				<approachID>APPROACH_ADVERSARY</approachID>
+				<value>30</value>
+			</weight_Approach>
+
+			
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_ERRATIC</leaderTraitID>
+				<value>20</value>
+			</weight_LeaderTrait>
+
+			
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_AMBITIOUS</leaderTraitID>
+				<mod>25</mod>
+			</weight_LeaderTrait>
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_BELLIGERENT</leaderTraitID>
+				<mod>25</mod>
+			</weight_LeaderTrait>
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_COMPETITIVE</leaderTraitID>
+				<mod>25</mod>
+			</weight_LeaderTrait>
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_CRUEL</leaderTraitID>
+				<mod>25</mod>
+			</weight_LeaderTrait>
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_DARING</leaderTraitID>
+				<mod>25</mod>
+			</weight_LeaderTrait>
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_HAUGHTY</leaderTraitID>
+				<mod>25</mod>
+			</weight_LeaderTrait>
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_VINDICTIVE</leaderTraitID>
+				<mod>25</mod>
+			</weight_LeaderTrait>
+
+			
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_CALM</leaderTraitID>
+				<mod>-33</mod>
+			</weight_LeaderTrait>
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_CAUTIOUS</leaderTraitID>
+				<mod>-25</mod>
+			</weight_LeaderTrait>
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_NERVOUS</leaderTraitID>
+				<mod>-33</mod>
+			</weight_LeaderTrait>
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_STOIC</leaderTraitID>
+				<mod>-50</mod>
+			</weight_LeaderTrait>
+
+			
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_AGREEABLE</leaderTraitID>
+				<DISABLED>true</DISABLED>
+			</weight_LeaderTrait>
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_MEEK</leaderTraitID>
+				<DISABLED>true</DISABLED>
+			</weight_LeaderTrait>
+			
+
+			<weight_RelativeStrength>
+				<relativeStrengthID>STRENGTH_VERYSTRONG</relativeStrengthID>  <!-- 可以考虑将此项与“务实”特性搭配。 -->
+				<mod>50</mod>
+			</weight_RelativeStrength>
+
+			<weight_RelativeStrength>
+				<relativeStrengthID>STRENGTH_STRONG</relativeStrengthID>
+				<mod>10</mod>
+			</weight_RelativeStrength>
+
+			<weight_RelativeStrength>
+				<relativeStrengthID>STRENGTH_WEAK</relativeStrengthID>  <!-- 可以考虑将此项与“紧张”和“谨慎”特性搭配。 -->
+				<mod>-10</mod>
+			</weight_RelativeStrength>
+
+			<weight_RelativeStrength>
+				<relativeStrengthID>STRENGTH_VERYWEAK</relativeStrengthID>
+				<mod>-50</mod>
+			</weight_RelativeStrength>
+			
+
+			<weight_Proximity>
+				<proximityID>PROXIMITY_ADJACENT</proximityID>
+				<mod>10</mod>
+			</weight_Proximity>
+
+			<weight_Proximity>
+				<proximityID>PROXIMITY_CLOSE</proximityID>
+				<mod>0</mod>
+			</weight_Proximity>
+
+			<weight_Proximity>
+				<proximityID>PROXIMITY_DISTANT</proximityID>
+				<mod>-25</mod>
+			</weight_Proximity>
+
+			<weight_Proximity>
+				<proximityID>PROXIMITY_VERYDISTANT</proximityID>
+				<mod>-666</mod>
+			</weight_Proximity>
+			
+		</weights>
+
+	</approach>
+
+
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                      外交策略：视为敌人                          -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<approach>
+		<ID>APPROACH_ENEMY</ID>
+		<name>TEXT.Name.DiploApproach.Enemy</name>
+		<description>TEXT.Description.DiploApproach.Enemy</description>
+
+		<isEnemy>true</isEnemy>
+
+		<dialogueID>DIALOGUE_APPROACH_ENEMY</dialogueID>
+
+
+		<invalidLeaders>
+			<ID>LEADER_WESTERN_ROME</ID>
+			<ID>LEADER_EASTERN_ROME</ID>
+		</invalidLeaders>
+
+
+		<weights>
+			
+			<defaultWeight>0</defaultWeight>
+			
+
+			<weight_BasicCondition>
+				<aboveRL>0</aboveRL>
+				<mod>-666</mod>
+			</weight_BasicCondition>
+
+			<weight_BasicCondition>
+				<belowRL>-1</belowRL>
+				<value>15</value>
+			</weight_BasicCondition>
+
+			<weight_BasicCondition>
+				<belowRL>-2</belowRL>
+				<mod>50</mod>
+			</weight_BasicCondition>
+
+			<weight_BasicCondition>
+				<belowRL>-3</belowRL>
+				<mod>100</mod>
+			</weight_BasicCondition>
+
+			<weight_BasicCondition>
+				<belowRL>-4</belowRL>
+				<mod>50</mod>
+			</weight_BasicCondition>
+
+			
+			<weight_BasicCondition>
+				<otherEnemiesCount>3</otherEnemiesCount>
+				<mod>-25</mod>
+			</weight_BasicCondition>
+
+			<weight_BasicCondition>
+				<otherEnemiesCount>2</otherEnemiesCount>
+				<mod>-25</mod>
+			</weight_BasicCondition>
+
+			<weight_BasicCondition>
+				<otherEnemiesCount>1</otherEnemiesCount>
+				<mod>-25</mod>
+			</weight_BasicCondition>
+
+			
+			<weight_PreviousTag>
+				<previousTagID>INTERACTIONTAG_DEFIANT</previousTagID>
+				<numRequired>1</numRequired>
+				<mod>50</mod>
+			</weight_PreviousTag>
+
+			<weight_PreviousTag>
+				<previousTagID>INTERACTIONTAG_TRAITOR</previousTagID>
+				<numRequired>1</numRequired>
+				<mod>100</mod>
+			</weight_PreviousTag>
+			
+		</weights>
+
+
+	</approach>
+
+
+
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                    外交策略：视为对手                        -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<approach>
+		<ID>APPROACH_ADVERSARY</ID>
+		<name>TEXT.Name.DiploApproach.Adversary</name>
+		<description>TEXT.Description.DiploApproach.Adversary</description>
+
+		<isEnemy>true</isEnemy>
+
+		<dialogueID>DIALOGUE_APPROACH_ADVERSARY</dialogueID>
+
+
+		<invalidLeaders>
+			<ID>LEADER_WESTERN_ROME</ID>
+			<ID>LEADER_EASTERN_ROME</ID>
+		</invalidLeaders>
+
+
+		<weights>
+
+			<defaultWeight>0</defaultWeight>
+
+
+			<weight_BasicCondition>
+				<aboveRL>1</aboveRL>
+				<mod>-666</mod>
+			</weight_BasicCondition>
+
+			<weight_BasicCondition>
+				<aboveRL>0</aboveRL>
+				<mod>-50</mod>
+			</weight_BasicCondition>
+
+			<weight_BasicCondition>
+				<belowRL>0</belowRL>
+				<value>20</value>
+			</weight_BasicCondition>
+
+			<weight_BasicCondition>
+				<belowRL>-1</belowRL>
+				<mod>50</mod>
+			</weight_BasicCondition>
+
+			<weight_BasicCondition>
+				<belowRL>-2</belowRL>
+				<mod>10</mod>
+			</weight_BasicCondition>
+
+			<weight_BasicCondition>
+				<belowRL>-3</belowRL>
+				<mod>10</mod>
+			</weight_BasicCondition>
+
+
+			<weight_BasicCondition>
+				<otherEnemiesCount>3</otherEnemiesCount>
+				<mod>-20</mod>
+			</weight_BasicCondition>
+
+			<weight_BasicCondition>
+				<otherEnemiesCount>2</otherEnemiesCount>
+				<mod>-20</mod>
+			</weight_BasicCondition>
+
+			<weight_BasicCondition>
+				<otherEnemiesCount>1</otherEnemiesCount>
+				<mod>-20</mod>
+			</weight_BasicCondition>
+
+		
+			<weight_PreviousTag>
+				<previousTagID>INTERACTIONTAG_HOSTILE</previousTagID>
+				<numRequired>1</numRequired>
+				<mod>30</mod>
+			</weight_PreviousTag>
+
+			<weight_PreviousTag>
+				<previousTagID>INTERACTIONTAG_UNPLEASANT</previousTagID>
+				<numRequired>1</numRequired>
+				<mod>20</mod>
+			</weight_PreviousTag>
+
+			<weight_PreviousTag>
+				<previousTagID>INTERACTIONTAG_DEFIANT</previousTagID>
+				<numRequired>1</numRequired>
+				<mod>30</mod>
+			</weight_PreviousTag>
+		</weights>
+		
+	</approach>
+
+
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                  外交策略：正在恫吓                   -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<approach>
+		<ID>APPROACH_BULLY_ACTIVE</ID>
+		<name>TEXT.Name.DiploApproach.Bully.Active</name>
+		<description>TEXT.Description.DiploApproach.Bully.Active</description>
+
+		<dialogueID>DIALOGUE_APPROACH_BULLY_ACTIVE</dialogueID>
+
+
+		<invalidLeaders>
+			<ID>LEADER_WESTERN_ROME</ID>
+			<ID>LEADER_EASTERN_ROME</ID>
+		</invalidLeaders>
+
+		
+		<weights>
+			
+			<defaultWeight>0</defaultWeight>
+
+			
+			<weight_BasicCondition>
+				<aboveRL>1</aboveRL>
+				<mod>-666</mod>
+			</weight_BasicCondition>
+
+			<weight_BasicCondition>
+				<aboveRL>0</aboveRL>
+				<mod>-25</mod>
+			</weight_BasicCondition>
+
+			<weight_BasicCondition>
+				<belowRL>0</belowRL>
+				<mod>10</mod>
+			</weight_BasicCondition>
+
+			<weight_BasicCondition>
+				<belowRL>-1</belowRL>
+				<mod>15</mod>
+			</weight_BasicCondition>
+
+			
+			<weight_BasicCondition>
+				<otherEnemiesCount>3</otherEnemiesCount>
+				<mod>-50</mod>
+			</weight_BasicCondition>
+
+			<weight_BasicCondition>
+				<otherEnemiesCount>2</otherEnemiesCount>
+				<mod>-25</mod>
+			</weight_BasicCondition>
+
+			<weight_BasicCondition>
+				<otherEnemiesCount>1</otherEnemiesCount>
+				<mod>-10</mod>
+			</weight_BasicCondition>
+
+			
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_COMPETITIVE</leaderTraitID>
+				<value>20</value>
+			</weight_LeaderTrait>
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_CRUEL</leaderTraitID>
+				<value>30</value>
+			</weight_LeaderTrait>
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_CRUEL</leaderTraitID>
+				<value>30</value>
+			</weight_LeaderTrait>
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_ERRATIC</leaderTraitID>
+				<value>20</value>
+			</weight_LeaderTrait>
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_GREEDY</leaderTraitID>
+				<value>30</value>
+			</weight_LeaderTrait>
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_HAUGHTY</leaderTraitID>
+				<value>30</value>
+			</weight_LeaderTrait>
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_VINDICTIVE</leaderTraitID>
+				<value>30</value>
+			</weight_LeaderTrait>
+
+			
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_DARING</leaderTraitID>
+				<mod>25</mod>
+			</weight_LeaderTrait>
+
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_PRAGMATIC</leaderTraitID>
+				<mod>-25</mod>
+			</weight_LeaderTrait>
+
+			
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_AGREEABLE</leaderTraitID>
+				<DISABLED>true</DISABLED>
+			</weight_LeaderTrait>
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_CAUTIOUS</leaderTraitID>
+				<DISABLED>true</DISABLED>
+			</weight_LeaderTrait>
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_MEEK</leaderTraitID>
+				<DISABLED>true</DISABLED>
+			</weight_LeaderTrait>
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_NERVOUS</leaderTraitID>
+				<DISABLED>true</DISABLED>
+			</weight_LeaderTrait>
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_STOIC</leaderTraitID>
+				<DISABLED>true</DISABLED>
+			</weight_LeaderTrait>
+			
+
+			<weight_RelativeStrength>
+				<relativeStrengthID>STRENGTH_VERYSTRONG</relativeStrengthID>
+				<mod>50</mod>
+			</weight_RelativeStrength>
+			
+			<weight_RelativeStrength>
+				<relativeStrengthID>STRENGTH_STRONG</relativeStrengthID>
+				<mod>10</mod>
+			</weight_RelativeStrength>
+			
+			<weight_RelativeStrength>
+				<relativeStrengthID>STRENGTH_WEAK</relativeStrengthID>
+				<mod>-666</mod>
+			</weight_RelativeStrength>
+
+			<weight_RelativeStrength>
+				<relativeStrengthID>STRENGTH_VERYWEAK</relativeStrengthID>
+				<mod>-666</mod>
+			</weight_RelativeStrength>
+			
+			
+			<weight_Proximity>
+				<proximityID>PROXIMITY_ADJACENT</proximityID>
+				<mod>10</mod>
+			</weight_Proximity>
+			
+			<weight_Proximity>
+				<proximityID>PROXIMITY_CLOSE</proximityID>
+				<mod>0</mod>
+			</weight_Proximity>
+			
+			<weight_Proximity>
+				<proximityID>PROXIMITY_DISTANT</proximityID>
+				<mod>-10</mod>
+			</weight_Proximity>
+			
+			<weight_Proximity>
+				<proximityID>PROXIMITY_VERYDISTANT</proximityID>
+				<mod>-666</mod>
+			</weight_Proximity>
+			
+		</weights>
+
+		
+	</approach>
+
+
+
+	
+	
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                 外交策略：未实施恫吓                  -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<approach>
+		<ID>APPROACH_BULLY_INACTIVE</ID>
+		<name>TEXT.Name.DiploApproach.Bully.Inactive</name>
+		<description>TEXT.Description.DiploApproach.Bully.Inactive</description>
+
+		<dialogueID>DIALOGUE_APPROACH_BULLY_INACTIVE</dialogueID>
+
+
+		<invalidLeaders>
+			<ID>LEADER_WESTERN_ROME</ID>
+			<ID>LEADER_EASTERN_ROME</ID>
+		</invalidLeaders>
+
+		
+		<weights>
+			
+			<defaultWeight>0</defaultWeight>
+				
+		</weights>
+
+		
+	</approach>
+
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                      外交策略：不予理会                         -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<approach>
+		<ID>APPROACH_IGNORE</ID>
+		<name>TEXT.Name.DiploApproach.Ignore</name>
+		<description>TEXT.Description.DiploApproach.Ignore</description>
+
+		<dialogueID>DIALOGUE_APPROACH_IGNORE</dialogueID>
+
+
+		<weights>
+
+			<defaultWeight>20</defaultWeight>
+			
+
+			<weight_BasicCondition>
+				<aboveRL>2</aboveRL>
+				<mod>-666</mod>
+			</weight_BasicCondition>
+
+			<weight_BasicCondition>
+				<belowRL>-2</belowRL>
+				<mod>-666</mod>
+			</weight_BasicCondition>
+
+			
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_STOIC</leaderTraitID>
+				<mod>25</mod>
+			</weight_LeaderTrait>
+			
+		</weights>
+
+
+	</approach>
+
+
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                       外交策略：欺骗                       -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<approach>
+		<ID>APPROACH_DECEIVE</ID>
+		<name>TEXT.Name.DiploApproach.Deceive</name>
+		<description>TEXT.Description.DiploApproach.Deceive</description>
+
+		<!-- 注意：可能需要额外处理没有先前外交策略可供伪装的情形，例如刚刚初次接触时。 -->
+
+		<isAppearAsPrevious>true</isAppearAsPrevious>
+		
+		<!--<dialogueID>DIALOGUE_APPROACH_DECIEVE</dialogueID>-->
+
+
+		<invalidLeaders>
+			<ID>LEADER_WESTERN_ROME</ID>
+			<ID>LEADER_EASTERN_ROME</ID>
+		</invalidLeaders>
+
+	</approach>
+
+
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                     外交策略：安抚                         -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<approach>
+		<ID>APPROACH_APPEASE</ID>
+		<name>TEXT.Name.DiploApproach.Appease</name>
+		<description>TEXT.Description.DiploApproach.Appease</description>
+
+		<dialogueID>DIALOGUE_APPROACH_APPEASE</dialogueID>
+
+
+		<invalidLeaders>
+			<ID>LEADER_WESTERN_ROME</ID>
+			<ID>LEADER_EASTERN_ROME</ID>
+		</invalidLeaders>
+
+	</approach>
+
+
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                     外交策略：寻求合作                         -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<approach>
+		<ID>APPROACH_PARTNER</ID>
+		<name>TEXT.Name.DiploApproach.Partner</name>
+		<description>TEXT.Description.DiploApproach.Partner</description>
+
+		<isFriend>true</isFriend>
+
+		<dialogueID>DIALOGUE_APPROACH_PARTNER</dialogueID>
+
+
+		<invalidLeaders>
+			<ID>LEADER_WESTERN_ROME</ID>
+			<ID>LEADER_EASTERN_ROME</ID>
+		</invalidLeaders>
+
+	</approach>
+
+
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                     外交策略：给予支持                         -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<approach>
+		<ID>APPROACH_SUPPORT</ID>
+		<name>TEXT.Name.DiploApproach.Support</name>
+		<description>TEXT.Description.DiploApproach.Support</description>
+
+		<isFriend>true</isFriend>
+
+		<dialogueID>DIALOGUE_APPROACH_SUPPORT</dialogueID>
+
+
+		<invalidLeaders>
+			<ID>LEADER_WESTERN_ROME</ID>
+			<ID>LEADER_EASTERN_ROME</ID>
+		</invalidLeaders>
+
+	</approach>
+
+
+	
+	
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                      外交策略：友好往来                         -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<approach>
+		<ID>APPROACH_FRIEND</ID>
+		<name>TEXT.Name.DiploApproach.Friend</name>
+		<description>TEXT.Description.DiploApproach.Friend</description>
+
+		<isFriend>true</isFriend>
+
+		<dialogueID>DIALOGUE_APPROACH_FRIEND</dialogueID>
+
+
+		<invalidLeaders>
+			<ID>LEADER_WESTERN_ROME</ID>
+			<ID>LEADER_EASTERN_ROME</ID>
+		</invalidLeaders>
+
+		
+		<weights>
+			
+			<defaultWeight>0</defaultWeight>
+
+			
+			<weight_BasicCondition>
+				<aboveRL>3</aboveRL>
+				<value>100</value>
+			</weight_BasicCondition>
+
+			<weight_BasicCondition>
+				<aboveRL>2</aboveRL>
+				<value>30</value>
+			</weight_BasicCondition>
+
+			<weight_BasicCondition>
+				<aboveRL>1</aboveRL>
+				<value>10</value>
+			</weight_BasicCondition>
+			
+			<weight_BasicCondition>
+				<aboveRL>0</aboveRL>
+				<value>20</value>
+			</weight_BasicCondition>
+			
+			<weight_BasicCondition>
+				<belowRL>0</belowRL>
+				<mod>-25</mod>
+			</weight_BasicCondition>
+			
+			<weight_BasicCondition>
+				<belowRL>-1</belowRL>
+				<mod>-666</mod>
+			</weight_BasicCondition>
+
+			
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_AGREEABLE</leaderTraitID>
+				<value>20</value>
+			</weight_LeaderTrait>
+			
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_ERRATIC</leaderTraitID>
+				<value>20</value>
+			</weight_LeaderTrait>
+			
+			
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_SENSITIVE</leaderTraitID>
+				<mod>25</mod>
+			</weight_LeaderTrait>
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_SOCIABLE</leaderTraitID>
+				<mod>25</mod>
+			</weight_LeaderTrait>
+
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_CAUTIOUS</leaderTraitID>
+				<mod>-25</mod>
+			</weight_LeaderTrait>
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_CRUEL</leaderTraitID>
+				<mod>-50</mod>
+			</weight_LeaderTrait>
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_JEALOUS</leaderTraitID>
+				<mod>-50</mod>
+			</weight_LeaderTrait>
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_MEEK</leaderTraitID>
+				<mod>-50</mod>
+			</weight_LeaderTrait>
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_NERVOUS</leaderTraitID>
+				<mod>-50</mod>
+			</weight_LeaderTrait>
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_RESERVED</leaderTraitID>
+				<mod>-50</mod>
+			</weight_LeaderTrait>
+			
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_STOIC</leaderTraitID>
+				<mod>-50</mod>
+			</weight_LeaderTrait>
+			
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_STUBBORN</leaderTraitID>
+				<mod>-50</mod>
+			</weight_LeaderTrait>
+			
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_SUSPICIOUS</leaderTraitID>
+				<mod>-50</mod>
+			</weight_LeaderTrait>
+
+			
+			<weight_PreviousTag>
+				<previousTagID>INTERACTIONTAG_GENEROUS</previousTagID>
+				<numRequired>1</numRequired>
+				<mod>50</mod>
+			</weight_PreviousTag>
+			
+		</weights>
+
+		
+	</approach>
+
+
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                       外交策略：结为盟友                          -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<approach>
+		<ID>APPROACH_ALLY</ID>
+		<name>TEXT.Name.DiploApproach.Ally</name>
+		<description>TEXT.Description.DiploApproach.Ally</description>
+
+		<isPermanent>true</isPermanent>
+		
+		<isFriend>true</isFriend>
+		<isAlliance>true</isAlliance>
+
+		<!--<dialogueID>DIALOGUE_APPROACH_ALLY</dialogueID>-->
+
+
+		<invalidLeaders>
+			<ID>LEADER_WESTERN_ROME</ID>
+			<ID>LEADER_EASTERN_ROME</ID>
+		</invalidLeaders>
+
+	</approach>
+
+
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                     罗马外交策略：战争                       -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<approach>
+		<ID>APPROACH_ROMAN_WAR</ID>
+		<name>TEXT.Name.DiploApproach.War.Active</name>
+		<description>TEXT.Description.DiploApproach.War.Active</description>
+
+		<isEnemy>true</isEnemy>
+
+
+		<forceInteractionNextVisitChance>
+			<interactionID>APPROACH_ROMAN_WAR</interactionID>
+			<percent>100</percent>
+		</forceInteractionNextVisitChance>
+
+
+		<shouldDeclareWar>true</shouldDeclareWar>
+		
+		
+		<dialogueID>DIALOGUE_APPROACH_WAR_ACTIVE</dialogueID>
+
+
+		<limitedToLeaders>
+			<ID>LEADER_WESTERN_ROME</ID>
+			<ID>LEADER_EASTERN_ROME</ID>
+		</limitedToLeaders>
+
+
+		<weights>
+
+			<defaultWeight>0</defaultWeight>
+
+			<weight_Approach>
+				<approachID>APPROACH_ROMAN_WAR</approachID>
+				<value>500</value>
+			</weight_Approach>
+
+<!--		<weight_Approach>
+				<approachID>APPROACH_ROMAN_UPSET</approachID>
+				<value>100</value>
+			</weight_Approach>-->
+
+		</weights>
+
+	</approach>
+
+
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                   罗马外交策略：暴怒                     -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<approach>
+		<ID>APPROACH_ROMAN_FURIOUS</ID>
+		<name>TEXT.Name.DiploApproach.Roman.Furious</name>
+		<description>TEXT.Description.DiploApproach.Roman.Furious</description>
+
+		<isEnemy>true</isEnemy>
+		
+		
+		<forceApproachNextVisitChance>
+			<approachID>APPROACH_ROMAN_WAR</approachID>
+			<percent>100</percent>
+		</forceApproachNextVisitChance>
+		
+
+		<dialogueID>DIALOGUE_APPROACH_ENEMY</dialogueID>
+
+
+		<limitedToLeaders>
+			<ID>LEADER_WESTERN_ROME</ID>
+			<ID>LEADER_EASTERN_ROME</ID>
+		</limitedToLeaders>
+
+
+		<weights>
+
+			<defaultWeight>0</defaultWeight>
+
+			<weight_BasicCondition>
+				<belowRL>-2</belowRL>
+				<value>200</value>
+			</weight_BasicCondition>
+
+		</weights>
+
+	</approach>
+
+
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                    罗马外交策略：愤怒                      -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<approach>
+		<ID>APPROACH_ROMAN_ANGRY</ID>
+		<name>TEXT.Name.DiploApproach.Roman.Angry</name>
+		<description>TEXT.Description.DiploApproach.Roman.Angry</description>
+
+		<isEnemy>true</isEnemy>
+
+
+		<forceApproachNextVisitChance>
+			<approachID>APPROACH_ROMAN_WAR</approachID>
+			<percent>80</percent>
+		</forceApproachNextVisitChance>
+
+
+		<dialogueID>DIALOGUE_APPROACH_ENEMY</dialogueID>
+
+
+		<limitedToLeaders>
+			<ID>LEADER_WESTERN_ROME</ID>
+			<ID>LEADER_EASTERN_ROME</ID>
+		</limitedToLeaders>
+
+
+		<weights>
+
+			<defaultWeight>0</defaultWeight>
+
+			<weight_BasicCondition>
+				<belowRL>-1</belowRL>
+				<value>150</value>
+			</weight_BasicCondition>
+
+		</weights>
+
+	</approach>
+
+
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                    罗马外交策略：不满                      -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<approach>
+		<ID>APPROACH_ROMAN_UPSET</ID>
+		<name>TEXT.Name.DiploApproach.Roman.Upset</name>
+		<description>TEXT.Description.DiploApproach.Roman.Upset</description>
+
+		<isEnemy>true</isEnemy>
+
+
+		<forceApproachNextVisitChance>
+			<approachID>APPROACH_ROMAN_WAR</approachID>
+			<percent>20</percent>
+		</forceApproachNextVisitChance>
+
+
+		<dialogueID>DIALOGUE_APPROACH_ADVERSARY</dialogueID>
+
+
+		<limitedToLeaders>
+			<ID>LEADER_WESTERN_ROME</ID>
+			<ID>LEADER_EASTERN_ROME</ID>
+		</limitedToLeaders>
+
+
+		<weights>
+
+			<defaultWeight>0</defaultWeight>
+
+			<weight_BasicCondition>
+				<belowRL>0</belowRL>
+				<value>100</value>
+			</weight_BasicCondition>
+
+		</weights>
+
+	</approach>
+
+
+
+
+
+</approachs>
+
+
+
+
+
+<!--
+
+
+****************************************************************************************************************
+*****************************************                            *******************************************
+*****************************************       设计笔记
+
+设计原则
+我希望能确切知道事件为何发生，也能判断它是否符合设计。机制应当直接、结果可预期。最好从一开始就设好权重，让玩家能察觉领袖的性格和策略如何改变选择。玩家看到的表现和电脑领袖采取的行动之间，联系应直接、清楚。
+
+性格应强烈影响领袖的行动，策略的影响或许还要再强一倍。策略主导，但性格也该鲜明可见。阿提拉战败后可以灰溜溜地退走，却不会表现得彬彬有礼。
+
+少用负向修正
+应尽可能只用权重修正提高策略和互动的权重；也可以彻底禁用某项外交选项，但通常不要只降低其数值。只有某项设计确实别无途径影响游戏，才考虑对某处施加例如−50%的修正。这是最后的后备选项。这样系统更清楚，也更容易看出各项设计怎样相互配合。外交系统的大多数工作都在调整数值，必须尽量直观。
+
+禁用选项
+除本文件外，只有领袖特性与外交策略才应设置禁用标志。若距离远近等因素也可以禁用选项，就很难理解电脑领袖为何这样行动，也难以改进外交逻辑。一是设计者难以在脑中推演整个系统，二是被禁用的条目不会留下日志，难以追查。距离远近等因素应改用修正，即使修正幅度很大也可以。
+
+优先参照前一互动的标签
+只要 weight_PreviousTag 能满足需要，就不要用 weight_PreviousInteraction。依据标签可让决策利用更广泛的背景。只有非检查某个具体互动不可时才这样做，例如设计一条前后互为前置条件的特殊互动链。
+
+前一标签的权重应作为修正
+它应乘在已有选项的权重上，不能单独解锁新选项。
+
+基础值与修正
+除了关系等级和领袖特性，通常都应用修正而非基础值。连领袖特性也应尽量只用修正。只在确有必要时破例，例如从筹划战争过渡到正式交战的特殊情形。
+
+权重基础值 value 通常用于让某种行为变为可能。例如，领袖特性可以开启通常不会出现的恫吓行为。
+权重修正 mod 用于增强已经启用的行为。例如，互动标签可以在战争原本就有可能时提高其概率，却不能让原本不会开战的温顺领袖阿尔博因平白开战。
+
+相对实力、距离、关系等级的上下限、回合数的上下限
+为便于调试，这些条件都应作为修正，不能用于禁用选项。对策略和领袖特性权重使用禁用标志 则没有问题：前者容易追踪，后者不会改变。
+
+随机值
+随机值参数要慎用，只用于已显单调、确实需要变化的互动。这是随机基础值，不是随机倍率；基础权重高的选项自然很难被随机结果挤下去。我也使用加权列表，所以随机值为10的选项压过权重高出10的另一选项，并非永远只有10%的机会。
+
+总体应在选择策略时引入随机性，而非在选择互动时引入。策略一贯，领袖的行为也该一贯。唯一的例外是会形成重要转折的回应。（这一点是否真的应该如此？）
+
+关系等级只影响策略的权重分数
+实际行动由策略决定。领袖若心不甘情不愿地决定讨好一个讨厌的人，玩家看到的就应该是讨好。关系等级还会影响潜在交易的筹码分数，这是它在全游戏中仅有的两个作用。关系等级不改变单项互动的权重分数。
+
+可能的功能：外交计划
+我在想，要不要在策略旁边另设一层外交选项，例如“外交计划”？它可与策略并行，在后者作决定时提供依据。例如：“这人已经背叛了我们两次，这回一定要追究。”也能直接挂在策略上，但策略下本来就会放很多东西，光是能拆走一部分配置，或许就足以设立这个系统？
+现在先不做。我会记住这个想法，先看看既有设计实际运行得如何。
+
+策略清单（由最不友善到最友善）
+正在交战、筹划战争、视为敌人、视为对手、正在恫吓、未实施恫吓（分心）、不予理会、欺骗、安抚、寻求合作、给予支持、友好往来。											
+			
+	
+-->
+
+
+
+
+
+
+
+
+

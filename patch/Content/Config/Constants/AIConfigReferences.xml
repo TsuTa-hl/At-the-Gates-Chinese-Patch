@@ -1,0 +1,179 @@
+
+<!--
+
+以下配置标识是电脑对手的决策逻辑预期能找到的。删除或更改标识不会让游戏停止运行，却会停用与之关联的决策逻辑。这一点影响很大：本作的大部分电脑决策都针对具体情形编写，代码越通用，对手往往越笨。
+
+如果改动主要在外观、配置的作用大体相同，例如把矛兵换成剑士，最好保留原配置标识，以便电脑对手仍会使用它们。若改动更大而又想保留核心功能，需要同步更新 AtTheGatesAI 项目中的 C# 代码。
+
+-->
+
+
+
+<AIConfigReferences>
+	
+	
+	
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      地形                 -->
+	<!--                               -->
+	
+	<terrains>
+		
+		<HILL>TERRAIN_HILL</HILL>
+		
+		<MARSH>TERRAIN_MARSH</MARSH>
+
+		<FOREST_LEAFY>TERRAIN_FOREST_LEAFY</FOREST_LEAFY>
+		<FOREST_PINE>TERRAIN_FOREST_PINE</FOREST_PINE>
+	
+	</terrains>
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      单位                    -->
+	<!--                               -->
+	
+	<units>
+
+		<NO_PROFESSION>UNIT_NO_PROFESSION</NO_PROFESSION>
+		
+		<GATHERER>UNIT_GATHERER</GATHERER>
+		<REAPER>UNIT_REAPER</REAPER>
+		<FARMER>UNIT_FARMER</FARMER>
+		
+		<TRAPPER>UNIT_TRAPPER</TRAPPER>
+		<RANCHER>UNIT_RANCHER</RANCHER>
+
+		<DIGGER>UNIT_DIGGER</DIGGER>
+		<MINER>UNIT_MINER</MINER>
+
+		<WOOD_COLLECTOR>UNIT_WOOD_COLLECTOR</WOOD_COLLECTOR>
+		<LOGGER>UNIT_LOGGER</LOGGER>
+		
+		<EXPLORER>UNIT_EXPLORER</EXPLORER>
+		<SURVEYOR>UNIT_SURVEYOR</SURVEYOR>
+		
+		<HUNTER>UNIT_HUNTER</HUNTER>
+
+		<ARCHER>UNIT_ARCHER</ARCHER>
+		<SPEARMAN>UNIT_SPEARMAN</SPEARMAN>
+        <HORSE_ARCHER>UNIT_HORSE_ARCHER</HORSE_ARCHER>
+		
+	</units>
+
+
+	
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      建筑               -->
+	<!--                               -->
+	
+	<structures>
+		
+		<WHEAT_FARM>STRUCTURE_WHEAT_FARM_1</WHEAT_FARM>
+		<WHEAT_FARM_v2>STRUCTURE_WHEAT_FARM_2</WHEAT_FARM_v2>
+		
+		<LOGGING_CAMP>STRUCTURE_LOGGING_CAMP_1</LOGGING_CAMP>
+		
+	</structures>
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      资源                -->
+	<!--                               -->
+	
+	<resources>
+		
+		<Treasure>RESOURCE_TREASURE</Treasure>
+		
+		<Knowledge>RESOURCE_KNOWLEDGE</Knowledge>
+
+		<Food>RESOURCE_FOOD</Food>
+		<Wheat>RESOURCE_WHEAT</Wheat>
+		<Fish>RESOURCE_FISH</Fish>
+		<Cattle>RESOURCE_CATTLE</Cattle>
+		<Sheep>RESOURCE_SHEEP</Sheep>
+		
+		<Horses>RESOURCE_HORSES</Horses>
+		
+		<Iron>RESOURCE_IRON</Iron>
+		<Weapons>RESOURCE_WEAPONS</Weapons>
+		
+		<Timber>RESOURCE_TIMBER</Timber>
+		
+		<Parchment>RESOURCE_PARCHMENT</Parchment>
+		<Grapes>RESOURCE_GRAPES</Grapes>
+		<Olives>RESOURCE_OLIVES</Olives>
+	
+	</resources>
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      资源点                 -->
+	<!--                               -->
+	
+	<deposits>
+		
+		<UNKNOWN_MINERAL>DEPOSIT_UNKNOWN_MINERAL</UNKNOWN_MINERAL>
+		<UNKNOWN_ANIMAL>DEPOSIT_UNKNOWN_ANIMAL</UNKNOWN_ANIMAL>
+		<UNKNOWN_PLANT>DEPOSIT_UNKNOWN_PLANT</UNKNOWN_PLANT>
+		
+		<WHEAT>DEPOSIT_WHEAT</WHEAT>
+		<WHEAT_LARGE>DEPOSIT_WHEAT_LARGE</WHEAT_LARGE>
+		<WHEAT_VAST>DEPOSIT_WHEAT_VAST</WHEAT_VAST>
+		
+		<IRON>DEPOSIT_IRON</IRON>
+		<IRON_LARGE>DEPOSIT_IRON_LARGE</IRON_LARGE>
+		<IRON_VAST>DEPOSIT_IRON_VAST</IRON_VAST>
+
+		<BEEHIVE>DEPOSIT_BEEHIVE</BEEHIVE>
+		<BEEHIVE_LARGE>DEPOSIT_BEEHIVE_LARGE</BEEHIVE_LARGE>
+		<BEEHIVE_VAST>DEPOSIT_BEEHIVE_VAST</BEEHIVE_VAST>
+		
+	</deposits>
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      资源点类型            -->
+	<!--                               -->
+	
+	<depositTypes>
+		
+		<UNKNOWN_DEPOSIT>DEPOSIT_TYPE_SHROUD</UNKNOWN_DEPOSIT>
+		
+		<BERRIES>DEPOSIT_TYPE_BERRIES</BERRIES>
+		<WHEAT>DEPOSIT_TYPE_WHEAT</WHEAT>
+		<BEEHIVE>DEPOSIT_TYPE_BEEHIVE</BEEHIVE>
+
+	</depositTypes>
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      科技                    -->
+	<!--                               -->
+	
+	<techs>
+		
+		<!--
+		<Smithing>TECH_SMITHING</Smithing>
+	
+		<AnimalHusbandry>TECH_ANIMAL_HUSBANDRY</AnimalHusbandry>
+		<MeatCutting>TECH_MEAT_CUTTING</MeatCutting>
+		-->
+		
+	</techs>
+	
+	
+	
+</AIConfigReferences>

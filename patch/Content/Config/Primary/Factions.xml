@@ -1,16 +1,16 @@
-<!-- NOTE: The game expects the 'splinter' factions for each Roman Empire to come first. -->
+<!-- 每个罗马帝国的分裂阵营都需要排在该帝国本体之前。 -->
 <factions>
   <NPCs_Romans>
     <NPCs>
       <!--*****************************************-->
       <!--*                                       *-->
-      <!--*               NEUTRALS                *-->
+      <!--*               中立势力                *-->
       <!--*                                       *-->
       <!--*****************************************-->
       <faction>
         <ID>FACTION_NEUTRALS</ID>
-        <name>Neutrals</name>
-        <description>TODO</description>
+        <name>中立者</name>
+        <description>待补充</description>
         <duplicateFactionNamesList>
           <name>苏维比人</name>
           <name>弗里西人</name>
@@ -70,8 +70,8 @@
           <name>维克托哈利人</name>
           <name>萨利安人</name>
         </duplicateFactionNamesList>
-        <shortName>Ntr</shortName>
-        <adjective>Neutral</adjective>
+        <shortName>中立</shortName>
+        <adjective>中立</adjective>
         <leaderID>LEADER_MINOR</leaderID>
         <color>White</color>
         <flag>Images/Interface/OnMap/Flags/White</flag>
@@ -87,7 +87,7 @@
             <percentChance>100</percentChance>
           </trait>
         </traits>
-        <!-- Cities -->
+        <!-- 城市 -->
         <city>
           <placeableID>PLACEABLE_SETTLEMENT</placeableID>
           <name>小部族</name>
@@ -99,22 +99,22 @@
       </faction>
       <!--*****************************************-->
       <!--*                                       *-->
-      <!--*                BANDITS                *-->
+      <!--*                强盗                *-->
       <!--*                                       *-->
       <!--*****************************************-->
       <faction>
         <ID>FACTION_BANDITS</ID>
-        <name>Bandits</name>
-        <description>TODO</description>
+        <name>强盗</name>
+        <description>待补充</description>
         <duplicateFactionNamesList>
-          <name>Bandits 1</name>
-          <name>Bandits 2</name>
-          <name>Bandits 3</name>
-          <name>Bandits 4</name>
-          <name>Bandits 5</name>
+          <name>强盗 1</name>
+          <name>强盗 2</name>
+          <name>强盗 3</name>
+          <name>强盗 4</name>
+          <name>强盗 5</name>
         </duplicateFactionNamesList>
-        <shortName>Bnd</shortName>
-        <adjective>Bandit</adjective>
+        <shortName>强盗</shortName>
+        <adjective>强盗</adjective>
         <leaderID>LEADER_BANDIT</leaderID>
         <color>Black</color>
         <flag>Images/Interface/OnMap/Flags/Black</flag>
@@ -129,15 +129,15 @@
     <Western_Rome>
       <!--*****************************************-->
       <!--*                                       *-->
-      <!--*         WESTERN ROME - REBELS         *-->
+      <!--*         西罗马：叛军         *-->
       <!--*                                       *-->
       <!--*****************************************-->
       <faction>
         <ID>FACTION_WESTERN_ROME_REBELS</ID>
-        <name>Western Roman Rebels</name>
-        <description>TODO</description>
-        <shortName>WRR</shortName>
-        <adjective>Western Roman (R)</adjective>
+        <name>西罗马叛军</name>
+        <description>待补充</description>
+        <shortName>西罗马叛军</shortName>
+        <adjective>西罗马（叛军）</adjective>
         <leaderID>LEADER_WESTERN_ROME</leaderID>
         <color>Orange</color>
         <flag>Images/Interface/OnMap/Flags/Orange</flag>
@@ -146,7 +146,7 @@
         <defaultReligionID>RELIGION_NICENE</defaultReligionID>
         <isRomanSplinter>true</isRomanSplinter>
         <fromPopularityUnitID>UNIT_NO_PROFESSION</fromPopularityUnitID>
-        <!-- Faction Traits -->
+        <!-- 阵营特性 -->
         <traits>
           <trait>
             <factionTraitID>FACTIONTRAIT_ROMAN</factionTraitID>
@@ -156,15 +156,15 @@
       </faction>
       <!--*****************************************-->
       <!--*                                       *-->
-      <!--*      WESTERN ROME - INDEPENDENTS      *-->
+      <!--*      西罗马：独立势力      *-->
       <!--*                                       *-->
       <!--*****************************************-->
       <faction>
         <ID>FACTION_WESTERN_ROME_INDEPENDENTS</ID>
-        <name>Western Roman Independents</name>
-        <description>TODO</description>
-        <shortName>WRI</shortName>
-        <adjective>Western Roman (I)</adjective>
+        <name>西罗马独立派</name>
+        <description>待补充</description>
+        <shortName>西罗马独立派</shortName>
+        <adjective>西罗马（独立派）</adjective>
         <leaderID>LEADER_WESTERN_ROME</leaderID>
         <color>Green</color>
         <flag>Images/Interface/OnMap/Flags/Green</flag>
@@ -173,7 +173,7 @@
         <defaultReligionID>RELIGION_NICENE</defaultReligionID>
         <isRomanSplinter>true</isRomanSplinter>
         <fromPopularityUnitID>UNIT_NO_PROFESSION</fromPopularityUnitID>
-        <!-- Faction Traits -->
+        <!-- 阵营特性 -->
         <traits>
           <trait>
             <factionTraitID>FACTIONTRAIT_ROMAN</factionTraitID>
@@ -183,15 +183,15 @@
       </faction>
       <!--*****************************************-->
       <!--*                                       *-->
-      <!--*             WESTERN ROME              *-->
+      <!--*             西罗马              *-->
       <!--*                                       *-->
       <!--*****************************************-->
       <faction>
         <ID>FACTION_WESTERN_ROME</ID>
-        <name>The Western Roman Empire</name>
-        <description>TODO</description>
-        <shortName>WRm</shortName>
-        <adjective>Western Roman</adjective>
+        <name>西罗马帝国</name>
+        <description>待补充</description>
+        <shortName>西罗马</shortName>
+        <adjective>西罗马</adjective>
         <leaderID>LEADER_WESTERN_ROME</leaderID>
         <color>Red</color>
         <flag>Images/Interface/OnMap/Flags/Red</flag>
@@ -204,17 +204,17 @@
         <independentFactionID>FACTION_WESTERN_ROME_INDEPENDENTS</independentFactionID>
         <placeOnLeftSideOfMap>true</placeOnLeftSideOfMap>
         <fromPopularityUnitID>UNIT_NO_PROFESSION</fromPopularityUnitID>
-        <!-- Faction Traits -->
+        <!-- 阵营特性 -->
         <traits>
           <trait>
             <factionTraitID>FACTIONTRAIT_ROMAN</factionTraitID>
             <percentChance>100</percentChance>
           </trait>
         </traits>
-        <!-- Starting Cities -->
+        <!-- 初始城市 -->
         <city>
           <placeableID>PLACEABLE_CITY_CORE</placeableID>
-          <name>Rome</name>
+          <name>罗马</name>
           <population>5.0</population>
           <isCapital>true</isCapital>
           <unitID>UNIT_ROMAN_LEGION</unitID>
@@ -224,7 +224,7 @@
         </city>
         <city>
           <placeableID>PLACEABLE_CITY_CORE</placeableID>
-          <name>Milan</name>
+          <name>米兰</name>
           <population>5.0</population>
           <unitID>UNIT_ROMAN_LEGION</unitID>
           <unitID>UNIT_ROMAN_LEGION</unitID>
@@ -233,7 +233,7 @@
         </city>
         <city>
           <placeableID>PLACEABLE_CITY_CORE</placeableID>
-          <name>Ravenna</name>
+          <name>拉文纳</name>
           <population>3.0</population>
           <unitID>UNIT_ROMAN_LEGION</unitID>
           <unitID>UNIT_ROMAN_LEGION</unitID>
@@ -241,7 +241,7 @@
         </city>
         <city>
           <placeableID>PLACEABLE_CITY_CORE</placeableID>
-          <name>Trier</name>
+          <name>特里尔</name>
           <population>3.0</population>
           <unitID>UNIT_ROMAN_LEGION</unitID>
           <unitID>UNIT_ROMAN_LEGION</unitID>
@@ -249,7 +249,7 @@
         </city>
         <city>
           <placeableID>PLACEABLE_CITY_CORE</placeableID>
-          <name>Aquileia</name>
+          <name>阿奎莱亚</name>
           <population>2.0</population>
           <unitID>UNIT_ROMAN_LEGION</unitID>
           <unitID>UNIT_ROMAN_LEGION</unitID>
@@ -257,47 +257,47 @@
         </city>
         <city>
           <placeableID>PLACEABLE_CITY_CORE</placeableID>
-          <name>Lugdunum</name>
+          <name>卢格杜努姆</name>
           <population>2.0</population>
           <unitID>UNIT_ROMAN_LEGION</unitID>
           <unitID>UNIT_ROMAN_LEGION</unitID>
         </city>
         <city>
           <placeableID>PLACEABLE_CITY_CORE</placeableID>
-          <name>Massilia</name>
+          <name>马西利亚</name>
           <population>2.0</population>
           <unitID>UNIT_ROMAN_LEGION</unitID>
           <unitID>UNIT_ROMAN_LEGION</unitID>
         </city>
         <city>
           <placeableID>PLACEABLE_CITY_CORE</placeableID>
-          <name>Carthage</name>
+          <name>迦太基</name>
           <population>2.0</population>
           <unitID>UNIT_ROMAN_LEGION</unitID>
           <unitID>UNIT_ROMAN_LEGION</unitID>
         </city>
         <city>
           <placeableID>PLACEABLE_CITY_CORE</placeableID>
-          <name>Londinium</name>
+          <name>隆迪尼乌姆</name>
           <population>2.0</population>
           <unitID>UNIT_ROMAN_LEGION</unitID>
           <unitID>UNIT_ROMAN_LEGION</unitID>
         </city>
         <city>
           <placeableID>PLACEABLE_CITY_CORE</placeableID>
-          <name>Leptis Magna</name>
+          <name>大莱普提斯</name>
           <population>2.0</population>
           <unitID>UNIT_ROMAN_LEGION</unitID>
           <unitID>UNIT_ROMAN_LEGION</unitID>
         </city>
         <city>
           <placeableID>PLACEABLE_CITY_CORE</placeableID>
-          <name>Carthago Nova</name>
+          <name>新迦太基</name>
           <population>2.0</population>
           <unitID>UNIT_ROMAN_LEGION</unitID>
           <unitID>UNIT_ROMAN_LEGION</unitID>
         </city>
-        <!-- Starting Faction Structures -->
+        <!-- 阵营初始建筑 -->
         <placeableID>PLACEABLE_FARM_ADDS_FERTILE</placeableID>
         <placeableID>PLACEABLE_FARM_ADDS_FERTILE</placeableID>
         <placeableID>PLACEABLE_FARM_ADDS_FERTILE</placeableID>
@@ -326,15 +326,15 @@
     <Eastern_Rome>
       <!--*****************************************-->
       <!--*                                       *-->
-      <!--*         EASTERN ROME - REBELS         *-->
+      <!--*         东罗马：叛军         *-->
       <!--*                                       *-->
       <!--*****************************************-->
       <faction>
         <ID>FACTION_EASTERN_ROME_REBELS</ID>
-        <name>Eastern Roman Rebels</name>
-        <description>TODO</description>
-        <shortName>ERR</shortName>
-        <adjective>Eastern Roman (R)</adjective>
+        <name>东罗马叛军</name>
+        <description>待补充</description>
+        <shortName>东罗马叛军</shortName>
+        <adjective>东罗马（叛军）</adjective>
         <leaderID>LEADER_EASTERN_ROME</leaderID>
         <color>Maroon</color>
         <flag>Images/Interface/OnMap/Flags/Maroon</flag>
@@ -343,7 +343,7 @@
         <defaultReligionID>RELIGION_ARIAN</defaultReligionID>
         <isRomanSplinter>true</isRomanSplinter>
         <fromPopularityUnitID>UNIT_NO_PROFESSION</fromPopularityUnitID>
-        <!-- Faction Traits -->
+        <!-- 阵营特性 -->
         <traits>
           <trait>
             <factionTraitID>FACTIONTRAIT_ROMAN</factionTraitID>
@@ -353,15 +353,15 @@
       </faction>
       <!--*****************************************-->
       <!--*                                       *-->
-      <!--*      EASTERN ROME - INDEPENDENTS      *-->
+      <!--*      东罗马：独立势力      *-->
       <!--*                                       *-->
       <!--*****************************************-->
       <faction>
         <ID>FACTION_EASTERN_ROME_INDEPENDENTS</ID>
-        <name>Eastern Roman Independents</name>
-        <description>TODO</description>
-        <shortName>ERI</shortName>
-        <adjective>Eastern Roman (I)</adjective>
+        <name>东罗马独立派</name>
+        <description>待补充</description>
+        <shortName>东罗马独立派</shortName>
+        <adjective>东罗马（独立派）</adjective>
         <leaderID>LEADER_EASTERN_ROME</leaderID>
         <color>Gray</color>
         <flag>Images/Interface/OnMap/Flags/Gray</flag>
@@ -370,7 +370,7 @@
         <defaultReligionID>RELIGION_ARIAN</defaultReligionID>
         <isRomanSplinter>true</isRomanSplinter>
         <fromPopularityUnitID>UNIT_NO_PROFESSION</fromPopularityUnitID>
-        <!-- Faction Traits -->
+        <!-- 阵营特性 -->
         <traits>
           <trait>
             <factionTraitID>FACTIONTRAIT_ROMAN</factionTraitID>
@@ -380,15 +380,15 @@
       </faction>
       <!--*****************************************-->
       <!--*                                       *-->
-      <!--*              EASTERN ROME             *-->
+      <!--*              东罗马             *-->
       <!--*                                       *-->
       <!--*****************************************-->
       <faction>
         <ID>FACTION_EASTERN_ROME</ID>
-        <name>The Eastern Roman Empire</name>
-        <description>TODO</description>
-        <shortName>ERm</shortName>
-        <adjective>Eastern Roman</adjective>
+        <name>东罗马帝国</name>
+        <description>待补充</description>
+        <shortName>东罗马</shortName>
+        <adjective>东罗马</adjective>
         <leaderID>LEADER_EASTERN_ROME</leaderID>
         <color>Purple</color>
         <flag>Images/Interface/OnMap/Flags/Purple</flag>
@@ -400,17 +400,17 @@
         <rebelFactionID>FACTION_EASTERN_ROME_REBELS</rebelFactionID>
         <independentFactionID>FACTION_EASTERN_ROME_INDEPENDENTS</independentFactionID>
         <fromPopularityUnitID>UNIT_NO_PROFESSION</fromPopularityUnitID>
-        <!-- Faction Traits -->
+        <!-- 阵营特性 -->
         <traits>
           <trait>
             <factionTraitID>FACTIONTRAIT_ROMAN</factionTraitID>
             <percentChance>100</percentChance>
           </trait>
         </traits>
-        <!-- Starting Cities -->
+        <!-- 初始城市 -->
         <city>
           <placeableID>PLACEABLE_CITY_CORE</placeableID>
-          <name>Constantinople</name>
+          <name>君士坦丁堡</name>
           <population>4.0</population>
           <isCapital>true</isCapital>
           <unitID>UNIT_ROMAN_LEGION</unitID>
@@ -421,7 +421,7 @@
         </city>
         <city>
           <placeableID>PLACEABLE_CITY_CORE</placeableID>
-          <name>Athens</name>
+          <name>雅典</name>
           <population>3.0</population>
           <unitID>UNIT_ROMAN_LEGION</unitID>
           <unitID>UNIT_ROMAN_LEGION</unitID>
@@ -429,7 +429,7 @@
         </city>
         <city>
           <placeableID>PLACEABLE_CITY_CORE</placeableID>
-          <name>Damascus</name>
+          <name>大马士革</name>
           <population>4.0</population>
           <unitID>UNIT_ROMAN_LEGION</unitID>
           <unitID>UNIT_ROMAN_LEGION</unitID>
@@ -438,7 +438,7 @@
         </city>
         <city>
           <placeableID>PLACEABLE_CITY_CORE</placeableID>
-          <name>Pergamum</name>
+          <name>帕加马</name>
           <population>3.0</population>
           <unitID>UNIT_ROMAN_LEGION</unitID>
           <unitID>UNIT_ROMAN_LEGION</unitID>
@@ -446,7 +446,7 @@
         </city>
         <city>
           <placeableID>PLACEABLE_CITY_CORE</placeableID>
-          <name>Smyrna</name>
+          <name>士麦那</name>
           <population>3.0</population>
           <unitID>UNIT_ROMAN_LEGION</unitID>
           <unitID>UNIT_ROMAN_LEGION</unitID>
@@ -454,7 +454,7 @@
         </city>
         <city>
           <placeableID>PLACEABLE_CITY_CORE</placeableID>
-          <name>Alexandria</name>
+          <name>亚历山大里亚</name>
           <population>5.0</population>
           <unitID>UNIT_ROMAN_LEGION</unitID>
           <unitID>UNIT_ROMAN_LEGION</unitID>
@@ -463,40 +463,40 @@
         </city>
         <city>
           <placeableID>PLACEABLE_CITY_CORE</placeableID>
-          <name>Corinth</name>
+          <name>科林斯</name>
           <population>2.0</population>
           <unitID>UNIT_ROMAN_LEGION</unitID>
           <unitID>UNIT_ROMAN_LEGION</unitID>
         </city>
         <city>
           <placeableID>PLACEABLE_CITY_CORE</placeableID>
-          <name>Antioch</name>
+          <name>安条克</name>
           <population>2.0</population>
           <unitID>UNIT_ROMAN_LEGION</unitID>
           <unitID>UNIT_ROMAN_LEGION</unitID>
         </city>
         <city>
           <placeableID>PLACEABLE_CITY_CORE</placeableID>
-          <name>Ephesus</name>
+          <name>以弗所</name>
           <population>2.0</population>
           <unitID>UNIT_ROMAN_LEGION</unitID>
           <unitID>UNIT_ROMAN_LEGION</unitID>
         </city>
         <city>
           <placeableID>PLACEABLE_CITY_CORE</placeableID>
-          <name>Jerusalem</name>
+          <name>耶路撒冷</name>
           <population>2.0</population>
           <unitID>UNIT_ROMAN_LEGION</unitID>
           <unitID>UNIT_ROMAN_LEGION</unitID>
         </city>
         <city>
           <placeableID>PLACEABLE_CITY_CORE</placeableID>
-          <name>Sirmium</name>
+          <name>锡尔米乌姆</name>
           <population>2.0</population>
           <unitID>UNIT_ROMAN_LEGION</unitID>
           <unitID>UNIT_ROMAN_LEGION</unitID>
         </city>
-        <!-- Starting Faction Structures -->
+        <!-- 阵营初始建筑 -->
         <placeableID>PLACEABLE_FARM_ADDS_FERTILE</placeableID>
         <placeableID>PLACEABLE_FARM_ADDS_FERTILE</placeableID>
         <placeableID>PLACEABLE_FARM_ADDS_FERTILE</placeableID>
@@ -527,15 +527,15 @@
   <Tribes>
     <!--*****************************************-->
     <!--*                                       *-->
-    <!--*               THE GOTHS               *-->
+    <!--*               哥特人               *-->
     <!--*                                       *-->
     <!--*****************************************-->
     <faction>
       <ID>FACTION_GOTHS</ID>
-      <name>The Goths</name>
+      <name>哥特人</name>
       <description>TEXT.Faction.FactionTraitDescription.Goths</description>
-      <shortName>Gth</shortName>
-      <adjective>Gothic</adjective>
+      <shortName>哥特</shortName>
+      <adjective>哥特</adjective>
       <isPlayable>true</isPlayable>
       <leaderID>LEADER_ALARIC</leaderID>
       <color>Blue</color>
@@ -548,14 +548,14 @@
       <fromPopularityUnitID>UNIT_NO_PROFESSION</fromPopularityUnitID>
       <cityMovementRate>1</cityMovementRate>
       <romanSatelliteMustBeInRegion>true</romanSatelliteMustBeInRegion>
-      <!-- Faction Traits 
+      <!-- 阵营特性 
         <traits>
             <trait>
                 <factionTraitID>FACTIONTRAIT_GOTHS</factionTraitID>
                 <percentChance>100</percentChance>
             </trait>
         </traits>-->
-      <!-- Resources Per Turn -->
+      <!-- 每回合资源 -->
       <resource>
         <resourceID>RESOURCE_FAME</resourceID>
         <freeNumPerTurn>4</freeNumPerTurn>
@@ -568,7 +568,7 @@
         <resourceID>RESOURCE_KNOWLEDGE</resourceID>
         <freeNumPerTurn>4</freeNumPerTurn>
       </resource>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resource>
         <resourceID>RESOURCE_FOOD</resourceID>
         <startingNum>10</startingNum>
@@ -589,18 +589,18 @@
         <resourceID>RESOURCE_TIMBER</resourceID>
         <startingNum>0</startingNum>
       </resource>
-      <!-- Cities -->
+      <!-- 城市 -->
       <city>
         <placeableID>PLACEABLE_SETTLEMENT</placeableID>
-        <name>The Goths</name>
+        <name>哥特人</name>
         <isCapital>true</isCapital>
         <unitID>UNIT_NO_PROFESSION</unitID>
         <unitID>UNIT_NO_PROFESSION</unitID>
         <unitID>UNIT_NO_PROFESSION</unitID>
       </city>
-      <!-- Nearby Roman Structures -->
+      <!-- 附近的罗马建筑 -->
       <nearbyRomanPlaceableID>PLACEABLE_ROMAN_FORT</nearbyRomanPlaceableID>
-      <!-- Nearby Zone Traits -->
+      <!-- 附近区域的特性 -->
       <zoneTrait>
         <ID>TRAIT_START_LOCATION_FOOD</ID>
         <validRing>0</validRing>
@@ -627,15 +627,15 @@
     </faction>
     <!--*****************************************-->
     <!--*                                       *-->
-    <!--*                THE HUNS               *-->
+    <!--*                匈人               *-->
     <!--*                                       *-->
     <!--*****************************************-->
     <faction>
       <ID>FACTION_HUNS</ID>
-      <name>The Huns</name>
+      <name>匈人</name>
       <description>TEXT.Faction.FactionTraitDescription.Huns</description>
-      <shortName>Hun</shortName>
-      <adjective>Hunnic</adjective>
+      <shortName>匈人</shortName>
+      <adjective>匈人</adjective>
       <isPlayable>true</isPlayable>
       <leaderID>LEADER_ATTILA</leaderID>
       <color>Yellow</color>
@@ -647,7 +647,7 @@
       <fromPopularityUnitID>UNIT_NO_PROFESSION</fromPopularityUnitID>
       <cityMovementRate>1</cityMovementRate>
       <romanSatelliteMustBeInRegion>true</romanSatelliteMustBeInRegion>
-      <!-- Faction Traits -->
+      <!-- 阵营特性 -->
       <cannotOwnStructures>true</cannotOwnStructures>
       <startsWithUnitID>UNIT_HORSE_ARCHER</startsWithUnitID>
       <startsWithTechID>UNIT_HORSE_ARCHER</startsWithTechID>
@@ -663,16 +663,16 @@
       <cannotResearchTechID>UNIT_TRADER</cannotResearchTechID>
       <traits>
         <!--<trait>-->
-        <!--<factionTraitID>FACTIONTRAIT_HUNS</factionTraitID>-->
-        <!--<percentChance>100</percentChance>-->
+        <!-- 已停用的匈人派系特性示例。原特性编号 FACTIONTRAIT_HUNS 未在游戏中注册。 -->
+        <!-- 这个旧示例将获得上述派系特性的概率设为 100%。该特性未注册，此概率不生效。 -->
         <!--</trait>-->
         <trait>
           <factionTraitID>FACTIONTRAIT_HORSEMEN</factionTraitID>
           <percentChance>100</percentChance>
-          <!--<ignoreIfHuman>true</ignoreIfHuman>-->
+          <!-- 旧示例以 ignoreIfHuman=true 表示玩家控制该派系时跳过此特性。当前游戏不支持此字段。 -->
         </trait>
       </traits>
-      <!-- Resources Per Turn -->
+      <!-- 每回合资源 -->
       <resource>
         <resourceID>RESOURCE_FAME</resourceID>
         <freeNumPerTurn>4</freeNumPerTurn>
@@ -685,7 +685,7 @@
         <resourceID>RESOURCE_KNOWLEDGE</resourceID>
         <freeNumPerTurn>4</freeNumPerTurn>
       </resource>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resource>
         <resourceID>RESOURCE_FOOD</resourceID>
         <startingNum>10</startingNum>
@@ -706,18 +706,18 @@
         <resourceID>RESOURCE_TIMBER</resourceID>
         <startingNum>0</startingNum>
       </resource>
-      <!-- Cities -->
+      <!-- 城市 -->
       <city>
         <placeableID>PLACEABLE_SETTLEMENT</placeableID>
-        <name>The Huns</name>
+        <name>匈人</name>
         <isCapital>true</isCapital>
         <unitID>UNIT_NO_PROFESSION</unitID>
         <unitID>UNIT_NO_PROFESSION</unitID>
         <unitID>UNIT_NO_PROFESSION</unitID>
       </city>
-      <!-- Nearby Roman Structures -->
+      <!-- 附近的罗马建筑 -->
       <nearbyRomanPlaceableID>PLACEABLE_ROMAN_FORT</nearbyRomanPlaceableID>
-      <!-- Nearby Zone Traits -->
+      <!-- 附近区域的特性 -->
       <zoneTrait>
         <ID>TRAIT_START_LOCATION_FOOD</ID>
         <validRing>0</validRing>
@@ -744,15 +744,15 @@
     </faction>
     <!--*****************************************-->
     <!--*                                       *-->
-    <!--*              THE VANDALS              *-->
+    <!--*              汪达尔人              *-->
     <!--*                                       *-->
     <!--*****************************************-->
     <faction>
       <ID>FACTION_VANDALS</ID>
-      <name>The Vandals</name>
+      <name>汪达尔人</name>
       <description>TEXT.Faction.FactionTraitDescription.Vandals</description>
-      <shortName>Vdl</shortName>
-      <adjective>Vandal</adjective>
+      <shortName>汪达尔</shortName>
+      <adjective>汪达尔</adjective>
       <isPlayable>true</isPlayable>
       <leaderID>LEADER_GENSERIC</leaderID>
       <color>Silver</color>
@@ -763,7 +763,7 @@
       <fromPopularityUnitID>UNIT_NO_PROFESSION</fromPopularityUnitID>
       <cityMovementRate>1</cityMovementRate>
       <romanSatelliteMustBeInRegion>true</romanSatelliteMustBeInRegion>
-      <!-- Faction Traits -->
+      <!-- 阵营特性 -->
       <hasPermanentAllianceWithRome>true</hasPermanentAllianceWithRome>
       <romanGiftMinTurns>24</romanGiftMinTurns>
       <romanGiftMaxTurns>36</romanGiftMaxTurns>
@@ -777,16 +777,16 @@
       </romanGiftPossibility>
       <traits>
         <!--<trait>-->
-        <!--<factionTraitID>FACTIONTRAIT_VANDALS</factionTraitID>-->
-        <!--<percentChance>100</percentChance>-->
+        <!-- 已停用的汪达尔人派系特性示例。原特性编号 FACTIONTRAIT_VANDALS 未在游戏中注册。 -->
+        <!-- 这个旧示例将获得上述派系特性的概率设为 100%。该特性未注册，此概率不生效。 -->
         <!--</trait>-->
         <trait>
           <factionTraitID>FACTIONTRAIT_MARITIME</factionTraitID>
           <percentChance>100</percentChance>
-          <!--<ignoreIfHuman>true</ignoreIfHuman>-->
+          <!-- 旧示例以 ignoreIfHuman=true 表示玩家控制该派系时跳过此特性。当前游戏不支持此字段。 -->
         </trait>
       </traits>
-      <!-- Resources Per Turn -->
+      <!-- 每回合资源 -->
       <resource>
         <resourceID>RESOURCE_FAME</resourceID>
         <freeNumPerTurn>4</freeNumPerTurn>
@@ -799,7 +799,7 @@
         <resourceID>RESOURCE_KNOWLEDGE</resourceID>
         <freeNumPerTurn>4</freeNumPerTurn>
       </resource>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resource>
         <resourceID>RESOURCE_FOOD</resourceID>
         <startingNum>10</startingNum>
@@ -820,18 +820,18 @@
         <resourceID>RESOURCE_TIMBER</resourceID>
         <startingNum>0</startingNum>
       </resource>
-      <!-- Cities -->
+      <!-- 城市 -->
       <city>
         <placeableID>PLACEABLE_SETTLEMENT</placeableID>
-        <name>The Vandals</name>
+        <name>汪达尔人</name>
         <isCapital>true</isCapital>
         <unitID>UNIT_NO_PROFESSION</unitID>
         <unitID>UNIT_NO_PROFESSION</unitID>
         <unitID>UNIT_NO_PROFESSION</unitID>
       </city>
-      <!-- Nearby Roman Structures -->
+      <!-- 附近的罗马建筑 -->
       <nearbyRomanPlaceableID>PLACEABLE_ROMAN_FORT</nearbyRomanPlaceableID>
-      <!-- Nearby Zone Traits -->
+      <!-- 附近区域的特性 -->
       <zoneTrait>
         <ID>TRAIT_START_LOCATION_FOOD</ID>
         <validRing>0</validRing>
@@ -858,15 +858,15 @@
     </faction>
     <!--*****************************************-->
     <!--*                                       *-->
-    <!--*              THE ALEMANNI             *-->
+    <!--*              阿勒曼尼人             *-->
     <!--*                                       *-->
     <!--*****************************************-->
     <faction>
       <ID>FACTION_ALEMANNI</ID>
-      <name>The Alemanni</name>
+      <name>阿勒曼尼人</name>
       <description>TEXT.Faction.FactionTraitDescription.Alemanni</description>
-      <shortName>Alm</shortName>
-      <adjective>Alemanni</adjective>
+      <shortName>阿勒曼尼</shortName>
+      <adjective>阿勒曼尼人</adjective>
       <isPlayable>true</isPlayable>
       <leaderID>LEADER_KROKUS</leaderID>
       <color>Orange</color>
@@ -877,7 +877,7 @@
       <fromPopularityUnitID>UNIT_NO_PROFESSION</fromPopularityUnitID>
       <cityMovementRate>1</cityMovementRate>
       <romanSatelliteMustBeInRegion>true</romanSatelliteMustBeInRegion>
-      <!-- Faction Traits -->
+      <!-- 阵营特性 -->
       <resourceProductionMod>
         <resourceID>RESOURCE_FAME</resourceID>
         <num100>-50</num100>
@@ -980,11 +980,11 @@
       </noClansCanHaveTrait>
       <!--<traits>-->
       <!--<trait>-->
-      <!--<factionTraitID>FACTIONTRAIT_ALEMANNI</factionTraitID>-->
-      <!--<percentChance>100</percentChance>-->
+      <!-- 已停用的阿勒曼尼人派系特性示例。原特性编号 FACTIONTRAIT_ALEMANNI 未在游戏中注册。 -->
+      <!-- 这个旧示例将获得上述派系特性的概率设为 100%。该特性未注册，此概率不生效。 -->
       <!--</trait>-->
       <!--</traits>-->
-      <!-- Resources Per Turn -->
+      <!-- 每回合资源 -->
       <resource>
         <resourceID>RESOURCE_FAME</resourceID>
         <freeNumPerTurn>4</freeNumPerTurn>
@@ -997,7 +997,7 @@
         <resourceID>RESOURCE_KNOWLEDGE</resourceID>
         <freeNumPerTurn>4</freeNumPerTurn>
       </resource>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resource>
         <resourceID>RESOURCE_FOOD</resourceID>
         <startingNum>10</startingNum>
@@ -1018,18 +1018,18 @@
         <resourceID>RESOURCE_TIMBER</resourceID>
         <startingNum>0</startingNum>
       </resource>
-      <!-- Cities -->
+      <!-- 城市 -->
       <city>
         <placeableID>PLACEABLE_SETTLEMENT</placeableID>
-        <name>The Alemanni</name>
+        <name>阿勒曼尼人</name>
         <isCapital>true</isCapital>
         <unitID>UNIT_NO_PROFESSION</unitID>
         <unitID>UNIT_NO_PROFESSION</unitID>
         <unitID>UNIT_NO_PROFESSION</unitID>
       </city>
-      <!-- Nearby Roman Structures -->
+      <!-- 附近的罗马建筑 -->
       <nearbyRomanPlaceableID>PLACEABLE_ROMAN_FORT</nearbyRomanPlaceableID>
-      <!-- Nearby Zone Traits -->
+      <!-- 附近区域的特性 -->
       <zoneTrait>
         <ID>TRAIT_START_LOCATION_FOOD</ID>
         <validRing>0</validRing>
@@ -1056,15 +1056,15 @@
     </faction>
     <!--*****************************************-->
     <!--*                                       *-->
-    <!--*               THE PICTS               *-->
+    <!--*               皮克特人               *-->
     <!--*                                       *-->
     <!--*****************************************-->
     <faction>
       <ID>FACTION_PICTS</ID>
-      <name>The Picts</name>
+      <name>皮克特人</name>
       <description>TEXT.Faction.FactionTraitDescription.Picts</description>
-      <shortName>Pct</shortName>
-      <adjective>Pictish</adjective>
+      <shortName>皮克特</shortName>
+      <adjective>皮克特</adjective>
       <isPlayable>true</isPlayable>
       <leaderID>LEADER_DREST</leaderID>
       <color>Green</color>
@@ -1076,14 +1076,14 @@
       <fromPopularityUnitID>UNIT_NO_PROFESSION</fromPopularityUnitID>
       <cityMovementRate>1</cityMovementRate>
       <romanSatelliteMustBeInRegion>true</romanSatelliteMustBeInRegion>
-      <!-- Faction Traits -->
+      <!-- 阵营特性 -->
       <!--<traits>-->
       <!--<trait>-->
-      <!--<factionTraitID>FACTIONTRAIT_PICTS</factionTraitID>-->
-      <!--<percentChance>100</percentChance>-->
+      <!-- 已停用的皮克特人派系特性示例。原特性编号 FACTIONTRAIT_PICTS 未在游戏中注册。 -->
+      <!-- 这个旧示例将获得上述派系特性的概率设为 100%。该特性未注册，此概率不生效。 -->
       <!--</trait>-->
       <!--</traits>-->
-      <!-- Resources Per Turn -->
+      <!-- 每回合资源 -->
       <resource>
         <resourceID>RESOURCE_FAME</resourceID>
         <freeNumPerTurn>4</freeNumPerTurn>
@@ -1092,7 +1092,7 @@
         <resourceID>RESOURCE_KNOWLEDGE</resourceID>
         <freeNumPerTurn>4</freeNumPerTurn>
       </resource>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resource>
         <resourceID>RESOURCE_FOOD</resourceID>
         <startingNum>30</startingNum>
@@ -1113,10 +1113,10 @@
         <resourceID>RESOURCE_TIMBER</resourceID>
         <startingNum>0</startingNum>
       </resource>
-      <!-- Cities -->
+      <!-- 城市 -->
       <city>
         <placeableID>PLACEABLE_SETTLEMENT</placeableID>
-        <name>The Picts</name>
+        <name>皮克特人</name>
         <isCapital>true</isCapital>
         <unitID>UNIT_NO_PROFESSION</unitID>
         <unitID>UNIT_NO_PROFESSION</unitID>
@@ -1127,9 +1127,9 @@
         <unitID>UNIT_NO_PROFESSION</unitID>
         <unitID>UNIT_NO_PROFESSION</unitID>
       </city>
-      <!-- Nearby Roman Structures -->
+      <!-- 附近的罗马建筑 -->
       <nearbyRomanPlaceableID>PLACEABLE_ROMAN_FORT</nearbyRomanPlaceableID>
-      <!-- Nearby Zone Traits -->
+      <!-- 附近区域的特性 -->
       <zoneTrait>
         <ID>TRAIT_START_LOCATION_FOOD</ID>
         <validRing>0</validRing>
@@ -1156,15 +1156,15 @@
     </faction>
     <!--*****************************************-->
     <!--*                                       *-->
-    <!--*             THE LOMBARDS              *-->
+    <!--*             伦巴第人              *-->
     <!--*                                       *-->
     <!--*****************************************-->
     <faction>
       <ID>FACTION_LOMBARDS</ID>
-      <name>The Lombards</name>
+      <name>伦巴第人</name>
       <description>TEXT.Faction.FactionTraitDescription.Lombards</description>
-      <shortName>Lmb</shortName>
-      <adjective>Lombardian</adjective>
+      <shortName>伦巴第</shortName>
+      <adjective>伦巴第</adjective>
       <isPlayable>true</isPlayable>
       <leaderID>LEADER_ALBOIN</leaderID>
       <color>Pink</color>
@@ -1175,7 +1175,7 @@
       <fromPopularityUnitID>UNIT_NO_PROFESSION</fromPopularityUnitID>
       <cityMovementRate>1</cityMovementRate>
       <romanSatelliteMustBeInRegion>true</romanSatelliteMustBeInRegion>
-      <!-- Faction Traits -->
+      <!-- 阵营特性 -->
       <startsWithDepositsIdentified>true</startsWithDepositsIdentified>
       <cannotTrainUnitID>UNIT_HUNTER</cannotTrainUnitID>
       <cannotTrainUnitID>UNIT_GATHERER</cannotTrainUnitID>
@@ -1184,7 +1184,7 @@
       <cannotTrainUnitID>UNIT_DIGGER</cannotTrainUnitID>
       <cannotTrainUnitID>UNIT_WOOD_COLLECTOR</cannotTrainUnitID>
       <cannotResearchTechID>UNIT_TRAPPER</cannotResearchTechID>
-      <!-- Resources Per Turn -->
+      <!-- 每回合资源 -->
       <resource>
         <resourceID>RESOURCE_FAME</resourceID>
         <freeNumPerTurn>4</freeNumPerTurn>
@@ -1197,7 +1197,7 @@
         <resourceID>RESOURCE_KNOWLEDGE</resourceID>
         <freeNumPerTurn>4</freeNumPerTurn>
       </resource>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resource>
         <resourceID>RESOURCE_FOOD</resourceID>
         <startingNum>40</startingNum>
@@ -1218,18 +1218,18 @@
         <resourceID>RESOURCE_TIMBER</resourceID>
         <startingNum>0</startingNum>
       </resource>
-      <!-- Cities -->
+      <!-- 城市 -->
       <city>
         <placeableID>PLACEABLE_SETTLEMENT</placeableID>
-        <name>The Lombards</name>
+        <name>伦巴第人</name>
         <isCapital>true</isCapital>
         <unitID>UNIT_NO_PROFESSION</unitID>
         <unitID>UNIT_NO_PROFESSION</unitID>
         <unitID>UNIT_NO_PROFESSION</unitID>
       </city>
-      <!-- Nearby Roman Structures -->
+      <!-- 附近的罗马建筑 -->
       <nearbyRomanPlaceableID>PLACEABLE_ROMAN_FORT</nearbyRomanPlaceableID>
-      <!-- Nearby Zone Traits -->
+      <!-- 附近区域的特性 -->
       <zoneTrait>
         <ID>TRAIT_START_LOCATION_FOOD</ID>
         <validRing>0</validRing>
@@ -1256,15 +1256,15 @@
     </faction>
     <!--*****************************************-->
     <!--*                                       *-->
-    <!--*              THE FRANKS               *-->
+    <!--*              法兰克人               *-->
     <!--*                                       *-->
     <!--*****************************************-->
     <faction>
       <ID>FACTION_FRANKS</ID>
-      <name>The Franks</name>
+      <name>法兰克人</name>
       <description>TEXT.Faction.FactionTraitDescription.Franks</description>
-      <shortName>Frk</shortName>
-      <adjective>Frankish</adjective>
+      <shortName>法兰克</shortName>
+      <adjective>法兰克</adjective>
       <isPlayable>true</isPlayable>
       <leaderID>LEADER_CLOVIS</leaderID>
       <color>LightBlue</color>
@@ -1275,16 +1275,16 @@
       <fromPopularityUnitID>UNIT_NO_PROFESSION</fromPopularityUnitID>
       <cityMovementRate>1</cityMovementRate>
       <romanSatelliteMustBeInRegion>true</romanSatelliteMustBeInRegion>
-      <!-- Faction Traits -->
+      <!-- 阵营特性 -->
       <clanMoodChange>1</clanMoodChange>
       <permanentWarAgainstOtherReligions>true</permanentWarAgainstOtherReligions>
       <!--<traits>-->
       <!--<trait>-->
-      <!--<factionTraitID>FACTIONTRAIT_FRANKS</factionTraitID>-->
-      <!--<percentChance>100</percentChance>-->
+      <!-- 已停用的法兰克人派系特性示例。原特性编号 FACTIONTRAIT_FRANKS 未在游戏中注册。 -->
+      <!-- 这个旧示例将获得上述派系特性的概率设为 100%。该特性未注册，此概率不生效。 -->
       <!--</trait>-->
       <!--</traits>-->
-      <!-- Resources Per Turn -->
+      <!-- 每回合资源 -->
       <resource>
         <resourceID>RESOURCE_FAME</resourceID>
         <freeNumPerTurn>4</freeNumPerTurn>
@@ -1297,7 +1297,7 @@
         <resourceID>RESOURCE_KNOWLEDGE</resourceID>
         <freeNumPerTurn>4</freeNumPerTurn>
       </resource>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resource>
         <resourceID>RESOURCE_FOOD</resourceID>
         <startingNum>10</startingNum>
@@ -1318,18 +1318,18 @@
         <resourceID>RESOURCE_TIMBER</resourceID>
         <startingNum>0</startingNum>
       </resource>
-      <!-- Cities -->
+      <!-- 城市 -->
       <city>
         <placeableID>PLACEABLE_SETTLEMENT</placeableID>
-        <name>The Franks</name>
+        <name>法兰克人</name>
         <isCapital>true</isCapital>
         <unitID>UNIT_NO_PROFESSION</unitID>
         <unitID>UNIT_NO_PROFESSION</unitID>
         <unitID>UNIT_NO_PROFESSION</unitID>
       </city>
-      <!-- Nearby Roman Structures -->
+      <!-- 附近的罗马建筑 -->
       <nearbyRomanPlaceableID>PLACEABLE_ROMAN_FORT</nearbyRomanPlaceableID>
-      <!-- Nearby Zone Traits -->
+      <!-- 附近区域的特性 -->
       <zoneTrait>
         <ID>TRAIT_START_LOCATION_FOOD</ID>
         <validRing>0</validRing>
@@ -1356,15 +1356,15 @@
     </faction>
     <!--*****************************************-->
     <!--*                                       *-->
-    <!--*               THE SLAVS               *-->
+    <!--*               斯拉夫人               *-->
     <!--*                                       *-->
     <!--*****************************************-->
     <faction>
       <ID>FACTION_SLAVS</ID>
-      <name>The Slavs</name>
+      <name>斯拉夫人</name>
       <description>TEXT.Faction.FactionTraitDescription.Slavs</description>
-      <shortName>Slv</shortName>
-      <adjective>Slavic</adjective>
+      <shortName>斯拉夫</shortName>
+      <adjective>斯拉夫</adjective>
       <isPlayable>true</isPlayable>
       <leaderID>LEADER_SAMO</leaderID>
       <color>Lime</color>
@@ -1375,15 +1375,15 @@
       <fromPopularityUnitID>UNIT_NO_PROFESSION</fromPopularityUnitID>
       <cityMovementRate>1</cityMovementRate>
       <romanSatelliteMustBeInRegion>true</romanSatelliteMustBeInRegion>
-      <!-- Faction Traits -->
+      <!-- 阵营特性 -->
       <isSupplyOnlyNeededInEnemyBorders>true</isSupplyOnlyNeededInEnemyBorders>
       <!--<traits>-->
       <!--<trait>-->
-      <!--<factionTraitID>FACTIONTRAIT_SLAVS</factionTraitID>-->
-      <!--<percentChance>100</percentChance>-->
+      <!-- 已停用的斯拉夫人派系特性示例。原特性编号 FACTIONTRAIT_SLAVS 未在游戏中注册。 -->
+      <!-- 这个旧示例将获得上述派系特性的概率设为 100%。该特性未注册，此概率不生效。 -->
       <!--</trait>-->
       <!--</traits>-->
-      <!-- Resources Per Turn -->
+      <!-- 每回合资源 -->
       <resource>
         <resourceID>RESOURCE_FAME</resourceID>
         <freeNumPerTurn>4</freeNumPerTurn>
@@ -1396,7 +1396,7 @@
         <resourceID>RESOURCE_KNOWLEDGE</resourceID>
         <freeNumPerTurn>4</freeNumPerTurn>
       </resource>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resource>
         <resourceID>RESOURCE_FOOD</resourceID>
         <startingNum>10</startingNum>
@@ -1417,18 +1417,18 @@
         <resourceID>RESOURCE_TIMBER</resourceID>
         <startingNum>0</startingNum>
       </resource>
-      <!-- Cities -->
+      <!-- 城市 -->
       <city>
         <placeableID>PLACEABLE_SETTLEMENT</placeableID>
-        <name>The Slavs</name>
+        <name>斯拉夫人</name>
         <isCapital>true</isCapital>
         <unitID>UNIT_NO_PROFESSION</unitID>
         <unitID>UNIT_NO_PROFESSION</unitID>
         <unitID>UNIT_NO_PROFESSION</unitID>
       </city>
-      <!-- Nearby Roman Structures -->
+      <!-- 附近的罗马建筑 -->
       <nearbyRomanPlaceableID>PLACEABLE_ROMAN_FORT</nearbyRomanPlaceableID>
-      <!-- Nearby Zone Traits -->
+      <!-- 附近区域的特性 -->
       <zoneTrait>
         <ID>TRAIT_START_LOCATION_FOOD</ID>
         <validRing>0</validRing>
@@ -1455,15 +1455,15 @@
     </faction>
     <!--*****************************************-->
     <!--*                                       *-->
-    <!--*              THE SAXONS               *-->
+    <!--*              撒克逊人               *-->
     <!--*                                       *-->
     <!--*****************************************-->
     <faction>
       <ID>FACTION_SAXONS</ID>
-      <name>The Saxons</name>
+      <name>撒克逊人</name>
       <description>TEXT.Faction.FactionTraitDescription.Saxons</description>
-      <shortName>Sxn</shortName>
-      <adjective>Saxon</adjective>
+      <shortName>撒克逊</shortName>
+      <adjective>撒克逊</adjective>
       <isPlayable>true</isPlayable>
       <leaderID>LEADER_CERDIC</leaderID>
       <color>Orange</color>
@@ -1474,22 +1474,22 @@
       <fromPopularityUnitID>UNIT_NO_PROFESSION</fromPopularityUnitID>
       <cityMovementRate>1</cityMovementRate>
       <romanSatelliteMustBeInRegion>true</romanSatelliteMustBeInRegion>
-      <!-- Faction Traits -->
+      <!-- 阵营特性 -->
       <startsWithUnitID>UNIT_GALLEY</startsWithUnitID>
       <isStartAlwaysNextToOcean>true</isStartAlwaysNextToOcean>
       <isGoodyHutBonusDoubled>true</isGoodyHutBonusDoubled>
       <traits>
         <!--<trait>-->
-        <!--<factionTraitID>FACTIONTRAIT_SAXONS</factionTraitID>-->
-        <!--<percentChance>100</percentChance>-->
+        <!-- 已停用的撒克逊人派系特性示例。原特性编号 FACTIONTRAIT_SAXONS 未在游戏中注册。 -->
+        <!-- 这个旧示例将获得上述派系特性的概率设为 100%。该特性未注册，此概率不生效。 -->
         <!--</trait>-->
         <trait>
           <factionTraitID>FACTIONTRAIT_MARITIME</factionTraitID>
           <percentChance>100</percentChance>
-          <!--<ignoreIfHuman>true</ignoreIfHuman>-->
+          <!-- 旧示例以 ignoreIfHuman=true 表示玩家控制该派系时跳过此特性。当前游戏不支持此字段。 -->
         </trait>
       </traits>
-      <!-- Resources Per Turn -->
+      <!-- 每回合资源 -->
       <resource>
         <resourceID>RESOURCE_FAME</resourceID>
         <freeNumPerTurn>4</freeNumPerTurn>
@@ -1502,7 +1502,7 @@
         <resourceID>RESOURCE_KNOWLEDGE</resourceID>
         <freeNumPerTurn>4</freeNumPerTurn>
       </resource>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resource>
         <resourceID>RESOURCE_FOOD</resourceID>
         <startingNum>10</startingNum>
@@ -1523,18 +1523,18 @@
         <resourceID>RESOURCE_TIMBER</resourceID>
         <startingNum>0</startingNum>
       </resource>
-      <!-- Cities -->
+      <!-- 城市 -->
       <city>
         <placeableID>PLACEABLE_SETTLEMENT</placeableID>
-        <name>The Saxons</name>
+        <name>撒克逊人</name>
         <isCapital>true</isCapital>
         <unitID>UNIT_NO_PROFESSION</unitID>
         <unitID>UNIT_NO_PROFESSION</unitID>
         <unitID>UNIT_NO_PROFESSION</unitID>
       </city>
-      <!-- Nearby Roman Structures -->
+      <!-- 附近的罗马建筑 -->
       <nearbyRomanPlaceableID>PLACEABLE_ROMAN_FORT</nearbyRomanPlaceableID>
-      <!-- Nearby Zone Traits -->
+      <!-- 附近区域的特性 -->
       <zoneTrait>
         <ID>TRAIT_START_LOCATION_FOOD</ID>
         <validRing>0</validRing>
@@ -1561,15 +1561,15 @@
     </faction>
     <!--*****************************************-->
     <!--*                                       *-->
-    <!--*               THE AVARS               *-->
+    <!--*               阿瓦尔人               *-->
     <!--*                                       *-->
     <!--*****************************************-->
     <faction>
       <ID>FACTION_AVARS</ID>
-      <name>The Avars</name>
+      <name>阿瓦尔人</name>
       <description>TEXT.Faction.FactionTraitDescription.Avars</description>
-      <shortName>Avr</shortName>
-      <adjective>Avar</adjective>
+      <shortName>阿瓦尔</shortName>
+      <adjective>阿瓦尔</adjective>
       <isPlayable>true</isPlayable>
       <leaderID>LEADER_BAYAN</leaderID>
       <color>Yellow</color>
@@ -1580,32 +1580,32 @@
       <fromPopularityUnitID>UNIT_NO_PROFESSION</fromPopularityUnitID>
       <cityMovementRate>1</cityMovementRate>
       <romanSatelliteMustBeInRegion>true</romanSatelliteMustBeInRegion>
-      <!-- Faction Traits -->
+      <!-- 阵营特性 -->
       <startsWithTechID>UNIT_HORSE_ARCHER</startsWithTechID>
       <allClansReceiveProperties>
         <property>
           <propertyID>MOVES</propertyID>
           <num>1</num>
-          <fromDescription>Faction Trait</fromDescription>
+          <fromDescription>派系特性</fromDescription>
         </property>
         <property>
           <propertyID>SUPPLY_NEEDED</propertyID>
           <num>1</num>
-          <fromDescription>Faction Trait</fromDescription>
+          <fromDescription>派系特性</fromDescription>
         </property>
       </allClansReceiveProperties>
       <traits>
         <!--<trait>-->
-        <!--<factionTraitID>FACTIONTRAIT_AVARS</factionTraitID>-->
-        <!--<percentChance>100</percentChance>-->
+        <!-- 已停用的阿瓦尔人派系特性示例。原特性编号 FACTIONTRAIT_AVARS 未在游戏中注册。 -->
+        <!-- 这个旧示例将获得上述派系特性的概率设为 100%。该特性未注册，此概率不生效。 -->
         <!--</trait>-->
         <trait>
           <factionTraitID>FACTIONTRAIT_HORSEMEN</factionTraitID>
           <percentChance>100</percentChance>
-          <!--<ignoreIfHuman>true</ignoreIfHuman>-->
+          <!-- 旧示例以 ignoreIfHuman=true 表示玩家控制该派系时跳过此特性。当前游戏不支持此字段。 -->
         </trait>
       </traits>
-      <!-- Resources Per Turn -->
+      <!-- 每回合资源 -->
       <resource>
         <resourceID>RESOURCE_FAME</resourceID>
         <freeNumPerTurn>4</freeNumPerTurn>
@@ -1618,7 +1618,7 @@
         <resourceID>RESOURCE_KNOWLEDGE</resourceID>
         <freeNumPerTurn>4</freeNumPerTurn>
       </resource>
-      <!-- Resources -->
+      <!-- 资源 -->
       <resource>
         <resourceID>RESOURCE_FOOD</resourceID>
         <startingNum>10</startingNum>
@@ -1639,18 +1639,18 @@
         <resourceID>RESOURCE_TIMBER</resourceID>
         <startingNum>0</startingNum>
       </resource>
-      <!-- Cities -->
+      <!-- 城市 -->
       <city>
         <placeableID>PLACEABLE_SETTLEMENT</placeableID>
-        <name>The Avars</name>
+        <name>阿瓦尔人</name>
         <isCapital>true</isCapital>
         <unitID>UNIT_NO_PROFESSION</unitID>
         <unitID>UNIT_NO_PROFESSION</unitID>
         <unitID>UNIT_NO_PROFESSION</unitID>
       </city>
-      <!-- Nearby Roman Structures -->
+      <!-- 附近的罗马建筑 -->
       <nearbyRomanPlaceableID>PLACEABLE_ROMAN_FORT</nearbyRomanPlaceableID>
-      <!-- Nearby Zone Traits -->
+      <!-- 附近区域的特性 -->
       <zoneTrait>
         <ID>TRAIT_START_LOCATION_FOOD</ID>
         <validRing>0</validRing>

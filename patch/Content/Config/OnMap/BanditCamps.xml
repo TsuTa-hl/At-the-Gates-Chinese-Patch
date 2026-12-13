@@ -1,0 +1,74 @@
+<banditCamps>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*              实力强大的营地              *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <banditCamp>
+    <ID>BANDIT_CAMP_STRONG</ID>
+    <name>重兵营地</name>
+    <description>待补充</description>
+    <structureID>STRUCTURE_BANDIT_CAMP</structureID>
+    <population>1.5</population>
+    <unitID>UNIT_BANDIT_INFANTRY</unitID>
+    <unitID>UNIT_BANDIT_INFANTRY</unitID>
+  </banditCamp>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*              实力较弱的营地                *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <banditCamp>
+    <ID>BANDIT_CAMP_WEAK</ID>
+    <name>薄弱营地</name>
+    <description>待补充</description>
+    <structureID>STRUCTURE_BANDIT_CAMP</structureID>
+    <population>1.0</population>
+    <unitID>UNIT_BANDIT_INFANTRY</unitID>
+  </banditCamp>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*          敌对据点           *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <banditCamp>
+    <ID>BANDIT_CAMP_STRONGHOLD</ID>
+    <name>敌对要塞</name>
+    <description>待补充</description>
+    <structureID>STRUCTURE_BANDIT_FORT</structureID>
+    <population>2.0</population>
+    <unitID>UNIT_BANDIT_INFANTRY</unitID>
+    <unitID>UNIT_BANDIT_INFANTRY</unitID>
+    <unitID>UNIT_BANDIT_INFANTRY</unitID>
+    <unitID>UNIT_BANDIT_INFANTRY</unitID>
+  </banditCamp>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*           大型奴隶营地            *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <banditCamp>
+    <ID>BANDIT_CAMP_SLAVE_LARGE</ID>
+    <name>大型奴隶营地</name>
+    <description>待补充</description>
+    <structureID>STRUCTURE_SLAVE_CAMP</structureID>
+    <unitID>UNIT_SLAVE_INFANTRY</unitID>
+    <unitID>UNIT_SLAVE_INFANTRY</unitID>
+    <unitID>UNIT_SLAVE_INFANTRY</unitID>
+    <unitID>UNIT_SLAVE_INFANTRY</unitID>
+    <unitID>UNIT_SLAVE_INFANTRY</unitID>
+  </banditCamp>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*           小型奴隶营地            *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <banditCamp>
+    <ID>BANDIT_CAMP_SLAVE_SMALL</ID>
+    <name>小型奴隶营地</name>
+    <description>待补充</description>
+    <structureID>STRUCTURE_SLAVE_CAMP</structureID>
+    <unitID>UNIT_SLAVE_INFANTRY</unitID>
+    <unitID>UNIT_SLAVE_INFANTRY</unitID>
+  </banditCamp>
+</banditCamps>

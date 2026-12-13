@@ -1,0 +1,297 @@
+<!--说明
+
+天气按先到先得的方式选择：游戏选用第一个满足全部条件的 <weather> 和 <variant>。
+
+如果某个相邻区域是这种 <weather> 的发源地，则 <variant> 使用 <percentIfAdjacent>，取代 <percent>。如果天气从其他区域传播到该相邻区域，就不使用这个替代值。
+
+天气必须先在一个区域中持续一个回合，才能升级。
+
+先对整个区域统一判定 <escalation> 的 <percent>。通过后，再逐格检查区域内各地块是否符合要求。因此同一区域内低洼的沼泽可以被淹，而丘陵不会。-->
+<weathers>
+  <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+  <Blizzard>
+    <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+    <!--                               -->
+    <!--      暴风雪                 -->
+    <!--                               -->
+    <weather>
+      <ID>WEATHER_BLIZZARD</ID>
+      <name>暴风雪</name>
+      <description>错误</description>
+      <newBaseTerrainID>TERRAIN_BLIZZARD</newBaseTerrainID>
+      <!-- 严寒 -->
+      <variant>
+        <underTemperature>19</underTemperature>
+        <underWinterTemperature>12</underWinterTemperature>
+        <percent>2</percent>
+        <percentIfAdjacent>80</percentIfAdjacent>
+        <dryWinterPercent>1</dryWinterPercent>
+        <veryDryWinterPercent>0</veryDryWinterPercent>
+        <wetWinterPercent>5</wetWinterPercent>
+        <veryWetWinterPercent>10</veryWetWinterPercent>
+        <maxDuration>2</maxDuration>
+        <invalidTerrains>
+          <terrainID>TERRAIN_SHALLOW_WATER</terrainID>
+        </invalidTerrains>
+        <validMonths>
+          <month>Early December</month>
+          <month>Late December</month>
+          <month>Early January</month>
+          <month>Late January</month>
+          <month>Early February</month>
+          <month>Late February</month>
+        </validMonths>
+      </variant>
+      <!-- 寒冷 -->
+      <variant>
+        <underTemperature>19</underTemperature>
+        <underWinterTemperature>20</underWinterTemperature>
+        <percent>0.75</percent>
+        <percentIfAdjacent>67</percentIfAdjacent>
+        <dryWinterPercent>0.25</dryWinterPercent>
+        <veryDryWinterPercent>0</veryDryWinterPercent>
+        <wetWinterPercent>2</wetWinterPercent>
+        <veryWetWinterPercent>5</veryWetWinterPercent>
+        <maxDuration>2</maxDuration>
+        <invalidTerrains>
+          <terrainID>TERRAIN_SHALLOW_WATER</terrainID>
+        </invalidTerrains>
+        <validMonths>
+          <month>Early December</month>
+          <month>Late December</month>
+          <month>Early January</month>
+          <month>Late January</month>
+          <month>Early February</month>
+          <month>Late February</month>
+        </validMonths>
+      </variant>
+    </weather>
+  </Blizzard>
+  <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+  <Drought>
+    <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+    <!--                               -->
+    <!--      干旱                  -->
+    <!--                               -->
+    <weather>
+      <ID>WEATHER_DROUGHT</ID>
+      <name>干旱</name>
+      <description>错误</description>
+      <newBaseTerrainID>TERRAIN_SCORCHED</newBaseTerrainID>
+      <!-- 火爆 -->
+      <variant>
+        <overTemperature>91</overTemperature>
+        <underRainfall>70</underRainfall>
+        <percent>80</percent>
+        <percentIfAdjacent>80</percentIfAdjacent>
+        <wetSummerPercent>5</wetSummerPercent>
+        <veryWetSummerPercent>2</veryWetSummerPercent>
+        <minDuration>2</minDuration>
+        <maxDuration>4</maxDuration>
+        <invalidTerrains>
+          <terrainID>TERRAIN_SHALLOW_WATER</terrainID>
+        </invalidTerrains>
+        <validMonths>
+          <month>Late June</month>
+          <month>Early July</month>
+          <month>Late July</month>
+          <month>Early August</month>
+          <month>Late August</month>
+          <month>Early September</month>
+        </validMonths>
+      </variant>
+      <!-- 酷热 -->
+      <variant>
+        <overTemperature>88</overTemperature>
+        <underRainfall>70</underRainfall>
+        <percent>5</percent>
+        <percentIfAdjacent>80</percentIfAdjacent>
+        <drySummerPercent>10</drySummerPercent>
+        <veryDrySummerPercent>20</veryDrySummerPercent>
+        <wetSummerPercent>2</wetSummerPercent>
+        <veryWetSummerPercent>0</veryWetSummerPercent>
+        <minDuration>2</minDuration>
+        <maxDuration>4</maxDuration>
+        <invalidTerrains>
+          <terrainID>TERRAIN_SHALLOW_WATER</terrainID>
+        </invalidTerrains>
+        <validMonths>
+          <month>Late June</month>
+          <month>Early July</month>
+          <month>Late July</month>
+          <month>Early August</month>
+          <month>Late August</month>
+          <month>Early September</month>
+        </validMonths>
+      </variant>
+      <!-- 炎热 -->
+      <variant>
+        <overTemperature>82</overTemperature>
+        <underRainfall>70</underRainfall>
+        <percent>0.75</percent>
+        <percentIfAdjacent>67</percentIfAdjacent>
+        <drySummerPercent>2</drySummerPercent>
+        <veryDrySummerPercent>5</veryDrySummerPercent>
+        <wetSummerPercent>0.25</wetSummerPercent>
+        <veryWetSummerPercent>0</veryWetSummerPercent>
+        <minDuration>2</minDuration>
+        <maxDuration>4</maxDuration>
+        <invalidTerrains>
+          <terrainID>TERRAIN_SHALLOW_WATER</terrainID>
+        </invalidTerrains>
+        <validMonths>
+          <month>Early July</month>
+          <month>Late July</month>
+          <month>Early August</month>
+          <month>Late August</month>
+        </validMonths>
+      </variant>
+    </weather>
+  </Drought>
+  <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+  <Rain>
+    <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+    <!--                                 -->
+    <!--      降雨：沿海冬季      -->
+    <!--                                 -->
+    <weather>
+      <ID>WEATHER_RAIN_COASTAL_WINTER</ID>
+      <name>沿海冬雨</name>
+      <description>错误</description>
+      <newSeasonalTerrainID>TERRAIN_RAIN</newSeasonalTerrainID>
+      <!-- 十分潮湿，未结冰 -->
+      <variant>
+        <overTemperature>20</overTemperature>
+        <overRainfall>60</overRainfall>
+        <percent>2</percent>
+        <percentIfAdjacent>80</percentIfAdjacent>
+        <dryWinterPercent>1</dryWinterPercent>
+        <veryDryWinterPercent>0</veryDryWinterPercent>
+        <wetWinterPercent>5</wetWinterPercent>
+        <veryWetWinterPercent>10</veryWetWinterPercent>
+        <maxDuration>3</maxDuration>
+        <validMonths>
+          <month>Late October</month>
+          <month>Early November</month>
+          <month>Late November</month>
+          <month>Early December</month>
+          <month>Late December</month>
+          <month>Early January</month>
+          <month>Late January</month>
+          <month>Early February</month>
+          <month>Late February</month>
+        </validMonths>
+        <escalation>
+          <!-- 洪水：极低 -->
+          <newSeasonalTerrainID>TERRAIN_FLOODED</newSeasonalTerrainID>
+          <underElevation>0</underElevation>
+          <percent>85</percent>
+          <invalidTerrains>
+            <terrainID>TERRAIN_SHALLOW_WATER</terrainID>
+          </invalidTerrains>
+        </escalation>
+        <escalation>
+          <!-- 洪水：低 -->
+          <newSeasonalTerrainID>TERRAIN_FLOODED</newSeasonalTerrainID>
+          <underElevation>10</underElevation>
+          <percent>20</percent>
+          <invalidTerrains>
+            <terrainID>TERRAIN_SHALLOW_WATER</terrainID>
+          </invalidTerrains>
+        </escalation>
+      </variant>
+    </weather>
+    <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+    <!--                                    -->
+    <!--      降雨：内陆夏季     -->
+    <!--                                    -->
+    <weather>
+      <ID>WEATHER_RAIN_CONTINENTAL_SUMMER</ID>
+      <name>内陆夏雨</name>
+      <description>错误</description>
+      <newSeasonalTerrainID>TERRAIN_RAIN</newSeasonalTerrainID>
+      <!-- 潮湿 -->
+      <variant>
+        <overRainfall>30</overRainfall>
+        <underRainfall>59</underRainfall>
+        <percent>2</percent>
+        <percentIfAdjacent>80</percentIfAdjacent>
+        <drySummerPercent>1</drySummerPercent>
+        <veryDrySummerPercent>0</veryDrySummerPercent>
+        <wetSummerPercent>5</wetSummerPercent>
+        <veryWetSummerPercent>10</veryWetSummerPercent>
+        <maxDuration>3</maxDuration>
+        <validMonths>
+          <month>Early June</month>
+          <month>Late June</month>
+          <month>Early July</month>
+          <month>Late July</month>
+          <month>Early August</month>
+          <month>Late August</month>
+        </validMonths>
+        <escalation>
+          <!-- 洪水：极低 -->
+          <newSeasonalTerrainID>TERRAIN_FLOODED</newSeasonalTerrainID>
+          <underElevation>0</underElevation>
+          <percent>85</percent>
+          <invalidTerrains>
+            <terrainID>TERRAIN_SHALLOW_WATER</terrainID>
+          </invalidTerrains>
+        </escalation>
+        <escalation>
+          <!-- 洪水：低 -->
+          <newSeasonalTerrainID>TERRAIN_FLOODED</newSeasonalTerrainID>
+          <underElevation>10</underElevation>
+          <percent>20</percent>
+          <invalidTerrains>
+            <terrainID>TERRAIN_SHALLOW_WATER</terrainID>
+          </invalidTerrains>
+        </escalation>
+      </variant>
+    </weather>
+    <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+    <!--                               -->
+    <!--      降雨：反季节        -->
+    <!--                               -->
+    <weather>
+      <ID>WEATHER_RAIN_UNSEASONAL</ID>
+      <name>反季降雨</name>
+      <description>错误</description>
+      <newSeasonalTerrainID>TERRAIN_RAIN</newSeasonalTerrainID>
+      <!-- 潮湿 -->
+      <variant>
+        <overTemperature>20</overTemperature>
+        <overRainfall>30</overRainfall>
+        <percent>0.50</percent>
+        <percentIfAdjacent>67</percentIfAdjacent>
+        <maxDuration>2</maxDuration>
+        <escalation>
+          <!-- 洪水：极低 -->
+          <newSeasonalTerrainID>TERRAIN_FLOODED</newSeasonalTerrainID>
+          <underElevation>0</underElevation>
+          <percent>85</percent>
+          <invalidTerrains>
+            <terrainID>TERRAIN_SHALLOW_WATER</terrainID>
+          </invalidTerrains>
+        </escalation>
+        <escalation>
+          <!-- 洪水：低 -->
+          <newSeasonalTerrainID>TERRAIN_FLOODED</newSeasonalTerrainID>
+          <underElevation>10</underElevation>
+          <percent>20</percent>
+          <invalidTerrains>
+            <terrainID>TERRAIN_SHALLOW_WATER</terrainID>
+          </invalidTerrains>
+        </escalation>
+      </variant>
+      <!-- 干燥 -->
+      <variant>
+        <overTemperature>20</overTemperature>
+        <overRainfall>15</overRainfall>
+        <percent>0.25</percent>
+        <percentIfAdjacent>67</percentIfAdjacent>
+        <maxDuration>1</maxDuration>
+      </variant>
+    </weather>
+  </Rain>
+</weathers>

@@ -1,39 +1,39 @@
 <moods>
   <!--*******************************-->
   <!--                               -->
-  <!--      Resentful                -->
+  <!--      心怀怨恨                -->
   <!--                               -->
   <mood>
     <ID>MOOD_RESENTFUL</ID>
-    <name>Resentful</name>
+    <name>心怀怨愤</name>
     <description>TEXT.Description.Mood.Resentful</description>
     <texturePath>Images/Interface/Icons/Mood/Resentful</texturePath>
     <level>-3</level>
     <!--<permanent>true</permanent>-->
     <refusesToWork>true</refusesToWork>
-    <!--Morale_On_Tile-->
+    <!--地块上的士气-->
     <property>
       <propertyID>Morale_On_Tile</propertyID>
       <percent>-25</percent>
     </property>
-    <!--MORALE-->
+    <!--士气-->
     <property>
       <propertyID>MORALE</propertyID>
       <percent>-75</percent>
     </property>
-    <!--RESOURCE_PRODUCTION
+    <!--资源产量
 		<property>
 			<propertyID>RESOURCE_PRODUCTION</propertyID>
 			<percent>-50</percent>
 		</property>
 
-		RESOURCE_PRODUCTION (ForStructure)
+		建筑的资源产量
 		<property>
 			<propertyID>RESOURCE_PRODUCTION</propertyID>
 			<percent>-50</percent>
 			<usage>ForStructure</usage>
 		</property>-->
-    <!--DISCIPLINE_EXPERIENCE_RATE-->
+    <!--学科经验获取速度-->
     <property>
       <propertyID>DISCIPLINE_EXPERIENCE_RATE</propertyID>
       <percent>-100</percent>
@@ -41,36 +41,36 @@
   </mood>
   <!--*******************************-->
   <!--                               -->
-  <!--      Angry                    -->
+  <!--      愤怒                    -->
   <!--                               -->
   <mood>
     <ID>MOOD_ANGRY</ID>
-    <name>Angry</name>
+    <name>愤怒</name>
     <description>TEXT.Description.Mood.Angry</description>
     <texturePath>Images/Interface/Icons/Mood/Angry</texturePath>
     <level>-2</level>
-    <!--Morale_On_Tile
+    <!--地块上的士气
 		<property>
 			<propertyID>Morale_On_Tile</propertyID>
 			<percent>-10</percent>
 		</property>-->
-    <!--MORALE-->
+    <!--士气-->
     <property>
       <propertyID>MORALE</propertyID>
       <percent>-50</percent>
     </property>
-    <!--RESOURCE_PRODUCTION-->
+    <!--资源产量-->
     <property>
       <propertyID>RESOURCE_PRODUCTION</propertyID>
       <percent>-25</percent>
     </property>
-    <!--RESOURCE_PRODUCTION (ForStructure)-->
+    <!--建筑的资源产量-->
     <property>
       <propertyID>RESOURCE_PRODUCTION</propertyID>
       <percent>-25</percent>
       <usage>ForStructure</usage>
     </property>
-    <!--DISCIPLINE_EXPERIENCE_RATE-->
+    <!--学科经验获取速度-->
     <property>
       <propertyID>DISCIPLINE_EXPERIENCE_RATE</propertyID>
       <percent>-100</percent>
@@ -78,7 +78,7 @@
   </mood>
   <!--*******************************-->
   <!--                               -->
-  <!--      Upset                    -->
+  <!--      不满                    -->
   <!--                               -->
   <mood>
     <ID>MOOD_UPSET</ID>
@@ -86,23 +86,23 @@
     <description>TEXT.Description.Mood.Upset</description>
     <texturePath>Images/Interface/Icons/Mood/Upset</texturePath>
     <level>-1</level>
-    <!--MORALE-->
+    <!--士气-->
     <property>
       <propertyID>MORALE</propertyID>
       <percent>-10</percent>
     </property>
-    <!--RESOURCE_PRODUCTION-->
+    <!--资源产量-->
     <property>
       <propertyID>RESOURCE_PRODUCTION</propertyID>
       <percent>-10</percent>
     </property>
-    <!--RESOURCE_PRODUCTION (ForStructure)-->
+    <!--建筑的资源产量-->
     <property>
       <propertyID>RESOURCE_PRODUCTION</propertyID>
       <percent>-10</percent>
       <usage>ForStructure</usage>
     </property>
-    <!--DISCIPLINE_EXPERIENCE_RATE-->
+    <!--学科经验获取速度-->
     <property>
       <propertyID>DISCIPLINE_EXPERIENCE_RATE</propertyID>
       <percent>-25</percent>
@@ -110,7 +110,7 @@
   </mood>
   <!--*******************************-->
   <!--                               -->
-  <!--      Content                  -->
+  <!--      满足                  -->
   <!--                               -->
   <mood>
     <ID>MOOD_CONTENT</ID>
@@ -121,7 +121,7 @@
   </mood>
   <!--*******************************-->
   <!--                               -->
-  <!--      Happy                    -->
+  <!--      高兴                    -->
   <!--                               -->
   <mood>
     <ID>MOOD_HAPPY</ID>
@@ -129,23 +129,23 @@
     <description>TEXT.Description.Mood.Happy</description>
     <texturePath>Images/Interface/Icons/Mood/Happy</texturePath>
     <level>1</level>
-    <!--MORALE-->
+    <!--士气-->
     <property>
       <propertyID>MORALE</propertyID>
       <percent>25</percent>
     </property>
-    <!--RESOURCE_PRODUCTION-->
+    <!--资源产量-->
     <property>
       <propertyID>RESOURCE_PRODUCTION</propertyID>
       <percent>25</percent>
     </property>
-    <!--RESOURCE_PRODUCTION (ForStructure)-->
+    <!--建筑的资源产量-->
     <property>
       <propertyID>RESOURCE_PRODUCTION</propertyID>
       <percent>25</percent>
       <usage>ForStructure</usage>
     </property>
-    <!--DISCIPLINE_EXPERIENCE_RATE-->
+    <!--学科经验获取速度-->
     <property>
       <propertyID>DISCIPLINE_EXPERIENCE_RATE</propertyID>
       <percent>100</percent>
@@ -153,31 +153,31 @@
   </mood>
   <!--*******************************-->
   <!--                               -->
-  <!--      Jubilant                 -->
+  <!--      欣喜                 -->
   <!--                               -->
   <mood>
     <ID>MOOD_JUBILANT</ID>
-    <name>Jubilant</name>
+    <name>欢欣鼓舞</name>
     <description>TEXT.Description.Mood.Jubilant</description>
     <texturePath>Images/Interface/Icons/Mood/Jubilant</texturePath>
     <level>2</level>
-    <!--MORALE-->
+    <!--士气-->
     <property>
       <propertyID>MORALE</propertyID>
       <percent>50</percent>
     </property>
-    <!--RESOURCE_PRODUCTION-->
+    <!--资源产量-->
     <property>
       <propertyID>RESOURCE_PRODUCTION</propertyID>
       <percent>50</percent>
     </property>
-    <!--RESOURCE_PRODUCTION (ForStructure)-->
+    <!--建筑的资源产量-->
     <property>
       <propertyID>RESOURCE_PRODUCTION</propertyID>
       <percent>50</percent>
       <usage>ForStructure</usage>
     </property>
-    <!--DISCIPLINE_EXPERIENCE_RATE-->
+    <!--学科经验获取速度-->
     <property>
       <propertyID>DISCIPLINE_EXPERIENCE_RATE</propertyID>
       <percent>200</percent>

@@ -1,0 +1,79 @@
+<invalidPairings>
+
+  
+  
+  <!-- 此文件规定哪些领袖特性不能同时存在。 -->
+  
+  
+  
+  <invalidTogether>
+    <ID>LEADERTRAIT_PUPPET</ID>
+    <ID>LEADERTRAIT_AGGRESSIVE</ID>
+  </invalidTogether>
+  <invalidTogether>
+    <ID>LEADERTRAIT_PUPPET</ID>
+    <ID>LEADERTRAIT_INSANE</ID>
+  </invalidTogether>
+  <invalidTogether>
+    <ID>LEADERTRAIT_CHILD</ID>
+    <ID>LEADERTRAIT_INFERTILE</ID>
+  </invalidTogether>
+  <invalidTogether>
+    <ID>LEADERTRAIT_USURPER</ID>
+    <ID>LEADERTRAIT_ILLEGITIMATE</ID>
+  </invalidTogether>
+  <invalidTogether>
+    <ID>LEADERTRAIT_HERETIC</ID>
+    <ID>LEADERTRAIT_POPULAR</ID>
+  </invalidTogether>
+  <invalidTogether>
+    <ID>LEADERTRAIT_INSANE</ID>
+    <ID>LEADERTRAIT_POPULAR</ID>
+  </invalidTogether>
+  <invalidTogether>
+    <ID>LEADERTRAIT_POPULAR</ID>
+    <ID>LEADERTRAIT_UNPOPULAR</ID>
+  </invalidTogether>
+  <invalidTogether>
+    <ID>LEADERTRAIT_POPULAR</ID>
+    <ID>LEADERTRAIT_WEAK</ID>
+  </invalidTogether>
+  <invalidTogether>
+    <ID>LEADERTRAIT_AGGRESSIVE</ID>
+    <ID>LEADERTRAIT_WEAK</ID>
+  </invalidTogether>
+  <invalidTogether>
+    <ID>LEADERTRAIT_AGGRESSIVE</ID>
+    <ID>LEADERTRAIT_COWARD</ID>
+  </invalidTogether>
+  <invalidTogether>
+    <ID>LEADERTRAIT_STRONG</ID>
+    <ID>LEADERTRAIT_WEAK</ID>
+  </invalidTogether>
+
+  
+  
+  <invalidWithoutTrait>
+    <invalidID>LEADERTRAIT_CHILD</invalidID>
+    <invalidID>LEADERTRAIT_USURPER</invalidID>
+    <requiredID>LEADERTRAIT_PUPPET</requiredID>
+  </invalidWithoutTrait>
+  <invalidWithoutTrait>
+    <invalidID>LEADERTRAIT_CHILD</invalidID>
+    <invalidID>LEADERTRAIT_HERETIC</invalidID>
+    <requiredID>LEADERTRAIT_PUPPET</requiredID>
+  </invalidWithoutTrait>
+  <invalidWithoutTrait>
+    <invalidID>LEADERTRAIT_USURPER</invalidID>
+    <invalidID>LEADERTRAIT_COWARD</invalidID>
+    <requiredID>LEADERTRAIT_PUPPET</requiredID>
+  </invalidWithoutTrait>
+  <invalidWithoutTrait>
+    <invalidID>LEADERTRAIT_USURPER</invalidID>
+    <invalidID>LEADERTRAIT_WEAK</invalidID>
+    <requiredID>LEADERTRAIT_PUPPET</requiredID>
+  </invalidWithoutTrait>
+
+  
+  
+</invalidPairings>

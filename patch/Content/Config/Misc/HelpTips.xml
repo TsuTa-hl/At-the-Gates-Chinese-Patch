@@ -1,0 +1,806 @@
+
+
+<!-- 请勿更改以下条目的顺序！ -->
+
+
+<helpTips>
+
+
+
+	<helpTip>
+		<ID>HELPTIP_MainMenuAlphaTesterInfo</ID>
+		<name></name> <!-- 不设置名称可让此项不出现在帮助界面。 -->
+		<description></description>
+
+		<textEntry>TEXT.Tip.MainMenuAlphaTesterInfo.1</textEntry>
+		<textEntry>TEXT.Tip.MainMenuAlphaTesterInfo.2</textEntry>
+
+	</helpTip>
+
+
+
+	<helpTip>
+		<ID>HELPTIP_WelcomeToAtG</ID>
+		<name>TEXT.Tip.WelcomeToAtG.Name</name>
+		<description></description>
+
+		<textEntry>TEXT.Tip.WelcomeToAtG.1</textEntry>
+		<textEntry>TEXT.Tip.WelcomeToAtG.2</textEntry>
+		
+		<followUpHelpTipID>HELPTIP_BasicGameSummary</followUpHelpTipID>
+		
+		<triggerElapsedMinutes>0</triggerElapsedMinutes>
+		<triggerElapsedMinutes_Tutorial>-1</triggerElapsedMinutes_Tutorial>
+		<triggerIsInstant>true</triggerIsInstant>
+		
+	</helpTip>
+
+
+
+	<helpTip>
+		<ID>HELPTIP_BasicGameSummary</ID>
+		<name>TEXT.Tip.BasicGameSummary.Name</name>
+		<description></description>
+
+		<textEntry>TEXT.Tip.BasicGameSummary.1</textEntry>
+		<textEntry>TEXT.Tip.BasicGameSummary.2</textEntry>
+		<textEntry>TEXT.Tip.BasicGameSummary.3</textEntry>
+		<textEntry>TEXT.Tip.BasicGameSummary.4</textEntry>
+
+		<followUpHelpTipID>HELPTIP_WhatToDoOnTheFirstTurn</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_BasicGameRules</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_InterfaceAndBasicGameControls</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_HowToWin</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_FoundingAKingdom</followUpHelpTipID>
+
+	</helpTip>
+
+
+
+	<helpTip>
+		<ID>HELPTIP_WhatToDoOnTheFirstTurn</ID>
+		<name>TEXT.Tip.WhatToDoOnTheFirstTurn.Name</name>
+		<description></description>
+
+		<textEntry>TEXT.Tip.WhatToDoOnTheFirstTurn.1</textEntry>
+		<textEntry>TEXT.Tip.WhatToDoOnTheFirstTurn.2</textEntry>
+		<textEntry>TEXT.Tip.WhatToDoOnTheFirstTurn.3</textEntry>
+
+		<followUpHelpTipID>HELPTIP_WhatToDoOnTheFirstTurnContinued</followUpHelpTipID>
+
+		<triggerElapsedMinutes>0.10</triggerElapsedMinutes>
+		<triggerElapsedMinutes_Tutorial>-1</triggerElapsedMinutes_Tutorial>
+		<triggerIsInstant>true</triggerIsInstant>
+
+	</helpTip>
+
+
+
+	<helpTip>
+		<ID>HELPTIP_WhatToDoOnTheFirstTurnContinued</ID>
+		<name>TEXT.Tip.WhatToDoOnTheFirstTurnContinued.Name</name>
+		<description></description>
+
+		<textEntry>TEXT.Tip.WhatToDoOnTheFirstTurnContinued.1</textEntry>
+		<textEntry>TEXT.Tip.WhatToDoOnTheFirstTurnContinued.2</textEntry>
+
+		<followUpHelpTipID>HELPTIP_BasicGameRules</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_BasicEconomics</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_Clans</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_Professions</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_TheMap</followUpHelpTipID>
+
+	</helpTip>
+
+
+
+	<helpTip>
+		<ID>HELPTIP_BasicGameRules</ID>
+		<name>TEXT.Tip.BasicGameRules.Name</name>
+		<description></description>
+
+		<textEntry>TEXT.Tip.BasicGameRules.1</textEntry>
+		<textEntry>TEXT.Tip.BasicGameRules.2</textEntry>
+		<textEntry>TEXT.Tip.BasicGameRules.3</textEntry>
+
+		<followUpHelpTipID>HELPTIP_BasicEconomics</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_BasicWarfare</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_TheMap</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_TheOtherFactions</followUpHelpTipID>
+
+		<triggerElapsedMinutes>2</triggerElapsedMinutes>
+		<triggerElapsedMinutes_Tutorial>-1</triggerElapsedMinutes_Tutorial>
+
+	</helpTip>
+
+
+
+	<helpTip>
+		<ID>HELPTIP_InterfaceAndBasicGameControls</ID>
+		<name>TEXT.Tip.InterfaceAndBasicGameControls.Name</name>
+		<description></description>
+
+		<textEntry>TEXT.Tip.InterfaceAndBasicGameControls.1</textEntry>
+		<textEntry>TEXT.Tip.InterfaceAndBasicGameControls.2</textEntry>
+
+		<followUpHelpTipID>HELPTIP_InterfaceAndBasicGameControlsContinued</followUpHelpTipID>
+
+		<triggerElapsedMinutes>5</triggerElapsedMinutes>
+		<triggerElapsedMinutes_Tutorial>40</triggerElapsedMinutes_Tutorial>
+
+	</helpTip>
+
+
+
+	<helpTip>
+		<ID>HELPTIP_InterfaceAndBasicGameControlsContinued</ID>
+		<name>TEXT.Tip.InterfaceAndBasicGameControlsContinued.Name</name>
+		<description></description>
+
+		<textEntry>TEXT.Tip.InterfaceAndBasicGameControlsContinued.1</textEntry>
+		<textEntry>TEXT.Tip.InterfaceAndBasicGameControlsContinued.2</textEntry>
+
+		<followUpHelpTipID>HELPTIP_TheWorldScreen</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_OtherScreens</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_AtGsTooltips</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_AdvancedInterfaceConcepts</followUpHelpTipID>
+
+	</helpTip>
+
+
+
+	<helpTip>
+		<ID>HELPTIP_BasicEconomics</ID>
+		<name>TEXT.Tip.BasicEconomics.Name</name>
+		<description></description>
+
+		<textEntry>TEXT.Tip.BasicEconomics.1</textEntry>
+		<textEntry>TEXT.Tip.BasicEconomics.2</textEntry>
+
+		<followUpHelpTipID>HELPTIP_BasicEconomicsContinued</followUpHelpTipID>
+
+		<triggerElapsedMinutes>25</triggerElapsedMinutes>
+		<triggerElapsedMinutes_Tutorial>50</triggerElapsedMinutes_Tutorial>
+
+	</helpTip>
+
+
+
+	<helpTip>
+		<ID>HELPTIP_BasicEconomicsContinued</ID>
+		<name>TEXT.Tip.BasicEconomicsContinued.Name</name>
+		<description></description>
+
+		<textEntry>TEXT.Tip.BasicEconomicsContinued.1</textEntry>
+		<textEntry>TEXT.Tip.BasicEconomicsContinued.2</textEntry>
+
+		<followUpHelpTipID>HELPTIP_Clans</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_Professions</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_Research</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_Resources</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_TheCaravan</followUpHelpTipID>
+
+	</helpTip>
+
+
+
+	<!-- **************************************************************************************************************** -->
+
+
+
+	<helpTip>
+		<ID>HELPTIP_HowToWin</ID>
+		<name>TEXT.Tip.HowToWin.Name</name>
+		<description></description>
+
+		<textEntry>TEXT.Tip.HowToWin.1</textEntry>
+		<textEntry>TEXT.Tip.HowToWin.2</textEntry>
+
+		<followUpHelpTipID>HELPTIP_HowToWinContinued</followUpHelpTipID>
+
+		<triggerElapsedMinutes>40</triggerElapsedMinutes>
+		<triggerElapsedMinutes_Tutorial>70</triggerElapsedMinutes_Tutorial>
+
+	</helpTip>
+
+
+
+	<helpTip>
+		<ID>HELPTIP_HowToWinContinued</ID>
+		<name>TEXT.Tip.HowToWinContinued.Name</name>
+		<description></description>
+
+		<textEntry>TEXT.Tip.HowToWinContinued.1</textEntry>
+		<textEntry>TEXT.Tip.HowToWinContinued.2</textEntry>
+
+		<followUpHelpTipID>HELPTIP_TheOtherFactions</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_Diplomacy</followUpHelpTipID>
+
+	</helpTip>
+
+
+
+	<helpTip>
+		<ID>HELPTIP_FoundingAKingdom</ID>
+		<name>TEXT.Tip.FoundingAKingdom.Name</name>
+		<description></description>
+
+		<textEntry>TEXT.Tip.FoundingAKingdom.1</textEntry>
+		<textEntry>TEXT.Tip.FoundingAKingdom.2</textEntry>
+		<textEntry>TEXT.Tip.FoundingAKingdom.3</textEntry>
+
+		<followUpHelpTipID>HELPTIP_BasicEconomics</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_TheSettlement</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_Resources</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_ControlAndBorders</followUpHelpTipID>
+
+		<triggerElapsedMinutes>70</triggerElapsedMinutes>
+		<triggerElapsedMinutes_Tutorial>90</triggerElapsedMinutes_Tutorial>
+
+	</helpTip>
+
+
+
+	<helpTip>
+		<ID>HELPTIP_TheSettlement</ID>
+		<name>TEXT.Tip.TheSettlement.Name</name>
+		<description></description>
+
+		<textEntry>TEXT.Tip.TheSettlement.1</textEntry>
+		<textEntry>TEXT.Tip.TheSettlement.2</textEntry>
+		<textEntry>TEXT.Tip.TheSettlement.3</textEntry>
+		<textEntry>TEXT.Tip.TheSettlement.4</textEntry>
+
+		<followUpHelpTipID>HELPTIP_BasicEconomics</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_Clans</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_Professions</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_Resources</followUpHelpTipID>
+
+	</helpTip>
+
+
+
+	<helpTip>
+		<ID>HELPTIP_TheMap</ID>
+		<name>TEXT.Tip.TheMap.Name</name>
+		<description></description>
+
+		<textEntry>TEXT.Tip.TheMap.1</textEntry>
+		<textEntry>TEXT.Tip.TheMap.2</textEntry>
+		<textEntry>TEXT.Tip.TheMap.3</textEntry>
+
+		<followUpHelpTipID>HELPTIP_SeasonsAndWeather</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_Terrain</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_Supply</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_Units</followUpHelpTipID>
+
+	</helpTip>
+
+
+
+	<helpTip>
+		<ID>HELPTIP_Clans</ID>
+		<name>TEXT.Tip.Clans.Name</name>
+		<description></description>
+
+		<textEntry>TEXT.Tip.Clans.1</textEntry>
+		<textEntry>TEXT.Tip.Clans.2</textEntry>
+		<textEntry>TEXT.Tip.Clans.3</textEntry>
+		<textEntry>TEXT.Tip.Clans.4</textEntry>
+
+		<followUpHelpTipID>HELPTIP_Professions</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_Units</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_TheSettlement</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_BasicEconomics</followUpHelpTipID>
+
+	</helpTip>
+
+
+
+	<helpTip>
+		<ID>HELPTIP_Professions</ID>
+		<name>TEXT.Tip.Professions.Name</name>
+		<description></description>
+
+		<textEntry>TEXT.Tip.Professions.1</textEntry>
+		<textEntry>TEXT.Tip.Professions.2</textEntry>
+		<textEntry>TEXT.Tip.Professions.3</textEntry>
+
+		<followUpHelpTipID>HELPTIP_Clans</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_Research</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_BasicEconomics</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_BasicWarfare</followUpHelpTipID>
+
+	</helpTip>
+
+
+
+	<helpTip>
+		<ID>HELPTIP_Units</ID>
+		<name>TEXT.Tip.Units.Name</name>
+		<description></description>
+
+		<textEntry>TEXT.Tip.Units.1</textEntry>
+		<textEntry>TEXT.Tip.Units.2</textEntry>
+		<textEntry>TEXT.Tip.Units.3</textEntry>
+
+		<followUpHelpTipID>HELPTIP_Clans</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_Professions</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_Terrain</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_BasicWarfare</followUpHelpTipID>
+
+	</helpTip>
+
+
+
+	<helpTip>
+		<ID>HELPTIP_Research</ID>
+		<name>TEXT.Tip.Research.Name</name>
+		<description></description>
+
+		<textEntry>TEXT.Tip.Research.1</textEntry>
+		<textEntry>TEXT.Tip.Research.2</textEntry>
+		<textEntry>TEXT.Tip.Research.3</textEntry>
+		<textEntry>TEXT.Tip.Research.4</textEntry>
+
+		<followUpHelpTipID>HELPTIP_Professions</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_BasicEconomics</followUpHelpTipID>
+
+	</helpTip>
+
+
+
+	<helpTip>
+		<ID>HELPTIP_TheOtherFactions</ID>
+		<name>TEXT.Tip.TheOtherFactions.Name</name>
+		<description></description>
+
+		<textEntry>TEXT.Tip.TheOtherFactions.1</textEntry>
+		<textEntry>TEXT.Tip.TheOtherFactions.2</textEntry>
+		<textEntry>TEXT.Tip.TheOtherFactions.3</textEntry>
+
+		<followUpHelpTipID>HELPTIP_Diplomacy</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_HowToWin</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_BasicWarfare</followUpHelpTipID>
+
+	</helpTip>
+
+
+
+	<!-- **************************************************************************************************************** -->
+
+
+
+	<helpTip>
+		<ID>HELPTIP_Diplomacy</ID>
+		<name>TEXT.Tip.Diplomacy.Name</name>
+		<description></description>
+
+		<textEntry>TEXT.Tip.Diplomacy.1</textEntry>
+		<textEntry>TEXT.Tip.Diplomacy.2</textEntry>
+		<textEntry>TEXT.Tip.Diplomacy.3</textEntry>
+
+		<followUpHelpTipID>HELPTIP_TheOtherFactions</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_HowToWin</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_BasicWarfare</followUpHelpTipID>
+
+	</helpTip>
+
+
+
+	<helpTip>
+		<ID>HELPTIP_Resources</ID>
+		<name>TEXT.Tip.Resources.Name</name>
+		<description></description>
+
+		<textEntry>TEXT.Tip.Resources.1</textEntry>
+		<textEntry>TEXT.Tip.Resources.2</textEntry>
+		<textEntry>TEXT.Tip.Resources.3</textEntry>
+		<textEntry>TEXT.Tip.Resources.4</textEntry>
+
+		<followUpHelpTipID>HELPTIP_HarvestingResources</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_Food</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_TheCaravan</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_BasicEconomics</followUpHelpTipID>
+
+	</helpTip>
+
+
+
+	<helpTip>
+		<ID>HELPTIP_Food</ID>
+		<name>TEXT.Tip.Food.Name</name>
+		<description></description>
+
+		<textEntry>TEXT.Tip.Food.1</textEntry>
+		<textEntry>TEXT.Tip.Food.2</textEntry>
+		<textEntry>TEXT.Tip.Food.3</textEntry>
+
+		<followUpHelpTipID>HELPTIP_Clans</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_Resources</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_BasicEconomics</followUpHelpTipID>
+
+	</helpTip>
+
+
+
+	<helpTip>
+		<ID>HELPTIP_HarvestingResources</ID>
+		<name>TEXT.Tip.HarvestingResources.Name</name>
+		<description></description>
+
+		<textEntry>TEXT.Tip.HarvestingResources.1</textEntry>
+		<textEntry>TEXT.Tip.HarvestingResources.2</textEntry>
+		<textEntry>TEXT.Tip.HarvestingResources.3</textEntry>
+		<textEntry>TEXT.Tip.HarvestingResources.4</textEntry>
+
+		<followUpHelpTipID>HELPTIP_Resources</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_Structures</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_Research</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_BasicEconomics</followUpHelpTipID>
+
+	</helpTip>
+
+
+
+	<helpTip>
+		<ID>HELPTIP_BasicWarfare</ID>
+		<name>TEXT.Tip.BasicWarfare.Name</name>
+		<description></description>
+
+		<textEntry>TEXT.Tip.BasicWarfare.1</textEntry>
+		<textEntry>TEXT.Tip.BasicWarfare.2</textEntry>
+		<textEntry>TEXT.Tip.BasicWarfare.3</textEntry>
+		<textEntry>TEXT.Tip.BasicWarfare.4</textEntry>
+
+		<followUpHelpTipID>HELPTIP_Units</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_Supply</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_SeasonsAndWeather</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_Terrain</followUpHelpTipID>
+
+	</helpTip>
+
+
+
+	<helpTip>
+		<ID>HELPTIP_TheWorldScreen</ID>
+		<name>TEXT.Tip.TheWorldScreen.Name</name>
+		<description></description>
+
+		<textEntry>TEXT.Tip.TheWorldScreen.1</textEntry>
+		<textEntry>TEXT.Tip.TheWorldScreen.2</textEntry>
+		<textEntry>TEXT.Tip.TheWorldScreen.3</textEntry>
+
+		<followUpHelpTipID>HELPTIP_OtherScreens</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_InterfaceAndBasicGameControls</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_AdvancedInterfaceConcepts</followUpHelpTipID>
+
+	</helpTip>
+
+
+
+	<helpTip>
+		<ID>HELPTIP_OtherScreens</ID>
+		<name>TEXT.Tip.OtherScreens.Name</name>
+		<description></description>
+
+		<textEntry>TEXT.Tip.OtherScreens.1</textEntry>
+		<textEntry>TEXT.Tip.OtherScreens.2</textEntry>
+		<textEntry>TEXT.Tip.OtherScreens.3</textEntry>
+
+		<followUpHelpTipID>HELPTIP_Clans</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_Professions</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_FoundingAKingdom</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_HowToWin</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_AdvancedInterfaceConcepts</followUpHelpTipID>
+
+	</helpTip>
+
+
+
+	<helpTip>
+		<ID>HELPTIP_AtGsTooltips</ID>
+		<name>TEXT.Tip.AtGsTooltips.Name</name>
+		<description></description>
+
+		<textEntry>TEXT.Tip.AtGsTooltips.1</textEntry>
+		<textEntry>TEXT.Tip.AtGsTooltips.2</textEntry>
+		<textEntry>TEXT.Tip.AtGsTooltips.3</textEntry>
+
+		<followUpHelpTipID>HELPTIP_InterfaceAndBasicGameControls</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_TheWorldScreen</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_OtherScreens</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_AdvancedInterfaceConcepts</followUpHelpTipID>
+
+	</helpTip>
+
+
+
+	<helpTip>
+		<ID>HELPTIP_AdvancedInterfaceConcepts</ID>
+		<name>TEXT.Tip.AdvancedInterfaceConcepts.Name</name>
+		<description></description>
+
+		<textEntry>TEXT.Tip.AdvancedInterfaceConcepts.1</textEntry>
+		<textEntry>TEXT.Tip.AdvancedInterfaceConcepts.2</textEntry>
+
+		<followUpHelpTipID>HELPTIP_InterfaceAndBasicGameControls</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_AtGsTooltips</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_TheWorldScreen</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_OtherScreens</followUpHelpTipID>
+
+	</helpTip>
+
+
+
+	<helpTip>
+		<ID>HELPTIP_ControlAndBorders</ID>
+		<name>TEXT.Tip.ControlAndBorders.Name</name>
+		<description></description>
+
+		<textEntry>TEXT.Tip.ControlAndBorders.1</textEntry>
+		<textEntry>TEXT.Tip.ControlAndBorders.2</textEntry>
+
+		<followUpHelpTipID>HELPTIP_TheMap</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_Resources</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_Structures</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_TheOtherFactions</followUpHelpTipID>
+
+	</helpTip>
+
+
+
+	<!-- **************************************************************************************************************** -->
+
+
+
+	<helpTip>
+		<ID>HELPTIP_Structures</ID>
+		<name>TEXT.Tip.Structures.Name</name>
+		<description></description>
+
+		<textEntry>TEXT.Tip.Structures.1</textEntry>
+		<textEntry>TEXT.Tip.Structures.2</textEntry>
+		<textEntry>TEXT.Tip.Structures.3</textEntry>
+
+		<followUpHelpTipID>HELPTIP_Resources</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_HarvestingResources</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_BasicEconomics</followUpHelpTipID>
+
+	</helpTip>
+
+
+
+	<helpTip>
+		<ID>HELPTIP_Terrain</ID>
+		<name>TEXT.Tip.Terrain.Name</name>
+		<description></description>
+
+		<textEntry>TEXT.Tip.Terrain.1</textEntry>
+		<textEntry>TEXT.Tip.Terrain.2</textEntry>
+		<textEntry>TEXT.Tip.Terrain.3</textEntry>
+
+		<followUpHelpTipID>HELPTIP_TheMap</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_Resources</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_Units</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_SeasonsAndWeather</followUpHelpTipID>
+
+	</helpTip>
+
+
+
+	<helpTip>
+		<ID>HELPTIP_SeasonsAndWeather</ID>
+		<name>TEXT.Tip.SeasonsAndWeather.Name</name>
+		<description></description>
+
+		<textEntry>TEXT.Tip.SeasonsAndWeather.1</textEntry>
+		<textEntry>TEXT.Tip.SeasonsAndWeather.2</textEntry>
+		<textEntry>TEXT.Tip.SeasonsAndWeather.3</textEntry>
+
+		<followUpHelpTipID>HELPTIP_Terrain</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_HarvestingResources</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_Supply</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_ControlAndBorders</followUpHelpTipID>
+
+	</helpTip>
+
+
+
+	<helpTip>
+		<ID>HELPTIP_TheCaravan</ID>
+		<name>TEXT.Tip.TheCaravan.Name</name>
+		<description></description>
+
+		<textEntry>TEXT.Tip.TheCaravan.1</textEntry>
+		<textEntry>TEXT.Tip.TheCaravan.2</textEntry>
+		<textEntry>TEXT.Tip.TheCaravan.3</textEntry>
+
+		<followUpHelpTipID>HELPTIP_Resources</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_BasicEconomics</followUpHelpTipID>
+
+	</helpTip>
+
+
+
+	<helpTip>
+		<ID>HELPTIP_Supply</ID>
+		<name>TEXT.Tip.Supply.Name</name>
+		<description></description>
+
+		<textEntry>TEXT.Tip.Supply.1</textEntry>
+		<textEntry>TEXT.Tip.Supply.2</textEntry>
+		<textEntry>TEXT.Tip.Supply.3</textEntry>
+		<textEntry>TEXT.Tip.Supply.4</textEntry>
+
+		<followUpHelpTipID>HELPTIP_Units</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_Terrain</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_SeasonsAndWeather</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_ControlAndBorders</followUpHelpTipID>
+		<followUpHelpTipID>HELPTIP_BasicWarfare</followUpHelpTipID>
+
+	</helpTip>
+
+
+
+	<helpTip>
+		<ID>HELPTIP_Sendoff</ID>
+		<name>TEXT.Tip.Sendoff.Name</name>
+		<description></description>
+
+		<textEntry>TEXT.Tip.Sendoff.1</textEntry>
+
+		<triggerAfterAllSeen>true</triggerAfterAllSeen>
+		
+	</helpTip>
+
+
+
+	<!--
+    
+    ****************************************************************************************************************
+    *****************************************                            *******************************************
+    *****************************************          教程          *******************************************
+    *****************************************                            *******************************************
+    ****************************************************************************************************************
+            
+	-->
+
+
+
+	<helpTip>
+		<ID>HELPTIP_Tutorial_Turn1</ID>
+		<name></name>
+		<description></description>
+
+		<textEntry>TEXT.Tip.Tutorial.Turn1.1</textEntry>
+		
+		<triggerOnTurn>1</triggerOnTurn>
+		
+		<isOnlyForTutorial>true</isOnlyForTutorial>
+
+	</helpTip>
+
+
+
+	<helpTip>
+		<ID>HELPTIP_Tutorial_ClansScreenOpened</ID>
+		<name></name>
+		<description></description>
+
+		<textEntry>TEXT.Tip.Tutorial.ClansScreenOpened.1</textEntry>
+		<textEntry>TEXT.Tip.Tutorial.ClansScreenOpened.2</textEntry>
+
+		<!--<followUpHelpTipID>HELPTIP_Clans</followUpHelpTipID>-->
+		<!--<followUpHelpTipID>HELPTIP_Professions</followUpHelpTipID>-->
+
+		<triggerOnScreenOpened_ClansScreen>true</triggerOnScreenOpened_ClansScreen>
+		
+		<isOnlyForTutorial>true</isOnlyForTutorial>
+
+	</helpTip>
+
+
+
+    <helpTip>
+        <ID>HELPTIP_Tutorial_10sec</ID>
+        <name></name>
+        <description></description>
+
+        <textEntry>TEXT.Tip.Tutorial.10sec.1</textEntry>
+
+        <triggerElapsedMinutes_Tutorial>0.16</triggerElapsedMinutes_Tutorial>
+		
+        <triggerIsInstant>true</triggerIsInstant>
+
+    </helpTip>
+
+
+
+    <helpTip>
+        <ID>HELPTIP_Tutorial_20sec</ID>
+        <name></name>
+        <description></description>
+
+        <textEntry>TEXT.Tip.Tutorial.20sec.1</textEntry>
+
+        <triggerElapsedMinutes_Tutorial>0.33</triggerElapsedMinutes_Tutorial>
+		
+        <triggerIsInstant>true</triggerIsInstant>
+
+    </helpTip>
+
+
+
+    <helpTip>
+        <ID>HELPTIP_Tutorial_ResearchScreenOpened</ID>
+        <name></name>
+        <description></description>
+
+        <textEntry>TEXT.Tip.Tutorial.ResearchScreenOpened.1</textEntry>
+
+        <triggerOnScreenOpened_ResearchScreen>true</triggerOnScreenOpened_ResearchScreen>
+		
+        <isOnlyForTutorial>true</isOnlyForTutorial>
+
+    </helpTip>
+
+
+
+</helpTips>
+
+
+
+
+
+		<!--
+        
+        
+        ****************************************************************************************************************
+        *****************************************                            *******************************************
+        *****************************************       设计笔记
+
+0　主菜单中的早期测试者须知
+1　游戏概要
+3　第一回合要做什么
+5　如何获胜
+7　基本规则
+9　界面与基本操作
+11　建立王国
+12　聚落
+13　地图
+15　氏族
+17　职业
+18　单位
+19　研究
+23　其他阵营
+25　外交
+27　经济基础
+29　资源
+30　食物
+31　采收资源
+32　战争基础
+33　世界地图界面
+35　其他界面
+37　游戏中的悬浮提示
+39　进阶界面概念
+41　影响力与边界
+43　建筑
+45　地形
+49　季节与天气
+51　商队
+53　补给
+55　结束语
+            
+            
+            
+        -->
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,287 @@
+<beaches>
+
+  
+  <!-- 2条边 -->
+
+  
+  <beach>
+    <edges>NE-N</edges>
+    <v1>
+      <originX>-1</originX>
+      <originY>45</originY>
+      <waterOriginX>-1</waterOriginX>
+      <waterOriginY>45</waterOriginY>
+    </v1>
+    <v2>
+      <originX>-1</originX>
+      <originY>45</originY>
+      <waterOriginX>-1</waterOriginX>
+      <waterOriginY>45</waterOriginY>
+    </v2>
+  </beach>
+
+
+  <beach>
+    <edges>NE-SE</edges>
+    <v1>
+      <originX>-1</originX>
+      <originY>45</originY>
+      <waterOriginX>-1</waterOriginX>
+      <waterOriginY>45</waterOriginY>
+    </v1>
+    <v2>
+      <originX>-1</originX>
+      <originY>45</originY>
+      <waterOriginX>-1</waterOriginX>
+      <waterOriginY>45</waterOriginY>
+    </v2>
+  </beach>
+
+
+  <beach>
+    <edges>N-NE</edges>
+    <v1>
+      <originX>-1</originX>
+      <originY>89</originY>
+      <waterOriginX>-1</waterOriginX>
+      <waterOriginY>89</waterOriginY>
+    </v1>
+    <v2>
+      <originX>-1</originX>
+      <originY>90</originY>
+      <waterOriginX>-1</waterOriginX>
+      <waterOriginY>90</waterOriginY>
+    </v2>
+    <v3>
+      <originX>-1</originX>
+      <originY>90</originY>
+      <waterOriginX>-1</waterOriginX>
+      <waterOriginY>90</waterOriginY>
+    </v3>
+  </beach>
+
+
+  <beach>
+    <edges>N-NW</edges>
+    <v1>
+      <originX>-1</originX>
+      <originY>90</originY>
+      <waterOriginX>-1</waterOriginX>
+      <waterOriginY>90</waterOriginY>
+    </v1>
+    <v2>
+      <originX>-1</originX>
+      <originY>90</originY>
+      <waterOriginX>-1</waterOriginX>
+      <waterOriginY>90</waterOriginY>
+    </v2>
+  </beach>
+
+
+  <beach>
+    <edges>NW-N</edges>
+    <v1>
+      <originX>89</originX>
+      <originY>90</originY>
+      <waterOriginX>89</waterOriginX>
+      <waterOriginY>90</waterOriginY>
+    </v1>
+    <v2>
+      <originX>89</originX>
+      <originY>90</originY>
+      <waterOriginX>89</waterOriginX>
+      <waterOriginY>90</waterOriginY>
+    </v2>
+  </beach>
+
+  
+  <beach>
+    <edges>NW-SW</edges>
+    <v1>
+      <originX>89</originX>
+      <originY>69</originY>
+      <waterOriginX>89</waterOriginX>
+      <waterOriginY>69</waterOriginY>
+    </v1>
+    <v2>
+      <originX>89</originX>
+      <originY>90</originY>
+      <waterOriginX>89</waterOriginX>
+      <waterOriginY>90</waterOriginY>
+    </v2>
+  </beach>
+
+
+  <beach>
+    <edges>SE-NE</edges>
+    <v1>
+      <originX>-1</originX>
+      <originY>0</originY>
+      <waterOriginX>-1</waterOriginX>
+      <waterOriginY>0</waterOriginY>
+    </v1>
+    <v2>
+      <originX>-1</originX>
+      <originY>0</originY>
+      <waterOriginX>-1</waterOriginX>
+      <waterOriginY>0</waterOriginY>
+    </v2>
+  </beach>
+
+
+  <beach>
+    <edges>SE-S</edges>
+    <v1>
+      <originX>-1</originX>
+      <originY>0</originY>
+      <waterOriginX>-1</waterOriginX>
+      <waterOriginY>0</waterOriginY>
+    </v1>
+    <v2>
+      <originX>-1</originX>
+      <originY>0</originY>
+      <waterOriginX>-1</waterOriginX>
+      <waterOriginY>0</waterOriginY>
+    </v2>
+  </beach>
+
+
+  <beach>
+    <edges>S-SE</edges>
+    <v1>
+      <originX>66</originX>
+      <originY>0</originY>
+      <waterOriginX>66</waterOriginX>
+      <waterOriginY>0</waterOriginY>
+    </v1>
+    <v2>
+      <originX>89</originX>
+      <originY>0</originY>
+      <waterOriginX>89</waterOriginX>
+      <waterOriginY>0</waterOriginY>
+    </v2>
+  </beach>
+
+
+  <beach>
+    <edges>S-SW</edges>
+    <v1>
+      <originX>89</originX>
+      <originY>0</originY>
+      <waterOriginX>89</waterOriginX>
+      <waterOriginY>0</waterOriginY>
+    </v1>
+    <v2>
+      <originX>89</originX>
+      <originY>0</originY>
+      <waterOriginX>89</waterOriginX>
+      <waterOriginY>0</waterOriginY>
+    </v2>
+  </beach>
+
+
+  <beach>
+    <edges>SW-NW</edges>
+    <v1>
+      <originX>89</originX>
+      <originY>45</originY>
+      <waterOriginX>89</waterOriginX>
+      <waterOriginY>45</waterOriginY>
+    </v1>
+    <v2>
+      <originX>89</originX>
+      <originY>45</originY>
+      <waterOriginX>89</waterOriginX>
+      <waterOriginY>45</waterOriginY>
+    </v2>
+  </beach>
+
+  
+  <beach>
+    <edges>SW-S</edges>
+    <v1>
+      <originX>89</originX>
+      <originY>0</originY>
+      <waterOriginX>89</waterOriginX>
+      <waterOriginY>0</waterOriginY>
+    </v1>
+    <v2>
+      <originX>89</originX>
+      <originY>45</originY>
+      <waterOriginX>89</waterOriginX>
+      <waterOriginY>45</waterOriginY>
+    </v2>
+  </beach>
+
+
+  
+  
+  
+  <!-- 5条边 -->
+
+
+  <beach>
+    <edges>NE-SE-NE-SE-NE</edges> <!-- 向下延伸的竖线 -->
+    <usagePercentWhenValid>67</usagePercentWhenValid>
+    <v1>
+      <originX>-1</originX>
+      <originY>45</originY>
+      <waterOriginX>-1</waterOriginX>
+      <waterOriginY>45</waterOriginY>
+    </v1>
+  </beach>
+
+
+  <beach>
+    <edges>N-NE-N-NE-N</edges> <!-- 向右下延伸的斜线 -->
+    <usagePercentWhenValid>67</usagePercentWhenValid>
+    <v1>
+      <originX>-1</originX>
+      <originY>90</originY>
+      <waterOriginX>-1</waterOriginX>
+      <waterOriginY>90</waterOriginY>
+    </v1>
+    <v2>
+      <originX>-1</originX>
+      <originY>90</originY>
+      <waterOriginX>-1</waterOriginX>
+      <waterOriginY>90</waterOriginY>
+    </v2>
+  </beach>
+
+  <beach>
+    <edges>N-NW-N-NW-N</edges> <!-- 向右上延伸的斜线 -->
+    <mirrorOf>N-NE-N-NE-N</mirrorOf>
+  </beach>
+
+
+  <beach>
+    <edges>S-SW-S-SW-S</edges> <!-- 向左上延伸的斜线 -->
+    <usagePercentWhenValid>67</usagePercentWhenValid>
+    <v1>
+      <originX>179</originX>
+      <originY>45</originY>
+      <waterOriginX>179</waterOriginX>
+      <waterOriginY>45</waterOriginY>
+    </v1>
+  </beach>
+
+  <beach>
+    <edges>S-SE-S-SE-S</edges> <!-- 向左下延伸的斜线 -->
+    <mirrorOf>S-SW-S-SW-S</mirrorOf>
+  </beach>
+
+
+  <beach>
+    <edges>SW-NW-SW-NW-SW</edges> <!-- 向上延伸的竖线 -->
+    <usagePercentWhenValid>67</usagePercentWhenValid>
+    <v1>
+      <originX>104</originX>
+      <originY>158</originY>
+      <waterOriginX>104</waterOriginX>
+      <waterOriginY>158</waterOriginY>
+    </v1>
+  </beach>
+
+  
+</beaches>

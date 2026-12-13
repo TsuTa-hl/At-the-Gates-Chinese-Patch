@@ -1,0 +1,72 @@
+<battleResults>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*               非常好               *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <battleResult>
+    <ID>BATTLE_RESULT_VERY_WELL</ID>
+    <name>战况极为有利！</name>
+    <description>待补充</description>
+    <defenderResultID>BATTLE_RESULT_VERY_POOR</defenderResultID>
+    <randWeight>1</randWeight>
+    <enemyHealthLossMod>20</enemyHealthLossMod>
+    <enemyMoraleLossMod>20</enemyMoraleLossMod>
+  </battleResult>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*                  好                 *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <battleResult>
+    <ID>BATTLE_RESULT_WELL</ID>
+    <name>战况有利！</name>
+    <description>待补充</description>
+    <defenderResultID>BATTLE_RESULT_POOR</defenderResultID>
+    <randWeight>2</randWeight>
+    <enemyHealthLossMod>10</enemyHealthLossMod>
+    <enemyMoraleLossMod>10</enemyMoraleLossMod>
+  </battleResult>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*              符合预期              *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <battleResult>
+    <ID>BATTLE_RESULT_AS_EXPECTED</ID>
+    <name>战况如预期。</name>
+    <description>待补充</description>
+    <defenderResultID>BATTLE_RESULT_AS_EXPECTED</defenderResultID>
+    <randWeight>14</randWeight>
+    <enemyHealthLossMod>0</enemyHealthLossMod>
+    <enemyMoraleLossMod>0</enemyMoraleLossMod>
+  </battleResult>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*                 差                  *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <battleResult>
+    <ID>BATTLE_RESULT_POOR</ID>
+    <name>战况不利！</name>
+    <description>待补充</description>
+    <defenderResultID>BATTLE_RESULT_WELL</defenderResultID>
+    <randWeight>2</randWeight>
+    <enemyHealthLossMod>-10</enemyHealthLossMod>
+    <enemyMoraleLossMod>-10</enemyMoraleLossMod>
+  </battleResult>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*              很差                *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <battleResult>
+    <ID>BATTLE_RESULT_VERY_POOR</ID>
+    <name>战况极为不利！</name>
+    <description>待补充</description>
+    <defenderResultID>BATTLE_RESULT_VERY_WELL</defenderResultID>
+    <randWeight>1</randWeight>
+    <enemyHealthLossMod>-20</enemyHealthLossMod>
+    <enemyMoraleLossMod>-20</enemyMoraleLossMod>
+  </battleResult>
+</battleResults>

@@ -3,13 +3,13 @@
   <Resources>
     <!--*****************************************-->
     <!--*                                       *-->
-    <!--*                 FOOD                  *-->
+    <!--*                 食物                  *-->
     <!--*                                       *-->
     <!--*****************************************-->
     <goodyResult>
       <ID>GOODY_RESULT_FOOD</ID>
       <name>在最近废弃农场的仓库中，你的[EXPLORER]发现了大量[FOOD]！</name>
-      <description>TODO</description>
+      <description>待补充</description>
       <property>
         <propertyID>RESOURCE_AWARD</propertyID>
         <num>10</num>
@@ -19,13 +19,13 @@
     </goodyResult>
     <!--*****************************************-->
     <!--*                                       *-->
-    <!--*                 TIMBER                *-->
+    <!--*                 木材                *-->
     <!--*                                       *-->
     <!--*****************************************-->
     <goodyResult>
       <ID>GOODY_RESULT_TIMBER</ID>
       <name>在农场的一间仓库中，你的[EXPLORER]发现了几捆可用的[TIMBER]！</name>
-      <description>TODO</description>
+      <description>待补充</description>
       <property>
         <propertyID>RESOURCE_AWARD</propertyID>
         <num>30</num>
@@ -35,13 +35,13 @@
     </goodyResult>
     <!--*****************************************-->
     <!--*                                       *-->
-    <!--*                TREASURE               *-->
+    <!--*                财宝               *-->
     <!--*                                       *-->
     <!--*****************************************-->
     <goodyResult>
       <ID>GOODY_RESULT_TREASURE</ID>
       <name>在村落遗迹中，你的[EXPLORER]发现了被遗弃的贵重物品！</name>
-      <description>TODO</description>
+      <description>待补充</description>
       <property>
         <propertyID>RESOURCE_AWARD</propertyID>
         <num>30</num>
@@ -51,13 +51,13 @@
     </goodyResult>
     <!--*****************************************-->
     <!--*                                       *-->
-    <!--*                 TOOLS                 *-->
+    <!--*                 工具                 *-->
     <!--*                                       *-->
     <!--*****************************************-->
     <goodyResult>
       <ID>GOODY_RESULT_TOOLS</ID>
       <name>在村落遗迹中，你的[EXPLORER]发现了一批[TOOLS]！</name>
-      <description>TODO</description>
+      <description>待补充</description>
       <property>
         <propertyID>RESOURCE_AWARD</propertyID>
         <num>10</num>
@@ -67,13 +67,13 @@
     </goodyResult>
     <!--*****************************************-->
     <!--*                                       *-->
-    <!--*                 WEAPONS               *-->
+    <!--*                 武器               *-->
     <!--*                                       *-->
     <!--*****************************************-->
     <goodyResult>
       <ID>GOODY_RESULT_WEAPONS</ID>
       <name>在废墟中，你的[EXPLORER]发现了数件可用的[WEAPONS]！</name>
-      <description>TODO</description>
+      <description>待补充</description>
       <property>
         <propertyID>RESOURCE_AWARD</propertyID>
         <num>10</num>
@@ -83,13 +83,13 @@
     </goodyResult>
     <!--*****************************************-->
     <!--*                                       *-->
-    <!--*                LUXURIES               *-->
+    <!--*                奢侈品               *-->
     <!--*                                       *-->
     <!--*****************************************-->
     <goodyResult>
       <ID>GOODY_RESULT_LUXURIES</ID>
-      <name>在城市遗迹中，你的[EXPLORER]发现了前居民遗留的各类奢侈品！</name>
-      <description>TODO</description>
+      <name>在城市遗迹中，你的[EXPLORER]发现了原先的居民留下的各类奢侈品！</name>
+      <description>待补充</description>
       <property>
         <propertyID>RESOURCE_AWARD</propertyID>
         <num>5</num>
@@ -114,13 +114,13 @@
   <Units>
     <!--*****************************************-->
     <!--*                                       *-->
-    <!--*             UNIT - FARMER             *-->
+    <!--*             单位：农民             *-->
     <!--*                                       *-->
     <!--*****************************************-->
     <goodyResult>
       <ID>GOODY_RESULT_FARMER</ID>
       <name>在废墟中，你的[EXPLORER]发现了一个由[FARMER:S]组成的[氏族|CLAN]，希望加入你！</name>
-      <description>TODO</description>
+      <description>待补充</description>
       <property>
         <propertyID>CREATE_UNIT</propertyID>
         <ID>UNIT_FARMER</ID>
@@ -129,13 +129,13 @@
     </goodyResult>
     <!--*****************************************-->
     <!--*                                       *-->
-    <!--*             UNIT - GATHERER           *-->
+    <!--*             单位：采集者           *-->
     <!--*                                       *-->
     <!--*****************************************-->
     <goodyResult>
       <ID>GOODY_RESULT_GATHERER</ID>
       <name>在废墟中，你的[EXPLORER]发现了一个由[GATHERER:S]组成的[氏族|CLAN]，希望加入你！</name>
-      <description>TODO</description>
+      <description>待补充</description>
       <property>
         <propertyID>CREATE_UNIT</propertyID>
         <ID>UNIT_GATHERER</ID>
@@ -144,13 +144,13 @@
     </goodyResult>
     <!--*****************************************-->
     <!--*                                       *-->
-    <!--*             UNIT - REAPER             *-->
+    <!--*             单位：收割者             *-->
     <!--*                                       *-->
     <!--*****************************************-->
     <goodyResult>
       <ID>GOODY_RESULT_REAPER</ID>
       <name>在废墟中，你的[EXPLORER]发现了一个由[REAPER:S]组成的[氏族|CLAN]，希望加入你！</name>
-      <description>TODO</description>
+      <description>待补充</description>
       <property>
         <propertyID>CREATE_UNIT</propertyID>
         <ID>UNIT_REAPER</ID>
@@ -159,13 +159,13 @@
     </goodyResult>
     <!--*****************************************-->
     <!--*                                       *-->
-    <!--*             UNIT - DIGGER             *-->
+    <!--*             单位：挖掘者             *-->
     <!--*                                       *-->
     <!--*****************************************-->
     <goodyResult>
       <ID>GOODY_RESULT_DIGGER</ID>
       <name>在村落遗迹中，你的[EXPLORER]发现了一个由[DIGGER:S]组成的[氏族|CLAN]，希望加入你！</name>
-      <description>TODO</description>
+      <description>待补充</description>
       <property>
         <propertyID>CREATE_UNIT</propertyID>
         <ID>UNIT_DIGGER</ID>
@@ -174,13 +174,13 @@
     </goodyResult>
     <!--*****************************************-->
     <!--*                                       *-->
-    <!--*        UNIT - WOOD COLLECTOR          *-->
+    <!--*        单位：采木工          *-->
     <!--*                                       *-->
     <!--*****************************************-->
     <goodyResult>
       <ID>GOODY_RESULT_WOOD_COLLECTOR</ID>
       <name>在村落遗迹中，你的[EXPLORER]发现了一个由[WOOD-COLLECTOR:S]组成的[氏族|CLAN]，希望加入你！</name>
-      <description>TODO</description>
+      <description>待补充</description>
       <property>
         <propertyID>CREATE_UNIT</propertyID>
         <ID>UNIT_WOOD_COLLECTOR</ID>
@@ -189,13 +189,13 @@
     </goodyResult>
     <!--*****************************************-->
     <!--*                                       *-->
-    <!--*              UNIT - MINER             *-->
+    <!--*              单位：矿工             *-->
     <!--*                                       *-->
     <!--*****************************************-->
     <goodyResult>
       <ID>GOODY_RESULT_MINER</ID>
       <name>在村落遗迹中，你的[EXPLORER]发现了一个由[MINER:S]组成的[氏族|CLAN]，希望加入你！</name>
-      <description>TODO</description>
+      <description>待补充</description>
       <property>
         <propertyID>CREATE_UNIT</propertyID>
         <ID>UNIT_MINER</ID>
@@ -204,13 +204,13 @@
     </goodyResult>
     <!--*****************************************-->
     <!--*                                       *-->
-    <!--*             UNIT - LOGGER             *-->
+    <!--*             单位：伐木工             *-->
     <!--*                                       *-->
     <!--*****************************************-->
     <goodyResult>
       <ID>GOODY_RESULT_LOGGER</ID>
       <name>在村落遗迹中，你的[EXPLORER]发现了一个由[LOGGER:S]组成的[氏族|CLAN]，希望加入你！</name>
-      <description>TODO</description>
+      <description>待补充</description>
       <property>
         <propertyID>CREATE_UNIT</propertyID>
         <ID>UNIT_LOGGER</ID>
@@ -219,13 +219,13 @@
     </goodyResult>
     <!--*****************************************-->
     <!--*                                       *-->
-    <!--*              UNIT - TRADER              *-->
+    <!--*              单位：商人              *-->
     <!--*                                       *-->
     <!--*****************************************-->
     <goodyResult>
       <ID>GOODY_RESULT_TRADER</ID>
       <name>在城市遗迹中，你的[EXPLORER]发现了一群[TRADER:S]，希望加入你！</name>
-      <description>TODO</description>
+      <description>待补充</description>
       <property>
         <propertyID>CREATE_UNIT</propertyID>
         <ID>UNIT_TRADER</ID>
@@ -234,13 +234,13 @@
     </goodyResult>
     <!--*****************************************-->
     <!--*                                       *-->
-    <!--*              UNIT - SURVEYOR            *-->
+    <!--*              单位：勘探员            *-->
     <!--*                                       *-->
     <!--*****************************************-->
     <goodyResult>
       <ID>GOODY_RESULT_SURVEYOR</ID>
       <name>在城市遗迹中，你的[EXPLORER]发现了一群[SURVEYOR:S]，希望加入你！</name>
-      <description>TODO</description>
+      <description>待补充</description>
       <property>
         <propertyID>CREATE_UNIT</propertyID>
         <ID>UNIT_SURVEYOR</ID>
@@ -249,29 +249,29 @@
     </goodyResult>
     <!--*****************************************-->
     <!--*                                       *-->
-    <!--*            UNIT - SUPPLY CAMP           *-->
+    <!--*            单位：补给营           *-->
     <!--*                                       *-->
     <!--*****************************************-->
     <!--<goodyResult>
 		<ID>GOODY_RESULT_SUPPLY_CAMP</ID>
-		<name>Hidden inside the Farm's storage your [EXPLORER] finds a fully functional supply wagon!</name>
-    <description>TODO</description>
+		<name>你的[EXPLORER]在农场仓房里发现了一辆藏起来的补给车，还能正常使用！</name>
+    <description>待补充</description>
 
 		<property>
 			<propertyID>CREATE_UNIT</propertyID>
 			<ID>UNIT_SUPPLY_WAGON</ID>
-      <fromDescription>from [Deserted Location|DESERTED-LOCATION]</fromDescription>
+      <fromDescription>来自[废弃地点|DESERTED-LOCATION]</fromDescription>
     </property>
 	</goodyResult>-->
     <!--*****************************************-->
     <!--*                                       *-->
-    <!--*               UNIT - EXPLORER              *-->
+    <!--*               单位：探险者              *-->
     <!--*                                       *-->
     <!--*****************************************-->
     <goodyResult>
       <ID>GOODY_RESULT_EXPLORER</ID>
-      <name>在要塞遗迹中，你的[EXPLORER]发现了另一群四处流浪的探索者，希望加入你！</name>
-      <description>TODO</description>
+      <name>在要塞遗迹中，你的[EXPLORER]遇见了另一群四处流浪的探险者，他们希望加入你的队伍！</name>
+      <description>待补充</description>
       <property>
         <propertyID>CREATE_UNIT</propertyID>
         <ID>UNIT_EXPLORER</ID>
@@ -280,13 +280,13 @@
     </goodyResult>
     <!--*****************************************-->
     <!--*                                       *-->
-    <!--*             UNIT - ARCHER               *-->
+    <!--*             单位：弓箭手               *-->
     <!--*                                       *-->
     <!--*****************************************-->
     <goodyResult>
       <ID>GOODY_RESULT_ARCHER</ID>
       <name>在要塞遗迹中，你的[EXPLORER]发现了一群流浪的[战士|WARRIOR]，希望加入你！</name>
-      <description>TODO</description>
+      <description>待补充</description>
       <property>
         <propertyID>CREATE_UNIT</propertyID>
         <ID>UNIT_ARCHER</ID>
@@ -295,13 +295,13 @@
     </goodyResult>
     <!--*****************************************-->
     <!--*                                       *-->
-    <!--*              UNIT - LANCER              *-->
+    <!--*              单位：枪骑兵              *-->
     <!--*                                       *-->
     <!--*****************************************-->
     <goodyResult>
       <ID>GOODY_RESULT_LANCER</ID>
       <name>在要塞遗迹中，你的[EXPLORER]发现了一群流浪的[骑兵|CAVALRY]，希望加入你！</name>
-      <description>TODO</description>
+      <description>待补充</description>
       <property>
         <propertyID>CREATE_UNIT</propertyID>
         <ID>UNIT_LIGHT_CAVALRY</ID>
@@ -310,13 +310,13 @@
     </goodyResult>
     <!--*****************************************-->
     <!--*                                       *-->
-    <!--*           UNIT - ROMAN LEGION           *-->
+    <!--*           单位：罗马军团           *-->
     <!--*                                       *-->
     <!--*****************************************-->
     <goodyResult>
       <ID>GOODY_RESULT_ROMAN_LEGION</ID>
-      <name>在城市遗迹中，你的[EXPLORER]发现了一群对罗马失望的士兵，愿意加入你！</name>
-      <description>TODO</description>
+      <name>在城市遗迹中，你的[EXPLORER]遇见了一群心灰意冷的罗马士兵，他们愿意加入你的队伍！</name>
+      <description>待补充</description>
       <property>
         <propertyID>CREATE_UNIT</propertyID>
         <ID>UNIT_ROMAN_LEGION</ID>
@@ -328,13 +328,13 @@
   <Unit_Upgrades>
     <!--*****************************************-->
     <!--*                                       *-->
-    <!--*           VISION POINT           *-->
+    <!--*           视野点数           *-->
     <!--*                                       *-->
     <!--*****************************************-->
     <goodyResult>
       <ID>GOODY_RESULT_VISION_POINT</ID>
       <name>在废墟中，你的[EXPLORER]发现了能提升视野范围的装备！（+1 [视野|VISION]）</name>
-      <description>TODO</description>
+      <description>待补充</description>
       <property>
         <propertyID>VISION</propertyID>
         <num>1</num>
@@ -343,13 +343,13 @@
     </goodyResult>
     <!--*****************************************-->
     <!--*                                       *-->
-    <!--*            MOVE POINT            *-->
+    <!--*            移动点数            *-->
     <!--*                                       *-->
     <!--*****************************************-->
     <goodyResult>
       <ID>GOODY_RESULT_MOVE_POINT</ID>
-      <name>在废墟中，你的[EXPLORER]发现了能提升移动能力的轻便装备！（+1 [移动|MOVE-POINT]）</name>
-      <description>TODO</description>
+      <name>[EXPLORER]在废墟发现轻便装备（[移动力|MOVE-POINT] +1）</name>
+      <description>待补充</description>
       <property>
         <propertyID>MOVES</propertyID>
         <num>1</num>
@@ -358,13 +358,13 @@
     </goodyResult>
     <!--*****************************************-->
     <!--*                                       *-->
-    <!--*        SUPPLY COST        *-->
+    <!--*        补给消耗        *-->
     <!--*                                       *-->
     <!--*****************************************-->
     <goodyResult>
       <ID>GOODY_RESULT_SUPPLY_COST</ID>
       <name>在农场的仓库中，你的[EXPLORER]发现了愿意加入他的生存专家！（所需[补给|SUPPLY] -1）</name>
-      <description>TODO</description>
+      <description>待补充</description>
       <property>
         <propertyID>SUPPLY_NEEDED</propertyID>
         <num>-1</num>
@@ -373,13 +373,13 @@
     </goodyResult>
     <!--*****************************************-->
     <!--*                                       *-->
-    <!--*             POWER             *-->
+    <!--*             战斗力             *-->
     <!--*                                       *-->
     <!--*****************************************-->
     <goodyResult>
       <ID>GOODY_RESULT_POWER_UPGRADE</ID>
-      <name>在废墟中，你的[EXPLORER]发现了能提升其[力量|POWER]的更好装备！</name>
-      <description>TODO</description>
+      <name>你的[EXPLORER]在废墟中找到了更好的装备，[战力|POWER]随之提升！</name>
+      <description>待补充</description>
       <property>
         <propertyID>POWER</propertyID>
         <num>3</num>
@@ -388,13 +388,13 @@
     </goodyResult>
     <!--*****************************************-->
     <!--*                                       *-->
-    <!--*         VISION & MOVE & POWER         *-->
+    <!--*         视野、移动与战斗力         *-->
     <!--*                                       *-->
     <!--*****************************************-->
     <goodyResult>
       <ID>GOODY_RESULT_VISION_MOVE_POWER</ID>
-      <name>在废墟中，你的[EXPLORER]发现了一批精良装备！其[力量|POWER]、[移动|MOVE-POINT]和[视野|VISION]均得到提升！</name>
-      <description>TODO</description>
+      <name>你的[EXPLORER]在废墟中发现了一大批装备！[战力|POWER]、[移动力|MOVE-POINT]和[视野|VISION]都得到了提升！</name>
+      <description>待补充</description>
       <property>
         <propertyID>VISION</propertyID>
         <num>1</num>
@@ -416,13 +416,13 @@
   <Other>
     <!--*****************************************-->
     <!--*                                       *-->
-    <!--*         REVEAL NEARBY GOODIES         *-->
+    <!--*         揭示附近的奖励地点         *-->
     <!--*                                       *-->
     <!--*****************************************-->
     <goodyResult>
       <ID>GOODY_RESULT_REVEAL_NEARBY_GOODIES</ID>
-      <name>在破碎的建筑中，你的[EXPLORER]发现了一张勉强可辨的地图，揭示附近其他[废弃地点|DESERTED-LOCATION]！</name>
-      <description>TODO</description>
+      <name>你的[EXPLORER]在残破的建筑中找到一张几乎看不清的地图，上面标出了附近其他[废弃地点|DESERTED-LOCATION]的位置！</name>
+      <description>待补充</description>
       <numNearbyGoodiesRequired>2</numNearbyGoodiesRequired>
       <property>
         <propertyID>REVEAL_NEARBY_GOODIES</propertyID>
@@ -432,13 +432,13 @@
     </goodyResult>
     <!--*****************************************-->
     <!--*                                       *-->
-    <!--*                BANDITS                *-->
+    <!--*                强盗                *-->
     <!--*                                       *-->
     <!--*****************************************-->
     <goodyResult>
       <ID>GOODY_RESULT_BANDITS</ID>
       <name>在要塞遗迹中，你的[EXPLORER]意外撞见了一支埋伏的[强盗|BANDIT]部队！</name>
-      <description>TODO</description>
+      <description>待补充</description>
       <property>
         <propertyID>CREATE_ADJACENT_HOSTILE_UNIT</propertyID>
         <ID>UNIT_SLAVE_INFANTRY</ID>
@@ -447,13 +447,13 @@
     </goodyResult>
     <!--*****************************************-->
     <!--*                                       *-->
-    <!--*               FREE TECH               *-->
+    <!--*               免费科技               *-->
     <!--*                                       *-->
     <!--*****************************************-->
     <goodyResult>
       <ID>GOODY_RESULT_TECH</ID>
       <name>在废墟中，你的[EXPLORER]发现了失传罗马技艺的秘密！</name>
-      <description>TODO</description>
+      <description>待补充</description>
       <property>
         <propertyID>Free_Tech</propertyID>
         <num>1</num>

@@ -1,0 +1,281 @@
+<devLevels>
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                               说明                              -->
+	<!--                                                                  -->
+
+	<!--
+
+
+			类别及其作用
+
+知识：阵营可以进行哪个级别的研究。
+经济：建筑数量与氏族的训练水平。
+前哨：边界大小，以及远处是否有堡垒。
+军事：军队的规模与实力。
+人口：氏族数量。
+库存：玩家拥有的食物、财宝及其他资源数量。
+
+详见 DevCategoryLevels.xml。
+				
+	-->
+
+
+	
+	
+	
+	
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                          非常原始                          -->
+	<!--                                                                  -->
+	
+	<devLevel>
+		
+		<ID>DEVLEVEL_VERYPRIMITIVE</ID>
+		
+		<name>TEXT.Name.DevLevel.VeryPrimitive</name>
+		<description>TEXT.Description.DevLevel.VeryPrimitive</description>
+
+		<level>1</level>
+		
+		<devCategoryLevels>
+			<devCategoryLevel>
+				<categoryID>KNOWLEDGE</categoryID>
+				<level>1</level>
+			</devCategoryLevel>
+			<devCategoryLevel>
+				<categoryID>ECONOMY</categoryID>
+				<level>1</level>
+			</devCategoryLevel>
+			<devCategoryLevel>
+				<categoryID>OUTPOSTS</categoryID>
+				<level>1</level>
+			</devCategoryLevel>
+			<devCategoryLevel>
+				<categoryID>MILITARY</categoryID>
+				<level>1</level>
+			</devCategoryLevel>
+			<devCategoryLevel>
+				<categoryID>POPULATION</categoryID>
+				<level>1</level>
+			</devCategoryLevel>
+			<devCategoryLevel>
+				<categoryID>STOCKPILE</categoryID>
+				<level>1</level>
+			</devCategoryLevel>
+		</devCategoryLevels>
+		
+		<minWorldPercent>0</minWorldPercent>
+		<maxWorldPercent>30</maxWorldPercent>
+
+		<weight>4</weight>
+		
+	</devLevel>
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                             原始                            -->
+	<!--                                                                  -->
+
+	<devLevel>
+
+		<ID>DEVLEVEL_PRIMITIVE</ID>
+
+		<name>TEXT.Name.DevLevel.Primitive</name>
+		<description>TEXT.Description.DevLevel.Primitive</description>
+
+		<level>2</level>
+
+		<devCategoryLevels>
+			<devCategoryLevel>
+				<categoryID>KNOWLEDGE</categoryID>
+				<level>2</level>
+			</devCategoryLevel>
+			<devCategoryLevel>
+				<categoryID>ECONOMY</categoryID>
+				<level>2</level>
+			</devCategoryLevel>
+			<devCategoryLevel>
+				<categoryID>OUTPOSTS</categoryID>
+				<level>2</level>
+			</devCategoryLevel>
+			<devCategoryLevel>
+				<categoryID>MILITARY</categoryID>
+				<level>2</level>
+			</devCategoryLevel>
+			<devCategoryLevel>
+				<categoryID>POPULATION</categoryID>
+				<level>2</level>
+			</devCategoryLevel>
+			<devCategoryLevel>
+				<categoryID>STOCKPILE</categoryID>
+				<level>2</level>
+			</devCategoryLevel>
+		</devCategoryLevels>
+
+		<minWorldPercent>0</minWorldPercent>
+		<maxWorldPercent>40</maxWorldPercent>
+		
+		<weight>8</weight>
+
+	</devLevel>
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                             发达                            -->
+	<!--                                                                  -->
+
+	<devLevel>
+
+		<ID>DEVLEVEL_DEVELOPED</ID>
+
+		<name>TEXT.Name.DevLevel.Developed</name>
+		<description>TEXT.Description.DevLevel.Developed</description>
+
+		<level>3</level>
+
+		<devCategoryLevels>
+			<devCategoryLevel>
+				<categoryID>KNOWLEDGE</categoryID>
+				<level>3</level>
+			</devCategoryLevel>
+			<devCategoryLevel>
+				<categoryID>ECONOMY</categoryID>
+				<level>3</level>
+			</devCategoryLevel>
+			<devCategoryLevel>
+				<categoryID>OUTPOSTS</categoryID>
+				<level>3</level>
+			</devCategoryLevel>
+			<devCategoryLevel>
+				<categoryID>MILITARY</categoryID>
+				<level>3</level>
+			</devCategoryLevel>
+			<devCategoryLevel>
+				<categoryID>POPULATION</categoryID>
+				<level>3</level>
+			</devCategoryLevel>
+			<devCategoryLevel>
+				<categoryID>STOCKPILE</categoryID>
+				<level>3</level>
+			</devCategoryLevel>
+		</devCategoryLevels>
+
+		<minWorldPercent>15</minWorldPercent>
+		<maxWorldPercent>30</maxWorldPercent>
+		
+		<weight>8</weight>
+
+	</devLevel>
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                             先进                             -->
+	<!--                                                                  -->
+
+	<devLevel>
+
+		<ID>DEVLEVEL_ADVANCED</ID>
+
+		<name>TEXT.Name.DevLevel.Advanced</name>
+		<description>TEXT.Description.DevLevel.Advanced</description>
+
+		<level>4</level>
+
+		<devCategoryLevels>
+			<devCategoryLevel>
+				<categoryID>KNOWLEDGE</categoryID>
+				<level>4</level>
+			</devCategoryLevel>
+			<devCategoryLevel>
+				<categoryID>ECONOMY</categoryID>
+				<level>4</level>
+			</devCategoryLevel>
+			<devCategoryLevel>
+				<categoryID>OUTPOSTS</categoryID>
+				<level>4</level>
+			</devCategoryLevel>
+			<devCategoryLevel>
+				<categoryID>MILITARY</categoryID>
+				<level>4</level>
+			</devCategoryLevel>
+			<devCategoryLevel>
+				<categoryID>POPULATION</categoryID>
+				<level>4</level>
+			</devCategoryLevel>
+			<devCategoryLevel>
+				<categoryID>STOCKPILE</categoryID>
+				<level>4</level>
+			</devCategoryLevel>
+		</devCategoryLevels>
+
+		<minWorldPercent>0</minWorldPercent>
+		<maxWorldPercent>20</maxWorldPercent>
+
+		<weight>0</weight>
+
+	</devLevel>
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                           非常先进                          -->
+	<!--                                                                  -->
+
+	<devLevel>
+
+		<ID>DEVLEVEL_VERYADVANCED</ID>
+
+		<name>TEXT.Name.DevLevel.VeryAdvanced</name>
+		<description>TEXT.Description.DevLevel.VeryAdvanced</description>
+
+		<level>5</level>
+
+		<devCategoryLevels>
+			<devCategoryLevel>
+				<categoryID>KNOWLEDGE</categoryID>
+				<level>5</level>
+			</devCategoryLevel>
+			<devCategoryLevel>
+				<categoryID>ECONOMY</categoryID>
+				<level>5</level>
+			</devCategoryLevel>
+			<devCategoryLevel>
+				<categoryID>OUTPOSTS</categoryID>
+				<level>5</level>
+			</devCategoryLevel>
+			<devCategoryLevel>
+				<categoryID>MILITARY</categoryID>
+				<level>5</level>
+			</devCategoryLevel>
+			<devCategoryLevel>
+				<categoryID>POPULATION</categoryID>
+				<level>5</level>
+			</devCategoryLevel>
+			<devCategoryLevel>
+				<categoryID>STOCKPILE</categoryID>
+				<level>5</level>
+			</devCategoryLevel>
+		</devCategoryLevels>
+
+		<minWorldPercent>0</minWorldPercent>
+		<maxWorldPercent>1</maxWorldPercent>
+
+		<weight>0</weight>
+
+	</devLevel>
+
+
+
+</devLevels>

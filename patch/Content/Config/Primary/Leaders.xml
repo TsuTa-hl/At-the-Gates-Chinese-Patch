@@ -1,0 +1,853 @@
+<leaders>
+  <!-- 所有性格特性的默认值都是假或0。偏离默认值的项目体现了该领袖的独特之处。 -->
+  <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+  <Barbarians>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                阿提拉                 *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <leader>
+      <ID>LEADER_ATTILA</ID>
+      <name>阿提拉</name>
+      <description>待补充</description>
+      <leaderTexturePath>Images/Portraits/Leaders/Attila</leaderTexturePath>
+      <!--    
+    <invalidProactiveInteractions>
+      <ID>INTERACTION_PRAISE</ID>
+    </invalidProactiveInteractions>
+-->
+      <!-- 特性 -->
+      <leaderTraitID>LEADERTRAIT_HAUGHTY</leaderTraitID>
+      <leaderTraitID>LEADERTRAIT_VINDICTIVE</leaderTraitID>
+      <!-- 性格 -->
+      <CanMakeDemand_PreemptiveIntruder>true</CanMakeDemand_PreemptiveIntruder>
+      <LargerIntruderDemandRange>true</LargerIntruderDemandRange>
+      <NeverSwapBanditCampHints>true</NeverSwapBanditCampHints>
+      <!-- 对其他领袖的立场 -->
+      <stance>
+        <leaderID>LEADER_GENSERIC</leaderID>
+        <default>Disdainful</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_KROKUS</leaderID>
+        <default>Concerned</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_DREST</leaderID>
+        <default>Disdainful</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_ALBOIN</leaderID>
+        <default>Disdainful</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_ALARIC</leaderID>
+        <default>Respectful</default>
+        <ifWeak>Disdainful</ifWeak>
+      </stance>
+      <stance>
+        <leaderID>LEADER_CLOVIS</leaderID>
+        <default>Respectful</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_SAMO</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_CERDIC</leaderID>
+        <default>Respectful</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_BAYAN</leaderID>
+        <default>Disdainful</default>
+      </stance>
+      <!-- 外交 -->
+      <startingDiplomacy>
+        <wars>
+          <count>0</count>
+          <!-- 25% -->
+          <count>0</count>
+          <count>1</count>
+          <!-- 50% -->
+          <count>1</count>
+          <count>1</count>
+          <count>1</count>
+          <count>2</count>
+          <!-- 抽到数量 2 的概率为 12.5%。 -->
+          <count>3</count>
+          <!-- 抽到数量 3 的概率为 12.5%。 -->
+        </wars>
+        <alliances>
+          <percent>10</percent>
+        </alliances>
+        <enemies>
+          <count>0</count>
+          <!-- 抽到数量 0 的概率为 12.5%。 -->
+          <count>1</count>
+          <!-- 50% -->
+          <count>1</count>
+          <count>1</count>
+          <count>1</count>
+          <count>2</count>
+          <!-- 25% -->
+          <count>2</count>
+          <count>3</count>
+          <!-- 抽到数量 3 的概率为 12.5%。 -->
+        </enemies>
+        <friends>
+          <count>0</count>
+          <!-- 抽到数量 0 的概率为 70%。 -->
+          <count>0</count>
+          <count>0</count>
+          <count>0</count>
+          <count>0</count>
+          <count>0</count>
+          <count>0</count>
+          <count>1</count>
+          <!-- 20% -->
+          <count>1</count>
+          <count>2</count>
+          <!-- 抽到数量 2 的概率为 10%。 -->
+        </friends>
+      </startingDiplomacy>
+    </leader>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*               盖塞里克                *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <leader>
+      <ID>LEADER_GENSERIC</ID>
+      <name>盖塞里克</name>
+      <description>待补充</description>
+      <leaderTexturePath>Images/Portraits/Leaders/Genseric</leaderTexturePath>
+      <!-- 特性 -->
+      <leaderTraitID>LEADERTRAIT_AGREEABLE</leaderTraitID>
+      <leaderTraitID>LEADERTRAIT_CALM</leaderTraitID>
+      <!-- 性格 -->
+      <NeverMakeDemands>true</NeverMakeDemands>
+      <EagerToSwapBanditCampHints>true</EagerToSwapBanditCampHints>
+      <!-- 对其他领袖的立场 -->
+      <stance>
+        <leaderID>LEADER_ATTILA</leaderID>
+        <default>Respectful</default>
+        <ifThreat>Concerned</ifThreat>
+      </stance>
+      <stance>
+        <leaderID>LEADER_KROKUS</leaderID>
+        <default>Disdainful</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_DREST</leaderID>
+        <default>Concerned</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_ALBOIN</leaderID>
+        <default>Disdainful</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_ALARIC</leaderID>
+        <default>Respectful</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_CLOVIS</leaderID>
+        <default>Respectful</default>
+        <ifThreat>Concerned</ifThreat>
+      </stance>
+      <stance>
+        <leaderID>LEADER_SAMO</leaderID>
+        <default>Respectful</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_CERDIC</leaderID>
+        <default>Concerned</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_BAYAN</leaderID>
+        <default>Disdainful</default>
+      </stance>
+    </leader>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                克罗库斯                 *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <leader>
+      <ID>LEADER_KROKUS</ID>
+      <name>克罗库斯</name>
+      <description>待补充</description>
+      <leaderTexturePath>Images/Portraits/Leaders/Krokus</leaderTexturePath>
+      <!-- 特性 -->
+      <leaderTraitID>LEADERTRAIT_CRUEL</leaderTraitID>
+      <leaderTraitID>LEADERTRAIT_CYNICAL</leaderTraitID>
+      <stance>
+        <leaderID>LEADER_ATTILA</leaderID>
+        <default>Concerned</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_GENSERIC</leaderID>
+        <default>Disdainful</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_DREST</leaderID>
+        <default>Disdainful</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_ALBOIN</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_ALARIC</leaderID>
+        <default>Disdainful</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_CLOVIS</leaderID>
+        <default>Indifferent</default>
+        <ifThreat>Concerned</ifThreat>
+      </stance>
+      <stance>
+        <leaderID>LEADER_SAMO</leaderID>
+        <default>Respectful</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_CERDIC</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_BAYAN</leaderID>
+        <default>Respectful</default>
+      </stance>
+    </leader>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                德雷斯特                  *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <leader>
+      <ID>LEADER_DREST</ID>
+      <name>德雷斯特</name>
+      <description>待补充</description>
+      <leaderTexturePath>Images/Portraits/Leaders/Drest</leaderTexturePath>
+      <!-- 特性 -->
+      <leaderTraitID>LEADERTRAIT_ERRATIC</leaderTraitID>
+      <leaderTraitID>LEADERTRAIT_NERVOUS</leaderTraitID>
+      <stance>
+        <leaderID>LEADER_ATTILA</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_GENSERIC</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_KROKUS</leaderID>
+        <default>Concerned</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_ALBOIN</leaderID>
+        <default>Disdainful</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_ALARIC</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_CLOVIS</leaderID>
+        <default>Disdainful</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_SAMO</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_CERDIC</leaderID>
+        <default>Concerned</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_BAYAN</leaderID>
+        <default>Disdainful</default>
+      </stance>
+    </leader>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                阿尔博因                 *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <leader>
+      <ID>LEADER_ALBOIN</ID>
+      <name>阿尔博因</name>
+      <description>待补充</description>
+      <leaderTexturePath>Images/Portraits/Leaders/Alboin</leaderTexturePath>
+      <!-- 特性 -->
+      <leaderTraitID>LEADERTRAIT_GREEDY</leaderTraitID>
+      <leaderTraitID>LEADERTRAIT_MEEK</leaderTraitID>
+      <stance>
+        <leaderID>LEADER_ATTILA</leaderID>
+        <default>Indifferent</default>
+        <ifThreat>Concerned</ifThreat>
+      </stance>
+      <stance>
+        <leaderID>LEADER_GENSERIC</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_KROKUS</leaderID>
+        <default>Concerned</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_DREST</leaderID>
+        <default>Indifferent</default>
+        <ifThreat>Concerned</ifThreat>
+      </stance>
+      <stance>
+        <leaderID>LEADER_ALARIC</leaderID>
+        <default>Indifferent</default>
+        <ifThreat>Concerned</ifThreat>
+      </stance>
+      <stance>
+        <leaderID>LEADER_CLOVIS</leaderID>
+        <default>Indifferent</default>
+        <ifThreat>Concerned</ifThreat>
+      </stance>
+      <stance>
+        <leaderID>LEADER_SAMO</leaderID>
+        <default>Indifferent</default>
+        <ifThreat>Concerned</ifThreat>
+      </stance>
+      <stance>
+        <leaderID>LEADER_CERDIC</leaderID>
+        <default>Indifferent</default>
+        <ifThreat>Concerned</ifThreat>
+      </stance>
+      <stance>
+        <leaderID>LEADER_BAYAN</leaderID>
+        <default>Indifferent</default>
+        <ifThreat>Concerned</ifThreat>
+      </stance>
+    </leader>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                阿拉里克                 *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <leader>
+      <ID>LEADER_ALARIC</ID>
+      <name>阿拉里克</name>
+      <description>待补充</description>
+      <leaderTexturePath>Images/Portraits/Leaders/Alaric</leaderTexturePath>
+      <!-- 特性 -->
+      <leaderTraitID>LEADERTRAIT_AMBITIOUS</leaderTraitID>
+      <leaderTraitID>LEADERTRAIT_SENSITIVE</leaderTraitID>
+      <stance>
+        <leaderID>LEADER_ATTILA</leaderID>
+        <default>Concerned</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_GENSERIC</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_KROKUS</leaderID>
+        <default>Respectful</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_DREST</leaderID>
+        <default>Concerned</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_ALBOIN</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_CLOVIS</leaderID>
+        <default>Concerned</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_SAMO</leaderID>
+        <default>Respectful</default>
+        <ifThreat>Concerned</ifThreat>
+      </stance>
+      <stance>
+        <leaderID>LEADER_CERDIC</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_BAYAN</leaderID>
+        <default>Indifferent</default>
+        <ifThreat>Concerned</ifThreat>
+      </stance>
+    </leader>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                克洛维                 *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <leader>
+      <ID>LEADER_CLOVIS</ID>
+      <name>克洛维</name>
+      <description>待补充</description>
+      <leaderTexturePath>Images/Portraits/Leaders/Clovis</leaderTexturePath>
+      <!-- 特性 -->
+      <leaderTraitID>LEADERTRAIT_PIOUS</leaderTraitID>
+      <leaderTraitID>LEADERTRAIT_SUSPICIOUS</leaderTraitID>
+      <!-- 性格 -->
+      <EagerToSwapAvoidBorders>true</EagerToSwapAvoidBorders>
+      <!-- 对其他领袖的立场 -->
+      <stance>
+        <leaderID>LEADER_ATTILA</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_GENSERIC</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_KROKUS</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_DREST</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_ALBOIN</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_ALARIC</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_SAMO</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_CERDIC</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_BAYAN</leaderID>
+        <default>Indifferent</default>
+      </stance>
+    </leader>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                 萨莫                  *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <leader>
+      <ID>LEADER_SAMO</ID>
+      <name>萨莫</name>
+      <description>待补充</description>
+      <leaderTexturePath>Images/Portraits/Leaders/Samo</leaderTexturePath>
+      <!-- 特性 -->
+      <leaderTraitID>LEADERTRAIT_PRAGMATIC</leaderTraitID>
+      <leaderTraitID>LEADERTRAIT_STOIC</leaderTraitID>
+      <stance>
+        <leaderID>LEADER_ATTILA</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_GENSERIC</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_KROKUS</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_DREST</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_ALBOIN</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_ALARIC</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_CLOVIS</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_CERDIC</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_BAYAN</leaderID>
+        <default>Indifferent</default>
+      </stance>
+    </leader>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                彻迪克                 *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <leader>
+      <ID>LEADER_CERDIC</ID>
+      <name>彻迪克</name>
+      <description>待补充</description>
+      <leaderTexturePath>Images/Portraits/Leaders/Cerdic</leaderTexturePath>
+      <!-- 特性 -->
+      <leaderTraitID>LEADERTRAIT_COMPETITIVE</leaderTraitID>
+      <leaderTraitID>LEADERTRAIT_DARING</leaderTraitID>
+      <stance>
+        <leaderID>LEADER_ATTILA</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_GENSERIC</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_KROKUS</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_DREST</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_ALBOIN</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_ALARIC</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_CLOVIS</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_SAMO</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_BAYAN</leaderID>
+        <default>Indifferent</default>
+      </stance>
+    </leader>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                 巴彦                 *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <leader>
+      <ID>LEADER_BAYAN</ID>
+      <name>巴彦</name>
+      <description>待补充</description>
+      <leaderTexturePath>Images/Portraits/Leaders/Bayan</leaderTexturePath>
+      <!-- 特性 -->
+      <leaderTraitID>LEADERTRAIT_SOCIABLE</leaderTraitID>
+      <leaderTraitID>LEADERTRAIT_STUBBORN</leaderTraitID>
+      <stance>
+        <leaderID>LEADER_ATTILA</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_GENSERIC</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_KROKUS</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_DREST</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_ALBOIN</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_ALARIC</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_CLOVIS</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_SAMO</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_CERDIC</leaderID>
+        <default>Indifferent</default>
+      </stance>
+    </leader>
+  </Barbarians>
+  <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+  <Romans>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*             西罗马              *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <leader>
+      <ID>LEADER_WESTERN_ROME</ID>
+      <name>格拉提安皇帝</name>
+      <description>待补充</description>
+      <leaderTexturePath>Images/Portraits/Leaders/_WesternRomanEmperor</leaderTexturePath>
+      <alwaysVisitMonth>
+        <month>Late December</month>
+        <month>Early January</month>
+        <month>Early January</month>
+        <month>Late January</month>
+      </alwaysVisitMonth>
+      <limitedToProactiveInteractions>
+        <ID>INTERACTION_REQUEST_DESTROY_BANDIT_CAMP</ID>
+        <ID>INTERACTION_REQUEST_TRIBUTE_TREASURE</ID>
+        <ID>INTERACTION_REQUEST_TRIBUTE_FOOD</ID>
+        <ID>INTERACTION_BORDERINTRUSIONWARNING</ID>
+        <ID>INTERACTION_WAYTOOCLOSEWARNING</ID>
+        <ID>INTERACTION_STAYAWAYPROMISEBROKEN</ID>
+      </limitedToProactiveInteractions>
+      <!-- 特性 -->
+      <leaderTraitID>LEADERTRAIT_ROMAN</leaderTraitID>
+      <stance>
+        <leaderID>LEADER_ATTILA</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_GENSERIC</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_KROKUS</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_DREST</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_ALBOIN</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_ALARIC</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_CLOVIS</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_SAMO</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_CERDIC</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_BAYAN</leaderID>
+        <default>Indifferent</default>
+      </stance>
+    </leader>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*             东罗马              *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <leader>
+      <ID>LEADER_EASTERN_ROME</ID>
+      <name>瓦伦斯皇帝</name>
+      <description>待补充</description>
+      <leaderTexturePath>Images/Portraits/Leaders/_EasternRomanEmperor</leaderTexturePath>
+      <alwaysVisitMonth>
+        <month>Late December</month>
+        <month>Early January</month>
+        <month>Early January</month>
+        <month>Late January</month>
+      </alwaysVisitMonth>
+      <limitedToProactiveInteractions>
+        <ID>INTERACTION_REQUEST_DESTROY_BANDIT_CAMP</ID>
+        <ID>INTERACTION_REQUEST_TRIBUTE_TREASURE</ID>
+        <ID>INTERACTION_REQUEST_TRIBUTE_FOOD</ID>
+        <ID>INTERACTION_BORDERINTRUSIONWARNING</ID>
+        <ID>INTERACTION_WAYTOOCLOSEWARNING</ID>
+        <ID>INTERACTION_STAYAWAYPROMISEBROKEN</ID>
+      </limitedToProactiveInteractions>
+      <!-- 特性 -->
+      <leaderTraitID>LEADERTRAIT_ROMAN</leaderTraitID>
+      <stance>
+        <leaderID>LEADER_ATTILA</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_GENSERIC</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_KROKUS</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_DREST</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_ALBOIN</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_ALARIC</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_CLOVIS</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_SAMO</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_CERDIC</leaderID>
+        <default>Indifferent</default>
+      </stance>
+      <stance>
+        <leaderID>LEADER_BAYAN</leaderID>
+        <default>Indifferent</default>
+      </stance>
+    </leader>
+  </Romans>
+  <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+  <Others>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                小部族领袖                  *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <leader>
+      <ID>LEADER_MINOR</ID>
+      <name>小部族首领</name>
+      <description>待补充</description>
+      <leaderTexturePath>Images/Portraits/Leaders/_GenericLeader</leaderTexturePath>
+      <!--<alwaysVisitMonth>-->
+      <!--<month>Late December</month>-->
+      <!--<month>Early January</month>-->
+      <!--<month>Early January</month>-->
+      <!--<month>Late January</month>-->
+      <!--</alwaysVisitMonth>-->
+      <!--<limitedToProactiveInteractions>-->
+      <!--<ID>INTERACTION_REQUEST_DESTROY_BANDIT_CAMP</ID>-->
+      <!--<ID>INTERACTION_REQUEST_TRIBUTE_TREASURE</ID>-->
+      <!--<ID>INTERACTION_REQUEST_TRIBUTE_FOOD</ID>-->
+      <!--</limitedToProactiveInteractions>-->
+      <!-- 特性 -->
+      <!--<leaderTraitID>LEADERTRAIT_ROMAN</leaderTraitID>-->
+      <!--<stance>-->
+      <!--<leaderID>LEADER_ATTILA</leaderID>-->
+      <!--<default>Indifferent</default>-->
+      <!--</stance>-->
+      <!--<stance>-->
+      <!--<leaderID>LEADER_GENSERIC</leaderID>-->
+      <!--<default>Indifferent</default>-->
+      <!--</stance>-->
+      <!--<stance>-->
+      <!--<leaderID>LEADER_KROKUS</leaderID>-->
+      <!--<default>Indifferent</default>-->
+      <!--</stance>-->
+      <!--<stance>-->
+      <!--<leaderID>LEADER_DREST</leaderID>-->
+      <!--<default>Indifferent</default>-->
+      <!--</stance>-->
+      <!--<stance>-->
+      <!--<leaderID>LEADER_ALBOIN</leaderID>-->
+      <!--<default>Indifferent</default>-->
+      <!--</stance>-->
+      <!--<stance>-->
+      <!--<leaderID>LEADER_ALARIC</leaderID>-->
+      <!--<default>Indifferent</default>-->
+      <!--</stance>-->
+      <!--<stance>-->
+      <!--<leaderID>LEADER_CLOVIS</leaderID>-->
+      <!--<default>Indifferent</default>-->
+      <!--</stance>-->
+      <!--<stance>-->
+      <!--<leaderID>LEADER_SAMO</leaderID>-->
+      <!--<default>Indifferent</default>-->
+      <!--</stance>-->
+      <!--<stance>-->
+      <!--<leaderID>LEADER_CERDIC</leaderID>-->
+      <!--<default>Indifferent</default>-->
+      <!--</stance>-->
+      <!--<stance>-->
+      <!--<leaderID>LEADER_BAYAN</leaderID>-->
+      <!--<default>Indifferent</default>-->
+      <!--</stance>-->
+    </leader>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                强盗                 *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <leader>
+      <ID>LEADER_BANDIT</ID>
+      <name>强盗首领</name>
+      <description>待补充</description>
+      <leaderTexturePath>Images/Portraits/Leaders/_EasternRomanEmperor</leaderTexturePath>
+      <!--<alwaysVisitMonth>-->
+      <!--<month>Late December</month>-->
+      <!--<month>Early January</month>-->
+      <!--<month>Early January</month>-->
+      <!--<month>Late January</month>-->
+      <!--</alwaysVisitMonth>-->
+      <!--<limitedToProactiveInteractions>-->
+      <!--<ID>INTERACTION_REQUEST_DESTROY_BANDIT_CAMP</ID>-->
+      <!--<ID>INTERACTION_REQUEST_TRIBUTE_TREASURE</ID>-->
+      <!--<ID>INTERACTION_REQUEST_TRIBUTE_FOOD</ID>-->
+      <!--</limitedToProactiveInteractions>-->
+      <!-- 特性 -->
+      <!--<leaderTraitID>LEADERTRAIT_ROMAN</leaderTraitID>-->
+      <!--<stance>-->
+      <!--<leaderID>LEADER_ATTILA</leaderID>-->
+      <!--<default>Indifferent</default>-->
+      <!--</stance>-->
+      <!--<stance>-->
+      <!--<leaderID>LEADER_GENSERIC</leaderID>-->
+      <!--<default>Indifferent</default>-->
+      <!--</stance>-->
+      <!--<stance>-->
+      <!--<leaderID>LEADER_KROKUS</leaderID>-->
+      <!--<default>Indifferent</default>-->
+      <!--</stance>-->
+      <!--<stance>-->
+      <!--<leaderID>LEADER_DREST</leaderID>-->
+      <!--<default>Indifferent</default>-->
+      <!--</stance>-->
+      <!--<stance>-->
+      <!--<leaderID>LEADER_ALBOIN</leaderID>-->
+      <!--<default>Indifferent</default>-->
+      <!--</stance>-->
+      <!--<stance>-->
+      <!--<leaderID>LEADER_ALARIC</leaderID>-->
+      <!--<default>Indifferent</default>-->
+      <!--</stance>-->
+      <!--<stance>-->
+      <!--<leaderID>LEADER_CLOVIS</leaderID>-->
+      <!--<default>Indifferent</default>-->
+      <!--</stance>-->
+      <!--<stance>-->
+      <!--<leaderID>LEADER_SAMO</leaderID>-->
+      <!--<default>Indifferent</default>-->
+      <!--</stance>-->
+      <!--<stance>-->
+      <!--<leaderID>LEADER_CERDIC</leaderID>-->
+      <!--<default>Indifferent</default>-->
+      <!--</stance>-->
+      <!--<stance>-->
+      <!--<leaderID>LEADER_BAYAN</leaderID>-->
+      <!--<default>Indifferent</default>-->
+      <!--</stance>-->
+    </leader>
+  </Others>
+</leaders>

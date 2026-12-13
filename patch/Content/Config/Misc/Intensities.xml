@@ -1,33 +1,26 @@
 <!--
 
 
-NOTES:
+说明
 
+未完成剧情事件时，可能的结果仅由各个 afterEvent 区块定义。如果只定义一个区块，就只会选择它，也不会产生后续损失。
 
-The only possible event outcomes for failed Storyline event completion are defined as 
-individual 'afterEvent' blocks. If only one is defined, that is the only one which 
-will be picked, and no further loss will occur.
+stopMoodDrop 区块可进一步控制未满足的愿望会在多大程度上影响氏族心情。
 
-
-A 'stopMoodDrop' block can be used to further control how much impact an ungranted 
-Desire has on a Clan's Mood.
-
-
-The 'extraLossChance' field inside a 'stopMoodDrop' block can be used to randomly 
-have the Mood drop by an additional -1.
+该区块中的 extraLossChance 字段可以让心情有一定概率再降低1点。
 
 
 -->
 <intensitys>
   <!--*******************************-->
   <!--                               -->
-  <!--      Curious                  -->
+  <!--      好奇                  -->
   <!--                               -->
   <intensity>
     <ID>INTENSITY_CURIOUS</ID>
     <name>兴趣</name>
     <description>兴趣</description>
-    <feudDescription>轻微争执</feudDescription>
+    <feudDescription>一场小争执</feudDescription>
     <afterEvent>
       <mood>0</mood>
     </afterEvent>
@@ -46,13 +39,13 @@ have the Mood drop by an additional -1.
   </intensity>
   <!--*******************************-->
   <!--                               -->
-  <!--      Interested               -->
+  <!--      感兴趣               -->
   <!--                               -->
   <intensity>
     <ID>INTENSITY_INTERESTED</ID>
     <name>兴趣</name>
     <description>兴趣</description>
-    <feudDescription>轻微争执</feudDescription>
+    <feudDescription>一场小争执</feudDescription>
     <afterEvent>
       <mood>0</mood>
     </afterEvent>
@@ -70,11 +63,11 @@ have the Mood drop by an additional -1.
     </afterEvent>
     <!--
         
-      MERGED WITH FIRST CONFIG
+      已并入第一项配置
         
-      <name>Interested</name>
-      <description>developed interest in</description>
-      <feudDescription>serious quarrel</feudDescription>
+      <name>感兴趣</name>
+      <description>开始对下列事情感兴趣：</description>
+      <feudDescription>严重争执</feudDescription>
         
       -->
     <!--
@@ -88,7 +81,7 @@ have the Mood drop by an additional -1.
     </stopMoodDrop>-->
     <!--
       
-    MERGED WITH FIRST CONFIG
+    已并入第一项配置
       
     <afterEvent>
       <mood>0</mood>
@@ -109,13 +102,13 @@ have the Mood drop by an additional -1.
   </intensity>
   <!--*******************************-->
   <!--                               -->
-  <!--      Distracted               -->
+  <!--      分心               -->
   <!--                               -->
   <intensity>
     <ID>INTENSITY_DISTRACTED</ID>
     <name>兴趣</name>
     <description>兴趣</description>
-    <feudDescription>轻微争执</feudDescription>
+    <feudDescription>一场小争执</feudDescription>
     <afterEvent>
       <mood>0</mood>
     </afterEvent>
@@ -133,11 +126,11 @@ have the Mood drop by an additional -1.
     </afterEvent>
     <!--
         
-      MERGED WITH FIRST CONFIG
+      已并入第一项配置
         
-      <name>Distracted</name>
-      <description>become distracted by the idea of</description>
-      <feudDescription>major feud</feudDescription>
+      <name>分心</name>
+      <description>因想着下列事情而分心：</description>
+      <feudDescription>严重世仇</feudDescription>
       
       -->
     <!--
@@ -147,7 +140,7 @@ have the Mood drop by an additional -1.
       </stopMoodDrop>-->
     <!--
       
-    MERGED WITH FIRST CONFIG
+    已并入第一项配置
       
 		<afterEvent>
 			<mood>-1</mood>
@@ -164,13 +157,13 @@ have the Mood drop by an additional -1.
   </intensity>
   <!--*******************************-->
   <!--                               -->
-  <!--      Obsessed                 -->
+  <!--      痴迷                 -->
   <!--                               -->
   <intensity>
     <ID>INTENSITY_OBSESSED</ID>
     <name>痴迷</name>
     <description>[COLOR:BAD-RED]痴迷[/COLOR]</description>
-    <feudDescription>[COLOR:BAD-RED]名为争执，实为战争[/COLOR]</feudDescription>
+    <feudDescription>[COLOR:BAD-RED]一场形同战争的冲突[/COLOR]</feudDescription>
     <afterEvent>
       <mood>0</mood>
     </afterEvent>

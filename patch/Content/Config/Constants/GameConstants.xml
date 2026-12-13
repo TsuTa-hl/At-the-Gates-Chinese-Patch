@@ -1,11 +1,11 @@
 <constants>
   <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
   <!--                               -->
-  <!--      Clans                    -->
+  <!--      氏族                    -->
   <!--                               -->
   <growthResourceID>RESOURCE_FAME</growthResourceID>
   <newClanFirstXTurns>1</newClanFirstXTurns>
-  <!-- Growth Formula = Base + ((NextPop - NumSubtracted) * AddedPer) + (((NextPop - NumSubtracted) * ExponentBase) ^ Exponent) -->
+  <!-- 增长公式 ＝ 基础值 ＋（下一人口数－扣减数）× 每级增量 ＋［（下一人口数－扣减数）× 幂项基数］^指数 -->
   <newClanThreshold_NumSubtracted>3.0</newClanThreshold_NumSubtracted>
   <newClanThreshold_Base>1.0</newClanThreshold_Base>
   <newClanThreshold_AddedPer>0.5</newClanThreshold_AddedPer>
@@ -26,22 +26,22 @@
   <extraXPNeededPerDisciplineLevel>15</extraXPNeededPerDisciplineLevel>
   <!--
     
-    Discipline Level    1    2    3    4    5    6    7    8    9    10
+    学科等级    1    2    3    4    5    6    7    8    9    10
     
                10-5
     
-          XP needed     0    10   15   20   35   30   35   40   45   50
-       Total needed     0    10   25   45   80   110  145  185  230  280
+          所需经验     0    10   15   20   35   30   35   40   45   50
+       累计所需     0    10   25   45   80   110  145  185  230  280
     
               20-10
     
-          XP needed     0    20   30   40   50   60   70   80   90   100
-       Total needed     0    20   50   90   140  200  270  350  440  540
+          所需经验     0    20   30   40   50   60   70   80   90   100
+       累计所需     0    20   50   90   140  200  270  350  440  540
     
               20-15
     
-          XP needed     0    20   35   50   65   80   95   110  125  140
-       Total needed     0    20   55   105  170  250  345  455  580  720
+          所需经验     0    20   35   50   65   80   95   110  125  140
+       累计所需     0    20   55   105  170  250  345  455  580  720
         
     -->
   <minTraits>2</minTraits>
@@ -67,7 +67,7 @@
 			<propertyID>RESOURCE_PRODUCTION</propertyID>
 			<num>4</num>
 			<resourceID>RESOURCE_FAME</resourceID>
-			<fromDescription>being [Ennobled|NOBLE]</fromDescription>
+			<fromDescription>已被[册封为贵族|NOBLE]</fromDescription>
 		</property>
 		
 		-->
@@ -122,23 +122,23 @@
     <property>
       <propertyID>RESOURCE_PRODUCTION</propertyID>
       <percent>-50</percent>
-      <fromDescription>Captured</fromDescription>
+      <fromDescription>被俘</fromDescription>
     </property>
     <property>
       <propertyID>RESOURCE_PRODUCTION</propertyID>
       <percent>-50</percent>
-      <fromDescription>Captured</fromDescription>
+      <fromDescription>被俘</fromDescription>
       <usage>ForStructure</usage>
     </property>
     <property>
       <propertyID>MORALE</propertyID>
       <percent>-50</percent>
-      <fromDescription>Captured</fromDescription>
+      <fromDescription>被俘</fromDescription>
     </property>
   </propertiesWhenClanCaptured>
   <storylineMinTurns>20</storylineMinTurns>
   <storylineMaxTurns>28</storylineMaxTurns>
-  <!-- Free Deposit Reveals 
+  <!-- 免费揭示资源点 
   <startFreeDepositRevealsAtNumClans>8</startFreeDepositRevealsAtNumClans>
 
   <freeDepositRevealNumClansBetween_Min>6</freeDepositRevealNumClansBetween_Min>
@@ -148,7 +148,7 @@
   <threeFreeDepositRevealsNumClansBetween_Max>17</threeFreeDepositRevealsNumClansBetween_Max>-->
   <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
   <!--                               -->
-  <!--      Popcap                   -->
+  <!--      人口上限                   -->
   <!--                               -->
   <popcapResourceID>RESOURCE_CLOTH</popcapResourceID>
   <popcap>
@@ -201,7 +201,7 @@
   </popcap>
   <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
   <!--                               -->
-  <!--      Cities                   -->
+  <!--      城市                   -->
   <!--                               -->
   <settlementStartsGamePackedUp>false</settlementStartsGamePackedUp>
   <newCityStartingPop>0</newCityStartingPop>
@@ -224,7 +224,7 @@
   <siegeMaxSupplyLoss>3</siegeMaxSupplyLoss>
   <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
   <!--                               -->
-  <!--      Victory                  -->
+  <!--      胜利                  -->
   <!--                               -->
   <declareKingdomResourceID>RESOURCE_PARCHMENT</declareKingdomResourceID>
   <declareKingdomResourceCost100>5000</declareKingdomResourceCost100>
@@ -251,17 +251,17 @@
   </becomeMagisterMilitumDeployUnitCost>
   <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
   <!--                               -->
-  <!--      Structures               -->
+  <!--      建筑               -->
   <!--                               -->
   <expandControlResourceID>RESOURCE_WEAPONS</expandControlResourceID>
   <expandControlResourceCost>5</expandControlResourceCost>
-  <!-- 1 tile range -->
+  <!-- 1格范围 -->
   <expandControlResourceCost>20</expandControlResourceCost>
-  <!-- 2 tile range -->
+  <!-- 2格范围 -->
   <expandControlResourceCost>50</expandControlResourceCost>
-  <!-- 3 tile range -->
+  <!-- 3格范围 -->
   <expandControlResourceCost>100</expandControlResourceCost>
-  <!-- 4 tile range -->
+  <!-- 4格范围 -->
   <apprenticeSlotCostMod>50</apprenticeSlotCostMod>
   <apprenticeCostMod>50</apprenticeCostMod>
   <structuresOutsideControlGoOffline>false</structuresOutsideControlGoOffline>
@@ -280,7 +280,7 @@
   <neutralDiscoveryMaxExhaustionPercent>53</neutralDiscoveryMaxExhaustionPercent>
   <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
   <!--                               -->
-  <!--      Armies                   -->
+  <!--      军队                   -->
   <!--                               -->
   <navalCanEnterCities>true</navalCanEnterCities>
   <turnsToPillage>1</turnsToPillage>
@@ -290,11 +290,11 @@
   <digInBonusPerTurn>25</digInBonusPerTurn>
   <digInBonusMaxTurns>4</digInBonusMaxTurns>
   <zocMoveCost>-1</zocMoveCost>
-  <!-- If negative, moving through enemy ZoC is impossible -->
+  <!-- 若为负值，将无法穿过敌方控制区。 -->
   <cityPopRefundPercent>100</cityPopRefundPercent>
   <cityResourcesRefundPercent>0</cityResourcesRefundPercent>
-  <!-- Combat, Health, Morale -->
-  <!-- NOTE: Health and Morale-related values are always in percents of a Unit's max. -->
+  <!-- 战斗、生命值和士气 -->
+  <!-- 与生命值和士气有关的数值均以该单位对应上限的百分比表示。 -->
   <minimumMoraleToAttack>50</minimumMoraleToAttack>
   <moveCostToAttack>66666</moveCostToAttack>
   <healthLossWhenDefending>10</healthLossWhenDefending>
@@ -311,7 +311,7 @@
   <strengthModForAmphibAttack>-50</strengthModForAmphibAttack>
   <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
   <!--                               -->
-  <!--      Supply                   -->
+  <!--      补给                   -->
   <!--                               -->
   <baseSupplyRequired>1</baseSupplyRequired>
   <freeSupplyInsideControl>2</freeSupplyInsideControl>
@@ -324,7 +324,7 @@
   <canExceedMaxSupplyReserve>false</canExceedMaxSupplyReserve>
   <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
   <!--                               -->
-  <!--      Research                 -->
+  <!--      研究                 -->
   <!--                               -->
   <researchResourceID>RESOURCE_KNOWLEDGE</researchResourceID>
   <researchMinTurns>0</researchMinTurns>
@@ -334,11 +334,11 @@
   <defaultStabilityLevelID>STABILITY_LEVEL_NORMAL</defaultStabilityLevelID>
   <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
   <!--                               -->
-  <!--      Diplomacy                -->
+  <!--      外交                -->
   <!--                               -->
   <defaultRelationshipLevelID>RELATIONSHIP_LEVEL_ZERO</defaultRelationshipLevelID>
   <stepDistanceStartingContact>40</stepDistanceStartingContact>
-  <!-- Emissaries -->
+  <!-- 使者 -->
   <resourceCreatesEmissaryUponReachingThresholdID>RESOURCE_PRESTIGE</resourceCreatesEmissaryUponReachingThresholdID>
   <emissaryThresholdBase>100</emissaryThresholdBase>
   <emissaryThresholdIncreaseMultiplierPer>1.0</emissaryThresholdIncreaseMultiplierPer>
@@ -346,13 +346,13 @@
   <emissaryInfluenceChangeWithMinor>1</emissaryInfluenceChangeWithMinor>
   <emissaryRLChangeWithMajorOrRome>1</emissaryRLChangeWithMajorOrRome>
   <emissaryInfluenceChangeWithMajorOrRome>0</emissaryInfluenceChangeWithMajorOrRome>
-  <!-- Bribes -->
+  <!-- 贿赂 -->
   <diplomaticGiftResourceID>RESOURCE_TREASURE</diplomaticGiftResourceID>
   <diplomaticGiftCostBase>50</diplomaticGiftCostBase>
   <diplomaticGiftCostMultiplierPer>1.0</diplomaticGiftCostMultiplierPer>
   <diplomaticGiftRLChange>0</diplomaticGiftRLChange>
   <diplomaticGiftInfluenceChange>1</diplomaticGiftInfluenceChange>
-  <!-- Relationship Level -->
+  <!-- 关系等级 -->
   <bordersTooClose3TileDistance>6</bordersTooClose3TileDistance>
   <bordersTooClose2TileDistance>3</bordersTooClose2TileDistance>
   <bordersTooClose1TileDistance>1</bordersTooClose1TileDistance>
@@ -367,13 +367,13 @@
   <religionSharedRLChange>1</religionSharedRLChange>
   <religionDiffersRLChange>-1</religionDiffersRLChange>
   <religionAbandonedRLChange>-1</religionAbandonedRLChange>
-  <!-- Approach -->
+  <!-- 外交策略 -->
   <defaultApproachHeartbeatMinTurns>22</defaultApproachHeartbeatMinTurns>
   <defaultApproachHeartbeatMaxTurns>26</defaultApproachHeartbeatMaxTurns>
   <friendApproachWeightValue>10</friendApproachWeightValue>
   <enemyApproachWeightValue>10</enemyApproachWeightValue>
   <previousApproachWeightValue>5</previousApproachWeightValue>
-  <!-- Interactions -->
+  <!-- 外交互动 -->
   <defaultInteractionHeartbeatMinTurns>18</defaultInteractionHeartbeatMinTurns>
   <defaultInteractionHeartbeatMaxTurns>32</defaultInteractionHeartbeatMaxTurns>
   <defaultProactiveInteractionWeightThreshold>20</defaultProactiveInteractionWeightThreshold>
@@ -381,7 +381,7 @@
   <requestDoWLeverageRequired>2</requestDoWLeverageRequired>
   <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
   <!--                                       -->
-  <!--      The Council   [ DEPRECATED ]     -->
+  <!--      议会（已弃用）     -->
   <!--                                       -->
   <maxCouncilMembers>2</maxCouncilMembers>
   <!--
@@ -390,15 +390,15 @@
 	-->
   <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
   <!--                               -->
-  <!--      Players                  -->
+  <!--      玩家                  -->
   <!--                               -->
   <caravanSellPriceMod>-25</caravanSellPriceMod>
   <defaultCaravanLevelID>CARAVANLEVEL_1</defaultCaravanLevelID>
   <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
   <!--                               -->
-  <!--      Events                   -->
+  <!--      事件                   -->
   <!--                               -->
-  <!-- Caravan Specials -->
+  <!-- 商队特价商品 -->
   <possibleCaravanSpecialPercents>
     <percent>0</percent>
     <percent>0</percent>
@@ -411,13 +411,13 @@
     <percent>25</percent>
     <percent>30</percent>
   </possibleCaravanSpecialPercents>
-  <!-- Plague -->
+  <!-- 瘟疫 -->
   <earliestTurnForPlague>24</earliestTurnForPlague>
   <minTurnsBetweenPlagues>12</minTurnsBetweenPlagues>
   <maxTurnsBetweenPlagues>400</maxTurnsBetweenPlagues>
   <minTurnsPlagueWarning>4</minTurnsPlagueWarning>
   <maxTurnsPlagueWarning>8</maxTurnsPlagueWarning>
-  <!-- Political Events -->
+  <!-- 政治事件 -->
   <politicalEventsEnabled>false</politicalEventsEnabled>
   <earliestTurnForPoliticalEvent>18</earliestTurnForPoliticalEvent>
   <newLeaderPoliticalEventChanceMod>200</newLeaderPoliticalEventChanceMod>
@@ -428,21 +428,21 @@
   </forcePoliticalEventAfterLull>
   <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
   <!--                               -->
-  <!--      Leaders                  -->
+  <!--      领袖                  -->
   <!--                               -->
   <leaderLifespanMinTurns>12</leaderLifespanMinTurns>
   <leaderLifespanMaxTurns>120</leaderLifespanMaxTurns>
   <numTraitsWeight>2</numTraitsWeight>
-  <!-- 1 Trait -->
+  <!-- 1项特性 -->
   <numTraitsWeight>5</numTraitsWeight>
-  <!-- 2 Traits -->
+  <!-- 2项特性 -->
   <numTraitsWeight>2</numTraitsWeight>
-  <!-- 3 Traits -->
+  <!-- 3项特性 -->
   <numTraitsWeight>1</numTraitsWeight>
-  <!-- 4 Traits -->
+  <!-- 4项特性 -->
   <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
   <!--                               -->
-  <!--      Calendar                 -->
+  <!--      历法                 -->
   <!--                               -->
   <turnsPerMonth>2</turnsPerMonth>
   <startingYear>400</startingYear>
@@ -477,44 +477,44 @@
   <angryHostilesMonth>Early November</angryHostilesMonth>
   <angryHostilesMonth>Late November</angryHostilesMonth>
   <monthTemperaturePercent>0</monthTemperaturePercent>
-  <!-- January -->
+  <!-- 一月 -->
   <monthTemperaturePercent>2</monthTemperaturePercent>
   <monthTemperaturePercent>6</monthTemperaturePercent>
-  <!-- February -->
+  <!-- 二月 -->
   <monthTemperaturePercent>23</monthTemperaturePercent>
   <monthTemperaturePercent>40</monthTemperaturePercent>
-  <!-- March -->
+  <!-- 三月 -->
   <monthTemperaturePercent>50</monthTemperaturePercent>
   <monthTemperaturePercent>60</monthTemperaturePercent>
-  <!-- April -->
+  <!-- 四月 -->
   <monthTemperaturePercent>65</monthTemperaturePercent>
   <monthTemperaturePercent>70</monthTemperaturePercent>
-  <!-- May -->
+  <!-- 五月 -->
   <monthTemperaturePercent>75</monthTemperaturePercent>
   <monthTemperaturePercent>80</monthTemperaturePercent>
-  <!-- June -->
+  <!-- 六月 -->
   <monthTemperaturePercent>89</monthTemperaturePercent>
   <monthTemperaturePercent>94</monthTemperaturePercent>
-  <!-- July -->
+  <!-- 七月 -->
   <monthTemperaturePercent>99</monthTemperaturePercent>
   <monthTemperaturePercent>100</monthTemperaturePercent>
-  <!-- August -->
+  <!-- 八月 -->
   <monthTemperaturePercent>96</monthTemperaturePercent>
   <monthTemperaturePercent>82</monthTemperaturePercent>
-  <!-- September -->
+  <!-- 九月 -->
   <monthTemperaturePercent>69</monthTemperaturePercent>
   <monthTemperaturePercent>50</monthTemperaturePercent>
-  <!-- October -->
+  <!-- 十月 -->
   <monthTemperaturePercent>36</monthTemperaturePercent>
   <monthTemperaturePercent>21</monthTemperaturePercent>
-  <!-- November -->
+  <!-- 十一月 -->
   <monthTemperaturePercent>15</monthTemperaturePercent>
   <monthTemperaturePercent>10</monthTemperaturePercent>
-  <!-- December -->
+  <!-- 十二月 -->
   <monthTemperaturePercent>6</monthTemperaturePercent>
   <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
   <!--                               -->
-  <!--      Misc                     -->
+  <!--      其他                     -->
   <!--                               -->
   <numFactionTraitsPerPlayer>2</numFactionTraitsPerPlayer>
   <fortsOrWatchtowersTechID>UNIT_QUARTERMASTER</fortsOrWatchtowersTechID>
@@ -554,7 +554,7 @@
   </neutralStructureDefender>
   <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
   <!--                               -->
-  <!--      Engine                   -->
+  <!--      引擎                   -->
   <!--                               -->
   <cameraArrowKeyMovement>1.0</cameraArrowKeyMovement>
   <closestZoomDistance>1.0</closestZoomDistance>
@@ -570,7 +570,7 @@
   <armySize3Unit3Offset>20,-20</armySize3Unit3Offset>
   <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
   <!--                               -->
-  <!--      Clan Names               -->
+  <!--      氏族名称               -->
   <!--                               -->
   <clanName>Adalbert</clanName>
   <clanName>Adalfried</clanName>
@@ -668,7 +668,7 @@
   <clanName>Warren</clanName>
   <clanName>Wilmot</clanName>
   <clanName>Wolfrik</clanName>
-  <!-- Challenge Reward Names -->
+  <!-- 挑战奖励名称 -->
   <clanName>Belmar</clanName>
   <!--jkuhfuss-->
   <clanName>Auel</clanName>

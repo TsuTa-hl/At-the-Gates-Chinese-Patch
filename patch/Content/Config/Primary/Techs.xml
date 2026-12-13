@@ -1,11 +1,11 @@
 <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
 <!--                                                                  -->
-<!--                             GUIDE                                -->
+<!--                             说明                                -->
 <!--                                                                  -->
 <!--
 				
 				
-		'extraChildDepth' should be used to visually sort child Techs in the tech tree.
+		请使用 extraChildDepth 设置子科技在科技树中的显示顺序。
 				
 				
 -->
@@ -14,157 +14,157 @@
     <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                    Discipline Wrapper - Honor                    -->
+    <!--                    学科入门：荣誉                    -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
       <ID>TECH_WRAPPER_HONOR</ID>
       <name>TEXT.Name.Discipline.Honor</name>
-      <description>[学会|LEARN]此[技术|TECH]后，可以在[HONOR]中[研究|STUDY]新的[职业|PROFESSION]和[升级|UPGRADE]。[BLANK-LINE]完成后，还可一次性选择一个[定居|SETTLED][氏族|CLAN]，给予其在[HONOR]中的2个免费[等级|LEVEL]，减少其在该[纪律|DISCIPLINE]内[训练|TRAIN]职业所需的[回合|TURN]数。</description>
+      <description>[学会|LEARN]这项[科技|TECH]后，你就可以[研究|STUDY][HONOR]领域的新[职业|PROFESSION]和[升级|UPGRADE]。[BLANK-LINE]你还有一次机会，可选一个已[定居|SETTLED]的[氏族|CLAN]，让其[HONOR][等级|LEVEL]免费提升 2 级。此后，该氏族[训练|TRAIN]本[学科|DISCIPLINE]职业所需的[回合|TURN]数也会减少。</description>
       <fontIcon>55</fontIcon>
       <iconPath>Images/Interface/Icons/Professions/_Honor</iconPath>
-      <!-- Tree Placement -->
+      <!-- 在科技树中的位置 -->
       <y>1</y>
-      <!-- Tech -->
+      <!-- 科技 -->
       <researchCost>4</researchCost>
       <minResearchTurns>0</minResearchTurns>
       <disciplineID>DISCIPLINE_HONOR</disciplineID>
-      <!-- Choose Unit - Honor -->
+      <!-- 选择单位：荣誉 -->
       <property>
         <propertyID>DISCIPLINE_LEVEL</propertyID>
         <ID>DISCIPLINE_HONOR</ID>
         <num>2</num>
-        <fromDescription>from Learning 'Honor'</fromDescription>
+        <fromDescription>来自研习“荣誉”</fromDescription>
         <usage>CHOOSE UNIT</usage>
       </property>
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                 Discipline Wrapper - Agriculture                 -->
+    <!--                 学科入门：农业                 -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
       <ID>TECH_WRAPPER_AGRICULTURE</ID>
       <name>TEXT.Name.Discipline.Agriculture</name>
-      <description>[学会|LEARN]此[技术|TECH]后，可以在[AGRICULTURE]中[研究|STUDY]新的[职业|PROFESSION]和[升级|UPGRADE]。[BLANK-LINE]完成后，还可一次性选择一个[定居|SETTLED][氏族|CLAN]，给予其在[AGRICULTURE]中的2个免费[等级|LEVEL]，减少其在该[纪律|DISCIPLINE]内[训练|TRAIN]职业所需的[回合|TURN]数。</description>
+      <description>[学会|LEARN]这项[科技|TECH]后，你就可以[研究|STUDY][AGRICULTURE]领域的新[职业|PROFESSION]和[升级|UPGRADE]。[BLANK-LINE]你还有一次机会，可选一个已[定居|SETTLED]的[氏族|CLAN]，让其[AGRICULTURE][等级|LEVEL]免费提升 2 级。此后，该氏族[训练|TRAIN]本[学科|DISCIPLINE]职业所需的[回合|TURN]数也会减少。</description>
       <fontIcon>56</fontIcon>
       <iconPath>Images/Interface/Icons/Professions/_Agriculture</iconPath>
-      <!-- Tree Placement -->
+      <!-- 在科技树中的位置 -->
       <y>1</y>
-      <!-- Tech -->
+      <!-- 科技 -->
       <researchCost>4</researchCost>
       <minResearchTurns>0</minResearchTurns>
       <disciplineID>DISCIPLINE_AGRICULTURE</disciplineID>
-      <!-- Choose Unit - Agriculture -->
+      <!-- 选择单位：农业 -->
       <property>
         <propertyID>DISCIPLINE_LEVEL</propertyID>
         <ID>DISCIPLINE_AGRICULTURE</ID>
         <num>2</num>
-        <fromDescription>from Learning 'Agriculture'</fromDescription>
+        <fromDescription>来自研习“农耕”</fromDescription>
         <usage>CHOOSE UNIT</usage>
       </property>
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                  Discipline Wrapper - Livestock                  -->
+    <!--                  学科入门：畜牧                  -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
       <ID>TECH_WRAPPER_LIVESTOCK</ID>
       <name>TEXT.Name.Discipline.Livestock</name>
-      <description>[学会|LEARN]此[技术|TECH]后，可以在[LIVESTOCK]中[研究|STUDY]新的[职业|PROFESSION]和[升级|UPGRADE]。[BLANK-LINE]完成后，还可一次性选择一个[定居|SETTLED][氏族|CLAN]，给予其在[LIVESTOCK]中的2个免费[等级|LEVEL]，减少其在该[纪律|DISCIPLINE]内[训练|TRAIN]职业所需的[回合|TURN]数。</description>
+      <description>[学会|LEARN]这项[科技|TECH]后，你就可以[研究|STUDY][LIVESTOCK]领域的新[职业|PROFESSION]和[升级|UPGRADE]。[BLANK-LINE]你还有一次机会，可选一个已[定居|SETTLED]的[氏族|CLAN]，让其[LIVESTOCK][等级|LEVEL]免费提升 2 级。此后，该氏族[训练|TRAIN]本[学科|DISCIPLINE]职业所需的[回合|TURN]数也会减少。</description>
       <fontIcon>57</fontIcon>
       <iconPath>Images/Interface/Icons/Professions/_Livestock</iconPath>
-      <!-- Tree Placement -->
+      <!-- 在科技树中的位置 -->
       <y>1</y>
-      <!-- Tech -->
+      <!-- 科技 -->
       <researchCost>4</researchCost>
       <minResearchTurns>0</minResearchTurns>
       <disciplineID>DISCIPLINE_LIVESTOCK</disciplineID>
-      <!-- Choose Unit - Livestock -->
+      <!-- 选择单位：畜牧 -->
       <property>
         <propertyID>DISCIPLINE_LEVEL</propertyID>
         <ID>DISCIPLINE_LIVESTOCK</ID>
         <num>2</num>
-        <fromDescription>from Learning 'Livestock'</fromDescription>
+        <fromDescription>来自研习“畜牧”</fromDescription>
         <usage>CHOOSE UNIT</usage>
       </property>
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                Discipline Wrapper - Metalworking                 -->
+    <!--                学科入门：金属加工                 -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
       <ID>TECH_WRAPPER_METALWORKING</ID>
       <name>TEXT.Name.Discipline.Metalworking</name>
-      <description>[学会|LEARN]此[技术|TECH]后，可以在[METALWORKING]中[研究|STUDY]新的[职业|PROFESSION]和[升级|UPGRADE]。[BLANK-LINE]完成后，还可一次性选择一个[定居|SETTLED][氏族|CLAN]，给予其在[METALWORKING]中的2个免费[等级|LEVEL]，减少其在该[纪律|DISCIPLINE]内[训练|TRAIN]职业所需的[回合|TURN]数。</description>
+      <description>[学会|LEARN]这项[科技|TECH]后，你就可以[研究|STUDY][METALWORKING]领域的新[职业|PROFESSION]和[升级|UPGRADE]。[BLANK-LINE]你还有一次机会，可选一个已[定居|SETTLED]的[氏族|CLAN]，让其[METALWORKING][等级|LEVEL]免费提升 2 级。此后，该氏族[训练|TRAIN]本[学科|DISCIPLINE]职业所需的[回合|TURN]数也会减少。</description>
       <fontIcon>58</fontIcon>
       <iconPath>Images/Interface/Icons/Professions/_Metalworking</iconPath>
-      <!-- Tree Placement -->
+      <!-- 在科技树中的位置 -->
       <y>1</y>
-      <!-- Tech -->
+      <!-- 科技 -->
       <researchCost>4</researchCost>
       <minResearchTurns>0</minResearchTurns>
       <disciplineID>DISCIPLINE_METALWORKING</disciplineID>
-      <!-- Choose Unit - Metalworking -->
+      <!-- 选择单位：金属加工 -->
       <property>
         <propertyID>DISCIPLINE_LEVEL</propertyID>
         <ID>DISCIPLINE_METALWORKING</ID>
         <num>2</num>
-        <fromDescription>from Learning 'Metalworking'</fromDescription>
+        <fromDescription>来自研习“冶金”</fromDescription>
         <usage>CHOOSE UNIT</usage>
       </property>
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                  Discipline Wrapper - Crafting                   -->
+    <!--                  学科入门：手工艺                   -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
       <ID>TECH_WRAPPER_CRAFTING</ID>
       <name>TEXT.Name.Discipline.Crafting</name>
-      <description>[学会|LEARN]此[技术|TECH]后，可以在[CRAFTING]中[研究|STUDY]新的[职业|PROFESSION]和[升级|UPGRADE]。[BLANK-LINE]完成后，还可一次性选择一个[定居|SETTLED][氏族|CLAN]，给予其在[CRAFTING]中的2个免费[等级|LEVEL]，减少其在该[纪律|DISCIPLINE]内[训练|TRAIN]职业所需的[回合|TURN]数。</description>
+      <description>[学会|LEARN]这项[科技|TECH]后，你就可以[研究|STUDY][CRAFTING]领域的新[职业|PROFESSION]和[升级|UPGRADE]。[BLANK-LINE]你还有一次机会，可选一个已[定居|SETTLED]的[氏族|CLAN]，让其[CRAFTING][等级|LEVEL]免费提升 2 级。此后，该氏族[训练|TRAIN]本[学科|DISCIPLINE]职业所需的[回合|TURN]数也会减少。</description>
       <fontIcon>59</fontIcon>
       <iconPath>Images/Interface/Icons/Professions/_Crafting</iconPath>
-      <!-- Tree Placement -->
+      <!-- 在科技树中的位置 -->
       <y>1</y>
-      <!-- Tech -->
+      <!-- 科技 -->
       <researchCost>4</researchCost>
       <minResearchTurns>0</minResearchTurns>
       <disciplineID>DISCIPLINE_CRAFTING</disciplineID>
-      <!-- Choose Unit - Crafting -->
+      <!-- 选择单位：手工艺 -->
       <property>
         <propertyID>DISCIPLINE_LEVEL</propertyID>
         <ID>DISCIPLINE_CRAFTING</ID>
         <num>2</num>
-        <fromDescription>from Learning 'Crafting'</fromDescription>
+        <fromDescription>来自研习“工艺”</fromDescription>
         <usage>CHOOSE UNIT</usage>
       </property>
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                  Discipline Wrapper - Discovery                  -->
+    <!--                  学科入门：探索                  -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
       <ID>TECH_WRAPPER_DISCOVERY</ID>
       <name>TEXT.Name.Discipline.Discovery</name>
-      <description>[学会|LEARN]此[技术|TECH]后，可以在[DISCOVERY]中[研究|STUDY]新的[职业|PROFESSION]和[升级|UPGRADE]。[BLANK-LINE]完成后，还可一次性选择一个[定居|SETTLED][氏族|CLAN]，给予其在[DISCOVERY]中的2个免费[等级|LEVEL]，减少其在该[纪律|DISCIPLINE]内[训练|TRAIN]职业所需的[回合|TURN]数。</description>
+      <description>[学会|LEARN]这项[科技|TECH]后，你就可以[研究|STUDY][DISCOVERY]领域的新[职业|PROFESSION]和[升级|UPGRADE]。[BLANK-LINE]你还有一次机会，可选一个已[定居|SETTLED]的[氏族|CLAN]，让其[DISCOVERY][等级|LEVEL]免费提升 2 级。此后，该氏族[训练|TRAIN]本[学科|DISCIPLINE]职业所需的[回合|TURN]数也会减少。</description>
       <fontIcon>60</fontIcon>
       <iconPath>Images/Interface/Icons/Professions/_Discovery</iconPath>
-      <!-- Tree Placement -->
+      <!-- 在科技树中的位置 -->
       <y>1</y>
-      <!-- Tech -->
+      <!-- 科技 -->
       <researchCost>4</researchCost>
       <minResearchTurns>0</minResearchTurns>
       <disciplineID>DISCIPLINE_DISCOVERY</disciplineID>
-      <!-- Choose Unit - Discovery -->
+      <!-- 选择单位：探索 -->
       <property>
         <propertyID>DISCIPLINE_LEVEL</propertyID>
         <ID>DISCIPLINE_DISCOVERY</ID>
         <num>2</num>
-        <fromDescription>from Learning 'Discovery'</fromDescription>
+        <fromDescription>来自研习“探索”</fromDescription>
         <usage>CHOOSE UNIT</usage>
       </property>
     </tech>
@@ -173,11 +173,11 @@
   <HONOR>
     <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                           ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
-    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     HONOR   -   TIER 0    ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
+    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     荣誉   -   第0阶    ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                           ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                              Hunter                              -->
+    <!--                              猎人                              -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -221,21 +221,21 @@
           <propertyID>UPGRADE</propertyID>
           <resourceID>RESOURCE_WEAPONS</resourceID>
           <cost>5</cost>
-          <fromDescription>[HUNTER] [Power|POWER] 升级</fromDescription>
+          <fromDescription>[HUNTER] [战力|POWER]升级</fromDescription>
           <property>
             <propertyID>POWER</propertyID>
             <num>2</num>
-            <fromDescription>[HUNTER] [Power|POWER] 升级</fromDescription>
+            <fromDescription>[HUNTER] [战力|POWER]升级</fromDescription>
           </property>
         </property>
       </givePropertyToUnits>
     </tech>
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                           ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
-    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     HONOR   -   TIER 1    ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
+    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     荣誉   -   第1阶    ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                           ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                              Archer                              -->
+    <!--                              弓箭手                              -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -287,7 +287,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                           Feast Master                           -->
+    <!--                           宴会大师                           -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -341,12 +341,12 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                             Watchman                             -->
+    <!--                             守望者                             -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                             Huntsman                             -->
+    <!--                             猎手                             -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -402,7 +402,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                         Militia Training                         -->
+    <!--                         民兵训练                         -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -424,11 +424,11 @@
       </givePropertyToUnits>
     </tech>
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                           ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
-    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     HONOR   -   TIER 2    ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
+    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     荣誉   -   第2阶    ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                           ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                             Spearman                             -->
+    <!--                             矛兵                             -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -480,7 +480,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                          Light Cavalry                           -->
+    <!--                          轻骑兵                           -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -532,7 +532,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                           Honor Guard                            -->
+    <!--                           荣誉卫士                            -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -586,7 +586,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                              Priest                              -->
+    <!--                              祭司                              -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -640,7 +640,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                           Guildmaster                            -->
+    <!--                           行会会长                            -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -694,7 +694,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                         Ceremonial Rites                         -->
+    <!--                         典礼仪式                         -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -715,11 +715,11 @@
       </givePropertyToUnits>
     </tech>
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                           ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
-    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     HONOR   -   TIER 3    ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
+    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     荣誉   -   第3阶    ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                           ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                          Heavy Infantry                          -->
+    <!--                          重装步兵                          -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -771,7 +771,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                         Tariff Collector                         -->
+    <!--                         关税官                         -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -829,7 +829,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                       Master of Ceremonies                       -->
+    <!--                       典仪大师                       -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -882,11 +882,11 @@
       </givePropertyToUnits>
     </tech>
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                           ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
-    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     HONOR   -   TIER 4    ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
+    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     荣誉   -   第4阶    ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                           ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                          Heavy Cavalry                           -->
+    <!--                          重骑兵                           -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -938,7 +938,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                              Cleric                              -->
+    <!--                              教士                              -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -992,7 +992,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                           Quartermaster                          -->
+    <!--                           军需官                          -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -1047,11 +1047,11 @@
   <AGRICULTURE>
     <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                                 ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
-    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     AGRICULTURE   -   TIER 0    ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
+    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     农业   -   第0阶    ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                                 ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                             Gatherer                             -->
+    <!--                             采集者                             -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -1113,7 +1113,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                              Reaper                              -->
+    <!--                              收割者                              -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -1172,11 +1172,11 @@
       </givePropertyToUnits>
     </tech>
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                                 ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
-    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     AGRICULTURE   -   TIER 1    ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
+    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     农业   -   第1阶    ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                                 ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                              Farmer                              -->
+    <!--                              农民                              -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -1244,7 +1244,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                             Beekeeper                            -->
+    <!--                             养蜂人                            -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -1298,7 +1298,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                             Winemaker                            -->
+    <!--                             葡萄酒酿造者                            -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -1352,7 +1352,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                           Bread Maker                            -->
+    <!--                           面包师                            -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -1408,7 +1408,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                             Harvester                            -->
+    <!--                             收获者                            -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -1463,11 +1463,11 @@
       </givePropertyToUnits>
     </tech>
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                                 ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
-    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     AGRICULTURE   -   TIER 2    ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
+    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     农业   -   第2阶    ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                                 ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                            Oil Presser                           -->
+    <!--                            榨油工                           -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -1521,7 +1521,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                             Ale Maker                            -->
+    <!--                             麦酒酿造者                            -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -1575,7 +1575,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                              Briner                              -->
+    <!--                              盐渍工                              -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -1628,7 +1628,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                             Gardener                             -->
+    <!--                             园丁                             -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -1718,7 +1718,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                              Tiller                              -->
+    <!--                              耕作者                              -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -1855,11 +1855,11 @@
       </givePropertyToUnits>
     </tech>
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                                 ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
-    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     AGRICULTURE   -   TIER 3    ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
+    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     农业   -   第3阶    ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                                 ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                              Brewer                              -->
+    <!--                              酿酒师                              -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -1913,7 +1913,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                           Wine Vintner                           -->
+    <!--                           酿酒巧匠                           -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -1967,7 +1967,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                               Baker                              -->
+    <!--                               烘焙师                              -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -2022,11 +2022,11 @@
       </givePropertyToUnits>
     </tech>
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                                 ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
-    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     AGRICULTURE   -   TIER 4    ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
+    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     农业   -   第4阶    ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                                 ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                           Oil Cultivar                           -->
+    <!--                           榨油大师                           -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -2080,7 +2080,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                            Preserver                             -->
+    <!--                            腌藏师                             -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -2137,11 +2137,11 @@
   <LIVESTOCK>
     <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                               ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
-    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~      LIVESTOCK  -  TIER 1     ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
+    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~      畜牧  -  第1阶     ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                               ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                             Trapper                              -->
+    <!--                             捕兽者                              -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -2193,7 +2193,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                             Rancher                              -->
+    <!--                             牧场主                              -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -2206,15 +2206,15 @@
       <isChild>true</isChild>
       <!--<givePropertyToUnits>
 				<unitID>UNIT_RANCHER</unitID>
-				<property>u
+				<property>
 					<propertyID>UPGRADE</propertyID>
 					<resourceID>RESOURCE_TOOLS</resourceID>
 					<cost>5</cost>
-					<fromDescription>[RANCHER] [TOOLS] Upgrade</fromDescription>
+					<fromDescription>[RANCHER]的[TOOLS]升级</fromDescription>
 					<property>
 						<propertyID>RESOURCE_PRODUCTION_INCREASE</propertyID>
 						<percent>50</percent>
-						<fromDescription>[Upgrade|UPGRADE]</fromDescription>
+						<fromDescription>[升级|UPGRADE]</fromDescription>
 					</property>
 				</property>
 			</givePropertyToUnits>-->
@@ -2234,18 +2234,18 @@
 					<propertyID>UPGRADE</propertyID>
 					<resourceID>RESOURCE_TOOLS</resourceID>
 					<cost>5</cost>
-					<fromDescription>[RANCHER] [TOOLS] Upgrade</fromDescription>
+					<fromDescription>[RANCHER]的[TOOLS]升级</fromDescription>
 					<property>
 						<propertyID>RESOURCE_PRODUCTION_INCREASE</propertyID>
 						<percent>50</percent>
-						<fromDescription>[Upgrade|UPGRADE]</fromDescription>
+						<fromDescription>[升级|UPGRADE]</fromDescription>
 					</property>
 				</property>
 			</givePropertyToUnits>-->
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                           Meat Cutter                            -->
+    <!--                           切肉工                            -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -2299,7 +2299,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                            Fisherman                             -->
+    <!--                            渔夫                             -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -2353,7 +2353,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                          Sledge Driver                           -->
+    <!--                          雪橇车夫                           -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -2406,11 +2406,11 @@
       </givePropertyToUnits>
     </tech>
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                               ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
-    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~      LIVESTOCK  -  TIER 2     ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
+    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~      畜牧  -  第2阶     ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                               ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                         Parchment Maker                          -->
+    <!--                         羊皮纸工                          -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -2464,7 +2464,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                          Wool Collector                          -->
+    <!--                          羊毛采集者                          -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -2518,7 +2518,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                          Horse Trainer                           -->
+    <!--                          驯马师                           -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -2572,7 +2572,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                             Trawler                              -->
+    <!--                             拖网渔夫                              -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -2626,7 +2626,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                             Plougher                             -->
+    <!--                             犁地者                             -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -2698,11 +2698,11 @@
 					<propertyID>UPGRADE</propertyID>
 					<resourceID>RESOURCE_TOOLS</resourceID>
 					<cost>5</cost>
-					<fromDescription>[PLOUGHER] [TOOLS] Upgrade</fromDescription>
+					<fromDescription>[PLOUGHER]的[TOOLS]升级</fromDescription>
 					<property>
 						<propertyID>RESOURCE_PRODUCTION_INCREASE</propertyID>
 						<percent>25</percent>
-						<fromDescription>[Upgrade|UPGRADE]</fromDescription>
+						<fromDescription>[升级|UPGRADE]</fromDescription>
 					</property>
 				</property>-->
       </givePropertyToUnits>
@@ -2780,21 +2780,21 @@
 					<propertyID>UPGRADE</propertyID>
 					<resourceID>RESOURCE_TOOLS</resourceID>
 					<cost>5</cost>
-					<fromDescription>[PLOUGHER] [TOOLS] Upgrade</fromDescription>
+					<fromDescription>[PLOUGHER]的[TOOLS]升级</fromDescription>
 					<property>
 						<propertyID>RESOURCE_PRODUCTION_INCREASE</propertyID>
 						<percent>50</percent>
-						<fromDescription>[Upgrade|UPGRADE]</fromDescription>
+						<fromDescription>[升级|UPGRADE]</fromDescription>
 					</property>
 				</property>
 			</givePropertyToUnits>-->
     </tech>
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                               ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
-    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~      LIVESTOCK  -  TIER 3     ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
+    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~      畜牧  -  第3阶     ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                               ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                             Shepherd                             -->
+    <!--                             牧羊人                             -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -2812,11 +2812,11 @@
 					<propertyID>UPGRADE</propertyID>
 					<resourceID>RESOURCE_TOOLS</resourceID>
 					<cost>5</cost>
-					<fromDescription>[SHEPHERD] [TOOLS] Upgrade</fromDescription>
+					<fromDescription>[SHEPHERD]的[TOOLS]升级</fromDescription>
 					<property>
 						<propertyID>RESOURCE_PRODUCTION_INCREASE</propertyID>
 						<percent>50</percent>
-						<fromDescription>[Upgrade|UPGRADE]</fromDescription>
+						<fromDescription>[升级|UPGRADE]</fromDescription>
 					</property>
 				</property>
 			</givePropertyToUnits>-->
@@ -2837,18 +2837,18 @@
 					<propertyID>UPGRADE</propertyID>
 					<resourceID>RESOURCE_TOOLS</resourceID>
 					<cost>5</cost>
-					<fromDescription>[SHEPHERD] [TOOLS] Upgrade</fromDescription>
+					<fromDescription>[SHEPHERD]的[TOOLS]升级</fromDescription>
 					<property>
 						<propertyID>RESOURCE_PRODUCTION_INCREASE</propertyID>
 						<percent>50</percent>
-						<fromDescription>[Upgrade|UPGRADE]</fromDescription>
+						<fromDescription>[升级|UPGRADE]</fromDescription>
 					</property>
 				</property>
 			</givePropertyToUnits>-->
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                              Butcher                             -->
+    <!--                              屠夫                             -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -2902,7 +2902,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                            Meat Curer                            -->
+    <!--                            腌肉工                            -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -2956,7 +2956,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                           Cheesemaker                            -->
+    <!--                           奶酪师                            -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -3009,11 +3009,11 @@
       </givePropertyToUnits>
     </tech>
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                               ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
-    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~      LIVESTOCK  -  TIER 4     ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
+    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~      畜牧  -  第4阶     ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                               ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                           Vellum Maker                           -->
+    <!--                           犊皮纸工                           -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -3055,19 +3055,19 @@
           <propertyID>UPGRADE</propertyID>
           <resourceID>RESOURCE_BOARDS</resourceID>
           <cost>100</cost>
-          <fromDescription>[VELLUM-MAKER] [BOARDS 升级</fromDescription>
+          <fromDescription>[VELLUM-MAKER]的[BOARDS]升级</fromDescription>
           <property>
             <propertyID>RESOURCE_PRODUCTION_INCREASE</propertyID>
             <num>15</num>
             <resourceID>RESOURCE_PARCHMENT</resourceID>
-            <fromDescription>[VELLUM-MAKER] [BOARDS 升级</fromDescription>
+            <fromDescription>[VELLUM-MAKER]的[BOARDS]升级</fromDescription>
           </property>
         </property>
       </givePropertyToUnits>
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                             Shearer                              -->
+    <!--                             剪羊毛工                              -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -3121,7 +3121,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                            Meat Smoker                           -->
+    <!--                            熏肉工                           -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -3175,7 +3175,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                            Fishmonger                            -->
+    <!--                            鱼贩                            -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -3231,11 +3231,11 @@
   <METALWORKING>
     <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                                 ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
-    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     METALWORKING  -  TIER 0     ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
+    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     金属加工  -  第0阶     ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                                 ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                              Digger                              -->
+    <!--                              挖掘者                              -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -3308,11 +3308,11 @@
       </givePropertyToUnits>
     </tech>
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                                 ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
-    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     METALWORKING  -  TIER 1     ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
+    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     金属加工  -  第1阶     ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                                 ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                              Miner                               -->
+    <!--                              矿工                               -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -3388,7 +3388,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                           Weaponsmith                            -->
+    <!--                           武器匠                            -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -3442,7 +3442,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                            Blacksmith                            -->
+    <!--                            铁匠                            -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -3496,7 +3496,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                            Glassmaker                            -->
+    <!--                            玻璃工                            -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -3555,7 +3555,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                             Dredger                              -->
+    <!--                             疏浚工                              -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -3608,11 +3608,11 @@
       </givePropertyToUnits>
     </tech>
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                                 ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
-    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     METALWORKING  -  TIER 2     ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
+    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     金属加工  -  第2阶     ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                                 ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                            Coal Maker                            -->
+    <!--                            烧炭工                            -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -3666,7 +3666,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                             Toolsmith                            -->
+    <!--                             工具匠                            -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -3720,7 +3720,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                            Armorsmith                            -->
+    <!--                            护甲匠                            -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -3774,7 +3774,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                             Smelter                              -->
+    <!--                             冶炼工                              -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -3828,7 +3828,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                           Anvil Maker                            -->
+    <!--                           铁砧匠                            -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -3882,7 +3882,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                            Nailsmith                             -->
+    <!--                            制钉匠                             -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -3900,11 +3900,11 @@
 					<propertyID>UPGRADE</propertyID>
 					<resourceID>RESOURCE_TOOLS</resourceID>
 					<cost>5</cost>
-					<fromDescription>[NAILSMITH] [TOOLS] Upgrade</fromDescription>
+					<fromDescription>[NAILSMITH]的[TOOLS]升级</fromDescription>
 					<property>
 						<propertyID>RESOURCE_PRODUCTION_INCREASE</propertyID>
 						<percent>50</percent>
-						<fromDescription>[Upgrade|UPGRADE]</fromDescription>
+						<fromDescription>[升级|UPGRADE]</fromDescription>
 					</property>
 				</property>
 			</givePropertyToUnits>-->
@@ -3925,21 +3925,21 @@
 					<propertyID>UPGRADE</propertyID>
 					<resourceID>RESOURCE_TOOLS</resourceID>
 					<cost>5</cost>
-					<fromDescription>[NAILSMITH] [TOOLS] Upgrade</fromDescription>
+					<fromDescription>[NAILSMITH]的[TOOLS]升级</fromDescription>
 					<property>
 						<propertyID>RESOURCE_PRODUCTION_INCREASE</propertyID>
 						<percent>50</percent>
-						<fromDescription>[Upgrade|UPGRADE]</fromDescription>
+						<fromDescription>[升级|UPGRADE]</fromDescription>
 					</property>
 				</property>
 			</givePropertyToUnits>-->
     </tech>
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                                 ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
-    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     METALWORKING  -  TIER 3     ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
+    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     金属加工  -  第3阶     ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                                 ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                            Steelmaker                            -->
+    <!--                            炼钢工                            -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -3993,7 +3993,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                            Bladesmith                            -->
+    <!--                            刀剑匠                            -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -4047,7 +4047,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                         Steel Weaponsmith                        -->
+    <!--                         钢制武器匠                        -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -4101,7 +4101,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                         Steel Toolsmith                          -->
+    <!--                         钢制工具匠                          -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -4154,11 +4154,11 @@
       </givePropertyToUnits>
     </tech>
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                                 ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
-    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     METALWORKING  -  TIER 4     ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
+    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     金属加工  -  第4阶     ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                                 ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                             Collier                              -->
+    <!--                             炭工                              -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -4212,7 +4212,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                             Armorer                              -->
+    <!--                             甲胄师                              -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -4230,11 +4230,11 @@
 					<propertyID>UPGRADE</propertyID>
 					<resourceID>RESOURCE_TOOLS</resourceID>
 					<cost>5</cost>
-					<fromDescription>[ARMORER] [TOOLS] Upgrade</fromDescription>
+					<fromDescription>[ARMORER]的[TOOLS]升级</fromDescription>
 					<property>
 						<propertyID>RESOURCE_PRODUCTION_INCREASE</propertyID>
 						<percent>50</percent>
-						<fromDescription>[Upgrade|UPGRADE]</fromDescription>
+						<fromDescription>[升级|UPGRADE]</fromDescription>
 					</property>
 				</property>
 			</givePropertyToUnits>-->
@@ -4255,18 +4255,18 @@
 					<propertyID>UPGRADE</propertyID>
 					<resourceID>RESOURCE_TOOLS</resourceID>
 					<cost>5</cost>
-					<fromDescription>[ARMORER] [TOOLS] Upgrade</fromDescription>
+					<fromDescription>[ARMORER]的[TOOLS]升级</fromDescription>
 					<property>
 						<propertyID>RESOURCE_PRODUCTION_INCREASE</propertyID>
 						<percent>50</percent>
-						<fromDescription>[Upgrade|UPGRADE]</fromDescription>
+						<fromDescription>[升级|UPGRADE]</fromDescription>
 					</property>
 				</property>
 			</givePropertyToUnits>-->
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                         Steel Armorsmith                         -->
+    <!--                         钢甲匠                         -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -4320,7 +4320,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                            Coin Maker                            -->
+    <!--                            铸币工                            -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -4353,11 +4353,11 @@
 					<propertyID>UPGRADE</propertyID>
 					<resourceID>RESOURCE_TOOLS</resourceID>
 					<cost>5</cost>
-					<fromDescription>[COIN-MAKER] [TOOLS] Upgrade</fromDescription>
+					<fromDescription>[COIN-MAKER]的[TOOLS]升级</fromDescription>
 					<property>
 						<propertyID>RESOURCE_PRODUCTION_INCREASE</propertyID>
 						<percent>50</percent>
-						<fromDescription>[Upgrade|UPGRADE]</fromDescription>
+						<fromDescription>[升级|UPGRADE]</fromDescription>
 					</property>
 				</property>
 			</givePropertyToUnits>-->
@@ -4393,18 +4393,18 @@
 					<propertyID>UPGRADE</propertyID>
 					<resourceID>RESOURCE_TOOLS</resourceID>
 					<cost>5</cost>
-					<fromDescription>[COIN-MAKER] [TOOLS] Upgrade</fromDescription>
+					<fromDescription>[COIN-MAKER]的[TOOLS]升级</fromDescription>
 					<property>
 						<propertyID>RESOURCE_PRODUCTION_INCREASE</propertyID>
 						<percent>50</percent>
-						<fromDescription>[Upgrade|UPGRADE]</fromDescription>
+						<fromDescription>[升级|UPGRADE]</fromDescription>
 					</property>
 				</property>
 			</givePropertyToUnits>-->
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                           Glassblower                            -->
+    <!--                           吹玻璃工                            -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -4466,11 +4466,11 @@
   <CRAFTING>
     <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                             ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
-    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     CRAFTING  -  TIER 0     ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
+    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     手工艺  -  第0阶     ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                             ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                          Wood Collector                          -->
+    <!--                          采木工                          -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -4525,11 +4525,11 @@
       </givePropertyToUnits>
     </tech>
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                             ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
-    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     CRAFTING  -  TIER 1     ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
+    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     手工艺  -  第1阶     ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                             ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                              Logger                              -->
+    <!--                              伐木工                              -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -4585,7 +4585,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                              Weaver                              -->
+    <!--                              织工                              -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -4639,7 +4639,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                            Woodcarver                            -->
+    <!--                            木雕师                            -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -4693,7 +4693,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                           Wood Bundler                           -->
+    <!--                           捆木工                           -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -4749,7 +4749,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                              Potter                              -->
+    <!--                              陶工                              -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -4806,11 +4806,11 @@
       </givePropertyToUnits>
     </tech>
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                             ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
-    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     CRAFTING  -  TIER 2     ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
+    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     手工艺  -  第2阶     ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                             ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                           Woodsplitter                           -->
+    <!--                           劈木工                           -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -4864,7 +4864,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                           Block Cutter                           -->
+    <!--                           切石工                           -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -4918,7 +4918,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                            Brickmaker                            -->
+    <!--                            制砖工                            -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -4972,7 +4972,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                           Stonecarver                            -->
+    <!--                           石雕师                            -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -5025,11 +5025,11 @@
       </givePropertyToUnits>
     </tech>
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                             ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
-    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     CRAFTING  -  TIER 3     ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
+    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     手工艺  -  第3阶     ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                             ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                              Hewer                               -->
+    <!--                              劈板匠                               -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -5083,7 +5083,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                              Tailor                              -->
+    <!--                              裁缝                              -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -5137,7 +5137,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                               Dyer                               -->
+    <!--                               染工                               -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -5191,7 +5191,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                              Luthier                             -->
+    <!--                              制琴师                             -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -5245,7 +5245,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                              Cooper                              -->
+    <!--                              箍桶匠                              -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -5303,11 +5303,11 @@
       </givePropertyToUnits>
     </tech>
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                             ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
-    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     CRAFTING  -  TIER 4     ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
+    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     手工艺  -  第4阶     ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                             ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                      Master Block Cutter                         -->
+    <!--                      切石大师                         -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -5361,7 +5361,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                           Kiln Master                            -->
+    <!--                           窑炉大师                            -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -5415,7 +5415,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                            Couturier                             -->
+    <!--                            高级裁缝                             -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -5469,7 +5469,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                             Sculptor                             -->
+    <!--                             雕塑家                             -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -5523,7 +5523,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                             Architect                             -->
+    <!--                             建筑师                             -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -5615,7 +5615,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                             Saddler                              -->
+    <!--                             鞍匠                              -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -5633,11 +5633,11 @@
 					<propertyID>UPGRADE</propertyID>
 					<resourceID>RESOURCE_TOOLS</resourceID>
 					<cost>5</cost>
-					<fromDescription>[SADDLER] [TOOLS] Upgrade</fromDescription>
+					<fromDescription>[SADDLER]的[TOOLS]升级</fromDescription>
 					<property>
 						<propertyID>RESOURCE_PRODUCTION_INCREASE</propertyID>
 						<num>1</num>
-						<fromDescription>[Upgrade|UPGRADE]</fromDescription>
+						<fromDescription>[升级|UPGRADE]</fromDescription>
 					</property>
 				</property>
 			</givePropertyToUnits>-->
@@ -5658,11 +5658,11 @@
 					<propertyID>UPGRADE</propertyID>
 					<resourceID>RESOURCE_TOOLS</resourceID>
 					<cost>5</cost>
-					<fromDescription>[SADDLER] [TOOLS] Upgrade</fromDescription>
+					<fromDescription>[SADDLER]的[TOOLS]升级</fromDescription>
 					<property>
 						<propertyID>RESOURCE_PRODUCTION_INCREASE</propertyID>
 						<num>1</num>
-						<fromDescription>[Upgrade|UPGRADE]</fromDescription>
+						<fromDescription>[升级|UPGRADE]</fromDescription>
 					</property>
 				</property>
 			</givePropertyToUnits>-->
@@ -5672,11 +5672,11 @@
   <DISCOVERY>
     <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                               ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
-    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     DISCOVERY  -  TIER 0      ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
+    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     探索  -  第0阶      ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                               ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                             Explorer                             -->
+    <!--                             探险者                             -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -5694,11 +5694,11 @@
           <propertyID>UPGRADE</propertyID>
           <resourceID>RESOURCE_HORSES</resourceID>
           <cost>5</cost>
-          <fromDescription>[EXPLORER] [Movement|MOVE-POINT] 升级</fromDescription>
+          <fromDescription>[EXPLORER] [移动点数|MOVE-POINT]升级</fromDescription>
           <property>
             <propertyID>MOVES</propertyID>
             <num>1</num>
-            <fromDescription>[EXPLORER] [Movement|MOVE-POINT] 升级</fromDescription>
+            <fromDescription>[EXPLORER] [移动点数|MOVE-POINT]升级</fromDescription>
           </property>
         </property>
       </givePropertyToUnits>
@@ -5719,21 +5719,21 @@
           <propertyID>UPGRADE</propertyID>
           <resourceID>RESOURCE_WEAPONS</resourceID>
           <cost>5</cost>
-          <fromDescription>[EXPLORER] [Power|POWER] 升级</fromDescription>
+          <fromDescription>[EXPLORER] [战力|POWER]升级</fromDescription>
           <property>
             <propertyID>POWER</propertyID>
             <num>2</num>
-            <fromDescription>[EXPLORER] [Power|POWER] 升级</fromDescription>
+            <fromDescription>[EXPLORER] [战力|POWER]升级</fromDescription>
           </property>
         </property>
       </givePropertyToUnits>
     </tech>
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                               ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
-    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     DISCOVERY  -  TIER 1      ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
+    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     探索  -  第1阶      ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                               ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                             Surveyor                             -->
+    <!--                             勘探员                             -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -5750,11 +5750,11 @@
           <propertyID>UPGRADE</propertyID>
           <resourceID>RESOURCE_HORSES</resourceID>
           <cost>5</cost>
-          <fromDescription>[SURVEYOR] [Movement|MOVE-POINT] 升级</fromDescription>
+          <fromDescription>[SURVEYOR] [移动点数|MOVE-POINT]升级</fromDescription>
           <property>
             <propertyID>MOVES</propertyID>
             <num>1</num>
-            <fromDescription>[SURVEYOR] [Movement|MOVE-POINT] 升级</fromDescription>
+            <fromDescription>[SURVEYOR] [移动点数|MOVE-POINT]升级</fromDescription>
           </property>
         </property>
       </givePropertyToUnits>
@@ -5785,7 +5785,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                              Trader                              -->
+    <!--                              商人                              -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -5841,7 +5841,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                               Bard                               -->
+    <!--                               吟游诗人                               -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -5895,7 +5895,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                            Lorekeeper                            -->
+    <!--                            传承守护者                            -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -5949,7 +5949,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                              Guide                               -->
+    <!--                              说明                               -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -6014,11 +6014,11 @@
       </givePropertyToUnits>
     </tech>
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                               ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
-    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     DISCOVERY  -  TIER 2      ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
+    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     探索  -  第2阶      ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                               ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                              Galley                              -->
+    <!--                              桨帆船                              -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -6035,11 +6035,11 @@
           <propertyID>UPGRADE</propertyID>
           <resourceID>RESOURCE_CLOTH</resourceID>
           <cost>10</cost>
-          <fromDescription>[GALLEY] [Movement|MOVE-POINT] 升级</fromDescription>
+          <fromDescription>[GALLEY] [移动点数|MOVE-POINT]升级</fromDescription>
           <property>
             <propertyID>MOVES</propertyID>
             <num>2</num>
-            <fromDescription>[GALLEY] [Movement|MOVE-POINT] 升级</fromDescription>
+            <fromDescription>[GALLEY] [移动点数|MOVE-POINT]升级</fromDescription>
           </property>
         </property>
       </givePropertyToUnits>
@@ -6059,18 +6059,18 @@
           <propertyID>UPGRADE</propertyID>
           <resourceID>RESOURCE_WEAPONS</resourceID>
           <cost>10</cost>
-          <fromDescription>[GALLEY] [Power|POWER] 升级</fromDescription>
+          <fromDescription>[GALLEY] [战力|POWER]升级</fromDescription>
           <property>
             <propertyID>POWER</propertyID>
             <num>3</num>
-            <fromDescription>[GALLEY] [Power|POWER] 升级</fromDescription>
+            <fromDescription>[GALLEY] [战力|POWER]升级</fromDescription>
           </property>
         </property>
       </givePropertyToUnits>
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                             Tinkerer                             -->
+    <!--                             修补匠                             -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -6124,7 +6124,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                             Merchant                             -->
+    <!--                             大商人                             -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -6202,7 +6202,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                             Engineer                             -->
+    <!--                             工程师                             -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -6282,7 +6282,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                              Consul                              -->
+    <!--                              执政官                              -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -6335,11 +6335,11 @@
       </givePropertyToUnits>
     </tech>
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                               ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
-    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     DISCOVERY  -  TIER 3      ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
+    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     探索  -  第3阶      ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                               ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                           Supply Wagon                           -->
+    <!--                           补给车                           -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -6357,11 +6357,11 @@
 					<propertyID>UPGRADE</propertyID>
 					<resourceID>RESOURCE_TOOLS</resourceID>
 					<cost>5</cost>
-					<fromDescription>[SUPPLY-WAGON] [TOOLS] Upgrade</fromDescription>
+					<fromDescription>[SUPPLY-WAGON]的[TOOLS]升级</fromDescription>
 					<property>
 						<propertyID>RESOURCE_PRODUCTION_INCREASE</propertyID>
 						<num>1</num>
-						<fromDescription>[Upgrade|UPGRADE]</fromDescription>
+						<fromDescription>[升级|UPGRADE]</fromDescription>
 					</property>
 				</property>
 			</givePropertyToUnits>-->
@@ -6382,18 +6382,18 @@
 					<propertyID>UPGRADE</propertyID>
 					<resourceID>RESOURCE_TOOLS</resourceID>
 					<cost>5</cost>
-					<fromDescription>[SUPPLY-WAGON] [TOOLS] Upgrade</fromDescription>
+					<fromDescription>[SUPPLY-WAGON]的[TOOLS]升级</fromDescription>
 					<property>
 						<propertyID>RESOURCE_PRODUCTION_INCREASE</propertyID>
 						<num>1</num>
-						<fromDescription>[Upgrade|UPGRADE]</fromDescription>
+						<fromDescription>[升级|UPGRADE]</fromDescription>
 					</property>
 				</property>
 			</givePropertyToUnits>-->
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                             Minstrel                             -->
+    <!--                             游唱艺人                             -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -6447,7 +6447,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                              Scribe                              -->
+    <!--                              书记员                              -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -6501,7 +6501,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                            Instructor                            -->
+    <!--                            教官                            -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -6519,11 +6519,11 @@
 					<propertyID>UPGRADE</propertyID>
 					<resourceID>RESOURCE_TOOLS</resourceID>
 					<cost>5</cost>
-					<fromDescription>[INSTRUCTOR] [TOOLS] Upgrade</fromDescription>
+					<fromDescription>[INSTRUCTOR]的[TOOLS]升级</fromDescription>
 					<property>
 						<propertyID>RESOURCE_PRODUCTION_INCREASE</propertyID>
 						<num>1</num>
-						<fromDescription>[Upgrade|UPGRADE]</fromDescription>
+						<fromDescription>[升级|UPGRADE]</fromDescription>
 					</property>
 				</property>
 			</givePropertyToUnits>-->
@@ -6544,21 +6544,21 @@
 					<propertyID>UPGRADE</propertyID>
 					<resourceID>RESOURCE_TOOLS</resourceID>
 					<cost>5</cost>
-					<fromDescription>[INSTRUCTOR] [TOOLS] Upgrade</fromDescription>
+					<fromDescription>[INSTRUCTOR]的[TOOLS]升级</fromDescription>
 					<property>
 						<propertyID>RESOURCE_PRODUCTION_INCREASE</propertyID>
 						<num>1</num>
-						<fromDescription>[Upgrade|UPGRADE]</fromDescription>
+						<fromDescription>[升级|UPGRADE]</fromDescription>
 					</property>
 				</property>
 			</givePropertyToUnits>-->
     </tech>
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                               ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
-    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     DISCOVERY  -  TIER 4      ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
+    <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~     探索  -  第4阶      ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!-- ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~                               ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ ~ -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                             Catapult                             -->
+    <!--                             投石机                             -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -6575,11 +6575,11 @@
           <propertyID>UPGRADE</propertyID>
           <resourceID>RESOURCE_HORSES</resourceID>
           <cost>20</cost>
-          <fromDescription>[CATAPULT] [Movement|MOVE-POINT] 升级</fromDescription>
+          <fromDescription>[CATAPULT] [移动点数|MOVE-POINT]升级</fromDescription>
           <property>
             <propertyID>MOVES</propertyID>
             <num>2</num>
-            <fromDescription>[CATAPULT] [Movement|MOVE-POINT] 升级</fromDescription>
+            <fromDescription>[CATAPULT] [移动点数|MOVE-POINT]升级</fromDescription>
           </property>
         </property>
       </givePropertyToUnits>
@@ -6599,18 +6599,18 @@
           <propertyID>UPGRADE</propertyID>
           <resourceID>RESOURCE_STEEL</resourceID>
           <cost>30</cost>
-          <fromDescription>[CATAPULT] [Power|POWER] 升级</fromDescription>
+          <fromDescription>[CATAPULT] [战力|POWER]升级</fromDescription>
           <property>
             <propertyID>POWER</propertyID>
             <num>10</num>
-            <fromDescription>[CATAPULT] [Power|POWER] 升级</fromDescription>
+            <fromDescription>[CATAPULT] [战力|POWER]升级</fromDescription>
           </property>
         </property>
       </givePropertyToUnits>
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                             Scholar                              -->
+    <!--                             学者                              -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -6664,7 +6664,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                             Inventor                             -->
+    <!--                             发明家                             -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -6718,7 +6718,7 @@
     </tech>
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <!--                                                                  -->
-    <!--                              Patron                              -->
+    <!--                              赞助人                              -->
     <!--                                                                  -->
     <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
     <tech>
@@ -6774,16 +6774,16 @@
   </DISCOVERY>
   <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
   <!--                               -->
-  <!--      Discipline               -->
+  <!--      学科               -->
   <!--                               -->
   <!--<tech>
       <ID>TECH_DISCIPLINE</ID>
-      <name>Discipline</name>
-      <description>Increases the [Power|POWER] of [EXPLORER:S] by 2.</description>
+      <name>纪律</name>
+      <description>使[EXPLORER:S]的[战斗力|POWER]增加2点。</description>
       <iconPath>Images/Interface/Icons/Techs/_Generic</iconPath>
   
       -->
-  <!-- Tech -->
+  <!-- 科技 -->
   <!--
     <researchCost>12</researchCost>
 
@@ -6793,29 +6793,29 @@
     <isChild>true</isChild>
 
     -->
-  <!-- Power - Explorer -->
+  <!-- 战斗力：探险者 -->
   <!--
     <property>
       <propertyID>RESOURCE_PRODUCTION_INCREASE</propertyID>
 			<num>2</num>
 			<unitID>UNIT_EXPLORER</unitID>
-			<fromDescription>from Knowledge of 'Discipline'</fromDescription>
+			<fromDescription>来自已掌握的“纪律”科技</fromDescription>
 			<usage>APPLY TO OBJECTS</usage>
 		</property>
 
   </tech>-->
   <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
   <!--                               -->
-  <!--      Discipline 2             -->
+  <!--      学科二             -->
   <!--                               -->
   <!--<tech>
       <ID>TECH_DISCIPLINE_2</ID>
-      <name>Discipline 2</name>
-      <description>Increases the [Power|POWER] of [EXPLORER:S] by A BILLION.</description>
+      <name>纪律二</name>
+      <description>使[EXPLORER:S]的[战斗力|POWER]增加十亿。</description>
       <iconPath>Images/Interface/Icons/Techs/_Generic</iconPath>
   
       -->
-  <!-- Tech -->
+  <!-- 科技 -->
   <!--
     <researchCost>50</researchCost>
 
@@ -6825,29 +6825,29 @@
     <isChild>true</isChild>
 
     -->
-  <!-- Power - Explorer -->
+  <!-- 战斗力：探险者 -->
   <!--
     <property>
       <propertyID>RESOURCE_PRODUCTION_INCREASE</propertyID>
 			<num>2</num>
 			<unitID>UNIT_EXPLORER</unitID>
-			<fromDescription>from Knowledge of 'Discipline'</fromDescription>
+			<fromDescription>来自已掌握的“纪律”科技</fromDescription>
 			<usage>APPLY TO OBJECTS</usage>
 		</property>
 
   </tech>-->
   <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
   <!--                               -->
-  <!--      Tribal Knowledge         -->
+  <!--      部落知识         -->
   <!--                               -->
   <!--<tech>
       <ID>TECH_TRIBAL_KNOWLEDGE</ID>
-      <name>Tribal Knowledge</name>
-      <description>Surveyors need 1 fewer [Turn|TURN] to reveal [Unidentified Deposits|UNIDENTIFIED].</description>
+      <name>部落知识</name>
+      <description>勘探员识别[未知资源点|UNIDENTIFIED]所需的时间缩短1个[回合|TURN]。</description>
       <iconPath>Images/Interface/Icons/Techs/_Generic</iconPath>
   
       -->
-  <!-- Tech -->
+  <!-- 科技 -->
   <!--
     <researchCost>12</researchCost>
 
@@ -6858,27 +6858,27 @@
     <isChild>true</isChild>
 
     -->
-  <!-- Survey Turns -->
+  <!-- 勘查回合数 -->
   <!--
     <property>
       <propertyID>TURNS_TO_SURVEY_GLOBAL</propertyID>
       <num>-1</num>
-      <fromDescription>from Tribal Knowledge</fromDescription>
+      <fromDescription>来自部落知识</fromDescription>
     </property>
 
   </tech>-->
   <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
   <!--                               -->
-  <!--      Trail Blazing            -->
+  <!--      开辟小径            -->
   <!--                               -->
   <!--<tech>
       <ID>TECH_TRAIL_BLAZING</ID>
-      <name>Trail Blazing</name>
-      <description>Your Settlement and [Civilians|CIVILIAN] ignore the extra [Move|MOVE-POINT] cost of [Forests|FOREST] and [HILL:S].</description>
+      <name>开辟小径</name>
+      <description>你的聚落和[平民|CIVILIAN]可无视[森林|FOREST]及[HILL:S]的额外[移动点数|MOVE-POINT]消耗。</description>
       <iconPath>Images/Interface/Icons/Techs/_Generic</iconPath>
   
       -->
-  <!-- Tech -->
+  <!-- 科技 -->
   <!--
     <researchCost>12</researchCost>
 
@@ -6889,7 +6889,7 @@
     <isChild>true</isChild>
 
     -->
-  <!-- Forest Move Cost -->
+  <!-- 森林的移动消耗 -->
   <!--
     <property>
       <propertyID>TERRAIN_MOVE_COST</propertyID>
@@ -6909,23 +6909,23 @@
       <terrainID>TERRAIN_BRUSH_LEAFY</terrainID>
       <terrainID>TERRAIN_FOREST_PINE</terrainID>
       <terrainID>TERRAIN_BRUSH_PINE</terrainID>
-      <fromDescription>from Knowledge of Trail Blazing</fromDescription>
+      <fromDescription>来自已掌握的“开辟小径”科技</fromDescription>
 			<usage>APPLY TO OBJECTS</usage>
 		</property>
 
   </tech>-->
   <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
   <!--                               -->
-  <!--      Pack Animals             -->
+  <!--      驮畜             -->
   <!--                               -->
   <!--<tech>
       <ID>TECH_PACK_ANIMALS</ID>
-      <name>Pack Animals</name>
-      <description>+1 [Move|MOVE-POINT] for your Settlement and [Civilians|CIVILIAN].</description>
+      <name>驮畜</name>
+      <description>你的聚落和[平民|CIVILIAN]获得1点额外[移动点数|MOVE-POINT]。</description>
       <iconPath>Images/Interface/Icons/Techs/_Generic</iconPath>
   
       -->
-  <!-- Tech -->
+  <!-- 科技 -->
   <!--
     <researchCost>12</researchCost>
 
@@ -6936,7 +6936,7 @@
     <isChild>true</isChild>
 
     -->
-  <!-- Movement -->
+  <!-- 移动 -->
   <!--
     <property>
       <propertyID>MOVES</propertyID>
@@ -6956,23 +6956,23 @@
       <terrainID>TERRAIN_BRUSH_LEAFY</terrainID>
       <terrainID>TERRAIN_FOREST_PINE</terrainID>
       <terrainID>TERRAIN_BRUSH_PINE</terrainID>
-      <fromDescription>from Knowledge of Pack Animals</fromDescription>
+      <fromDescription>来自已掌握的“驮畜”科技</fromDescription>
 			<usage>APPLY TO OBJECTS</usage>
 		</property>
 
   </tech>-->
   <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
   <!--                               -->
-  <!--      Heavy Ploughs            -->
+  <!--      重犁            -->
   <!--                               -->
   <!--<tech>
       <ID>TECH_HEAVY_PLOUGHS</ID>
-      <name>Heavy Ploughs</name>
-      <description>Allows [Farms|FARM] to be [Upgraded|UPGRADE] with heavy ploughs by spending [IRON] and [HORSES].</description>
+      <name>重犁</name>
+      <description>可花费[IRON]和[HORSES]，用重犁[升级|UPGRADE][农场|FARM]。</description>
       <iconPath>Images/Interface/Icons/Techs/_Generic</iconPath>
   
       -->
-  <!-- Tech -->
+  <!-- 科技 -->
   <!--
     <researchCost>12</researchCost>
 
@@ -6985,16 +6985,16 @@
   </tech>-->
   <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
   <!--                               -->
-  <!--      Scaffolding              -->
+  <!--      脚手架              -->
   <!--                               -->
   <!--<tech>
       <ID>TECH_SCAFFOLDING</ID>
-      <name>Scaffolding</name>
-      <description>Can spend [BOARDS] to upgrade Mines.[NEWLINE]Leads to:[*]Siegecraft[*]More [IRON]</description>
+      <name>脚手架</name>
+      <description>可花费[BOARDS]升级矿场。[END-LINE]后续可解锁：[*]攻城技术[*]更多[IRON]</description>
       <iconPath>Images/Interface/Icons/Techs/_Generic</iconPath>
   
       -->
-  <!-- Tech -->
+  <!-- 科技 -->
   <!--
     <researchCost>50</researchCost>
 
@@ -7007,16 +7007,16 @@
   </tech>-->
   <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
   <!--                               -->
-  <!--      Stoneworking             -->
+  <!--      石工技术             -->
   <!--                               -->
   <!--<tech>
       <ID>TECH_STONEWORKING</ID>
-      <name>Stoneworking</name>
-      <description>Allows you to [Construct|CONSTRUCT] advanced [Structures|STRUCTURE] out of [STONE].[NEWLINE]Leads to:[*][FAME] from [STONE][*]More [STONE]</description>
+      <name>石工技术</name>
+      <description>可用[STONE][建造|CONSTRUCT]高级[建筑|STRUCTURE]。[END-LINE]后续可解锁：[*]由[STONE]获得[FAME][*]更多[STONE]</description>
       <iconPath>Images/Interface/Icons/Techs/_Generic</iconPath>
   
       -->
-  <!-- Tech -->
+  <!-- 科技 -->
   <!--
     <researchCost>200</researchCost>
 

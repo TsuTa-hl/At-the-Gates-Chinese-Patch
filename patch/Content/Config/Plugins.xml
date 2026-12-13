@@ -1,0 +1,29 @@
+<plugins>
+  
+  <!-- 项目程序集 -->
+  
+  <assemblies>
+    <assembly>AtTheGatesMapGenerator</assembly>
+    <assembly>AtTheGatesUI</assembly>
+    <assembly>AtTheGatesAI</assembly>
+  </assemblies>
+
+
+  <!-- 插件类 -->
+
+  <mapGenerator>AtTheGatesMapGenerator.MapGenerator, AtTheGatesMapGenerator</mapGenerator>
+  
+  <mainMenuScreen>AtTheGatesUI.ns_MainMenu.MainMenu, AtTheGatesUI</mainMenuScreen>
+  <worldScreen>AtTheGatesUI.ns_InGame.WorldScreen, AtTheGatesUI</worldScreen>
+  
+  <worldDiplomacyMgr>AtTheGatesAI.ns_DiplomacyAI.WorldDiploAI2, AtTheGatesAI</worldDiplomacyMgr>
+  <ai>AtTheGatesAI.AI, AtTheGatesAI</ai>
+  <!--<ai>AtTheGatesAI.AI2.PlayerAI, AtTheGatesAI</ai>-->
+  <mapObjectAI>AtTheGatesAI.ns_UnitAI.MapObjectAI, AtTheGatesAI</mapObjectAI>
+
+  <!--
+  - 逗号前是插件类的命名空间和类名，格式为 [命名空间.类名]。
+  - 逗号后是该插件类所在程序集（项目）的名称 [程序集名]。
+  -->
+
+</plugins>

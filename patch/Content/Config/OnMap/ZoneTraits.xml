@@ -1,0 +1,2217 @@
+<zoneTraits>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*          起始位置的食物          *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <zoneTrait>
+    <ID>TRAIT_START_LOCATION_FOOD</ID>
+    <name>初始食物</name>
+    <description>待补充</description>
+    <traitType>Essential</traitType>
+    <!-- 放置内容 -->
+    <payload>
+      <depositType>
+        <ID>DEPOSIT_TYPE_WHEAT</ID>
+        <min>1</min>
+        <max>1</max>
+        <requiredOrTerrainID>TERRAIN_FERTILE</requiredOrTerrainID>
+        <requiredOrTerrainID>TERRAIN_DRY</requiredOrTerrainID>
+        <invalidTerrainID>TERRAIN_HILL</invalidTerrainID>
+        <removeTerrainID>TERRAIN_FOREST_LEAFY</removeTerrainID>
+        <removeTerrainID>TERRAIN_BRUSH_LEAFY</removeTerrainID>
+        <removeTerrainID>TERRAIN_FOREST_PINE</removeTerrainID>
+        <removeTerrainID>TERRAIN_BRUSH_PINE</removeTerrainID>
+      </depositType>
+    </payload>
+    <!-- 放置内容 -->
+    <payload>
+      <depositType>
+        <ID>DEPOSIT_TYPE_BERRIES</ID>
+        <min>1</min>
+        <max>1</max>
+        <requiredOrTerrainID>TERRAIN_FERTILE</requiredOrTerrainID>
+        <requiredOrTerrainID>TERRAIN_DRY</requiredOrTerrainID>
+        <removeTerrainID>TERRAIN_MARSH</removeTerrainID>
+        <removeTerrainID>TERRAIN_FOREST_LEAFY</removeTerrainID>
+        <removeTerrainID>TERRAIN_FOREST_PINE</removeTerrainID>
+        <removeTerrainID>TERRAIN_BRUSH_LEAFY</removeTerrainID>
+        <removeTerrainID>TERRAIN_BRUSH_PINE</removeTerrainID>
+      </depositType>
+    </payload>
+    <!-- 放置内容 -->
+    <payload>
+      <depositType>
+        <ID>DEPOSIT_TYPE_BEEHIVE</ID>
+        <min>1</min>
+        <max>1</max>
+        <requiredOrTerrainID>TERRAIN_FOREST_LEAFY</requiredOrTerrainID>
+        <requiredOrTerrainID>TERRAIN_FOREST_PINE</requiredOrTerrainID>
+        <requiredOrTerrainID>TERRAIN_BRUSH_LEAFY</requiredOrTerrainID>
+        <requiredOrTerrainID>TERRAIN_BRUSH_PINE</requiredOrTerrainID>
+        <invalidTerrainID>TERRAIN_BARREN</invalidTerrainID>
+        <invalidTerrainID>TERRAIN_DESERT</invalidTerrainID>
+        <removeTerrainID>TERRAIN_FOREST_LEAFY</removeTerrainID>
+        <removeTerrainID>TERRAIN_FOREST_PINE</removeTerrainID>
+        <removeTerrainID>TERRAIN_BRUSH_LEAFY</removeTerrainID>
+        <removeTerrainID>TERRAIN_BRUSH_PINE</removeTerrainID>
+      </depositType>
+    </payload>
+  </zoneTrait>
+  <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+  <Minerals>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                  黄金                 *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_GOLD</ID>
+      <name>黄金</name>
+      <description>待补充</description>
+      <traitType>Minor</traitType>
+      <!-- 条件 -->
+      <requiredOrTerrainGroup>
+        <ID>TERRAIN_BARREN</ID>
+        <ID>TERRAIN_HILL</ID>
+        <num>1</num>
+      </requiredOrTerrainGroup>
+      <!-- 互斥条件 -->
+      <invalidTraitID>TRAIT_GOLD_BARREN_CLUSTER</invalidTraitID>
+      <!-- 放置内容 -->
+      <payload>
+        <depositType>
+          <ID>DEPOSIT_TYPE_GOLD</ID>
+          <addTerrainID>TERRAIN_HILL</addTerrainID>
+        </depositType>
+      </payload>
+    </zoneTrait>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*          荒地金矿群          *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_GOLD_BARREN_CLUSTER</ID>
+      <name>荒地金矿群</name>
+      <description>待补充</description>
+      <traitType>Major</traitType>
+      <!-- 条件 -->
+      <requiredOrTerrainGroup>
+        <ID>TERRAIN_BARREN</ID>
+        <ID>TERRAIN_FOREST_PINE</ID>
+        <percent>75</percent>
+      </requiredOrTerrainGroup>
+      <!-- 互斥条件 -->
+      <invalidTraitID>TRAIT_GOLD</invalidTraitID>
+      <invalidWithMajorPlayer>true</invalidWithMajorPlayer>
+      <invalidWithRomans>true</invalidWithRomans>
+      <!-- 放置内容 -->
+      <payload>
+        <depositType>
+          <ID>DEPOSIT_TYPE_GOLD</ID>
+          <min>2</min>
+          <max>2</max>
+          <requiredTerrainID>TERRAIN_BARREN</requiredTerrainID>
+          <addTerrainID>TERRAIN_HILL</addTerrainID>
+        </depositType>
+      </payload>
+    </zoneTrait>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                  宝石                 *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_GEMS</ID>
+      <name>宝石</name>
+      <description>待补充</description>
+      <traitType>Special</traitType>
+      <!-- 条件 -->
+      <requiredTerrain>
+        <ID>TERRAIN_HILL</ID>
+        <num>1</num>
+      </requiredTerrain>
+      <!-- 互斥条件 -->
+      <invalidTraitID>TRAIT_GOLD_BARREN_CLUSTER</invalidTraitID>
+      <!-- 放置内容 -->
+      <payload>
+        <depositType>
+          <ID>DEPOSIT_TYPE_GEMS</ID>
+          <addTerrainID>TERRAIN_HILL</addTerrainID>
+        </depositType>
+      </payload>
+    </zoneTrait>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*              铁矿群             *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_IRON_CLUSTER</ID>
+      <name>铁矿群</name>
+      <description>待补充</description>
+      <traitType>Major</traitType>
+      <!-- 条件 -->
+      <requiredTerrain>
+        <ID>TERRAIN_HILL</ID>
+        <num>2</num>
+      </requiredTerrain>
+      <!-- 互斥条件 -->
+      <invalidTraitID>TRAIT_IRON</invalidTraitID>
+      <invalidTraitID>TRAIT_IRON_BARREN_CLUSTER</invalidTraitID>
+      <invalidWithMajorPlayer>true</invalidWithMajorPlayer>
+      <invalidWithRomans>true</invalidWithRomans>
+      <!-- 放置内容 -->
+      <payload>
+        <depositType>
+          <ID>DEPOSIT_TYPE_IRON</ID>
+          <min>2</min>
+          <max>2</max>
+          <requiredOrTerrainID>TERRAIN_HILL</requiredOrTerrainID>
+        </depositType>
+      </payload>
+    </zoneTrait>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*          荒地铁矿群          *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_IRON_BARREN_CLUSTER</ID>
+      <name>荒地铁矿群</name>
+      <description>待补充</description>
+      <traitType>Major</traitType>
+      <!-- 条件 -->
+      <requiredTerrain>
+        <ID>TERRAIN_BARREN</ID>
+        <percent>50</percent>
+      </requiredTerrain>
+      <!-- 互斥条件 -->
+      <invalidTraitID>TRAIT_IRON_CLUSTER</invalidTraitID>
+      <invalidTraitID>TRAIT_IRON</invalidTraitID>
+      <invalidWithMajorPlayer>true</invalidWithMajorPlayer>
+      <invalidWithRomans>true</invalidWithRomans>
+      <!-- 放置内容 -->
+      <payload>
+        <depositType>
+          <ID>DEPOSIT_TYPE_IRON</ID>
+          <min>2</min>
+          <max>2</max>
+          <requiredTerrainID>TERRAIN_BARREN</requiredTerrainID>
+          <addTerrainID>TERRAIN_HILL</addTerrainID>
+        </depositType>
+      </payload>
+    </zoneTrait>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                  铁                 *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_IRON</ID>
+      <name>铁</name>
+      <description>待补充</description>
+      <traitType>Minor</traitType>
+      <freeRandWeight>6</freeRandWeight>
+      <!-- 互斥条件 -->
+      <invalidTraitID>TRAIT_IRON_CLUSTER</invalidTraitID>
+      <invalidTraitID>TRAIT_IRON_BARREN_CLUSTER</invalidTraitID>
+      <!-- 放置内容 -->
+      <payload>
+        <depositType>
+          <ID>DEPOSIT_TYPE_IRON</ID>
+          <addOnlyOneTerrain>true</addOnlyOneTerrain>
+          <addTerrainID>TERRAIN_HILL</addTerrainID>
+          <addTerrainID>TERRAIN_MARSH</addTerrainID>
+          <!-- 沼铁矿 -->
+          <removeTerrainID>TERRAIN_FOREST_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_PINE</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_PINE</removeTerrainID>
+        </depositType>
+      </payload>
+    </zoneTrait>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                陨铁              *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_METEORITE</ID>
+      <name>陨铁</name>
+      <description>待补充</description>
+      <traitType>Special</traitType>
+      <!-- 互斥条件 -->
+      <invalidTerrainGroup>
+        <ID>TERRAIN_HILL</ID>
+        <ID>TERRAIN_BARREN</ID>
+        <percent>90</percent>
+      </invalidTerrainGroup>
+      <invalidTraitID>TRAIT_IRON_CLUSTER</invalidTraitID>
+      <invalidTraitID>TRAIT_IRON_BARREN_CLUSTER</invalidTraitID>
+      <invalidWithMajorPlayer>true</invalidWithMajorPlayer>
+      <invalidWithRomans>true</invalidWithRomans>
+      <!-- 放置内容 -->
+      <payload>
+        <depositType>
+          <ID>DEPOSIT_TYPE_METEORITE</ID>
+          <invalidTerrainID>TERRAIN_HILL</invalidTerrainID>
+          <addTerrainID>TERRAIN_MARSH</addTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_PINE</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_PINE</removeTerrainID>
+        </depositType>
+      </payload>
+    </zoneTrait>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*            石料聚集区              *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_STONE_CLUSTER</ID>
+      <name>石料密集区</name>
+      <description>待补充</description>
+      <traitType>Major</traitType>
+      <!-- 条件 -->
+      <requiredTerrain>
+        <ID>TERRAIN_HILL</ID>
+        <num>2</num>
+      </requiredTerrain>
+      <!-- 互斥条件 -->
+      <invalidTraitID>TRAIT_STONE</invalidTraitID>
+      <invalidTraitID>TRAIT_STONE_HILLS</invalidTraitID>
+      <invalidWithMajorPlayer>true</invalidWithMajorPlayer>
+      <invalidWithRomans>true</invalidWithRomans>
+      <!-- 放置内容 -->
+      <payload>
+        <depositType>
+          <ID>DEPOSIT_TYPE_STONE</ID>
+          <min>2</min>
+          <max>2</max>
+          <addTerrainID>TERRAIN_HILL</addTerrainID>
+          <removeTerrainID>TERRAIN_MARSH</removeTerrainID>
+        </depositType>
+      </payload>
+    </zoneTrait>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*              石质丘陵              *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_STONE_HILLS</ID>
+      <name>石质丘陵</name>
+      <description>待补充</description>
+      <traitType>Minor</traitType>
+      <!-- 条件 -->
+      <requiredTerrain>
+        <ID>TERRAIN_HILL</ID>
+        <num>4</num>
+      </requiredTerrain>
+      <!-- 互斥条件 -->
+      <invalidTraitID>TRAIT_STONE</invalidTraitID>
+      <invalidTraitID>TRAIT_STONE_CLUSTER</invalidTraitID>
+      <!-- 放置内容 -->
+      <payload>
+        <depositType>
+          <ID>DEPOSIT_TYPE_STONE</ID>
+          <addTerrainID>TERRAIN_HILL</addTerrainID>
+          <removeTerrainID>TERRAIN_MARSH</removeTerrainID>
+        </depositType>
+      </payload>
+    </zoneTrait>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                 石料                 *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_STONE</ID>
+      <name>石料</name>
+      <description>待补充</description>
+      <traitType>Minor</traitType>
+      <!-- 互斥条件 -->
+      <invalidTraitID>TRAIT_STONE_CLUSTER</invalidTraitID>
+      <invalidTraitID>TRAIT_STONE_HILLS</invalidTraitID>
+      <!-- 放置内容 -->
+      <payload>
+        <depositType>
+          <ID>DEPOSIT_TYPE_STONE</ID>
+          <addTerrainID>TERRAIN_HILL</addTerrainID>
+          <removeTerrainID>TERRAIN_MARSH</removeTerrainID>
+        </depositType>
+      </payload>
+    </zoneTrait>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                  煤                 *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_COAL</ID>
+      <name>煤</name>
+      <description>待补充</description>
+      <traitType>Minor</traitType>
+      <!-- 放置内容 -->
+      <payload>
+        <depositType>
+          <ID>DEPOSIT_TYPE_COAL</ID>
+          <addTerrainID>TERRAIN_HILL</addTerrainID>
+          <removeTerrainID>TERRAIN_MARSH</removeTerrainID>
+        </depositType>
+      </payload>
+    </zoneTrait>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                  泥炭                 *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_PEAT</ID>
+      <name>泥炭</name>
+      <description>待补充</description>
+      <traitType>Minor</traitType>
+      <!-- 条件 -->
+      <requiredTerrain>
+        <ID>TERRAIN_MARSH</ID>
+        <num>1</num>
+      </requiredTerrain>
+      <!-- 放置内容 -->
+      <payload>
+        <depositType>
+          <ID>DEPOSIT_TYPE_PEAT</ID>
+          <requiredTerrainID>TERRAIN_MARSH</requiredTerrainID>
+        </depositType>
+      </payload>
+    </zoneTrait>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                  盐                 *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_SALT</ID>
+      <name>盐</name>
+      <description>待补充</description>
+      <traitType>Minor</traitType>
+      <!-- 放置内容 -->
+      <payload>
+        <depositType>
+          <ID>DEPOSIT_TYPE_SALT</ID>
+          <addOnlyOneTerrain>true</addOnlyOneTerrain>
+          <addTerrainID>TERRAIN_HILL</addTerrainID>
+          <addTerrainID>TERRAIN_MARSH</addTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_PINE</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_PINE</removeTerrainID>
+        </depositType>
+      </payload>
+    </zoneTrait>
+  </Minerals>
+  <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+  <Animals>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*            马群聚集区             *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_HORSES_CLUSTER</ID>
+      <name>马群密集区</name>
+      <description>待补充</description>
+      <traitType>Major</traitType>
+      <!-- 条件 -->
+      <overWinterTemperature>6</overWinterTemperature>
+      <requiredOrTerrainGroup>
+        <ID>TERRAIN_FERTILE</ID>
+        <ID>TERRAIN_DRY</ID>
+        <num>6</num>
+      </requiredOrTerrainGroup>
+      <!-- 互斥条件 -->
+      <invalidTerrainGroup>
+        <ID>TERRAIN_BARREN</ID>
+        <num>1</num>
+      </invalidTerrainGroup>
+      <invalidTerrainGroup>
+        <ID>TERRAIN_DESERT</ID>
+        <ID>TERRAIN_FOREST_LEAFY</ID>
+        <ID>TERRAIN_FOREST_PINE</ID>
+        <percent>50</percent>
+      </invalidTerrainGroup>
+      <invalidTerrainGroup>
+        <ID>TERRAIN_HILL</ID>
+        <ID>TERRAIN_DESERT</ID>
+        <ID>TERRAIN_MARSH</ID>
+        <ID>TERRAIN_FOREST_LEAFY</ID>
+        <ID>TERRAIN_BRUSH_LEAFY</ID>
+        <ID>TERRAIN_FOREST_PINE</ID>
+        <ID>TERRAIN_BRUSH_PINE</ID>
+        <percent>67</percent>
+      </invalidTerrainGroup>
+      <invalidTraitID>TRAIT_HORSES</invalidTraitID>
+      <invalidWithMajorPlayer>true</invalidWithMajorPlayer>
+      <invalidWithRomans>true</invalidWithRomans>
+      <!-- 放置内容 -->
+      <payload>
+        <depositType>
+          <ID>DEPOSIT_TYPE_HORSES</ID>
+          <min>2</min>
+          <max>2</max>
+          <requiredOrTerrainID>TERRAIN_FERTILE</requiredOrTerrainID>
+          <requiredOrTerrainID>TERRAIN_DRY</requiredOrTerrainID>
+          <invalidTerrainID>TERRAIN_BARREN</invalidTerrainID>
+          <invalidTerrainID>TERRAIN_DESERT</invalidTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_PINE</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_PINE</removeTerrainID>
+        </depositType>
+      </payload>
+    </zoneTrait>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                马匹                 *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_HORSES</ID>
+      <name>马群</name>
+      <description>待补充</description>
+      <traitType>Minor</traitType>
+      <freeRandWeight>6</freeRandWeight>
+      <!-- 条件 -->
+      <overWinterTemperature>6</overWinterTemperature>
+      <requiredOrTerrainGroup>
+        <ID>TERRAIN_FERTILE</ID>
+        <ID>TERRAIN_DRY</ID>
+        <num>4</num>
+      </requiredOrTerrainGroup>
+      <!-- 互斥条件 -->
+      <invalidTerrainGroup>
+        <ID>TERRAIN_BARREN</ID>
+        <num>1</num>
+      </invalidTerrainGroup>
+      <invalidTerrainGroup>
+        <ID>TERRAIN_DESERT</ID>
+        <ID>TERRAIN_FOREST_LEAFY</ID>
+        <ID>TERRAIN_FOREST_PINE</ID>
+        <percent>50</percent>
+      </invalidTerrainGroup>
+      <invalidTerrainGroup>
+        <ID>TERRAIN_HILL</ID>
+        <ID>TERRAIN_DESERT</ID>
+        <ID>TERRAIN_MARSH</ID>
+        <ID>TERRAIN_FOREST_LEAFY</ID>
+        <ID>TERRAIN_BRUSH_LEAFY</ID>
+        <ID>TERRAIN_FOREST_PINE</ID>
+        <ID>TERRAIN_BRUSH_PINE</ID>
+        <percent>67</percent>
+      </invalidTerrainGroup>
+      <invalidTraitID>TRAIT_HORSES_CLUSTER</invalidTraitID>
+      <!-- 放置内容 -->
+      <payload>
+        <depositType>
+          <ID>DEPOSIT_TYPE_HORSES</ID>
+          <requiredOrTerrainID>TERRAIN_FERTILE</requiredOrTerrainID>
+          <requiredOrTerrainID>TERRAIN_DRY</requiredOrTerrainID>
+          <invalidTerrainID>TERRAIN_BARREN</invalidTerrainID>
+          <invalidTerrainID>TERRAIN_DESERT</invalidTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_PINE</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_PINE</removeTerrainID>
+        </depositType>
+      </payload>
+    </zoneTrait>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*               纯种               *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_PUREBREDS</ID>
+      <name>纯种马</name>
+      <description>待补充</description>
+      <traitType>Special</traitType>
+      <!-- 条件 -->
+      <overWinterTemperature>6</overWinterTemperature>
+      <requiredOrTerrainGroup>
+        <ID>TERRAIN_FERTILE</ID>
+        <ID>TERRAIN_DRY</ID>
+        <num>5</num>
+      </requiredOrTerrainGroup>
+      <!-- 互斥条件 -->
+      <invalidTerrainGroup>
+        <ID>TERRAIN_BARREN</ID>
+        <num>1</num>
+      </invalidTerrainGroup>
+      <invalidTerrainGroup>
+        <ID>TERRAIN_DESERT</ID>
+        <ID>TERRAIN_FOREST_LEAFY</ID>
+        <ID>TERRAIN_FOREST_PINE</ID>
+        <percent>50</percent>
+      </invalidTerrainGroup>
+      <invalidTerrainGroup>
+        <ID>TERRAIN_HILL</ID>
+        <ID>TERRAIN_DESERT</ID>
+        <ID>TERRAIN_MARSH</ID>
+        <ID>TERRAIN_FOREST_LEAFY</ID>
+        <ID>TERRAIN_BRUSH_LEAFY</ID>
+        <ID>TERRAIN_FOREST_PINE</ID>
+        <ID>TERRAIN_BRUSH_PINE</ID>
+        <percent>67</percent>
+      </invalidTerrainGroup>
+      <!-- 放置内容 -->
+      <payload>
+        <depositType>
+          <ID>DEPOSIT_TYPE_PUREBREDS</ID>
+          <requiredOrTerrainID>TERRAIN_FERTILE</requiredOrTerrainID>
+          <requiredOrTerrainID>TERRAIN_DRY</requiredOrTerrainID>
+          <invalidTerrainID>TERRAIN_BARREN</invalidTerrainID>
+          <invalidTerrainID>TERRAIN_DESERT</invalidTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_PINE</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_PINE</removeTerrainID>
+        </depositType>
+      </payload>
+    </zoneTrait>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*           牛群：肥沃地形            *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_CATTLE_FERTILE</ID>
+      <name>牛群（沃土）</name>
+      <description>待补充</description>
+      <traitType>Minor</traitType>
+      <!-- 条件 -->
+      <underWinterTemperature>22</underWinterTemperature>
+      <requiredOrTerrainGroup>
+        <ID>TERRAIN_FERTILE</ID>
+        <num>4</num>
+      </requiredOrTerrainGroup>
+      <!-- 互斥条件 -->
+      <invalidTerrainGroup>
+        <ID>TERRAIN_HILL</ID>
+        <ID>TERRAIN_BARREN</ID>
+        <ID>TERRAIN_DESERT</ID>
+        <ID>TERRAIN_MARSH</ID>
+        <ID>TERRAIN_FOREST_LEAFY</ID>
+        <ID>TERRAIN_BRUSH_LEAFY</ID>
+        <ID>TERRAIN_FOREST_PINE</ID>
+        <ID>TERRAIN_BRUSH_PINE</ID>
+        <percent>67</percent>
+      </invalidTerrainGroup>
+      <!-- 放置内容 -->
+      <payload>
+        <depositType>
+          <ID>DEPOSIT_TYPE_CATTLE</ID>
+          <min>1</min>
+          <max>1</max>
+          <requiredOrTerrainID>TERRAIN_FERTILE</requiredOrTerrainID>
+          <invalidTerrainID>TERRAIN_HILL</invalidTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_PINE</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_PINE</removeTerrainID>
+        </depositType>
+      </payload>
+    </zoneTrait>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*             牛群：干燥地形              *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_CATTLE_DRY</ID>
+      <name>牛群（旱地）</name>
+      <description>待补充</description>
+      <traitType>Minor</traitType>
+      <!-- 条件 -->
+      <underWinterTemperature>22</underWinterTemperature>
+      <requiredOrTerrainGroup>
+        <ID>TERRAIN_DRY</ID>
+        <num>4</num>
+      </requiredOrTerrainGroup>
+      <!-- 互斥条件 -->
+      <invalidTerrainGroup>
+        <ID>TERRAIN_HILL</ID>
+        <ID>TERRAIN_BARREN</ID>
+        <ID>TERRAIN_DESERT</ID>
+        <ID>TERRAIN_MARSH</ID>
+        <ID>TERRAIN_FOREST_LEAFY</ID>
+        <ID>TERRAIN_BRUSH_LEAFY</ID>
+        <ID>TERRAIN_FOREST_PINE</ID>
+        <ID>TERRAIN_BRUSH_PINE</ID>
+        <percent>67</percent>
+      </invalidTerrainGroup>
+      <!-- 放置内容 -->
+      <payload>
+        <depositType>
+          <ID>DEPOSIT_TYPE_CATTLE</ID>
+          <min>1</min>
+          <max>1</max>
+          <requiredOrTerrainID>TERRAIN_DRY</requiredOrTerrainID>
+          <invalidTerrainID>TERRAIN_HILL</invalidTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_PINE</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_PINE</removeTerrainID>
+        </depositType>
+      </payload>
+    </zoneTrait>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                原牛                *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_AUROCHS</ID>
+      <name>原牛</name>
+      <description>待补充</description>
+      <traitType>Special</traitType>
+      <!-- 条件 -->
+      <underWinterTemperature>18</underWinterTemperature>
+      <requiredOrTerrainGroup>
+        <ID>TERRAIN_DRY</ID>
+        <num>5</num>
+      </requiredOrTerrainGroup>
+      <!-- 互斥条件 -->
+      <invalidTerrainGroup>
+        <ID>TERRAIN_DESERT</ID>
+        <ID>TERRAIN_FOREST_LEAFY</ID>
+        <ID>TERRAIN_FOREST_PINE</ID>
+        <percent>50</percent>
+      </invalidTerrainGroup>
+      <invalidTerrainGroup>
+        <ID>TERRAIN_HILL</ID>
+        <ID>TERRAIN_DESERT</ID>
+        <ID>TERRAIN_MARSH</ID>
+        <ID>TERRAIN_FOREST_LEAFY</ID>
+        <ID>TERRAIN_BRUSH_LEAFY</ID>
+        <ID>TERRAIN_FOREST_PINE</ID>
+        <ID>TERRAIN_BRUSH_PINE</ID>
+        <percent>67</percent>
+      </invalidTerrainGroup>
+      <!-- 放置内容 -->
+      <payload>
+        <depositType>
+          <ID>DEPOSIT_TYPE_AUROCHS</ID>
+          <min>1</min>
+          <max>1</max>
+          <requiredOrTerrainID>TERRAIN_FERTILE</requiredOrTerrainID>
+          <requiredOrTerrainID>TERRAIN_DRY</requiredOrTerrainID>
+          <invalidTerrainID>TERRAIN_HILL</invalidTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_PINE</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_PINE</removeTerrainID>
+        </depositType>
+      </payload>
+    </zoneTrait>
+    <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+    <!--                               -->
+    <!--      羊群：肥沃地形          -->
+    <!--                               -->
+    <zoneTrait>
+      <ID>TRAIT_SHEEP_FERTILE</ID>
+      <name>羊群（沃土）</name>
+      <description>待补充</description>
+      <traitType>Minor</traitType>
+      <!-- 条件 -->
+      <underWinterTemperature>16</underWinterTemperature>
+      <requiredOrTerrainGroup>
+        <ID>TERRAIN_FERTILE</ID>
+        <num>1</num>
+      </requiredOrTerrainGroup>
+      <!-- 互斥条件 -->
+      <invalidTerrainGroup>
+        <ID>TERRAIN_BARREN</ID>
+        <ID>TERRAIN_DESERT</ID>
+        <ID>TERRAIN_MARSH</ID>
+        <ID>TERRAIN_FOREST_LEAFY</ID>
+        <ID>TERRAIN_BRUSH_LEAFY</ID>
+        <ID>TERRAIN_FOREST_PINE</ID>
+        <ID>TERRAIN_BRUSH_PINE</ID>
+        <percent>100</percent>
+      </invalidTerrainGroup>
+      <!-- 放置内容 -->
+      <payload>
+        <depositType>
+          <ID>DEPOSIT_TYPE_SHEEP</ID>
+          <min>1</min>
+          <max>1</max>
+          <requiredOrTerrainID>TERRAIN_FERTILE</requiredOrTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_PINE</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_PINE</removeTerrainID>
+        </depositType>
+      </payload>
+    </zoneTrait>
+    <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+    <!--                               -->
+    <!--      羊群：干燥地形              -->
+    <!--                               -->
+    <zoneTrait>
+      <ID>TRAIT_SHEEP_DRY</ID>
+      <name>羊群（旱地）</name>
+      <description>待补充</description>
+      <traitType>Minor</traitType>
+      <!-- 条件 -->
+      <underWinterTemperature>16</underWinterTemperature>
+      <requiredOrTerrainGroup>
+        <ID>TERRAIN_DRY</ID>
+        <num>2</num>
+      </requiredOrTerrainGroup>
+      <!-- 互斥条件 -->
+      <invalidTerrainGroup>
+        <ID>TERRAIN_BARREN</ID>
+        <ID>TERRAIN_DESERT</ID>
+        <ID>TERRAIN_MARSH</ID>
+        <ID>TERRAIN_FOREST_LEAFY</ID>
+        <ID>TERRAIN_BRUSH_LEAFY</ID>
+        <ID>TERRAIN_FOREST_PINE</ID>
+        <ID>TERRAIN_BRUSH_PINE</ID>
+        <percent>100</percent>
+      </invalidTerrainGroup>
+      <!-- 放置内容 -->
+      <payload>
+        <depositType>
+          <ID>DEPOSIT_TYPE_SHEEP</ID>
+          <min>1</min>
+          <max>1</max>
+          <requiredOrTerrainID>TERRAIN_DRY</requiredOrTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_PINE</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_PINE</removeTerrainID>
+        </depositType>
+      </payload>
+    </zoneTrait>
+    <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+    <!--                               -->
+    <!--      猪                     -->
+    <!--                               -->
+    <zoneTrait>
+      <ID>TRAIT_PIGS</ID>
+      <name>猪群</name>
+      <description>待补充</description>
+      <traitType>Minor</traitType>
+      <!-- 条件 -->
+      <underWinterTemperature>30</underWinterTemperature>
+      <!-- 互斥条件 -->
+      <invalidTerrainGroup>
+        <ID>TERRAIN_BARREN</ID>
+        <ID>TERRAIN_DESERT</ID>
+        <ID>TERRAIN_MARSH</ID>
+        <percent>50</percent>
+      </invalidTerrainGroup>
+      <!-- 放置内容 -->
+      <payload>
+        <depositType>
+          <ID>DEPOSIT_TYPE_PIGS</ID>
+          <min>1</min>
+          <max>1</max>
+          <invalidTerrainID>TERRAIN_BARREN</invalidTerrainID>
+          <invalidTerrainID>TERRAIN_DESERT</invalidTerrainID>
+          <invalidTerrainID>TERRAIN_MARSH</invalidTerrainID>
+        </depositType>
+      </payload>
+    </zoneTrait>
+    <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+    <!--                                     -->
+    <!--      鹿群：序列化占位项     -->
+    <!--                                     -->
+    <zoneTrait>
+      <ID>TRAIT_DEER</ID>
+      <name>鹿（序列化占位项）</name>
+      <description>待补充</description>
+      <traitType>Minor</traitType>
+    </zoneTrait>
+    <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+    <!--                               -->
+    <!--      鹿群：寒冷地区              -->
+    <!--                               -->
+    <zoneTrait>
+      <ID>TRAIT_DEER_COLD</ID>
+      <name>鹿群（寒带）</name>
+      <description>待补充</description>
+      <traitType>Minor</traitType>
+      <!-- 条件 -->
+      <underWinterTemperature>12</underWinterTemperature>
+      <requiredOrTerrainGroup>
+        <ID>TERRAIN_FOREST_LEAFY</ID>
+        <ID>TERRAIN_BRUSH_LEAFY</ID>
+        <ID>TERRAIN_FOREST_PINE</ID>
+        <ID>TERRAIN_BRUSH_PINE</ID>
+        <num>1</num>
+      </requiredOrTerrainGroup>
+      <!-- 互斥条件 -->
+      <invalidTerrainGroup>
+        <ID>TERRAIN_DESERT</ID>
+        <ID>TERRAIN_MARSH</ID>
+        <percent>50</percent>
+      </invalidTerrainGroup>
+      <invalidTraitID>TRAIT_DEER_WARM</invalidTraitID>
+      <!-- 放置内容 -->
+      <payload>
+        <depositType>
+          <ID>DEPOSIT_TYPE_DEER</ID>
+          <min>1</min>
+          <max>1</max>
+          <invalidTerrainID>TERRAIN_DESERT</invalidTerrainID>
+          <invalidTerrainID>TERRAIN_MARSH</invalidTerrainID>
+        </depositType>
+      </payload>
+    </zoneTrait>
+    <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+    <!--                               -->
+    <!--      鹿群：温暖地区              -->
+    <!--                               -->
+    <zoneTrait>
+      <ID>TRAIT_DEER_WARM</ID>
+      <name>鹿群（暖带）</name>
+      <description>待补充</description>
+      <traitType>Minor</traitType>
+      <!-- 条件 -->
+      <overWinterTemperature>18</overWinterTemperature>
+      <underWinterTemperature>25</underWinterTemperature>
+      <requiredOrTerrainGroup>
+        <ID>TERRAIN_FOREST_LEAFY</ID>
+        <ID>TERRAIN_BRUSH_LEAFY</ID>
+        <ID>TERRAIN_FOREST_PINE</ID>
+        <ID>TERRAIN_BRUSH_PINE</ID>
+        <num>1</num>
+      </requiredOrTerrainGroup>
+      <!-- 互斥条件 -->
+      <invalidTerrainGroup>
+        <ID>TERRAIN_DESERT</ID>
+        <ID>TERRAIN_MARSH</ID>
+        <percent>50</percent>
+      </invalidTerrainGroup>
+      <invalidTraitID>TRAIT_DEER_COLD</invalidTraitID>
+      <!-- 放置内容 -->
+      <payload>
+        <depositType>
+          <ID>DEPOSIT_TYPE_DEER</ID>
+          <min>1</min>
+          <max>1</max>
+          <invalidTerrainID>TERRAIN_DESERT</invalidTerrainID>
+          <invalidTerrainID>TERRAIN_MARSH</invalidTerrainID>
+        </depositType>
+      </payload>
+    </zoneTrait>
+  </Animals>
+  <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+  <Plants>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*            小麦：肥沃地形            *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_WHEAT_FERTILE</ID>
+      <name>小麦（沃土）</name>
+      <description>待补充</description>
+      <traitType>Essential</traitType>
+      <!-- 条件 -->
+      <requiredOrTerrainGroup>
+        <ID>TERRAIN_FERTILE</ID>
+        <num>3</num>
+      </requiredOrTerrainGroup>
+      <!-- 互斥条件 -->
+      <invalidTerrainGroup>
+        <ID>TERRAIN_HILL</ID>
+        <ID>TERRAIN_BARREN</ID>
+        <ID>TERRAIN_DESERT</ID>
+        <ID>TERRAIN_MARSH</ID>
+        <ID>TERRAIN_FOREST_LEAFY</ID>
+        <ID>TERRAIN_FOREST_PINE</ID>
+        <percent>90</percent>
+      </invalidTerrainGroup>
+      <!-- 放置内容 -->
+      <payload>
+        <depositType>
+          <ID>DEPOSIT_TYPE_WHEAT</ID>
+          <min>1</min>
+          <max>1</max>
+          <requiredOrTerrainID>TERRAIN_FERTILE</requiredOrTerrainID>
+          <requiredOrTerrainID>TERRAIN_DRY</requiredOrTerrainID>
+          <invalidTerrainID>TERRAIN_HILL</invalidTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_PINE</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_PINE</removeTerrainID>
+        </depositType>
+      </payload>
+    </zoneTrait>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*             小麦：干燥地形               *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_WHEAT_DRY</ID>
+      <name>小麦（旱地）</name>
+      <description>待补充</description>
+      <traitType>Essential</traitType>
+      <!-- 条件 -->
+      <requiredOrTerrainGroup>
+        <ID>TERRAIN_DRY</ID>
+        <num>3</num>
+      </requiredOrTerrainGroup>
+      <!-- 互斥条件 -->
+      <invalidTerrainGroup>
+        <ID>TERRAIN_HILL</ID>
+        <ID>TERRAIN_BARREN</ID>
+        <ID>TERRAIN_DESERT</ID>
+        <ID>TERRAIN_MARSH</ID>
+        <ID>TERRAIN_FOREST_LEAFY</ID>
+        <ID>TERRAIN_FOREST_PINE</ID>
+        <percent>90</percent>
+      </invalidTerrainGroup>
+      <invalidAdjacentTraitID>TRAIT_WHEAT_DRY</invalidAdjacentTraitID>
+      <!-- 放置内容 -->
+      <payload>
+        <depositType>
+          <ID>DEPOSIT_TYPE_WHEAT</ID>
+          <min>1</min>
+          <max>1</max>
+          <requiredOrTerrainID>TERRAIN_FERTILE</requiredOrTerrainID>
+          <requiredOrTerrainID>TERRAIN_DRY</requiredOrTerrainID>
+          <invalidTerrainID>TERRAIN_HILL</invalidTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_PINE</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_PINE</removeTerrainID>
+        </depositType>
+      </payload>
+    </zoneTrait>
+    <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+    <!--                               -->
+    <!--      浆果                  -->
+    <!--                               -->
+    <zoneTrait>
+      <ID>TRAIT_BERRIES</ID>
+      <name>浆果</name>
+      <description>待补充</description>
+      <traitType>Essential</traitType>
+      <!-- 条件 -->
+      <underWinterTemperature>25</underWinterTemperature>
+      <requiredOrTerrainGroup>
+        <ID>TERRAIN_FOREST_LEAFY</ID>
+        <ID>TERRAIN_FOREST_PINE</ID>
+        <ID>TERRAIN_BRUSH_LEAFY</ID>
+        <ID>TERRAIN_BRUSH_PINE</ID>
+        <percent>50</percent>
+      </requiredOrTerrainGroup>
+      <!-- 互斥条件 -->
+      <invalidTerrainGroup>
+        <ID>TERRAIN_BARREN</ID>
+        <ID>TERRAIN_DESERT</ID>
+        <ID>TERRAIN_MARSH</ID>
+        <percent>90</percent>
+      </invalidTerrainGroup>
+      <!-- 放置内容 -->
+      <payload>
+        <depositType>
+          <ID>DEPOSIT_TYPE_BERRIES</ID>
+          <min>1</min>
+          <max>1</max>
+          <requiredOrTerrainID>TERRAIN_FERTILE</requiredOrTerrainID>
+          <requiredOrTerrainID>TERRAIN_DRY</requiredOrTerrainID>
+          <removeTerrainID>TERRAIN_MARSH</removeTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_PINE</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_PINE</removeTerrainID>
+        </depositType>
+      </payload>
+    </zoneTrait>
+    <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+    <!--                               -->
+    <!--      蜂巢                  -->
+    <!--                               -->
+    <zoneTrait>
+      <ID>TRAIT_BEEHIVE</ID>
+      <name>蜂巢</name>
+      <description>待补充</description>
+      <traitType>Essential</traitType>
+      <!-- 条件 -->
+      <requiredOrTerrainGroup>
+        <ID>TERRAIN_FOREST_LEAFY</ID>
+        <ID>TERRAIN_FOREST_PINE</ID>
+        <ID>TERRAIN_BRUSH_LEAFY</ID>
+        <ID>TERRAIN_BRUSH_PINE</ID>
+        <num>1</num>
+      </requiredOrTerrainGroup>
+      <!-- 互斥条件 -->
+      <invalidTerrainGroup>
+        <ID>TERRAIN_BARREN</ID>
+        <ID>TERRAIN_DESERT</ID>
+        <percent>90</percent>
+      </invalidTerrainGroup>
+      <!-- 放置内容 -->
+      <payload>
+        <depositType>
+          <ID>DEPOSIT_TYPE_BEEHIVE</ID>
+          <min>1</min>
+          <max>1</max>
+          <requiredOrTerrainID>TERRAIN_FOREST_LEAFY</requiredOrTerrainID>
+          <requiredOrTerrainID>TERRAIN_FOREST_PINE</requiredOrTerrainID>
+          <requiredOrTerrainID>TERRAIN_BRUSH_LEAFY</requiredOrTerrainID>
+          <requiredOrTerrainID>TERRAIN_BRUSH_PINE</requiredOrTerrainID>
+          <invalidTerrainID>TERRAIN_BARREN</invalidTerrainID>
+          <invalidTerrainID>TERRAIN_DESERT</invalidTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_PINE</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_PINE</removeTerrainID>
+        </depositType>
+      </payload>
+    </zoneTrait>
+    <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+    <!--                               -->
+    <!--      果树              -->
+    <!--                               -->
+    <zoneTrait>
+      <ID>TRAIT_FRUIT_TREES</ID>
+      <name>果树</name>
+      <description>待补充</description>
+      <traitType>Minor</traitType>
+      <freeRandWeight>3</freeRandWeight>
+      <!-- 条件 -->
+      <overWinterTemperature>10</overWinterTemperature>
+      <requiredOrTerrainGroup>
+        <ID>TERRAIN_FOREST_LEAFY</ID>
+        <ID>TERRAIN_FOREST_PINE</ID>
+        <ID>TERRAIN_BRUSH_LEAFY</ID>
+        <ID>TERRAIN_BRUSH_PINE</ID>
+        <percent>30</percent>
+      </requiredOrTerrainGroup>
+      <!-- 互斥条件 -->
+      <invalidTerrainGroup>
+        <ID>TERRAIN_BARREN</ID>
+        <ID>TERRAIN_DESERT</ID>
+        <percent>67</percent>
+      </invalidTerrainGroup>
+      <!-- 放置内容 -->
+      <payload>
+        <depositType>
+          <ID>DEPOSIT_TYPE_FRUIT_TREES</ID>
+          <min>1</min>
+          <max>1</max>
+          <requiredOrTerrainID>TERRAIN_FERTILE</requiredOrTerrainID>
+          <requiredOrTerrainID>TERRAIN_DRY</requiredOrTerrainID>
+          <removeTerrainID>TERRAIN_MARSH</removeTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_PINE</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_PINE</removeTerrainID>
+        </depositType>
+      </payload>
+    </zoneTrait>
+    <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+    <!--                               -->
+    <!--      大麦                   -->
+    <!--                               -->
+    <zoneTrait>
+      <ID>TRAIT_BARLEY</ID>
+      <name>大麦</name>
+      <description>待补充</description>
+      <traitType>Minor</traitType>
+      <freeRandWeight>3</freeRandWeight>
+      <!-- 条件 -->
+      <underWinterTemperature>22</underWinterTemperature>
+      <requiredOrTerrainGroup>
+        <ID>TERRAIN_FERTILE</ID>
+        <ID>TERRAIN_DRY</ID>
+        <num>3</num>
+      </requiredOrTerrainGroup>
+      <!-- 互斥条件 -->
+      <invalidTerrainGroup>
+        <ID>TERRAIN_HILL</ID>
+        <ID>TERRAIN_BARREN</ID>
+        <ID>TERRAIN_DESERT</ID>
+        <ID>TERRAIN_MARSH</ID>
+        <ID>TERRAIN_FOREST_LEAFY</ID>
+        <ID>TERRAIN_FOREST_PINE</ID>
+        <ID>TERRAIN_BRUSH_LEAFY</ID>
+        <ID>TERRAIN_BRUSH_PINE</ID>
+        <percent>67</percent>
+      </invalidTerrainGroup>
+      <!-- 放置内容 -->
+      <payload>
+        <depositType>
+          <ID>DEPOSIT_TYPE_BARLEY</ID>
+          <min>1</min>
+          <max>1</max>
+          <requiredOrTerrainID>TERRAIN_FERTILE</requiredOrTerrainID>
+          <requiredOrTerrainID>TERRAIN_DRY</requiredOrTerrainID>
+          <invalidTerrainID>TERRAIN_HILL</invalidTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_PINE</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_PINE</removeTerrainID>
+        </depositType>
+      </payload>
+    </zoneTrait>
+    <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+    <!--                               -->
+    <!--      成片亚麻             -->
+    <!--                               -->
+    <zoneTrait>
+      <ID>TRAIT_FLAX_CLUSTER</ID>
+      <name>亚麻密集区</name>
+      <description>待补充</description>
+      <traitType>Major</traitType>
+      <!-- 条件 -->
+      <overWinterTemperature>10</overWinterTemperature>
+      <requiredOrTerrainGroup>
+        <ID>TERRAIN_FERTILE</ID>
+        <ID>TERRAIN_DRY</ID>
+        <num>4</num>
+      </requiredOrTerrainGroup>
+      <!-- 互斥条件 -->
+      <invalidTerrainGroup>
+        <ID>TERRAIN_HILL</ID>
+        <ID>TERRAIN_BARREN</ID>
+        <ID>TERRAIN_DESERT</ID>
+        <ID>TERRAIN_MARSH</ID>
+        <ID>TERRAIN_FOREST_LEAFY</ID>
+        <ID>TERRAIN_BRUSH_LEAFY</ID>
+        <ID>TERRAIN_FOREST_PINE</ID>
+        <ID>TERRAIN_BRUSH_PINE</ID>
+        <percent>67</percent>
+      </invalidTerrainGroup>
+      <invalidTerrainGroup>
+        <ID>TERRAIN_BARREN</ID>
+        <ID>TERRAIN_FOREST_LEAFY</ID>
+        <ID>TERRAIN_FOREST_PINE</ID>
+        <percent>25</percent>
+      </invalidTerrainGroup>
+      <!-- 放置内容 -->
+      <payload>
+        <density>VeryLoose</density>
+        <depositType>
+          <ID>DEPOSIT_TYPE_FLAX</ID>
+          <min>3</min>
+          <max>4</max>
+          <requiredOrTerrainID>TERRAIN_FERTILE</requiredOrTerrainID>
+          <requiredOrTerrainID>TERRAIN_DRY</requiredOrTerrainID>
+          <invalidTerrainID>TERRAIN_HILL</invalidTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_PINE</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_PINE</removeTerrainID>
+        </depositType>
+      </payload>
+    </zoneTrait>
+    <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+    <!--                               -->
+    <!--      亚麻                     -->
+    <!--                               -->
+    <zoneTrait>
+      <ID>TRAIT_FLAX</ID>
+      <name>亚麻</name>
+      <description>待补充</description>
+      <traitType>Minor</traitType>
+      <freeRandWeight>3</freeRandWeight>
+      <!-- 条件 -->
+      <overWinterTemperature>10</overWinterTemperature>
+      <requiredOrTerrainGroup>
+        <ID>TERRAIN_FERTILE</ID>
+        <ID>TERRAIN_DRY</ID>
+        <num>4</num>
+      </requiredOrTerrainGroup>
+      <!-- 互斥条件 -->
+      <invalidTerrainGroup>
+        <ID>TERRAIN_HILL</ID>
+        <ID>TERRAIN_BARREN</ID>
+        <ID>TERRAIN_DESERT</ID>
+        <ID>TERRAIN_MARSH</ID>
+        <ID>TERRAIN_FOREST_LEAFY</ID>
+        <ID>TERRAIN_BRUSH_LEAFY</ID>
+        <ID>TERRAIN_FOREST_PINE</ID>
+        <ID>TERRAIN_BRUSH_PINE</ID>
+        <percent>67</percent>
+      </invalidTerrainGroup>
+      <invalidTraitID>TRAIT_FLAX_CLUSTER</invalidTraitID>
+      <!-- 放置内容 -->
+      <payload>
+        <depositType>
+          <ID>DEPOSIT_TYPE_FLAX</ID>
+          <min>1</min>
+          <max>1</max>
+          <requiredOrTerrainID>TERRAIN_FERTILE</requiredOrTerrainID>
+          <requiredOrTerrainID>TERRAIN_DRY</requiredOrTerrainID>
+          <invalidTerrainID>TERRAIN_HILL</invalidTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_PINE</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_PINE</removeTerrainID>
+        </depositType>
+      </payload>
+    </zoneTrait>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                橄榄                 *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_OLIVES</ID>
+      <name>橄榄</name>
+      <description>待补充</description>
+      <traitType>Minor</traitType>
+      <freeRandWeight>3</freeRandWeight>
+      <!-- 条件 -->
+      <overWinterTemperature>15</overWinterTemperature>
+      <requiredOrTerrainGroup>
+        <ID>TERRAIN_FERTILE</ID>
+        <ID>TERRAIN_DRY</ID>
+        <num>4</num>
+      </requiredOrTerrainGroup>
+      <!-- 互斥条件 -->
+      <invalidTerrainGroup>
+        <ID>TERRAIN_BARREN</ID>
+        <ID>TERRAIN_DESERT</ID>
+        <ID>TERRAIN_MARSH</ID>
+        <ID>TERRAIN_FOREST_LEAFY</ID>
+        <ID>TERRAIN_BRUSH_LEAFY</ID>
+        <ID>TERRAIN_FOREST_PINE</ID>
+        <ID>TERRAIN_BRUSH_PINE</ID>
+        <percent>67</percent>
+      </invalidTerrainGroup>
+      <!-- 放置内容 -->
+      <payload>
+        <depositType>
+          <ID>DEPOSIT_TYPE_OLIVES</ID>
+          <min>1</min>
+          <max>1</max>
+          <requiredOrTerrainID>TERRAIN_FERTILE</requiredOrTerrainID>
+          <requiredOrTerrainID>TERRAIN_DRY</requiredOrTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_PINE</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_PINE</removeTerrainID>
+        </depositType>
+      </payload>
+    </zoneTrait>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                葡萄                 *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_GRAPES</ID>
+      <name>葡萄</name>
+      <description>待补充</description>
+      <traitType>Minor</traitType>
+      <freeRandWeight>3</freeRandWeight>
+      <!-- 条件 -->
+      <overWinterTemperature>6</overWinterTemperature>
+      <requiredOrTerrainGroup>
+        <ID>TERRAIN_FERTILE</ID>
+        <ID>TERRAIN_DRY</ID>
+        <num>4</num>
+      </requiredOrTerrainGroup>
+      <!-- 互斥条件 -->
+      <invalidTerrainGroup>
+        <ID>TERRAIN_BARREN</ID>
+        <ID>TERRAIN_DESERT</ID>
+        <ID>TERRAIN_MARSH</ID>
+        <ID>TERRAIN_FOREST_LEAFY</ID>
+        <ID>TERRAIN_BRUSH_LEAFY</ID>
+        <ID>TERRAIN_FOREST_PINE</ID>
+        <ID>TERRAIN_BRUSH_PINE</ID>
+        <percent>67</percent>
+      </invalidTerrainGroup>
+      <!-- 放置内容 -->
+      <payload>
+        <depositType>
+          <ID>DEPOSIT_TYPE_GRAPES</ID>
+          <min>1</min>
+          <max>1</max>
+          <requiredOrTerrainID>TERRAIN_FERTILE</requiredOrTerrainID>
+          <requiredOrTerrainID>TERRAIN_DRY</requiredOrTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_PINE</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_PINE</removeTerrainID>
+        </depositType>
+      </payload>
+    </zoneTrait>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*       开局布置：需要食物       *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_STARTING_SEED_NEED_FOOD</ID>
+      <name>初始生成点：需要食物</name>
+      <description>待补充</description>
+      <traitType>Essential</traitType>
+      <!-- 条件 -->
+      <allowedInRiverZones>true</allowedInRiverZones>
+      <!-- 放置内容 -->
+      <payload>
+        <randWeight>30</randWeight>
+        <depositType>
+          <ID>DEPOSIT_TYPE_WHEAT</ID>
+          <min>1</min>
+          <max>1</max>
+          <requiredOrTerrainID>TERRAIN_FERTILE</requiredOrTerrainID>
+          <requiredOrTerrainID>TERRAIN_DRY</requiredOrTerrainID>
+          <invalidTerrainID>TERRAIN_BARREN</invalidTerrainID>
+          <invalidTerrainID>TERRAIN_DESERT</invalidTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_PINE</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_PINE</removeTerrainID>
+        </depositType>
+      </payload>
+      <!-- 放置内容 -->
+      <payload>
+        <randWeight>5</randWeight>
+        <depositType>
+          <ID>DEPOSIT_TYPE_CATTLE</ID>
+          <min>1</min>
+          <max>1</max>
+          <requiredOrTerrainID>TERRAIN_FERTILE</requiredOrTerrainID>
+          <requiredOrTerrainID>TERRAIN_DRY</requiredOrTerrainID>
+          <invalidTerrainID>TERRAIN_BARREN</invalidTerrainID>
+          <invalidTerrainID>TERRAIN_DESERT</invalidTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_PINE</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_PINE</removeTerrainID>
+        </depositType>
+      </payload>
+      <!-- 放置内容 -->
+      <payload>
+        <randWeight>5</randWeight>
+        <depositType>
+          <ID>DEPOSIT_TYPE_SHEEP</ID>
+          <min>1</min>
+          <max>1</max>
+          <requiredOrTerrainID>TERRAIN_FERTILE</requiredOrTerrainID>
+          <requiredOrTerrainID>TERRAIN_DRY</requiredOrTerrainID>
+          <invalidTerrainID>TERRAIN_BARREN</invalidTerrainID>
+          <invalidTerrainID>TERRAIN_DESERT</invalidTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_PINE</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_PINE</removeTerrainID>
+        </depositType>
+      </payload>
+      <!-- 放置内容 -->
+      <payload>
+        <randWeight>5</randWeight>
+        <depositType>
+          <ID>DEPOSIT_TYPE_HORSES</ID>
+          <min>1</min>
+          <max>1</max>
+          <requiredOrTerrainID>TERRAIN_FERTILE</requiredOrTerrainID>
+          <requiredOrTerrainID>TERRAIN_DRY</requiredOrTerrainID>
+          <invalidTerrainID>TERRAIN_BARREN</invalidTerrainID>
+          <invalidTerrainID>TERRAIN_DESERT</invalidTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_PINE</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_PINE</removeTerrainID>
+        </depositType>
+      </payload>
+      <!-- 放置内容 -->
+      <payload>
+        <randWeight>1</randWeight>
+        <depositType>
+          <ID>DEPOSIT_TYPE_CATTLE</ID>
+          <min>2</min>
+          <max>2</max>
+          <requiredOrTerrainID>TERRAIN_FERTILE</requiredOrTerrainID>
+          <requiredOrTerrainID>TERRAIN_DRY</requiredOrTerrainID>
+          <invalidTerrainID>TERRAIN_BARREN</invalidTerrainID>
+          <invalidTerrainID>TERRAIN_DESERT</invalidTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_PINE</removeTerrainID>
+          <removeTerrainID>TERRAIN_BRUSH_PINE</removeTerrainID>
+        </depositType>
+      </payload>
+    </zoneTrait>
+  </Plants>
+  <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+  <Goodies>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*            奖励地点：村庄             *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_GOODY_VILLAGE</ID>
+      <name>探索地点：村庄</name>
+      <description>待补充</description>
+      <traitType>Flavor</traitType>
+      <!-- 条件 -->
+      <allowedInRiverZones>true</allowedInRiverZones>
+      <requiredOrTerrainGroup>
+        <adjacentToWater>true</adjacentToWater>
+        <includePassableRiver>true</includePassableRiver>
+        <num>1</num>
+      </requiredOrTerrainGroup>
+      <!-- 互斥条件 -->
+      <invalidTraitID>TRAIT_GOODY_FARM</invalidTraitID>
+      <invalidTraitID>TRAIT_GOODY_FORT</invalidTraitID>
+      <invalidTraitID>TRAIT_GOODY_BATTLEFIELD</invalidTraitID>
+      <invalidTraitID>TRAIT_GOODY_CITY</invalidTraitID>
+      <invalidWithMajorPlayer>true</invalidWithMajorPlayer>
+      <invalidWithRomans>true</invalidWithRomans>
+      <!-- 放置内容 -->
+      <payload>
+        <goodyHut>
+          <ID>GOODY_HUT_VILLAGE</ID>
+          <requiresAdjacentWater>true</requiresAdjacentWater>
+          <requiredOrRiverID>RIVER_SMALL</requiredOrRiverID>
+        </goodyHut>
+      </payload>
+    </zoneTrait>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*             奖励地点：农场               *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_GOODY_FARM</ID>
+      <name>探索地点：农场</name>
+      <description>待补充</description>
+      <traitType>Flavor</traitType>
+      <!-- 条件 -->
+      <allowedInRiverZones>true</allowedInRiverZones>
+      <requiredOrTerrainGroup>
+        <ID>TERRAIN_FERTILE</ID>
+        <ID>TERRAIN_DRY</ID>
+        <num>2</num>
+      </requiredOrTerrainGroup>
+      <requiredOrTerrainGroup>
+        <adjacentToWater>true</adjacentToWater>
+        <includePassableRiver>true</includePassableRiver>
+        <num>1</num>
+      </requiredOrTerrainGroup>
+      <!-- 互斥条件 -->
+      <invalidTerrainGroup>
+        <ID>TERRAIN_BARREN</ID>
+        <ID>TERRAIN_DESERT</ID>
+        <percent>85</percent>
+      </invalidTerrainGroup>
+      <invalidTraitID>TRAIT_GOODY_VILLAGE</invalidTraitID>
+      <invalidTraitID>TRAIT_GOODY_FORT</invalidTraitID>
+      <invalidTraitID>TRAIT_GOODY_BATTLEFIELD</invalidTraitID>
+      <invalidTraitID>TRAIT_GOODY_CITY</invalidTraitID>
+      <invalidWithMajorPlayer>true</invalidWithMajorPlayer>
+      <invalidWithRomans>true</invalidWithRomans>
+      <!-- 放置内容 -->
+      <payload>
+        <goodyHut>
+          <ID>GOODY_HUT_FARM</ID>
+          <requiresAdjacentWater>true</requiresAdjacentWater>
+          <requiredOrTerrainID>TERRAIN_FERTILE</requiredOrTerrainID>
+          <requiredOrTerrainID>TERRAIN_DRY</requiredOrTerrainID>
+          <requiredOrRiverID>RIVER_SMALL</requiredOrRiverID>
+          <removeTerrainID>TERRAIN_HILL</removeTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_PINE</removeTerrainID>
+        </goodyHut>
+      </payload>
+    </zoneTrait>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*              奖励地点：堡垒              *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_GOODY_FORT</ID>
+      <name>探索地点：堡垒</name>
+      <description>待补充</description>
+      <traitType>Flavor</traitType>
+      <!-- 互斥条件 -->
+      <invalidTraitID>TRAIT_GOODY_VILLAGE</invalidTraitID>
+      <invalidTraitID>TRAIT_GOODY_FARM</invalidTraitID>
+      <invalidTraitID>TRAIT_GOODY_BATTLEFIELD</invalidTraitID>
+      <invalidTraitID>TRAIT_GOODY_CITY</invalidTraitID>
+      <invalidWithMajorPlayer>true</invalidWithMajorPlayer>
+      <invalidWithRomans>true</invalidWithRomans>
+      <!-- 放置内容 -->
+      <payload>
+        <goodyHut>
+          <ID>GOODY_HUT_FORT</ID>
+          <addTerrainID>TERRAIN_HILL</addTerrainID>
+        </goodyHut>
+      </payload>
+    </zoneTrait>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*          奖励地点：战场           *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_GOODY_BATTLEFIELD</ID>
+      <name>探索地点：战场</name>
+      <description>待补充</description>
+      <traitType>Flavor</traitType>
+      <!-- 互斥条件 -->
+      <invalidTerrainGroup>
+        <ID>TERRAIN_BARREN</ID>
+        <percent>85</percent>
+      </invalidTerrainGroup>
+      <invalidTraitID>TRAIT_GOODY_VILLAGE</invalidTraitID>
+      <invalidTraitID>TRAIT_GOODY_FARM</invalidTraitID>
+      <invalidTraitID>TRAIT_GOODY_FORT</invalidTraitID>
+      <invalidTraitID>TRAIT_GOODY_CITY</invalidTraitID>
+      <invalidWithMajorPlayer>true</invalidWithMajorPlayer>
+      <invalidWithRomans>true</invalidWithRomans>
+      <!-- 放置内容 -->
+      <payload>
+        <goodyHut>
+          <ID>GOODY_HUT_BATTLEFIELD</ID>
+          <invalidTerrainID>TERRAIN_BARREN</invalidTerrainID>
+        </goodyHut>
+      </payload>
+    </zoneTrait>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*              奖励地点：城市              *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_GOODY_CITY</ID>
+      <name>探索地点：城市</name>
+      <description>待补充</description>
+      <traitType>Flavor</traitType>
+      <!-- 条件 -->
+      <allowedInRiverZones>true</allowedInRiverZones>
+      <requiredOrTerrainGroup>
+        <ID>TERRAIN_FERTILE</ID>
+        <ID>TERRAIN_DRY</ID>
+        <percent>75</percent>
+      </requiredOrTerrainGroup>
+      <requiredOrTerrainGroup>
+        <adjacentToWater>true</adjacentToWater>
+        <includePassableRiver>true</includePassableRiver>
+        <num>1</num>
+      </requiredOrTerrainGroup>
+      <!-- 互斥条件 -->
+      <invalidTraitID>TRAIT_GOODY_VILLAGE</invalidTraitID>
+      <invalidTraitID>TRAIT_GOODY_FARM</invalidTraitID>
+      <invalidTraitID>TRAIT_GOODY_FORT</invalidTraitID>
+      <invalidTraitID>TRAIT_GOODY_BATTLEFIELD</invalidTraitID>
+      <invalidWithMajorPlayer>true</invalidWithMajorPlayer>
+      <invalidWithRomans>true</invalidWithRomans>
+      <!-- 放置内容 -->
+      <payload>
+        <goodyHut>
+          <ID>GOODY_HUT_CITY</ID>
+          <requiresAdjacentWater>true</requiresAdjacentWater>
+          <requiredOrTerrainID>TERRAIN_FERTILE</requiredOrTerrainID>
+          <requiredOrTerrainID>TERRAIN_DRY</requiredOrTerrainID>
+          <requiredOrRiverID>RIVER_SMALL</requiredOrRiverID>
+          <removeTerrainID>TERRAIN_HILL</removeTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_PINE</removeTerrainID>
+        </goodyHut>
+      </payload>
+    </zoneTrait>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*         奖励地点：开局布置          *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_GOODY_STARTING_SEED</ID>
+      <name>探索地点：初始生成点</name>
+      <description>待补充</description>
+      <traitType>Flavor</traitType>
+      <!-- 条件 -->
+      <allowedInRiverZones>true</allowedInRiverZones>
+      <!-- 互斥条件 -->
+      <invalidTraitID>TRAIT_GOODY_VILLAGE</invalidTraitID>
+      <invalidTraitID>TRAIT_GOODY_FARM</invalidTraitID>
+      <invalidTraitID>TRAIT_GOODY_FORT</invalidTraitID>
+      <invalidTraitID>TRAIT_GOODY_BATTLEFIELD</invalidTraitID>
+      <invalidTraitID>TRAIT_GOODY_CITY</invalidTraitID>
+      <invalidWithMajorPlayer>true</invalidWithMajorPlayer>
+      <invalidWithRomans>true</invalidWithRomans>
+      <!-- 放置内容 -->
+      <payload>
+        <randWeight>10</randWeight>
+        <goodyHut>
+          <ID>GOODY_HUT_VILLAGE</ID>
+          <removeTerrainID>TERRAIN_FOREST_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_PINE</removeTerrainID>
+        </goodyHut>
+      </payload>
+      <!-- 放置内容 -->
+      <payload>
+        <randWeight>10</randWeight>
+        <goodyHut>
+          <ID>GOODY_HUT_FARM</ID>
+          <requiresAdjacentWater>true</requiresAdjacentWater>
+          <requiredOrTerrainID>TERRAIN_FERTILE</requiredOrTerrainID>
+          <requiredOrTerrainID>TERRAIN_DRY</requiredOrTerrainID>
+          <requiredOrRiverID>RIVER_SMALL</requiredOrRiverID>
+          <removeTerrainID>TERRAIN_HILL</removeTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_PINE</removeTerrainID>
+        </goodyHut>
+      </payload>
+      <!-- 放置内容 -->
+      <payload>
+        <randWeight>2</randWeight>
+        <goodyHut>
+          <ID>GOODY_HUT_FORT</ID>
+          <addTerrainID>TERRAIN_HILL</addTerrainID>
+        </goodyHut>
+      </payload>
+      <!-- 放置内容 -->
+      <payload>
+        <randWeight>2</randWeight>
+        <goodyHut>
+          <ID>GOODY_HUT_BATTLEFIELD</ID>
+          <invalidTerrainID>TERRAIN_BARREN</invalidTerrainID>
+        </goodyHut>
+      </payload>
+      <!-- 放置内容 -->
+      <payload>
+        <goodyHut>
+          <ID>GOODY_HUT_CITY</ID>
+          <requiresAdjacentWater>true</requiresAdjacentWater>
+          <requiredOrTerrainID>TERRAIN_FERTILE</requiredOrTerrainID>
+          <requiredOrTerrainID>TERRAIN_DRY</requiredOrTerrainID>
+          <requiredOrRiverID>RIVER_SMALL</requiredOrRiverID>
+          <removeTerrainID>TERRAIN_HILL</removeTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_LEAFY</removeTerrainID>
+          <removeTerrainID>TERRAIN_FOREST_PINE</removeTerrainID>
+        </goodyHut>
+      </payload>
+    </zoneTrait>
+  </Goodies>
+  <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+  <Neutral>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*               聚居地               *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_COMMUNITY</ID>
+      <name>村落</name>
+      <description>待补充</description>
+      <traitType>Flavor</traitType>
+      <!-- 条件 -->
+      <allowedInRiverZones>true</allowedInRiverZones>
+      <requiredOrTerrainGroup>
+        <ID>TERRAIN_FERTILE</ID>
+        <num>1</num>
+      </requiredOrTerrainGroup>
+      <requiredOrTerrainGroup>
+        <adjacentToWater>true</adjacentToWater>
+        <includePassableRiver>true</includePassableRiver>
+        <num>2</num>
+      </requiredOrTerrainGroup>
+      <!-- 互斥条件 -->
+      <invalidTerrainGroup>
+        <ID>TERRAIN_HILL</ID>
+        <ID>TERRAIN_MARSH</ID>
+        <percent>90</percent>
+      </invalidTerrainGroup>
+      <invalidWithMajorPlayer>true</invalidWithMajorPlayer>
+      <invalidWithRomans>true</invalidWithRomans>
+      <!-- 放置内容 -->
+      <payload>
+        <placeable>
+          <ID>PLACEABLE_FARM_ADDS_FERTILE</ID>
+        </placeable>
+      </payload>
+      <!-- 放置内容 -->
+      <payload>
+        <placeable>
+          <ID>PLACEABLE_FARM_ADDS_FERTILE</ID>
+        </placeable>
+        <placeable>
+          <ID>PLACEABLE_LOGGING_CAMP_ADDS_FOREST</ID>
+          <min>0</min>
+          <max>1</max>
+        </placeable>
+      </payload>
+    </zoneTrait>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*           聚居地群           *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_COMMUNITY_CLUSTER</ID>
+      <name>村落群</name>
+      <description>待补充</description>
+      <traitType>Major</traitType>
+      <!-- 条件 -->
+      <requiredOrTerrainGroup>
+        <ID>TERRAIN_FERTILE</ID>
+        <num>1</num>
+      </requiredOrTerrainGroup>
+      <requiredOrTerrainGroup>
+        <adjacentToWater>true</adjacentToWater>
+        <includePassableRiver>true</includePassableRiver>
+        <num>4</num>
+      </requiredOrTerrainGroup>
+      <!-- 互斥条件 -->
+      <invalidTerrainGroup>
+        <ID>TERRAIN_HILL</ID>
+        <ID>TERRAIN_BARREN</ID>
+        <ID>TERRAIN_DESERT</ID>
+        <ID>TERRAIN_MARSH</ID>
+        <ID>TERRAIN_BRUSH_LEAFY</ID>
+        <ID>TERRAIN_BRUSH_PINE</ID>
+        <percent>75</percent>
+      </invalidTerrainGroup>
+      <invalidWithMajorPlayer>true</invalidWithMajorPlayer>
+      <invalidWithRomans>true</invalidWithRomans>
+      <!-- 放置内容 -->
+      <payload>
+        <placeable>
+          <ID>PLACEABLE_FARM_ADDS_FERTILE</ID>
+          <min>2</min>
+          <max>3</max>
+        </placeable>
+        <placeable>
+          <ID>PLACEABLE_LOGGING_CAMP_ADDS_FOREST</ID>
+        </placeable>
+        <placeable>
+          <ID>PLACEABLE_IRON_MINE_ADDS_HILL</ID>
+        </placeable>
+      </payload>
+    </zoneTrait>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*      聚居地：伐木区      *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_COMMUNITY_LOGGING_CLUSTER</ID>
+      <name>伐木区</name>
+      <description>待补充</description>
+      <traitType>Major</traitType>
+      <!-- 条件 -->
+      <requiredOrTerrainGroup>
+        <ID>TERRAIN_FOREST_LEAFY</ID>
+        <ID>TERRAIN_FOREST_PINE</ID>
+        <num>5</num>
+      </requiredOrTerrainGroup>
+      <requiredOrTerrainGroup>
+        <ID>TERRAIN_FERTILE</ID>
+        <num>1</num>
+      </requiredOrTerrainGroup>
+      <requiredOrTerrainGroup>
+        <adjacentToWater>true</adjacentToWater>
+        <includePassableRiver>true</includePassableRiver>
+        <num>1</num>
+      </requiredOrTerrainGroup>
+      <!-- 互斥条件 -->
+      <invalidTerrainGroup>
+        <ID>TERRAIN_DESERT</ID>
+        <percent>33</percent>
+      </invalidTerrainGroup>
+      <invalidWithMajorPlayer>true</invalidWithMajorPlayer>
+      <invalidWithRomans>true</invalidWithRomans>
+      <!-- 放置内容 -->
+      <payload>
+        <placeable>
+          <ID>PLACEABLE_LOGGING_CAMP</ID>
+          <min>3</min>
+          <max>3</max>
+          <requiredOrTerrainID>TERRAIN_FOREST_LEAFY</requiredOrTerrainID>
+          <requiredOrTerrainID>TERRAIN_FOREST_PINE</requiredOrTerrainID>
+        </placeable>
+        <placeable>
+          <ID>PLACEABLE_FARM_ADDS_FERTILE</ID>
+        </placeable>
+      </payload>
+    </zoneTrait>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*               修道院               *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_MONASTERY</ID>
+      <name>修道院</name>
+      <description>待补充</description>
+      <traitType>Flavor</traitType>
+      <!-- 条件 -->
+      <requiredTerrain>
+        <ID>TERRAIN_HILL</ID>
+        <percent>33</percent>
+      </requiredTerrain>
+      <!-- 互斥条件 -->
+      <invalidWithMajorPlayer>true</invalidWithMajorPlayer>
+      <invalidWithRomans>true</invalidWithRomans>
+      <!-- 放置内容 -->
+      <payload>
+        <placeable>
+          <ID>PLACEABLE_MONASTERY</ID>
+        </placeable>
+      </payload>
+    </zoneTrait>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*            古代圣祠             *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_ANCIENT_SHRINE</ID>
+      <name>古代神殿</name>
+      <description>待补充</description>
+      <traitType>Flavor</traitType>
+      <!-- 互斥条件 -->
+      <invalidWithMajorPlayer>true</invalidWithMajorPlayer>
+      <invalidWithRomans>true</invalidWithRomans>
+      <!-- 放置内容 -->
+      <payload>
+        <placeable>
+          <ID>PLACEABLE_ANCIENT_SHRINE</ID>
+        </placeable>
+      </payload>
+    </zoneTrait>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*           毁坏的桥            *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_DESTROYED_BRIDGE</ID>
+      <name>毁坏的桥梁</name>
+      <description>待补充</description>
+      <traitType>Flavor</traitType>
+      <!--<isDisabled>true</isDisabled>   已停用；启用此选项会改变预设地图。   -->
+      <!-- 条件 -->
+      <allowedInRiverZones>true</allowedInRiverZones>
+      <requiredRiver>
+        <ID>RIVER_SMALL</ID>
+        <num>1</num>
+      </requiredRiver>
+      <requiresRomansWithinRing>1</requiresRomansWithinRing>
+      <!-- 放置内容 -->
+      <payload>
+        <placeable>
+          <ID>PLACEABLE_DESTROYED_BRIDGE</ID>
+          <requiredOrRiverID>RIVER_SMALL</requiredOrRiverID>
+        </placeable>
+      </payload>
+    </zoneTrait>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*              罗马水坝                *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_ROMAN_DAM</ID>
+      <name>罗马水坝</name>
+      <description>待补充</description>
+      <traitType>Flavor</traitType>
+      <!--<isDisabled>true</isDisabled>   已停用；启用此选项会改变预设地图。   -->
+      <!-- 条件 -->
+      <allowedInRiverZones>true</allowedInRiverZones>
+      <requiredRiver>
+        <ID>RIVER_SMALL</ID>
+        <num>1</num>
+      </requiredRiver>
+      <requiresRomansWithinRing>0</requiresRomansWithinRing>
+      <invalidWithMajorPlayerWithinRing>2</invalidWithMajorPlayerWithinRing>
+      <!-- 放置内容 -->
+      <payload>
+        <placeable>
+          <ID>PLACEABLE_ROMAN_DAM</ID>
+          <requiredOrRiverID>RIVER_SMALL</requiredOrRiverID>
+        </placeable>
+      </payload>
+    </zoneTrait>
+  </Neutral>
+  <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+  <Bandits>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*              强盗营地              *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_BANDIT_CAMP</ID>
+      <name>强盗营地</name>
+      <description>待补充</description>
+      <traitType>Flavor</traitType>
+      <!-- 互斥条件 -->
+      <!--<invalidTerrainGroup>
+			  <ID>TERRAIN_BARREN</ID>
+        <percent>75</percent>
+		  </invalidTerrainGroup>-->
+      <invalidWithMajorPlayer>true</invalidWithMajorPlayer>
+      <invalidWithRomans>true</invalidWithRomans>
+      <invalidWithMajorPlayerWithinRing>1</invalidWithMajorPlayerWithinRing>
+      <!-- 放置内容 -->
+      <payload>
+        <randWeight>3</randWeight>
+        <hostileTribe>
+          <ID>BANDIT_CAMP_WEAK</ID>
+          <invalidTerrainID>TERRAIN_MARSH</invalidTerrainID>
+        </hostileTribe>
+      </payload>
+      <!-- 放置内容 -->
+      <payload>
+        <hostileTribe>
+          <ID>BANDIT_CAMP_STRONG</ID>
+          <invalidTerrainID>TERRAIN_MARSH</invalidTerrainID>
+        </hostileTribe>
+      </payload>
+    </zoneTrait>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*           强盗要塞             *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_BANDIT_FORTRESS</ID>
+      <name>强盗要塞</name>
+      <description>待补充</description>
+      <traitType>Flavor</traitType>
+      <!-- 条件 -->
+      <requiredOrTerrainGroup>
+        <ID>TERRAIN_DESERT</ID>
+        <ID>TERRAIN_DRY</ID>
+        <percent>100</percent>
+      </requiredOrTerrainGroup>
+      <!-- 互斥条件 -->
+      <invalidTerrainGroup>
+        <ID>TERRAIN_MARSH</ID>
+        <ID>TERRAIN_FOREST_LEAFY</ID>
+        <ID>TERRAIN_FOREST_PINE</ID>
+        <ID>TERRAIN_BRUSH_LEAFY</ID>
+        <ID>TERRAIN_BRUSH_PINE</ID>
+        <num>1</num>
+      </invalidTerrainGroup>
+      <invalidWithMajorPlayer>true</invalidWithMajorPlayer>
+      <invalidWithRomans>true</invalidWithRomans>
+      <invalidWithMajorPlayerWithinRing>3</invalidWithMajorPlayerWithinRing>
+      <!-- 放置内容 -->
+      <payload>
+        <hostileTribe>
+          <ID>BANDIT_CAMP_STRONGHOLD</ID>
+          <invalidTerrainID>TERRAIN_MARSH</invalidTerrainID>
+        </hostileTribe>
+      </payload>
+    </zoneTrait>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*              奴隶营地               *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_SLAVE_CAMP</ID>
+      <name>奴隶营地</name>
+      <description>待补充</description>
+      <traitType>Flavor</traitType>
+      <!-- 互斥条件 -->
+      <invalidTerrainGroup>
+        <ID>TERRAIN_BARREN</ID>
+        <num>1</num>
+      </invalidTerrainGroup>
+      <requiresRomansWithinRing>3</requiresRomansWithinRing>
+      <invalidWithMajorPlayer>true</invalidWithMajorPlayer>
+      <invalidWithRomans>true</invalidWithRomans>
+      <invalidWithMajorPlayerWithinRing>3</invalidWithMajorPlayerWithinRing>
+      <!-- 放置内容 -->
+      <payload>
+        <hostileTribe>
+          <ID>BANDIT_CAMP_SLAVE_LARGE</ID>
+          <min>1</min>
+          <max>1</max>
+          <invalidTerrainID>TERRAIN_MARSH</invalidTerrainID>
+        </hostileTribe>
+      </payload>
+      <!-- 放置内容 -->
+      <payload>
+        <hostileTribe>
+          <ID>BANDIT_CAMP_SLAVE_SMALL</ID>
+          <min>1</min>
+          <max>1</max>
+          <invalidTerrainID>TERRAIN_MARSH</invalidTerrainID>
+        </hostileTribe>
+      </payload>
+    </zoneTrait>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*         强盗营地：沙漠          *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_BANDIT_CAMP_DESERT</ID>
+      <name>强盗营地（沙漠）</name>
+      <description>待补充</description>
+      <traitType>Flavor</traitType>
+      <!-- 条件 -->
+      <requiredTerrain>
+        <ID>TERRAIN_DESERT</ID>
+        <percent>85</percent>
+      </requiredTerrain>
+      <!-- 互斥条件 -->
+      <invalidWithMajorPlayer>true</invalidWithMajorPlayer>
+      <invalidWithRomans>true</invalidWithRomans>
+      <invalidWithMajorPlayerWithinRing>1</invalidWithMajorPlayerWithinRing>
+      <!-- 放置内容 -->
+      <payload>
+        <randWeight>3</randWeight>
+        <hostileTribe>
+          <ID>BANDIT_CAMP_WEAK</ID>
+          <invalidTerrainID>TERRAIN_MARSH</invalidTerrainID>
+        </hostileTribe>
+      </payload>
+      <!-- 放置内容 -->
+      <payload>
+        <hostileTribe>
+          <ID>BANDIT_CAMP_STRONG</ID>
+          <invalidTerrainID>TERRAIN_MARSH</invalidTerrainID>
+        </hostileTribe>
+      </payload>
+    </zoneTrait>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*          强盗营地：温暖地区           *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_BANDIT_CAMP_WARM</ID>
+      <name>强盗营地（暖带）</name>
+      <description>待补充</description>
+      <traitType>Flavor</traitType>
+      <overWinterTemperature>22</overWinterTemperature>
+      <!-- 互斥条件 -->
+      <invalidTerrainGroup>
+        <ID>TERRAIN_BARREN</ID>
+        <percent>75</percent>
+      </invalidTerrainGroup>
+      <invalidWithMajorPlayer>true</invalidWithMajorPlayer>
+      <invalidWithRomans>true</invalidWithRomans>
+      <invalidWithMajorPlayerWithinRing>1</invalidWithMajorPlayerWithinRing>
+      <!-- 放置内容 -->
+      <payload>
+        <randWeight>3</randWeight>
+        <hostileTribe>
+          <ID>BANDIT_CAMP_WEAK</ID>
+          <invalidTerrainID>TERRAIN_MARSH</invalidTerrainID>
+        </hostileTribe>
+      </payload>
+      <!-- 放置内容 -->
+      <payload>
+        <hostileTribe>
+          <ID>BANDIT_CAMP_STRONG</ID>
+          <invalidTerrainID>TERRAIN_MARSH</invalidTerrainID>
+        </hostileTribe>
+      </payload>
+    </zoneTrait>
+  </Bandits>
+  <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+  <Terrain>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*            矿泉             *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_MINERAL_SPRING</ID>
+      <name>矿泉</name>
+      <description>待补充</description>
+      <traitType>Flavor</traitType>
+      <!-- 条件 -->
+      <requiresAdjacentImpassableZone>true</requiresAdjacentImpassableZone>
+      <requiredTerrain>
+        <ID>TERRAIN_HILL</ID>
+        <percent>33</percent>
+      </requiredTerrain>
+      <!-- 互斥条件 -->
+      <invalidWithMajorPlayer>true</invalidWithMajorPlayer>
+      <invalidWithRomans>true</invalidWithRomans>
+      <!-- 放置内容 -->
+      <payload>
+        <depositType>
+          <ID>DEPOSIT_TYPE_MINERAL_SPRING</ID>
+          <requiresAdjacentImpassable>true</requiresAdjacentImpassable>
+          <addTerrainID>TERRAIN_HILL</addTerrainID>
+        </depositType>
+      </payload>
+    </zoneTrait>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*              珍稀森林              *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_RARE_FOREST</ID>
+      <name>稀有森林</name>
+      <description>待补充</description>
+      <traitType>Flavor</traitType>
+      <!-- 条件 -->
+      <requiredTerrain>
+        <ID>TERRAIN_FERTILE</ID>
+        <num>2</num>
+      </requiredTerrain>
+      <requiredOrTerrainGroup>
+        <ID>TERRAIN_FOREST_LEAFY</ID>
+        <ID>TERRAIN_FOREST_PINE</ID>
+        <percent>50</percent>
+      </requiredOrTerrainGroup>
+      <!-- 互斥条件 -->
+      <invalidWithMajorPlayer>true</invalidWithMajorPlayer>
+      <invalidWithRomans>true</invalidWithRomans>
+      <!-- 放置内容 -->
+      <payload>
+        <depositType>
+          <ID>DEPOSIT_TYPE_RARE_FOREST</ID>
+          <requiredTerrainID>TERRAIN_FERTILE</requiredTerrainID>
+          <addTerrainID>TERRAIN_FOREST_PINE</addTerrainID>
+        </depositType>
+      </payload>
+    </zoneTrait>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*               火山                 *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <zoneTrait>
+      <ID>TRAIT_VOLCANO</ID>
+      <name>火山</name>
+      <description>待补充</description>
+      <traitType>Minor</traitType>
+      <!-- 条件 -->
+      <allowedInImpassableZones>true</allowedInImpassableZones>
+      <requiredTerrain>
+        <ID>TERRAIN_MOUNTAIN</ID>
+        <num>1</num>
+      </requiredTerrain>
+      <!-- 互斥条件 -->
+      <invalidWithMajorPlayer>true</invalidWithMajorPlayer>
+      <!-- 放置内容 
+
+      <payload>
+			  <terrain>
+				  <ID>TERRAIN_VOLCANO_DORMANT</ID>
+				  <allowedOnImpassable>true</allowedOnImpassable>
+				  <requiredOrTerrainID>TERRAIN_MOUNTAIN</requiredOrTerrainID>
+			  </terrain>
+		  </payload>-->
+    </zoneTrait>
+  </Terrain>
+</zoneTraits>

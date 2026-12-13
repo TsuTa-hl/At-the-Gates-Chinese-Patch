@@ -1,0 +1,398 @@
+<depositTypes>
+  <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+  <Minerals>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                  铁                 *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <depositType>
+      <ID>DEPOSIT_TYPE_IRON</ID>
+      <name>TEXT.Name.Deposit.IronDeposit</name>
+      <description>待补充</description>
+      <maxCyclesBetweenAppearances>4</maxCyclesBetweenAppearances>
+      <requiredTerrainID>TERRAIN_HILL</requiredTerrainID>
+    </depositType>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                陨铁              *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <depositType>
+      <ID>DEPOSIT_TYPE_METEORITE</ID>
+      <name>TEXT.Name.Deposit.Meteorite</name>
+      <description>待补充</description>
+    </depositType>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                  黄金                 *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <depositType>
+      <ID>DEPOSIT_TYPE_GOLD</ID>
+      <name>TEXT.Name.Deposit.GoldDeposit</name>
+      <description>待补充</description>
+      <requiredTerrainID>TERRAIN_HILL</requiredTerrainID>
+    </depositType>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                  宝石                 *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <depositType>
+      <ID>DEPOSIT_TYPE_GEMS</ID>
+      <name>TEXT.Name.Deposit.GemsDeposit</name>
+      <description>待补充</description>
+      <requiredTerrainID>TERRAIN_HILL</requiredTerrainID>
+    </depositType>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                 石料                 *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <depositType>
+      <ID>DEPOSIT_TYPE_STONE</ID>
+      <name>TEXT.Name.Deposit.StoneDeposit</name>
+      <description>待补充</description>
+      <requiredTerrainID>TERRAIN_HILL</requiredTerrainID>
+    </depositType>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                  煤                 *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <depositType>
+      <ID>DEPOSIT_TYPE_COAL</ID>
+      <name>TEXT.Name.Deposit.CoalDeposit</name>
+      <description>待补充</description>
+      <requiredTerrainID>TERRAIN_HILL</requiredTerrainID>
+    </depositType>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                  泥炭                 *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <depositType>
+      <ID>DEPOSIT_TYPE_PEAT</ID>
+      <name>TEXT.Name.Deposit.PeatDeposit</name>
+      <description>待补充</description>
+      <requiredTerrainID>TERRAIN_MARSH</requiredTerrainID>
+    </depositType>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                  盐                 *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <depositType>
+      <ID>DEPOSIT_TYPE_SALT</ID>
+      <name>TEXT.Name.Deposit.SaltDeposit</name>
+      <description>待补充</description>
+      <requiredTerrainID>TERRAIN_HILL</requiredTerrainID>
+    </depositType>
+  </Minerals>
+  <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+  <Animals>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                 马匹                *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <depositType>
+      <ID>DEPOSIT_TYPE_HORSES</ID>
+      <name>TEXT.Name.Deposit.HerdOfHorses</name>
+      <description>待补充</description>
+      <revealedOnControlledTiles>true</revealedOnControlledTiles>
+      <withinTilesOfStart>3</withinTilesOfStart>
+      <invalidTerrainID>TERRAIN_DESERT</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_MARSH</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_BARREN</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_FOREST_LEAFY</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_BRUSH_LEAFY</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_FOREST_PINE</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_BRUSH_PINE</invalidTerrainID>
+    </depositType>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*               纯种               *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <depositType>
+      <ID>DEPOSIT_TYPE_PUREBREDS</ID>
+      <name>TEXT.Name.Deposit.HerdOfPurebreds</name>
+      <description>待补充</description>
+      <revealedOnControlledTiles>true</revealedOnControlledTiles>
+      <withinTilesOfStart>3</withinTilesOfStart>
+      <invalidTerrainID>TERRAIN_DESERT</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_MARSH</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_BARREN</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_FOREST_LEAFY</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_BRUSH_LEAFY</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_FOREST_PINE</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_BRUSH_PINE</invalidTerrainID>
+    </depositType>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                 牛群                *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <depositType>
+      <ID>DEPOSIT_TYPE_CATTLE</ID>
+      <name>TEXT.Name.Deposit.HerdOfCattle</name>
+      <description>待补充</description>
+      <revealedOnControlledTiles>true</revealedOnControlledTiles>
+      <maxWithinTilesOfStart>2</maxWithinTilesOfStart>
+      <withinTilesOfStart>3</withinTilesOfStart>
+      <invalidTerrainID>TERRAIN_DESERT</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_MARSH</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_BARREN</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_FOREST_LEAFY</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_BRUSH_LEAFY</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_FOREST_PINE</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_BRUSH_PINE</invalidTerrainID>
+    </depositType>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                原牛                *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <depositType>
+      <ID>DEPOSIT_TYPE_AUROCHS</ID>
+      <name>TEXT.Name.Deposit.HerdOfAurochs</name>
+      <description>待补充</description>
+      <revealedOnControlledTiles>true</revealedOnControlledTiles>
+      <maxWithinTilesOfStart>2</maxWithinTilesOfStart>
+      <withinTilesOfStart>3</withinTilesOfStart>
+      <invalidTerrainID>TERRAIN_DESERT</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_MARSH</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_BARREN</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_FOREST_LEAFY</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_BRUSH_LEAFY</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_FOREST_PINE</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_BRUSH_PINE</invalidTerrainID>
+    </depositType>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                 羊群                 *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <depositType>
+      <ID>DEPOSIT_TYPE_SHEEP</ID>
+      <name>TEXT.Name.Deposit.HerdOfSheep</name>
+      <description>待补充</description>
+      <revealedOnControlledTiles>true</revealedOnControlledTiles>
+      <maxWithinTilesOfStart>2</maxWithinTilesOfStart>
+      <withinTilesOfStart>3</withinTilesOfStart>
+      <invalidTerrainID>TERRAIN_DESERT</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_MARSH</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_BARREN</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_FOREST_LEAFY</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_BRUSH_LEAFY</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_FOREST_PINE</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_BRUSH_PINE</invalidTerrainID>
+    </depositType>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                 猪                  *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <depositType>
+      <ID>DEPOSIT_TYPE_PIGS</ID>
+      <name>TEXT.Name.Deposit.HerdOfPigs</name>
+      <description>待补充</description>
+      <revealedOnControlledTiles>true</revealedOnControlledTiles>
+      <maxWithinTilesOfStart>2</maxWithinTilesOfStart>
+      <withinTilesOfStart>3</withinTilesOfStart>
+      <invalidTerrainID>TERRAIN_DESERT</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_MARSH</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_BARREN</invalidTerrainID>
+    </depositType>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                 鹿群                  *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <depositType>
+      <ID>DEPOSIT_TYPE_DEER</ID>
+      <name>TEXT.Name.Deposit.HerdOfDeer</name>
+      <description>待补充</description>
+      <revealedOnControlledTiles>true</revealedOnControlledTiles>
+      <withinTilesOfStart>3</withinTilesOfStart>
+      <invalidTerrainID>TERRAIN_DESERT</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_MARSH</invalidTerrainID>
+    </depositType>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*               蜂巢                 *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <depositType>
+      <ID>DEPOSIT_TYPE_BEEHIVE</ID>
+      <name>TEXT.Name.Deposit.Beehive</name>
+      <description>待补充</description>
+      <maxWithinTilesOfStart>2</maxWithinTilesOfStart>
+      <withinTilesOfStart>3</withinTilesOfStart>
+      <invalidTerrainID>TERRAIN_DESERT</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_BARREN</invalidTerrainID>
+    </depositType>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                 鱼                  *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <depositType>
+      <ID>DEPOSIT_TYPE_FISH</ID>
+      <name>TEXT.Name.Deposit.SchoolOfFish</name>
+      <description>待补充</description>
+      <allowedOnWater>true</allowedOnWater>
+      <requiredTerrainID>TERRAIN_SHALLOW_WATER</requiredTerrainID>
+    </depositType>
+  </Animals>
+  <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+  <Plants>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                浆果                *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <depositType>
+      <ID>DEPOSIT_TYPE_BERRIES</ID>
+      <name>TEXT.Name.Deposit.PatchOfBerries</name>
+      <description>待补充</description>
+      <maxWithinTilesOfStart>2</maxWithinTilesOfStart>
+      <withinTilesOfStart>3</withinTilesOfStart>
+      <invalidTerrainID>TERRAIN_DESERT</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_MARSH</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_BARREN</invalidTerrainID>
+    </depositType>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*             果树               *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <depositType>
+      <ID>DEPOSIT_TYPE_FRUIT_TREES</ID>
+      <name>TEXT.Name.Deposit.GroveOfFruitTrees</name>
+      <description>待补充</description>
+      <withinTilesOfStart>3</withinTilesOfStart>
+      <invalidTerrainID>TERRAIN_DESERT</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_BARREN</invalidTerrainID>
+    </depositType>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                 小麦                 *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <depositType>
+      <ID>DEPOSIT_TYPE_WHEAT</ID>
+      <name>TEXT.Name.Deposit.FieldOfWheat</name>
+      <description>待补充</description>
+      <maxWithinTilesOfStart>2</maxWithinTilesOfStart>
+      <withinTilesOfStart>3</withinTilesOfStart>
+      <invalidTerrainID>TERRAIN_DESERT</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_MARSH</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_BARREN</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_FOREST_LEAFY</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_BRUSH_LEAFY</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_FOREST_PINE</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_BRUSH_PINE</invalidTerrainID>
+    </depositType>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                大麦                 *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <depositType>
+      <ID>DEPOSIT_TYPE_BARLEY</ID>
+      <name>TEXT.Name.Deposit.FieldOfBarley</name>
+      <description>待补充</description>
+      <withinTilesOfStart>3</withinTilesOfStart>
+      <invalidTerrainID>TERRAIN_DESERT</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_MARSH</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_BARREN</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_FOREST_LEAFY</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_BRUSH_LEAFY</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_FOREST_PINE</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_BRUSH_PINE</invalidTerrainID>
+    </depositType>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                橄榄                 *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <depositType>
+      <ID>DEPOSIT_TYPE_OLIVES</ID>
+      <name>TEXT.Name.Deposit.OliveGrove</name>
+      <description>待补充</description>
+      <withinTilesOfStart>3</withinTilesOfStart>
+      <invalidTerrainID>TERRAIN_DESERT</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_MARSH</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_BARREN</invalidTerrainID>
+    </depositType>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                葡萄                 *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <depositType>
+      <ID>DEPOSIT_TYPE_GRAPES</ID>
+      <name>TEXT.Name.Deposit.FieldOfGrapes</name>
+      <description>待补充</description>
+      <withinTilesOfStart>3</withinTilesOfStart>
+      <invalidTerrainID>TERRAIN_DESERT</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_BARREN</invalidTerrainID>
+    </depositType>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                 亚麻                  *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <depositType>
+      <ID>DEPOSIT_TYPE_FLAX</ID>
+      <name>TEXT.Name.Deposit.FieldOfFlax</name>
+      <description>待补充</description>
+      <invalidTerrainID>TERRAIN_DESERT</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_MARSH</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_BARREN</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_FOREST_LEAFY</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_BRUSH_LEAFY</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_FOREST_PINE</invalidTerrainID>
+      <invalidTerrainID>TERRAIN_BRUSH_PINE</invalidTerrainID>
+    </depositType>
+  </Plants>
+  <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+  <Other>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*            矿泉             *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <depositType>
+      <ID>DEPOSIT_TYPE_MINERAL_SPRING</ID>
+      <name>TEXT.Name.Deposit.MineralSpring</name>
+      <description>待补充</description>
+    </depositType>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*              珍稀森林              *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <depositType>
+      <ID>DEPOSIT_TYPE_RARE_FOREST</ID>
+      <name>TEXT.Name.Deposit.ForestOfRareTimber</name>
+      <description>待补充</description>
+    </depositType>
+  </Other>
+  <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+  <Shrouds>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                未揭示                 *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <depositType>
+      <ID>DEPOSIT_TYPE_SHROUD</ID>
+      <name>TEXT.Name.Deposit.Unidentified</name>
+      <description>待补充</description>
+    </depositType>
+  </Shrouds>
+</depositTypes>

@@ -1,0 +1,1440 @@
+Civilians no longer participate in combat.	平民不再参加战斗。
+Can now move Units by pressing {M} and left-clicking.	现在可按 M 后左键点击目标地块来移动单位。
+Improved grammar of Goody Result messages.	修正奖励小屋结果消息中的语法。
+Default window size is now larger.	调大默认窗口尺寸。
+Selected Object names now always fit in the panel in the bottom-right.	所选对象的名称现在始终能完整显示在右下角面板中。
+{Ctrl-L} now brings up the Load Game popup instead of loading the Quicksave.	Ctrl+L 现在打开读取存档弹窗，此前会直接载入快速存档。
+Added new load game popup that allows you to select which save you want to load.	新增读取存档弹窗，可选择要载入的存档。
+Made DoW popup a bit wider so that all the names fit.	加宽宣战弹窗，使所有名称都能完整显示。
+Crash fix.	修复一处崩溃。
+Couple crash fixes.	修复几处崩溃。
+Fixed crash on load caused by recent change to the way Ministers were serialized.	修复最近更改大臣存档格式后引发的读档崩溃。
+Possible fix for rare crash when saving after a Unit was 'killed' somehow (including things like Laborers turning into Structures).	尝试修复单位被移除后存档时偶尔发生的崩溃。劳工转化为建筑等情况也算在内。
+Dramatically reduced end turn times caused by AI Units unable to attack (e.g. Scouts) trying to path through enemy or Neutral Structures repeatedly.	修复电脑对手的斥候等非攻击单位反复尝试穿过敌方或中立建筑的寻路问题，大幅缩短回合结束时的处理时间。
+Improved AI economic decision-making. They no longer train a half-dozen Scouts, try to Survey Deposits in another player's territory, etc.	改进电脑对手的经济决策。它不再一口气训练六名斥候，也不再尝试勘查其他玩家境内的矿藏。
+Alert tooltips now automatically appear for 8 seconds. There will probably be some overlap until I take a look at each individually.	警报的悬浮提示现在会自动显示8秒。部分提示可能暂时重叠，之后会逐项调整。
+Tweaked bankrupt help tip.	调整破产帮助提示。
+Tweaked diplo screen so that the names fit.	调整外交界面的布局，使名称能完整显示。
+Added Help Guide Tip giving a brief overview of how Sages work.	新增帮助提示，简要介绍贤者的作用。
+Logging Camps now produce +3 Timber per turn (up from 1), but require Iron instead of Timber.	伐木营地的木材产量从每回合1份提高到3份，建造时改用铁，原先需要木材。
+Turns left for the current command is now shown on the Army's flag.	军队旗帜现在会显示当前命令的剩余回合数。
+Moved Selected Object panel to the bottom right. It also now shows a portrait of the Selected Object.	将所选对象面板移至右下角，并在面板中显示所选对象的肖像。
+Fixed bug where AI would try to improve Resources not in its borders.	修复电脑对手尝试开发境外资源的问题。
+Fixed bug where Units would end up with two copies of Sages bonuses.	修复单位重复获得两份贤者加成的问题。
+Fixed bug where Dense Forests were using the Sparse Forest art when under snow.	修复密林在积雪覆盖时误用疏林图像的问题。
+Bandits now run around again. Woohooo!	强盗终于又会四处活动了！
+Fixed combat crash (no death animation playing was caused by attacking units not being passed into the overlay, and a crash when fighting using a unit without animations was caused by the endTime for that unit not being properly set to Ma...	修复战斗崩溃。此前进攻单位未传入战斗显示层，导致死亡动画不播放；没有动画的单位参战时，其结束时间也未正确设为……
+Changed wording of the "Odds of discovering new Resources" Sage ability.	调整贤者能力“发现新资源的概率”的措辞。
+Tweaked the color and position of the Structure exhaustion meter.	微调建筑耗尽进度条的颜色和位置。
+Tweaked the colors of the Health, Morale and Supply bars.	微调生命、士气和补给条的颜色。
+Cleaned up the Leadership Council screen a bit.	整理领导议会界面的布局。
+Logging Camps now convert a tile from a Dense Forest to a Sparse Forest when exhausted.	伐木营地耗尽时，会将所在的密林地块变为疏林。
+When a Farm is exhausted it now converts the tile into Dry.	农场耗尽时，会将所在地块变成干燥地形。
+Fix for all Councilors becoming Ministers after loading a save.	修复读档后所有议员都变成大臣的问题。
+Fixed grammar issue with Alaric's greeting.	修正阿拉里克问候语中的语法错误。
+Units now play death animation when dying outside of combat.	单位在战斗之外死亡时也会播放死亡动画。
+Laborer now plays a build animation when constructing an Structure.	劳工建造建筑时现在会播放施工动画。
+It's no longer possible chop Sparse Forests.	无法再砍伐疏林。
+Cut Pioneers from the game. Settlements are now built by other Settlements.	移除拓荒者。新聚落现在由其他聚落建造。
+The Army Health, Morale and Supply bars are now next to the flag instead of underneath it. Supply bar is now horizontal, so that it doesn't look too similar to the other two.	将军队的生命、士气和补给条从旗帜下方移到旁边。补给条改为横向，以便与另两条区分。
+Army Flags now always draws over the top of Unit Flags.	军队旗帜现在始终显示在单位旗帜上方。
+Attacking now consumes all of an Army's moves.	攻击会用完军队本回合剩余的全部移动点数。
+Scouts can no longer attack or capture Structures. Apparently this handicap was remove while the combat vis was being tested!	恢复对斥候的限制：无法攻击，也不能占领建筑。测试战斗画面时，这项限制似乎被移除了！
+Fixed crash when replying to an AI Leader's diplomatic request.	修复回应电脑领袖的外交请求时发生的崩溃。
+Fixed crash where the game was trying to look further away from a Player's capital for a Resource to reveal than was possible.	修复游戏从玩家首都出发搜索可揭示资源时，搜索距离超出可用范围而崩溃的问题。
+Changed the art used to show tiles that a player isn't was told not to intrude in.	更换标示对方要求玩家勿入地块的图像。
+Disabled "Action AI Infinite Loop" assert for now, as I'm planning on rewriting the Tactical AI shortly after beta anyways.	暂时关闭“自动行动逻辑死循环”断言，计划在测试版发布后不久重写电脑战术逻辑。
+Cleaned up Diplomacy Screen.	整理外交界面的布局。
+Updated faction flag and border colors.	更新阵营旗帜和边界的颜色。
+Made the World Screen Info Panel slightly wider so that "Early November" fits.	略微加宽世界地图的信息面板，使“十一月上旬”等日期能完整显示。
+"Don't intrude" radius now draws in grey and black fog.	外交约定中的“禁止侵入”范围现在也会显示在灰色和黑色迷雾中。
+Fix for crash when floats are read in from ElfTools XML on a non-US version of Windows.	修复使用非美国地区设置的 Windows 读取 ElfTools XML 中的浮点数时发生的崩溃。
+Rephrased various Guide tips, tooltips, help text, etc.	调整多条引导提示、悬浮提示和帮助说明的措辞。
+Divider now separates important action buttons from less important ones in the Selected Object panel.	所选对象面板中新增分隔线，区分主要和次要行动按钮。
+Improved tooltip formatting for disabled Selected Object buttons.	改进所选对象面板中已停用按钮的悬浮提示排版。
+Default max zoom distance reduced.	缩短默认的最大镜头缩放距离。
+You now play as the Goths instead of the Huns. This has no gameplay effect, but ensures every leader you meet has a finished painting.	玩家控制的阵营由匈人改为哥特人。这不影响玩法，但能确保玩家遇到的每位领袖都有已完成的画像。
+"Spring" now includes Early June and "Summer" Early September (mainly used for ambience).	春季现在包括六月上旬，夏季包括九月上旬。此划分主要用于环境氛围效果。
+Added Property to modify the Border Radius of Settlements (also can be changed by Sages).	新增可调整聚落边界半径的属性，贤者也可以改变该值。
+Edited lime and eastern rome independant border colors	调整黄绿色阵营和东罗马独立势力的边界颜色。
+Can now specify the last turn a Sage is allowed to appear. This helps gate off early-game bonuses like combat bonuses VS bandits.	现在可以设定贤者最晚出现的回合，使对强盗的战斗加成等前期效果只在适当阶段出现。
+Sages can now make certain types of Resources appear more often.	贤者现在可以提高特定种类资源的出现频率。
+Sages can now modify the pop growth rate of the Capital and the pop/Resource build cost/maintenance of Units trained in the Capital.	贤者现在可以调整首都人口增速，以及首都训练单位时所需的人口、资源费用和后续维护费。
+Sages can now add or increase the yield from pillaging an Structure.	贤者现在可以为劫掠建筑增加新的收益，或提高已有收益。
+Now replacing %s with human-readable adjectives (e.g. "doubled", "halved") where possible.	在适当的地方，将百分比改为“翻倍”“减半”等更易读的说法。
+Added Sage bonus to modify the Resource reward obtained for pillaging Bandit camps.	新增贤者加成，可改变劫掠强盗营地所得的资源奖励。
+Sages can now increase the amount of Timber you get from chopping Forests.	贤者现在可以提高砍伐森林所得的木材量。
+Added Property which alters the build cost of a Unit/Structure.	加入可调整单位或建筑建造费用的属性。
+It's now possible to modify a Unit/Structure's maintenance costs through a Property.	现在可以通过属性调整单位或建筑的维护费用。
+First pass on a real set of Sages. Woohooooooo!	首批按正式设计制作的贤者登场了！
+Main music theme now plays once by default, then ends (no more infinite looping).	主题音乐默认播放一次后结束，不再无限循环。
+No longer allowed to pillage your own Cities.	不再允许劫掠自己的城市。
+Properties (and Sages) can now give combat strength bonuses VS the Romans and Bandits.	属性和贤者现在可以提供对罗马或强盗作战时的战斗力加成。
+New Units now start with 0 moves, representing the time it takes an army to muster itself into a usable state.	新单位初始移动点数为0，以体现军队集结并准备行动所需的时间。
+Removed 'curly' apostrophes from leader dialogue, as the game didn't recognize them and would crash if it tried to show them.	移除领袖对话中的弯撇号，游戏无法识别该字符，尝试显示时会崩溃。
+Fixed end turn crash in the Diplomacy AI.	修复自动外交逻辑在回合结束时引发的崩溃。
+Improved Population and Wealth help text.	改进人口和财富的帮助说明。
+Shrank the System Menu button.	缩小系统菜单按钮。
+Fixed small text error in "Roman Civil War Starts" Alert message.	修正“罗马内战爆发”警报中的一处文字错误。
+Fixed bug where Romans would ask you to take out a Bandit Camp muuuuuuuch further away than they were supposed to.	修复罗马人可能要求玩家清除远远超出预定距离的强盗营地的问题。
+Tweaked wording of "Structure Exhausted" Alert message.	微调“建筑已耗尽”警报的措辞。
+More game setup logging.	增加对局初始化过程的日志记录。
+Rewrote the way Game Object "Properties" are handled, allowing them to be clustered in the XML.	重写游戏对象属性的处理方式，支持在 XML 中将属性成组配置。
+Fixed end turn crash where AI data wasn't properly initialized.	修复电脑对手数据未正确初始化时在回合结束阶段发生的崩溃。
+New game icon.	更新游戏图标。
+Disabled camera edge scrolling when mousing over most UI controls (e.g. the End Turn button).	鼠标停在结束回合按钮等大多数界面控件上时，不再触发镜头边缘滚动。
+Sages can now specify an earliest turn they're allowed to show up. This will be used to prevent late game-focused Sages from appearing too early.	可以为贤者设置最早出现的回合，以免侧重后期的贤者过早登场。
+"Medals" appear next to the Selected Object Panel when a Unit/Structure/etc. has some kind of special ability.	若单位、建筑等对象拥有特殊能力，所选对象面板旁会出现徽章。
+Added the ability for Sages to give newly-trained Units bonus "Properties" (e.g. extra moves, strength).	贤者现在可以为新训练的单位赋予额外属性，例如增加移动点数或战斗力。
+Improved Program log to help track down crash on game start.	完善程序日志，以便追查开局时的崩溃。
+Fixed end turn crash after you 'meet' Neutrals or Bandits.	修复首次接触中立势力或强盗后，在回合结束时发生的崩溃。
+Fixed crash caused by recent changes to the battle system, where Morale was being calculated after Health (and after a Unit had already died).	修复近期战斗系统改动引起的崩溃。此前先结算生命再计算士气，计算士气时单位可能已经阵亡。
+Added program log to help debug game startup issues.	新增程序日志，方便排查游戏启动问题。
+"Didn't find a valid tile to convert to Fertile" error message now only appears when Map Gen debugging is on, as it's not super important.	“找不到可改为肥沃地形的有效地块”属于次要提示，现在仅在启用地图生成调试时显示。
+"Couldn't build river" error message on map creation now only appears when Map Debug is on in Settings.xml.	创建地图时，“无法生成河流”只会在 Settings.xml 已开启地图调试时显示。
+Cities now have a minimum population of 1. In addition to just being a good idea, this fixes an end turn crash where the AI was thinking about building something from a City with 0 pop.	城市人口现在最低为1。这也修复了电脑对手在零人口城市中考虑建造项目时引发的回合结束崩溃。
+Adding pulsing movement radius and changed the way the movement radius works	加入脉动的移动范围高亮，并调整移动范围的处理逻辑。
+Fixed crash when a defending Unit was killed in battle caused by code that was out of order.	修复代码执行顺序不当，导致守军单位阵亡时游戏崩溃的问题。
+Added Alerts for when Roman Civil Wars break out and when Volcanos change state.	罗马爆发内战或火山状态发生变化时，现在会发出警报。
+Reduced max zoom out distance (can now be changed in Settings.xml).	缩短镜头能拉远的最大距离，并允许在 Settings.xml 中调整。
+AI Leaders now greet you the turn after you meet.	电脑领袖现在会在相遇后的下一回合向玩家问好。
+The "Sages Available" Alert now disappears as soon as you visit the Council Screen while you have at least 2 Ministers assigned.	已任命至少两名大臣后，只要进入议会界面，“有贤者可选”警报就会消失。
+Updated the Help Guide Tips for beta.	为测试版更新帮助指南提示。
+Updated "Welcome to AtG" intro text for beta.	为测试版更新“欢迎来到《At the Gates》”的介绍文字。
+An icon of two crossed swords now appears on tiles containing enemy Units when you mouse over them.	鼠标悬停在有敌方单位的地块上时，会显示双剑交叉图标。
+Added screenshot functionality using printscreen.	现在可按 Print Screen 键截图。
+Hooked up new "Repairing" Structure flag icon.	接入建筑旗帜上的“修理中”图标。
+Pillaging now reduces an Army's Strength by 50%. This is something you only want to do when no enemies are nearby!	劫掠会使军队战斗力降低50%。最好确认附近没有敌人再动手！
+Increased the Scout's Supply Reserve from 5 to 6.	斥候的补给储备从5提高到6。
+Fixed units disappearing during battle causing a "flashing" effect.	修复单位在战斗中间歇消失、造成画面闪烁的问题。
+Fixed quirk where a forest could turn to autumn colors and then back to green without ever actually losing its leaves.	修复森林变为秋色后没有落叶就直接恢复绿色的异常。
+Fixed bug that's been lurking in the battle code since god-knows-when where defenders with multiple armies would receive a huge strength bonus when they weren't supposed to. At last!	终于修复一处潜伏已久的战斗错误：防守方有多支军队时，会无端获得巨额战斗力加成。
+Fixed bug where tile mouseover would say a tile was out of a Resource, when a tiny bit was still left.	修复地块悬浮提示在资源仍有少量剩余时误报耗尽的问题。
+Structures now visually go offline when outside their owners' borders.	建筑位于其所有者边界外时，图像会显示为停用状态。
+Units with 0 Morale no longer exert Zone of Control.	士气为0的单位不再施加控制区。
+The Romans will now make requests of you. Successfully completing them in time earns you a Roman Tech.	罗马人现在会向玩家提出请求。按时完成即可获得一项罗马科技。
+Improved Selected Object panel UI.	改进所选对象面板的界面。
+It is now possible for civilians and Units unable to attack (e.g. the Scout) to enter tiles with enemy civilian objects (e.g. Farms).	平民和斥候等无法攻击的单位，现在可以进入有敌方农场等非战斗对象的地块。
+No longer need to have appointed 2 Ministers before the blocking "Choose Sage" Alert will allow the turn to be ended.	“选择贤者”警报不再要求先任命两名大臣才允许结束回合。
+Increased the Horses cost of mounted Units from ~10 to ~20.	骑乘单位所需的马匹从约10匹增至约20匹。
+Reduced Food from Fish from +5 to +2.	鱼提供的食物从+5降至+2。
+Rewrote how Sieges work. Armies can now besiege tiles that have enemy combat Units on them. This reduces the Supply of the tile by 1 each turn. Each Catapult reduces it by an additional 1.	重做围攻机制。军队现在可以围攻敌方战斗单位所在的地块，使该地块每回合减少1点补给，每台投石机额外减少1点。
+Switched the Supply Camp Unit into the "Supply Wagon", which is capable of building "Supply Depot" Structures on the map.	将补给营单位改为补给车，可在地图上建造补给站。
+Armies can now Fortify, which gives them +25% defense per turn up to a max of +100%. This bonus goes away if the Army moves or is given another Command.	军队现在可以筑防，每回合增加25%的防御加成，最高为100%。一旦移动或接受其他命令，加成立即消失。
+If an Occupied City is left unguarded at the end of a player's turn, it reverts to the original owner. Gotta keep those folks in line!	玩家回合结束时，被占领城市若无人驻守，便会回到原主手中。可别忘了留下守军！
+Pillaging a City now reduces its population by 25%.	劫掠城市现在会使其人口减少25%。
+Pillaging a Structure now reduces the harvestable quantity of Resources remaining by the amount stolen.	劫掠建筑时，地块剩余的可采收资源会按被夺走的数量相应减少。
+Renamed "Structures" to "Structures", as the former name is generic and confusing if you haven't played a bunch of Civ before. If you spot a reference to "Structure" in the game from now on, please report it as a bug!	调整建筑物的英文名称，以便没有玩过《文明》的玩家理解。原始日志将新旧名称都写成了 Structures，并请玩家报告仍出现旧称的地方。
+Updated description for Cattle Resource Deposits to correctly reflect the amount of Food they provide.	更新牛群资源点的说明，显示正确的食物产量。
+Decreased movement rate and vision radius of Units by roughly half.	单位的移动速度和视野半径均降至原来的约一半。
+Reduced default number of turns it takes to pillage from 2 to 1.	劫掠的默认耗时从2回合缩短到1回合。
+Fixed bug where every Map Object was giving -0.01 of every Resource. Gah!	修复每个地图对象都会使每种资源减少0.01的问题。
+Fixed bug where Stone Quarries would never run out. The Stone Deposits were adding Wealth to the tile instead of Stone, so the Quarries were basically saying "Hey, if there's nothing to use up then we can make as much as we want!"	修复采石场永不耗尽的问题。石矿藏误将财富加入地块，采石场找不到要扣除的石料，却一直照常生产！
+Fixed bug where it was possible to Reinforce a damaged Army as many times as you wanted in a single turn, even if it was out of moves.	修复受损军队在同一回合能无限次补员，甚至用尽移动点数后仍能补员的问题。
+Fixed bug where Pop cost mods would show up in reverse in a Unit's tooltip description.	修复单位提示中的人口费用修正正负方向颠倒的问题。
+Fixed bug and assert error relating to vision range when new Units received a bonus above what's defined for them in XML (e.g. Sage bonuses).	修复新单位获得贤者等来源的视野加成，超过 XML 定义的基础值时出现的视野错误和断言报错。
+No longer possible to get more free Techs once you already own them all. Fixes a game-ending bug where the turn could not be ended in this situation.	掌握所有科技后不会再获赠科技，修复了这种情况下无法结束回合的问题。
+Fixed bug where a Farm could be built on a shrouded Resource Deposit even before it was identified.	修复未识别矿藏上也能建造农场的问题。
+Fixed bug where Resource Production and Consumption properties weren't being applied in situations where the object wasn't already producing/consuming it. One example is that Settlements wouldn't receive their Wealth per turn bonus from S...	修复对象原本未生产或消耗某种资源时，新增的产消属性不生效的问题。例如聚落未获得来自……的每回合财富加成。
+Fixed bug where rivers wouldn't connect up caused by files having the wrong names. Also hooked up Road forks, which existed but weren't used.	修复文件名错误导致河流无法连通的问题，同时启用了已有但未使用的道路岔口图块。
+Fixed bug where the number of turns to Repair on Structure Flags were appearing in the wrong spot.	修复建筑旗帜上的修理剩余回合数显示位置不正确的问题。
+Fixed bug where Goody Hut bonuses would only be partially applied to Units. The most obvious (but possibly not only) consequence of this is that they wouldn't show up as a "Medal" in the Selected Object Panel.	修复奖励小屋给予单位的加成只部分生效的问题。最明显的表现是所选对象面板没有显示相应徽章，可能还影响其他地方。
+Fixed bug where {Terrain Cost Override} Property wouldn't work if {num} was set to 1.	修复 num 设为1时“覆盖地形移动消耗”属性不生效的问题。
+Fixed bug where Units which should be able to pillage in fewer turns than the default wouldn't be able to after loading the game.	修复读档后，原本能更快完成劫掠的单位也必须耗费默认回合数的问题。
+WSAD now moves the camera in the same way as the arrow keys. Hotkey to put Units to sleep is now {Z}.	W、S、A、D 键现在与方向键一样可以移动镜头。让单位休眠的快捷键改为 Z。
+Improved formatting of autosave file names.	改进自动存档的文件名格式。
+Reduced distance into water players see at the start of a game.	缩短开局时玩家可看见的水域距离。
+Tweaked appearance of pulsing movement range overlay.	微调移动范围高亮的脉动效果。
+Units you lack the Tech to train are now hidden. Get rid of that clutter!	隐藏尚未掌握相应训练科技的单位，减少界面上的无关项目。
+Improved logic for placement of Roman Roads.	改进罗马道路的放置逻辑。
+Can now specify the amount of free Supply available inside Borders. This replaces the Supply that came from Settlements and Cities, which could be simulated under the old logic but this approach will save processing time.	现在可以指定边界内免费提供的补给量，取代原先由聚落和城市逐一提供补给的机制。效果相同，但能节省处理时间。
+Supply from Settlements now matches Borders, and Depots now spread Supply in the same way as Borders.	聚落的补给范围现在与边界一致，补给站也按与边界相同的方式向外提供补给。
+Cavalry now require 2 Supply, making it impossible for them to enter rough Terrain without be deficient.	骑兵现在需要2点补给，进入崎岖地形时必然会有补给缺口。
+Recalibrated Supply. The worst Terrain now provides 0 (instead of negative), and Units require 1 (instead of 0).	重新调整补给数值。最恶劣地形现在提供0点补给，此前为负值；单位的补给需求从0提高到1。
+Removed Supply Reserve from all Units.	移除所有单位的补给储备。
+When an Army fortifies, a visual representation of how large the defense bonus it's receiving now appears on the map.	军队筑防时，地图上现在会显示其已获得的防御加成幅度。
+Added the Skirmisher, which is a light infantry Unit which is fairly weak but excels at recon and delaying the advance of larger enemy Armies.	新增散兵。这种轻步兵正面作战能力较弱，但擅长侦察和拖延更大规模敌军的推进。
+Occupied Settlements are now immobilized.	被占领的聚落无法移动。
+Occupied Cities no longer exert Borders.	被占领的城市不再产生领土边界。
+It is no longer possible to train or build something that requires maintenance that you can't pay for (e.g. Settlements when you're running a Wealth deficit).	无法负担维护费用时，不能训练相应单位或建造相应建筑。例如财富出现赤字时不能建造聚落。
+Reduced movement rate of Settlements from 2 to 1.	聚落的移动速度从2降至1。
+Fixed end-of-turn crash when an Structure being pillaged ran out of Resources.	修复遭劫掠的建筑耗尽资源时在回合结束阶段发生的崩溃。
+Fixed crash when selecting a Settlement when (sometimes?) using non-US Windows regional settings.	修复在部分非美国地区的 Windows 区域设置下，选中聚落时可能出现的崩溃。
+Fixed crash when trying to load land Units into a Galley.	修复尝试让陆地单位登上桨帆船时的崩溃。
+Fixed crash when clicking the {Show Me} button in the diplo screen after another message had been dealt with earlier in the turn.	修复同一回合已处理过一条外交消息后，再点击外交界面的“带我查看”按钮时发生的崩溃。
+Relaxed requirements on the placement of starting locations yet again in hopes of finally eliminating the "Couldn't find starting location" message and crash.	再次放宽起始位置的放置要求，希望能彻底解决“找不到起始位置”报错和崩溃。
+If a stockpile of a resource is dropping by less than 1, it now says -1 in red, instead of "+0" in red.	资源库存减少量不足1时，现在以红色显示“-1”，此前会以红色显示“+0”。
+Fixed bug where Salt would show up as being spent whenever you were short on Food or Wealth.	修复食物或财富短缺时误显示为正在消耗盐的问题。
+Fixed bug where Resources per turn weren't being calculated correctly when an object both produced and consumed something (e.g. Settlements and Wealth).	修复同一对象同时生产和消耗某种资源时，每回合净值不正确的问题，例如聚落的财富收支。
+Fixed various weird issues with land Units embarked on Galleys that have probably been lingering for a while, as boats don't get used much.	修复陆地单位搭乘桨帆船时的多处异常。由于船用得不多，这些问题可能已存在了一段时间。
+Fixed bug where camera zooming wouldn't be possible/work correctly with non-US Windows regional settings.	修复采用非美国地区的 Windows 区域设置时无法缩放镜头或缩放异常的问题。
+Game Start tip now mentions that you can move the camera with the arrow keys, as that's a bit easier than the edge scrolling in windowed mode.	开局提示现在会说明可以用方向键移动镜头，在窗口模式下比移到屏幕边缘更方便。
+Fixed bug where Map object names wouldn't be recreated after loading a game, which would cause the game to crash when you clicked on something.	修复读档后未重新生成地图对象名称，导致点击对象时游戏崩溃的问题。
+Tweaked "Welcome to AtG" text.	微调“欢迎来到《At the Gates》”的文字。
+Increased default window size a bit.	略微扩大默认窗口尺寸。
+Updated install instructions for Humble.	更新 Humble 版的安装说明。
+Updated "Structure Exhausted" Alert to work correctly with the new game rules.	更新“建筑已耗尽”警报，使其适用于新规则。
+Updated art for {Roman Request} and {Response Needed} Alerts.	更新“罗马请求”和“需要回应”警报的图像。
+Catapults are now the only Units capable of besieging a City. This will soon change though, as the entire combat system will be receiving a revamp in the next few weeks.	目前只有投石机可以围攻城市。战斗系统将在未来几周重做，届时还会调整。
+Guide Tip popups now appear on the left edge of the screen, as the new {x} close button was almost impossible to click because of camera edge scrolling.	引导提示弹窗移至屏幕左侧。此前镜头的边缘滚动使新的关闭按钮几乎无法点击。
+Renamed the "Refund" button to "Retire".	将“退款”按钮更名为“退役”。
+Leader/Faction names are no longer listed in their color in the Declaration of War popup, as some of the colors were almost unreadable (e.g. light pink).	宣战弹窗中的领袖和阵营名称不再使用阵营颜色，以免浅粉色等文字难以辨认。
+Rephrased text in various places.	调整多处措辞。
+Resource Stockpile tooltips now provide a breakdown of what comes from Pop and what comes from the Cities themselves.	资源储备悬浮提示现在会分别列出来自人口和城市本身的产量。
+Added tooltip detailing what Resources you get for pillaging an Structure.	新增悬浮提示，列出劫掠建筑可以获得哪些资源。
+Structures are now replaced by a Wreckage Prop when they exhaust their Resources, instead of just vanishing without a trace.	建筑耗尽资源后会留下残骸，此前会直接消失。
+Scouts and Surveyors now require 5 Iron, instead of being completely free (aside from ongoing Wealth maintenance). When they didn't cost anything there wasn't ANY penalty for losing them, which is obviously not what we want.	斥候和勘探员现在需要5份铁，此前除持续的财富维护费外完全免费。过去损失这些单位没有代价，有违设计初衷。
+Reduced Food from Farms from 10 to 8 and Pastures from 8 to 6.	农场食物产量从10份降至8份，牧场从8份降至6份。
+New Resource Deposits now appear SLIGHTLY less often.	新矿藏的出现频率略微降低。
+Roman Cities now always receive a +50% defense bonus, regardless of what type of Terrain they're on.	罗马城市现在始终获得50%的防御加成，与所在地形无关。
+Starting Wealth reduced from 25 to 0 and Timber increased from 5 to 10.	初始财富从25份降至0，初始木材从5份提高到10份。
+Cities now produce an extra 1 Wealth per turn when on a river and when adjacent to water.	城市位于河流上或毗邻水域时，每满足一项条件，每回合额外产出1份财富。
+Scouts now require 1 Wealth per turn instead of 1 Pop to train.	斥候改为每回合消耗1份财富，此前训练时消耗1点人口。
+Cleaned up the tile mouseover a bit.	整理地块的悬浮信息。
+Cities now require Wealth instead of Food.	城市的需求从食物改为财富。
+Halved Pop growth rate from 0.25 per turn to 0.125 per turn (1 Pop every 8 turns).	人口增速减半，从每回合0.25降至0.125，即每8回合增加1点人口。
+Cleaned up the way MapObjects are assigned to tiles after loading a game. This might solve (or add!) some obscure bugs that only crop up after loading.	整理读档后将地图对象分配到地块的逻辑。这可能修复一些仅在读档后出现的罕见问题，也可能引入新的问题！
+Fixed bug where the Diplomacy Screen reply buttons weren't wide enough.	修复外交界面回复按钮宽度不足的问题。
+Fixed bug where it was possible to enter a Flooded tile if it had a Road.	修复有道路的被淹地块仍可进入的问题。
+Finally fixed that blasted bug where clicking the "Unit Needs Orders" button would select a Unit that didn't need orders instead of the Settlement UNDER it that DID.	终于修复“单位等待命令”按钮选错对象的问题。此前真正等待命令的是下方的聚落，按钮却会选中上面已经有命令的单位。
+Various fixes to the combat visualization.	修复战斗画面的若干显示问题。
+Fixed minor bug with the display of the last page of the Load Game screen.	修复读取存档界面最后一页的一处显示问题。
+Fixed bug where moving a Settlement would result in its borders being consumed by a neighbor.	修复移动聚落后，其边界会被邻方吞并的问题。
+Fixed bug where every 10th save wouldn't appear in the Load Save screen.	修复存档列表中每第10个存档都无法显示的问题。
+Horse Stables now have unique art from Cattle Pastures.	马厩与养牛场现在使用不同的图像。
+Added pillage art for Structures and Cities.	为建筑和城市加入遭劫掠状态的图像。
+Roman Cities now grow much slower than Barbarian Settlements.	罗马城市的人口增速现在远低于蛮族聚落。
+Roman Cities are now better defended.	加强罗马城市的防御。
+Horse Pastures are now called "Stables".	将“养马牧场”更名为“马厩”。
+Improved "Capture or Pillage" popup that appears after you take over an enemy Structure.	改进夺取敌方建筑后出现的“占领或劫掠”弹窗。
+Added Guide Tip which explains combat.	新增解释战斗机制的引导提示。
+Tweaked descriptions of several Units and Structures.	调整若干单位和建筑的说明。
+"Population Points" are now called "Villagers", and displayed in 1,000s instead of decimals.	将“人口点数”改称“村民”，改按千人为单位显示，取代原先的小数。
+Further reduced the minimum distance between the Romans. We'll get rid of those "can't find Roman capital" errors sooner or later!	进一步缩短罗马阵营之间的最小间距，继续排查“找不到罗马首都”的错误。
+Healing is no longer automatic, but now instead a specific action that consumes a City's Pop. Take care of those soldiers!	治疗改为需要主动执行的行动，消耗城市人口，不再自动进行。请爱惜你的士兵！
+Laborers can now chop Sparse Forests again.	劳工恢复砍伐疏林的能力。
+Barbarians no longer start in the (warm) far south as often.	降低蛮族在温暖的极南地区开局的概率。
+Camera no longer pans over to an idle Unit in the middle of a battle.	战斗进行期间，镜头不再自动移向闲置单位。
+Structures can no longer be abandoned. As they did before, Laborers now go down with the ship!	建筑无法再主动废弃。和过去一样，驻守的劳工会随建筑一同消亡！
+Hooked up button down art for a few World Screen buttons that were missing them.	为世界地图上几个缺少按下状态图像的按钮补上对应图像。
+Added asynchronous loading for .ogg files, which greatly speeds up game launch.	为 .ogg 音频文件加入异步加载，大幅缩短游戏启动时间。
+Roman Starting Locations are now allowed to be slightly closer to one another, which should hopefully eliminate the "couldn't find a starting location for the Romans" error.	允许罗马阵营的起始位置彼此稍近一些，希望能消除“找不到罗马起始位置”的报错。
+Fixed "trying to path to tile we're already on" bug that would occur between turns. This was something buried deep in the AI and related to a change made a while back where rivers and marshes consume future turns instead of requiring you ...	修复回合间出现“尝试寻路到当前地块”的错误。问题出在电脑对手内部，与此前调整河流和沼泽的通行机制有关：现在会占用后续回合，而非要求你……
+Fixed crash when trying to merge Units into an Army when some could upgrade but others could not.	修复将多个单位合并为一支军队时，若只有部分单位可以升级，游戏就会崩溃的问题。
+Fixed end-of-turn crash where Supply Camp supply stats weren't being calculated right.	修复补给营的补给数值计算错误导致回合结束时崩溃的问题。
+Fixed crash when Blizzards and Ice would be replaced and the game would try to fade in the new, nonexistant Terrain which replaced it.	修复暴风雪或结冰消退时，游戏试图淡入一个实际不存在的替换地形而崩溃的问题。
+Alert tooltips no longer show excessive info / overlap with one another.	警报悬浮提示不再显示过量信息，也不会彼此重叠。
+Can now delete save files from the Load Game screen.	现在可以从读取存档界面删除存档。
+Resource Deposits now disappear when an Structure exhausts them.	建筑耗尽矿藏后，对应的矿藏会消失。
+Increased Food per turn from Farms (+7 to +10) and Cattle Pastures (+5 to +8).	农场的每回合食物产量从7份增至10份，养牛场从5份增至8份。
+Fixed bug where civilians wouldn't be captured after advancing into a tile where the defending Army was destroyed.	修复消灭守军后推进到其地块，却没有俘获当地平民的问题。
+Fixed bug where moves for attacking wouldn't be deducted if the defender retreated or was killed.	修复守军撤退或被消灭时，进攻方未扣除攻击所需移动点数的问题。
+Fixed bug where captured civilians couldn't see anything.	修复被俘平民完全没有视野的问题。
+Fixed minor bug in AI Leader Dialogue.	修复电脑领袖对话中的一处小问题。
+Fixed lag when simulating a move to a tile that couldn't be made (e.g. holding down the right mouse button when hovering over water while a Settlement was selected).	修复预览无法执行的移动时游戏卡顿的问题，例如选中聚落后，在水面上按住鼠标右键。
+Fixed bug where Players weren't assigned a "Race" after loading a game, resulting in everyone being regarded as Romans. This in turn resulted in getting a Roman Tech any time you captured ANY City.	修复读档后玩家未获分配所属族群、导致所有人被当作罗马人的问题。此前因此攻占任何城市都会获赠罗马科技。
+Fixed bug where Alert tooltip wouldn't appear in the right place after loading a game.	修复读档后警报悬浮提示位置不正确的问题。
+Fixed bug where Borders weren't being applied correctly in some cases.	修复部分情况下边界未正确生效的问题。
+Fixed bug where Blizzards would remain on Mountains forever after loading a save.	修复读档后山地上的暴风雪永不消退的问题。
+Fixed bug where capturing Roman Cities wouldn't give you a Tech.	修复攻占罗马城市后未获赠科技的问题。
+Bandits no longer spawn from Camps that have at least 4 defenders.	已有至少4个守军的强盗营地不再生成新的强盗。
+Volcanos now explode much less often.	大幅降低火山喷发的频率。
+If an Alert is talking about an Active Clan, clicking it will now select the Clan.	警报涉及一个在外活动的氏族时，点击警报会选中该氏族。
+Added descriptions of the effects Clan Traits have on Desires.	添加说明，列出氏族特性会怎样影响愿望。
+Tweaked pairing validity and of Traits/Desires. No more Clans who want to be both Warriors and Farmers!	调整特性与愿望的组合条件，氏族不会再同时要求当战士和农民！
+Fix for Grain lump sum not being added to Food, e.g. after pillaging a Farm.	修复一次性获得的谷物未计入食物库存的问题，例如劫掠农场后就会出现。
+Fixed bug where Cattle and Sheep couldn't be harvested.	修复无法采收牛群和羊群的问题。
+Fixed bug where Structures would deplete even if outside of your borders.	修复建筑位于边界外时仍会消耗资源的问题。
+Nerfed Theda (Fame Luminary) a bit.	略微削弱声望类杰出人物西达的效果。
+Renamed Guard to Watchman, as "Guard" implies someone who can fight.	将“卫兵”更名为“守望者”，以免原名使人误以为该职业能够战斗。
+Structures no longer deplete when their being abandoned. This also fixes a crash when abandoning Structures that's are about to deplete.	建筑在废弃过程中不再消耗资源。这也修复了废弃即将耗尽的建筑时引发的崩溃。
+Fixed ANOTHER crash caused by mismatched art for the Supply Wagon. Should just cut that silly Unit and be done with it...	又修复了一处补给车美术文件不匹配引发的崩溃。真想干脆把这辆惹麻烦的车删了算了……
+Can now have a Clan rejoin your Settlement in order to retrain it. This does not change it, and you can spit it back out to the map again if you want.	现在可以让氏族返回聚落以便转训。仅仅返回不会改变氏族本身，还可以将它重新派到地图上。
+Resource depletion of Structures now happens at the start of the turn instead of the end. This is a subtle change that ensures the timing for abandonment matches what you'd expect.	建筑的资源消耗改在回合开始时结算，此前在回合结束时结算。这样废弃建筑的时机更符合预期。
+Another attempt at fixing the crash when a location for the Eastern Roman capital is not found.	再次尝试修复找不到东罗马首都位置时的崩溃。
+New Technology screen.	新增科技界面。
+Added option to Settings.xml which prevents the End Turn button from being blocked and 'hijacked' to activate Alerts.	Settings.xml 新增选项，可以让结束回合按钮始终保持原有用途，避免被警报拦住并改为打开警报。
+Updated Clan Professions screen to fit the new game design.	按新的游戏设计更新氏族职业界面。
+Iron is now always shown in the Merchant Caravan screen, even if you don't have any.	贸易商队界面现在始终显示铁，即使玩家没有任何铁。
+Pressing the spacebar while the Tribe Management Screen is open will close it.	打开部落管理界面时按空格键即可将其关闭。
+Hooked up Resource icons. For now they're only displayed in the Stockpile labels, but will eventually be used throughout the game.	接入资源图标。目前只在库存标签中显示，以后会推广到游戏其他位置。
+SPACEBAR now opens up the Tribe Management screen, TAB skips a Unit's turn and the debug vis toggle is CAPS LOCK.	空格键现在打开部落管理界面，Tab 键跳过单位本回合的行动，Caps Lock 切换调试信息的显示。
+Now using Wealth icon in the Merchant Caravan screen. More icons will be added in the coming months.	贸易商队界面开始使用财富图标，未来几个月还将加入更多图标。
+New Resources for Economy v3.	为第三版经济系统加入新资源。
+Added Clan Storylines / Desires and Feuds.	加入氏族剧情、愿望和世仇。
+Now reveal all tiles adjacent to those deemed 'interesting' near the player's capital at the start of the game.	游戏开始时，除首都附近有重要内容的地块外，还会揭示与这些地块相邻的所有地块。
+Clans, Structures, etc. can now produce Resources based on the quantity stockpiled of another Resource (e.g. Wool from Sheep).	氏族、建筑等现在可以按一种资源的库存量生产另一种资源，例如按羊的数量生产羊毛。
+Can now train Fishermen, which harvest Fish for Food from adjacent water tiles.	现在可以训练渔夫，从相邻水域捕捞鱼作为食物。
+Added Rancher Profession, which can build Pastures on animal herds (conversely, Farmers are no longer able to).	新增牧场主职业，可在畜群上建造牧场；农民不再拥有这项能力。
+Happiness Level now also affects Morale.	幸福等级现在也会影响士气。
+The fully quantity contained within a herds of animals is now added to the stockpile when a Structure is built on it, and this amount is linked to the harvestable amount on the tile.	在畜群上建造建筑后，整群牲畜都会加入库存，库存数量与地块上可采收的数量关联。
+Added Clan Happiness Levels, which determine whether a Clan works and how quickly it accumulates Skill Experience.	加入氏族幸福等级，它决定氏族是否工作以及积累技能经验的速度。
+Clans are now given 1-3 randomized Traits which can modify their Skills, movement rate, etc.	现在会为每个氏族随机分配1至3项特性，影响技能、移动速度等。
+Can now pick a Tech to research, ala other 4X games. The fewest number of turns ANY Tech can be researched in is 6, so that players aren't able to cheaply 'backfill' early Techs in the late game.	现在可以像其他以探索、扩张、开发和征服为核心的策略游戏那样选择要研究的科技。任何科技的研究时间至少为6回合，以免后期以极低成本补完早期科技。
+Professions can now have Skill Level requirements.	职业现在可以设置最低技能等级要求。
+Can now spend your turn increasing a Clan's Skill Level instead of training a Clan in a new Profession.	本回合的训练行动现在也可以用于提升氏族技能等级。
+An Alert now appears when a new Clan joins the Tribe.	新氏族加入部落时会出现警报。
+Clans now have Experience and a Level in each Skill, which can be set to automatically increase when trained in a Profession.	氏族在每项技能上都有独立的经验和等级。可将职业配置为在氏族受训时自动提升相应技能。
+Added 'Clan Skills'.	加入氏族技能。
+Logging Camps now harvest Timber from adjacent tiles as well as their own.	伐木营地现在也会从相邻地块采收木材。
+Population growth is now based off of exponentially-increasing Fame milestones.	人口增长改用声望门槛，每次增长所需的声望按指数递增。
+Added a new system which enforces hard caps on the placement of Zone Traits of different types, e.g. Food-based ones.	加入区域特性数量上限，可分别限制食物类等不同类型的区域特性。
+Significantly more fertile terrain is now placed.	大幅增加肥沃地形的生成数量。
+New Resource Deposits now appear more frequently.	新矿藏出现得更频繁。
+More Resource Deposits revealed near player starting locations.	开局时会揭示玩家起始位置附近的更多矿藏。
+Structures no longer produce/consume Resources while being abandoned.	建筑在废弃过程中不再生产或消耗资源。
+Fixed bug where a Goody could 'reveal' other Goodies that you'd already seen, making it pointless.	修复奖励小屋可能“揭示”玩家已见过的其他小屋，导致奖励毫无作用的问题。
+When step distance between two objects is calculated during map generation, rivers are now ignored. This should fix some of the "Couldn't Place Capital for Romans" bug, as if the first Roman player was stuck behind a large, impassable riv...	地图生成时计算两个对象之间的步数距离，现在会忽略河流。这应该能解决部分“无法放置罗马首都”的问题；例如第一个罗马阵营被困在一条无法通行的大河后方时……
+Fixed bug where Settlement could move away from a Magistrate and the Magistrate's borders would remain.	修复聚落迁离行政官后，由行政官扩张的边界仍然保留的问题。
+Fixed bug where 'Command Center' buttons wouldn't re-appear after loading.	修复读档后指挥中心按钮未重新显示的问题。
+Fixed bug where Olive Pressers and Winemakers couldn't be trained, despite being next to the required Structures.	修复聚落已紧邻所需建筑时，仍无法训练榨油工和酿酒师的问题。
+Fixed bug where Resource stockpile label would say the conversion of a Resource was stalled when it actually wasn't.	修复库存标签在资源转换正常进行时误报停滞的问题。
+Fixed bug where Resources could end up having a negative harvestable amount.	修复资源的可采收数量可能变成负数的问题。
+Fixed bug where it was impossible to pick Roman Techs, and thus, end the turn.	修复无法选择罗马科技、因而无法结束回合的问题。
+New watercolor art style and paper fog of war.	加入新的水彩画风和纸面战争迷雾。
+Added Tech Tree.	新增科技树。
+Weakened Bandits. They now have weaker Units and spawn less frequently.	削弱强盗，其单位实力降低，生成频率也有所下降。
+Removed Luminaries which no longer make sense under the new design.	移除与新设计不再相符的杰出人物。
+Added blocking Alert to ensure players are always studying Knowledge.	新增可阻止结束回合的警报，提醒玩家持续安排研究。
+Techs can now have multiple AND / OR prereqs (instead of a single AND prereq). This allows us to make branches which diverge and then converge again.	科技现在支持多个须同时满足或任选其一的前置条件，以往只能指定一个必需条件。这让科技分支可以先分开再汇合。
+When a date is shown, the month now comes first again (except in autosave names, for ordering purposes).	日期显示恢复为月份在前，自动存档名为便于排序仍沿用原顺序。
+Magistrates must now build a 'Great Hall' in order to extend your borders, instead of doing so automatically.	行政官现在必须建造大厅才能扩张边界，此前会自动扩张。
+Doubled the radius of the Romans' borders.	罗马边界的半径扩大为原来的两倍。
+All starting locations are now guaranteed to have at least a little Timber nearby.	确保每个起始位置附近至少有少量木材。
+Can now only build Farms on top of Wheat, which is now significantly more common and visible at the start of the game.	农场现在只能建在小麦上。小麦比以前常见得多，开局时就能看到。
+Fish are now always placed adjacent to land, where they're actually useful.	鱼群现在一定会生成在毗邻陆地的水域，方便实际利用。
+Heavy Infantry no longer show up as giants.	重装步兵的图像不再像巨人一样高大。
+Luminaries now arrive every year, regardless of how much Fame a player has.	无论玩家拥有多少声望，每年都会有杰出人物到来。
+Added logic to improve really bad starting locations.	改进条件特别差的开局位置。
+Settlement's Flag glow changes to white if a new Clan joined that turn. The glow if a Unit still has moves is now green.	本回合若有新氏族加入，聚落旗帜会泛白光。单位还有移动点数时，旗帜改为泛绿光。
+Changed the Resources and Units players start with.	调整玩家的初始资源和单位。
+Fixed crash where the game was trying to create a Unit I cut from the game a little while back.	修复游戏尝试创建先前已移除的单位时发生的崩溃。
+'Command Center' buttons are now hidden by default, until they become relevant (player meets someone, Luminaries appear, etc.). The Ctrl-{x} hotkeys still work even when the buttons are hidden.	指挥中心按钮默认隐藏，待遇见其他领袖或杰出人物到来等相关事件发生后才会显示。即使按钮隐藏，相应的 Ctrl 组合快捷键仍然有效。
+Alert icons for Units Needing Orders and Needing to Train a Clan are now hidden.	隐藏“单位等待命令”和“需要训练氏族”警报的图标。
+Increased size of {x} button.	放大关闭按钮。
+Switched {Center Camera} hotkey to {C} and {Home} now opens up the tribe management screen.	将镜头居中的快捷键改为 C，Home 键现在打开部落管理界面。
+Added 'Professions' screen, which shows the Professions tree and where the Active Clan lives inside of it.	新增职业界面，显示职业树及当前氏族在树中的位置。
+Added 'Tribe Management Screen' which shows your stats and Local Clans.	新增部落管理界面，可查看部落统计和当地氏族。
+Improved formatting of the Load Save screen.	改进读取存档界面的排版。
+Structures no longer deplete Resources while occupied.	建筑在占领期内不再消耗地块资源。
+Replaced Goody Result that increases Supply Reserve with one that reduces Supply Needed.	将提高补给储备的奖励小屋效果替换为降低补给需求。
+Luminaries which increase the odds of finding a Resource will now only appear if the Resource is actually somewhere nearby.	能提高某种资源发现概率的杰出人物，现在只有在附近确实存在该资源时才会出现。
+Can now buy and sell Resources at the Merchant Caravan, which shows up once per season (except during the winter).	现在可以在贸易商队买卖资源。除冬季外，商队每季到访一次。
+Added the Guard Profession, which increases your Authority (Border radius) but lowers your Popularity (population growth).	新增卫兵职业，可提升权威（扩大边界半径），但会降低民望（减缓人口增长）。
+Magistrates can now extend one's Borders, but only if they're within 6 tiles of the Tribe's HQ.	行政官现在可扩张边界，但必须处于部落总部6格以内。
+Added Trader Profession and the Trading Post, which can be built on a river or coast and produces 2 Wealth per turn and never exhausts.	新增商人职业和贸易站建筑。贸易站可建在河流或海岸上，每回合产出2份财富，永不耗尽。
+Can now reinforce damaged Clans by consuming other Clans (while in a Settlement).	在聚落中，现在可以消耗其他氏族来补充受损氏族。
+Clans can now convert one type of Resource into another.	氏族现在可以将一种资源转化为另一种。
+Can now retrain Clans in new Professions.	现在可将氏族转训为新职业。
+Can now specify a list of Structures that must be on top of or adjacent to a Settlement to train certain things.	现在可以为某些训练项目指定建筑条件，要求清单上的建筑位于聚落所在或相邻地块。
+Can now specify the minimum number of Clans a player must have before certain Professions can be trained.	现在可以设置部分职业开放训练前所需的最低氏族数。
+The number of turns until a City completes a training project is now displayed on its Flag.	城市旗帜上现在会显示当前训练项目的剩余回合数。
+Players now have a "Popularity" stat which determines how often new Clans appear in the Capital.	玩家新增“民望”数值，决定新氏族抵达首都的频率。
+Units are back to having full movement the turn they're built.	单位恢复为在建成当回合拥有全部移动点数。
+When building a Structure an EXACT copy of the Unit which built is now kept and returned to the map when the Structure is abandoned.	建造建筑时会完整保留施工单位的状态，建筑废弃时将该单位原样放回地图。
+Only "interesting" tiles (e.g. Structures, Goodies, Resources) near a player's starting location are revealed now, instead of EVERYTHING within two Zone Rings.	开局时现在只揭示起始位置附近有建筑、奖励小屋或资源等重要内容的地块，以前会揭示周围两圈区域内的所有地块。
+Fixed bug where clicking on a tile could first select a Unit under the one actually visible.	修复点击地块时，可能先选中被遮住的单位而非画面上可见单位的问题。
+Fixed some bugs with visibility and borders after loading a save game.	修复读档后视野和边界出现的几处问题。
+Fixed bug with depletion of neutral Structures which resulted in their depletion bar occasionally growing instead of shrinking.	修复中立建筑的耗尽进度条偶尔反向增长的问题。
+Economy v2 is now in! Woohooo!	第二版经济系统上线了！
+Most Alerts now dismiss automatically when you click on them.	多数警报现在会在点击后自动关闭。
+Removed ability to 'retire' Units (possibly just temporarily).	移除让单位退役的功能，以后可能恢复。
+Renamed "Strength" to "Power", as the former is somewhat abiguous with the concept of health/damage.	将战斗属性“力量”更名为“战斗力”，避免与生命值或受损程度混淆。
+Added blocking (but easily dismissed) Alert to remind players that they should be training things.	新增训练提醒警报，会阻止直接结束回合，但可以轻松关闭。
+Renamed "Health" to "Manpower".	将“生命值”更名为“兵力”。
+Renamed "Sage" to "Luminary".	将“贤者”更名为“杰出人物”。
+Renamed "Prestige" to "Fame".	将“威望”更名为“声望”。
+A Settlement must now 'Pack Up' in order to move around the map.	聚落现在必须先收拢，才能在地图上移动。
+Fixed crash when trying to build a new Settlement.	修复尝试建造新聚落时的崩溃。
+Fixed crash when building more than one 'delayed' Unit (e.g. Catapult or Galley) from the same Settlement in the same turn.	修复同一聚落在同一回合建造多个需要等待的单位（如投石机或桨帆船）时的崩溃。
+Fixed crash when building a Settlement after adopting a Sage which increases Border size.	修复接纳能扩大边界的贤者后建造聚落时的崩溃。
+Fixed crash when an attacking Army would kill or drive off the defenders, but take enough damage to actually die in the process.	修复进攻军队击败或赶走守军、自身也因伤亡而覆灭时的崩溃。
+Fixed a couple crashes in the Battle system when Units were killed in combat or while retreating.	修复战斗系统中单位在交战或撤退时阵亡引发的几处崩溃。
+Fixed crash when trying to cycle to {null} Object.	修复循环选择对象时切换到空对象引发的崩溃。
+If out of Supply, Units now have a 1-turn grace period to get back in. If they don't, they lose 35% of their Morale and 10% of their Health each turn. When in this state, the flag glow changes to red so that Units in danger are easier to ...	单位断供后有1回合宽限期来恢复补给。逾期后每回合损失35%的士气和10%的生命值。处于危险中的单位会以红色旗帜光晕标示，便于……
+Captured Cities now remain Occupied forever. This can be changed in GameConstants.xml.	被攻占的城市现在会永久处于占领状态，可在 GameConstants.xml 中调整。
+Changed the naming format for the Stone-built Structures.	调整石制建筑的命名格式。
+Improved clarity of Minister turns served tooltip.	改进大臣任职回合数的悬浮提示，使其更易理解。
+Improved formatting of basically every tooltip description in the game. Hooray for line spacing!	改进几乎所有悬浮说明的排版。合适的行距真管用！
+The {Delete Old} button in the load game screen now correctly deletes saves more than 7 days old (used to be 2... woops).	读取存档界面中的“删除旧存档”按钮现在会正确删除超过7天的存档，此前误设为2天。
+All popups that used to appear at the top of the screen now appear in the middle (e.g. Goody Hut Results). This makes it much easier to close, as they camera won't start moving when you get the mouse close to the top of the screen.	原先显示在屏幕顶部的弹窗（如奖励小屋结果）现在会居中显示，关闭时不容易误触屏幕边缘引起镜头移动。
+Health and Morale %s in the selected object panel will no longer ever show up as big, crazy long decimals.	所选对象面板中的生命值和士气百分比不再显示一长串小数。
+AI now takes into account distance when assigning Units to Operations.	电脑对手为行动任务指派单位时，现在会考虑距离。
+AI now pursues Goodies revealed by another Goody Hut.	从一座奖励小屋获得其他小屋的位置线索后，电脑对手会前往那些小屋。
+AI is now capable of using the new Builder Unit.	电脑对手现在会使用新加入的建造者单位。
+AI can now encamp and avoid tiles with insufficient supply.	电脑对手现在会扎营，并避开补给不足的地块。
+AI factions now have the same starting situation as the human.	电脑阵营与玩家现在拥有相同的开局条件。
+AI can now build Logging Camps when it runs low on Timber.	木材不足时，电脑对手现在会建造伐木营地。
+AI can now pack, unpack and move its Settlement to new locations.	电脑对手现在能收拢聚落、迁往新地点并重新展开。
+Groundwork for AI migration.	为电脑对手的迁徙加入基础逻辑。
+AI can now explore again.	电脑对手恢复了探索能力。
+If an AI has used up all of its Weapons training an Infantry, it will now sell Timber in order to buy enough Weapons to train a Scout.	若电脑对手为训练步兵而用尽武器，现在会出售木材，再用卖木材所得购买足够训练一名斥候的武器。
+The AI now knows how to start training Laborers early when a shrouded Mineral is being surveyed.	在勘查未识别矿物期间，电脑对手会提前开始训练劳工。
+AI players can now pillage nearby Neutral Structures.	电脑玩家现在可以劫掠附近的中立建筑。
+Notification button telling players the location of the Bandit Camp the Romans want destroyed is now dismissed when clicked.	点击提示罗马人要求摧毁哪座强盗营地的通知后，该通知会关闭。
+Moved action buttons from the right side of the Clan panel to above it. This makes the middle of the screen feel much more open and gives those with small screens more breathing room to play in.	将行动按钮从氏族面板右侧移至上方，为屏幕中央腾出空间，在小屏幕上也更方便操作。
+Must now either train a Clan or give the Settlement a Command to end one's turn, as it's just too easy to forget to train someone otherwise.	结束回合前，须开始训练一个氏族，或给聚落下达命令，以免忘记安排训练。
+Increased default Food from 75 to 150.	默认食物储量从75份增至150份。
+Scouts no longer get a 'medallion' for Goody Huts they pop where the result doesn't affect the Scout itself (e.g. free Food).	斥候从奖励小屋获得免费食物等不会作用于自身的奖励时，不再获得徽章。
+Resources no longer show up as "stalled" unless their production has been reduced to 0.	资源产量降至零时才会标记为“停滞”。
+Added logic to prevent extreme clumping of Bandit Camps and Neutral Structures.	调整地图生成逻辑，避免大量强盗营地或中立建筑挤成一团。
+Added some checks to try and catch the duplicate Clan name bug.	增加检查，以追踪氏族重名问题。
+If two Clans are feuding and one of them dies, the other Clan will now become happy.	发生世仇的两个氏族中若有一方死亡，另一方的心情现在会变为高兴。
+When a Clan leaves the Settlement to become a resident of a Structure, it's no longer considered a resident of the Settlement while the Structure is being built.	氏族离开聚落前去驻守新建筑后，施工期间不再同时被视为聚落居民。
+All Structures are now created by the new 'Builder' Unit, and each must be populated with a Clan from the Settlement.	所有建筑现在都由新的建造者单位施工，每座建筑都须从聚落派一个氏族进驻。
+Settlements now always draw over the top of other Structures. This didn't use to be the case if the Structure was built on TOP of the Settlement.	聚落现在始终显示在其他建筑上方。此前若在聚落所在位置加盖建筑，聚落图像就可能被遮住。
+When adjacent to an enemy, an Army can now either attack or move away a max distance of 1 tile. This makes it possible for outnumbered defenders to either pin attackers down, or force them to engage in a frontal assault.	军队与敌人相邻时，可以发起攻击，也可以移开，但最多只能移开1格。这样，人数较少的守军也有机会牵制攻方，或迫使其正面强攻。
+Structures now lose half of their output every time they 'deplete', instead of being immediately and completely exhausted. This adds more strategy to the migration side of the game, as instead of there being a hard limit on when one has t...	建筑每次耗尽资源时产量减半，此前会立刻彻底枯竭。这样玩家在决定何时迁徙时有更多权衡，此前则有一个必须迁徙的硬性期限……
+Reduced Wealth per turn for Gold Mine to 3 (from 4) and Gems Mines to 4 (from 6).	金矿场每回合的财富产量从4降至3，宝石矿场从6降至4。
+Camera no longer automatically zooms in on a Clan that was just selected (though it does still pan to them).	选中氏族时，镜头仍会移向它，但不再自动放大。
+Disabled The Council and Luminaries. This system is redundant now that the game has Clans with unique names, personalities, etc.	停用议会与杰出人物。如今氏族各自拥有名字、性格等特征，这套系统的作用已显重复。
+Fixed bug where Clans could be given duplicate names if the game had been saved and then loaded.	修复存档并重新载入后可能给不同氏族分配相同名称的问题。
+Cleaned up and fixed some things relating to pillaging.	整理劫掠相关逻辑并修复若干问题。
+Fixed bug with the way Clan Desire conditions were being tested. This should prevent Clans asking for things they already have.	修正氏族愿望的条件检查，避免氏族要求获得自己已经拥有的东西。
+Fixed bug where Clans wouldn't produce Knowledge while being retrained in a new Profession.	修复氏族转训新职业期间不生产知识的问题。
+Fixed bug where the tiles a Unit could see when a savegame was loaded would remain visible forever.	修复读档时单位能够看见的地块此后一直保持可见的问题。
+Fixed bug where the last save on a player's computer wouldn't be shown in the Load Save Screen.	修复本机存档列表中的最后一份存档未出现在读取界面的问题。
+Fixed bug where Notification buttons would overlap with the End Turn button slightly if the player acquired a new Resource (bumping down the Info Panel).	修复获得新资源后信息面板下移，导致通知按钮与结束回合按钮略有重叠的问题。
+Fixed bug where Cattle and Sheep would sometimes not be placed because an all-Hills Zone was chosen.	修复地图生成时选中全是丘陵的区域，导致牛群或羊群未被放置的问题。
+Fixed bug where a player might not have any Food nearby if he started on a river.	修复玩家在河流上开局时，附近可能没有任何食物来源的问题。
+No longer possible for tons of Bandit Units to pile up on Camps.	强盗营地中不再能堆积大量强盗单位。
+Hooked up Surveyor animation for surveying.	接入勘探员执行勘查时的动画。
+Trading Posts and Logging Camps can no longer be built adjacent to one another.	贸易站和伐木营地不能再彼此相邻建造。
+Settlement now starts packed up.	聚落现在以收拢状态开局。
+Fixed crash when Structure exited occupation the same turn it was abandoned.	修复建筑在占领期结束的同一回合被废弃时游戏崩溃的问题。
+Added Clan Discipline to the Clan buttons in the Tribe Screen.	部落界面的氏族按钮现在会显示该氏族的学科。
+Armies now wake up from being encamped when their tile meets their supply needs.	当地块的补给恢复到足以满足军队需要时，扎营中的军队会自动恢复行动。
+Renamed "Shy" Clan Trait to "Reclusive".	将氏族特性“害羞”更名为“离群索居”。
+Fixed bug where buttons to reply to another leader's request would not be visible, preventing a game from continuing.	修复回应其他领袖请求的按钮有时不显示，导致对局无法继续的问题。
+Alert summaries now always slide into the correct position.	警报摘要现在总能滑动到正确的位置。
+Fixed crash with Clan Feuds where a partner would never be set if it didn't meet a condition which boosted the chance of the Feud happening.	修复氏族世仇有时会引发崩溃的问题。此前若未满足提高世仇概率的条件，世仇对象就可能未被指定。
+Alert summaries now slide in from the edge of the screen and end up in the correct position.	警报摘要现在会从屏幕边缘滑入并停在正确的位置。
+'Control Panel' in the upper-right of the World Screen now indicates what your current training project is.	世界地图右上角的控制面板现在会显示当前的训练项目。
+Misc objects like Monasteries and Mineral Springs are no longer revealed or hinted at game start.	修道院和矿泉等地图对象开局时不再揭示，也不再提前显示位置线索。
+Changed revealed tiles at the start to be only hinted.	原本在开局时直接揭示的地块改为只显示位置线索。
+Reorganized the layout of controls in the World Screen.	重新安排世界地图上的控件布局。
+Clan buttons now always fit in the Tribe Screen.	氏族按钮现在能全部放进部落界面。
+Caravan Screen should now fit any screen resolution.	商队界面现在应当能适应各种分辨率。
+Disabled Help Guide for the time being, as most of its advice is no longer valid.	暂时关闭帮助指南，其中大部分建议已不再适用于当前玩法。
+Can no longer select Resource Deposits underneath a Structure.	无法再选中建筑正下方的矿藏。
+Clan Alerts now dismiss automatically when clicked.	点击氏族警报后，警报会自动关闭。
+Rewrote the way GameObject init happens, which fixes bugs with Clans not getting bonuses from Luminaries, Clans from Goodies not having the abilities they're supposed to, the Bandits not having any Supply on their Camps, etc.	重写游戏对象的初始化逻辑，修复氏族未获得杰出人物加成、奖励小屋给予的氏族缺少应有能力，以及强盗在自己营地也得不到补给等问题。
+Fixed bug where quitting to desktop would actually take you back to the main menu instead.	修复选择退出到桌面却返回主菜单的问题。
+Logging Camps now get extra Timber from adjacent Rare Forests.	伐木营地现在可从相邻的珍稀森林获得额外木材。
+Added logic to 'clamp' the camera from being moved too far into the fog.	限制镜头移动范围，避免过度深入迷雾。
+Added confirmation popup when packing or unpacking your Settlement.	收拢或展开聚落时，现在会弹窗确认。
+Can now abandon a Structure that's being pillaged. This fixes a crash when a Structure being pillaged would run out.	正在遭劫掠的建筑也可以废弃了。这修复了建筑在劫掠期间耗尽资源时游戏崩溃的问题。
+Fixed crash when going to talk with Attila caused by misspelled file.	修复文件名拼写错误导致与阿提拉交谈时游戏崩溃的问题。
+Removed leader info from the Tribe Screen, since it's no longer relevant.	从部落界面移除已无用途的领袖信息。
+Increased movement rates.	提高移动速度。
+Food is now spread out, and the amount produced by Structures/Professions increased dramatically.	食物来源现在分布得更分散，建筑和职业的食物产量大幅提高。
+Decreased sell price of Salt and increased buy price of livestock.	降低盐的卖价，提高牲畜的买价。
+First four Clans now start at Level 1 in the four base Disciplines (Agriculture, Construction, Learning, Rigor).	最初的四个氏族分别以农业、建造、学习和严训这四门基础学科的1级开局。
+Clans no longer produce Resources or gain Experience while being retrained.	氏族转训期间不再产出资源或获得经验。
+Replaced "Skills" with "Disciplines", which increase the number of turns needed to train a Clan in a Profession, rather than being a hard limit.	以“学科”取代“技能”。学科条件不足时，训练氏族担任相应职业所需的回合数会增加，原先的硬性门槛已取消。
+Renamed "Merchant Carvan" to "Caravan".	将“贸易商队”简称为“商队”。
+Increased move cost of sparse forests by 1.	进入疏林的移动消耗增加1点。
+Fixed bug with calculation of turns left until a new Clan appears.	修正新氏族到来前剩余回合数的计算错误。
+Fixed bug where a couple Resources (e.g. Salt) wouldn't ever show up in the Caravan, even if you had some.	修复盐等少数资源即使玩家已有库存，也始终不出现在商队界面的问题。
+Fixed bug where the turns left to research a Tech would be shown as 0.	修复科技研究的剩余时间误显示为0回合的问题。
+Fixed comma-list bug	修正逗号分隔列表的显示错误。
+Fixed grammar bug in the discription for Luminary Hilderic (and probably others).	修正杰出人物希尔德里克说明中的语法错误，其他类似说明可能也一并得到修正。
+Reduced sell price of Timber from 0.25 to 0.20 (which is equal to the buy price, and fixes the exploit where you could generate infinite Timber!).	将木材卖价从0.25降至0.20，与买价相同，修复了可反复交易无限获得木材的问题。
+Clans in Warrior Professions now gain XP in Rigor.	从事战士职业的氏族现在获得严训学科经验。
+Reduced Food placement density now that each node provides a lot more Food.	由于每个资源点能提供更多食物，降低了食物资源点的分布密度。
+Increased yield, cost and Food conversion from Grapes and Olives.	提高葡萄和橄榄的产量、成本及可转化的食物数量。
+Can now turn Horses into Food or Parchment.	现在可以将马转化为食物或羊皮纸。
+Increased the amount of Food produced by Farms, Fish, Food boosters and Butchers.	提高农场、鱼群、食物增产效果和屠夫提供的食物量。
+Increased default Fame per turn from 2 to 3.	默认每回合声望产量从2点提高到3点。
+Roman Cities are now all clumped together and placed before barbarian capitals. This makes the map feel bigger and cleaner, and provides some more room to migrate around in.	地图生成时先将罗马城市集中放置，再放置蛮族首都。这样地图更显开阔整齐，也为迁徙留下更多空间。
+Fish are now much more likely to appear in northern latitudes than southern ones.	鱼群现在更常见于北方纬度，南方则较少。
+Cleaned up the quantity of animals provided by livestock herds. These weren't updated to match the new design for animals.	调整畜群提供的牲畜数量，使其符合新的动物资源设计。
+Increased Timber cost of Structures from 10 to 15, and its sell value from 0.1 to 0.2.	建造建筑所需的木材从10份增至15份，木材卖价从0.1提高到0.2。
+Increased starting Timber and Food.	增加初始木材和食物。
+Significantly more Plant Resources are now placed.	地图上生成的植物资源大幅增加。
+Increased cost of mid and lategame Knowledge.	提高游戏中后期所需的知识费用。
+Reduced max number of Traits a Clan can have from 3 to 2.	每个氏族最多拥有的特性从3项降至2项。
+Toned down Clan Desires.	减弱氏族愿望的影响。
+Increased the number of tiles your borders are expanded by Watchtowers (from 1 to 2) and Great Halls (2 to 4).	瞭望塔扩张边界的距离从1格增至2格，大厅从2格增至4格。
+Increased amount of each Resource available in the Caravan.	增加商队中每种资源的可交易数量。
+Added more Food to the map and increased the placement density.	增加地图上的食物数量，并提高食物资源点的分布密度。
+Further decreased spawn rate of Bandits.	进一步降低强盗的生成频率。
+Switched Settings.xml to use YES/NO values instead of TRUE/FALSE.	Settings.xml 中的开关值由 TRUE/FALSE 改为 YES/NO。
+Wealth Goody Hut reward now provides +40 Wealth (and tells you the correct amount in the popup!).	奖励小屋现在会给予40份财富，弹窗也会显示正确的数额！
+Changed "Abandoned Ruins" to the more all-purpose "Deserted Locations".	将“被遗弃的废墟”更名为适用范围更广的“无人地点”。
+Added 'Floating Text', which appears on a tile when something there has either produced or consumed a Resource.	新增浮动文字，地块上的单位或建筑生产、消耗资源时，会在当地显示数量变化。
+Adjusted growth curve now that players start with 4 Clans again.	配合开局氏族数恢复至4个，调整了增长曲线。
+First pass on Council Traits is now in!	首批议会特性已加入游戏！
+Clans are now assigned a 'Council Trait', which is in effect while that Clan is on the Council.	每个氏族会获得一项议会特性，在该氏族担任议员期间生效。
+Altered Resource scale such that nearly all non-Food Structures produce 5 per turn, and converters (e.g. the Blacksmith) either consume 3 or 5 per turn.	调整资源数值。几乎所有非食物建筑现在每回合产出5份资源；铁匠等加工职业每回合消耗3份或5份原料。
+Clans now gain Combat XP for fighting, which increases their max Morale.	氏族参加战斗会获得战斗经验，提升士气上限。
+Adding an Apprentice to a Pasture or a Stable will now increase its unspent Livestock stockpile by 25%.	向牧场或马厩增派学徒，现在会使其中尚未使用的牲畜存量增加25%。
+Finished new 'Apprentices' system, which allows a second Clan to be added to Structures to reduce their exhaustion rate.	完成新学徒系统。可以向建筑派驻第二个氏族，以减缓资源耗尽。
+Food Deposits are now more common but less productive.	食物资源点更加常见，但单个资源点的产量降低。
+Increased the level requirements of all Professions (except for those available on turn 1).	提高所有职业的等级要求，首回合即可训练的职业除外。
+Bumped min research turns back up from 4 to 5 to weaken the Lorekeeper's early game impact.	最短研究时间从4回合调回5回合，减弱传承守护者在前期的影响。
+Increased buy cost of refined Resources (e.g. Alcohol, Cloth) and reduced the sell cost of a basic Resources.	提高酒、布料等加工资源的买价，降低基础资源的卖价。
+Structures now become fully exhausted and are automatically abandoned the third time they degrade.	建筑第三次退化时会彻底耗尽资源并自动废弃。
+Increased amount of Fame produced by the Feast Master from 10 to 20.	宴会大师产出的声望从10点增至20点。
+Increased amount of Stone and Coal placed in the world.	增加地图上石料和煤的数量。
+Tillers now increase Grain from Farms by 50% (-5% per additional Tiller), instead of giving a flat +20 per.	耕作者改为使农场谷物产量提高50%，每多一名耕作者，加成降低5个百分点。此前每名固定增加20份产量。
+Fixed bug where AI wouldn't pursue Goody Huts near its starting location after loading a save file.	修复读档后电脑对手不再前往起始位置附近奖励小屋的问题。
+Removed Skirmisher Unit (it wasn't particularly exciting and I'm not sure we have the art budget for it anyways).	移除散兵单位。它的玩法不够突出，美术预算也未必足够。
+Renamed several Units.	调整若干单位的名称。
+Decreased the amount of Timber needed by the Artisan to create Fame from 2 to 1.	工匠生产声望所需的木材从2份降至1份。
+Greatly enhanced the debug command console.	大幅增强调试命令控制台的功能。
+Added Settings.xml option to completely disable audio. Setting this to TRUE may be a temporary fix for startup crashes when playing on Mac or Linux.	在 Settings.xml 中新增彻底关闭音频的选项。设为 TRUE 或可暂时绕过 Mac 或 Linux 版的启动崩溃。
+Improved formatting of Settings.xml and moved it to its own folder (so that it's easier to find). NOTE: THIS CHANGE MEANS YOUR OLD SETTINGS FILE WILL NO LONGER BE USED.	整理 Settings.xml 的排版，并将其移入单独的文件夹，方便查找。请注意，这项改动意味着原来的设置文件不再生效。
+Reduced research minimum turns from 5 to 4. This allows an early Lorekeeper to help out even when you're researching tier 1 techs.	最短研究时间从5回合缩短至4回合，使早期训练的传承守护者在研究一阶科技时也能发挥作用。
+Added new weather system, including rainstorms. Never again will the top 25% of the map be encased in a massive blizzard for half the year!	加入包括暴雨在内的新天气系统。地图北部四分之一的区域不会再一年有半年都笼罩在同一场大暴风雪中！
+Added Techs which increase the movement rate of your Settlement and Civilians, and allows them to ignore the move cost of rough terrain.	加入可提高聚落和平民移动速度的科技，并使其可以忽略崎岖地形的额外移动消耗。
+Added "Discipline" Sub-Tech (to the Warrior Tech), which increases the Power of Scouts from 1 to 3.	在战士科技下加入“纪律”子科技，可将斥候的战斗力从1提高到3。
+Trading Posts can now only be built on a river junction, or a river tile next to water.	贸易站现在只能建在河流交汇处，或紧邻水域的河流地块上。
+Reduced clustering of non-Wheat sources of Food.	减少小麦以外的食物资源点扎堆出现的情况。
+Healing a Clan now costs as many Weapons as were originally required to train it, plus 3 Cloth (instead of 5).	治疗氏族现在要消耗与最初训练时等量的武器，另加3份布料，此前为5份布料。
+Greatly reduced amount of Timber provided by Logging Camps, and reduced Timber costs slightly.	大幅降低伐木营地的木材产量，同时略微下调各项木材费用。
+Resource stockpile now shows one decimal place for per-turn production/consumption.	资源储备面板中的每回合产量和消耗量现在保留一位小数。
+Clans now automatically resume working when retrained.	氏族转训完成后会自动恢复工作。
+Fixed bug where a Clan's Level in a Discipline could go above 10.	修复氏族的学科等级可以超过10级的问题。
+Added 'Group Game' feature.	新增团体对局功能。
+Seasons now vary in more predictable ways. Notifications will now appear when unusual weather is approaching.	季节变化现在更有规律，异常天气来临前会收到通知。
+Adjusted seasons such that nearly all of the map is cold for at least a couple months.	调整季节分布，使地图上几乎所有区域每年至少有两个月天气寒冷。
+Rewrote Bandit logic, such that their behaviors are now more distinct in different Moods.	重写强盗行为逻辑，使其在不同心情下的行为差异更明显。
+Bandit aggressiveness now ramps up more gradually.	强盗的攻击性现在会更加逐步地增强。
+Fixed a really nasty, frequent crash in the Operational AI where it wasn't saving/loading correctly, resulting in it holding onto corrupted data that would eventually result in a crash.	修复自动行动逻辑频繁崩溃的问题。此前其状态在存档和读档时未正确保存、恢复，残留的损坏数据最终会引发崩溃。
+Fixed crash when a Supply Wagon was selected (which could happen automatically after popping one from a Goody Hut).	修复选中补给车时游戏崩溃的问题。从奖励小屋获得补给车后，自动选中也可能触发此问题。
+Fixed crash related to an ongoing feud where one of the Clans dies.	修复世仇尚未解决时其中一方氏族死亡引发的崩溃。
+Can now disable camera screen edge scrolling in Settings.xml.	现在可在 Settings.xml 中关闭鼠标移到屏幕边缘时的镜头滚动。
+Can no longer capture civilians or enter tiles with enemies armies with Clans that are unable to attack.	无法攻击的氏族现在也无法俘获平民或进入敌军所在的地块。
+Tweaked descriptions for the Watchman/Watchtower and Magistrate/Great Hall to include the exact amount they increase Border radius by.	更新守望者与瞭望塔、行政官与大厅的说明，列明它们使边界半径增加的确切格数。
+Clans can no longer leave the Settlement while being retrained in a new profession, resulting in a 'phantom' Clan which breaks the game in various ways.	氏族在转训新职业期间无法离开聚落。此前离开会产生一个状态异常的“幽灵”氏族，引发多种故障。
+Nearby Mountains are now 'hinted' (like Resource Deposits or Goody Huts near your starting location) before they become fully visible.	附近山脉完全进入视野前，地图上现在也会显示位置线索，和起始位置附近的矿藏或奖励小屋一样。
+A Vigorous Clan will no longer Desire a Settled Profession.	具有“精力充沛”特性的氏族不再向往定居职业。
+Fixed bug where demolishing a Structure and rebuilding it would reset the 'depletion count' back to 0, allowing it to be fully productive again.	修复拆除建筑再重建会使耗尽次数重置为零、重新获得全部产量的问题。
+Fixed bug where immobilized Clans/Settlements could still move along a pre-existing path.	修复无法移动的氏族或聚落仍能沿先前规划的路线移动的问题。
+Fixed bug where packed up Settlement wouldn't draw in the right place when moving.	修复收拢后的聚落在移动时绘制位置不正确的问题。
+Camera zooming in or out is now 'smooth'. You can also hold down Page Up or Page Down to zoom now, instead of needing to press it repeatedly.	镜头现在会平滑缩放。按住 Page Up 或 Page Down 即可连续缩放，无须反复按键。
+Fixed bug where you could click the {Build Structure X} button twice, which would later result in a crash.	修复建造某座建筑的按钮可以连续点击两次、随后引发崩溃的问题。
+References to "Warrior Professions" changed to "Military Professions".	将“战士职业”统一更名为“军事职业”。
+Can now open the Caravan Screen with F3 even on turns when it isn't available (in order to check the prices, as the buttons won't do anything).	即使本回合没有商队，也可按 F3 打开商队界面查看价格，此时无法交易。
+Buttons in the Research and Professions Screens no longer overlap with other UI controls when scrolled.	修复滚动研究或职业界面时，按钮与其他界面控件重叠的问题。
+Adjusted Caravan buy and sell costs of a few Resources.	调整商队中几种资源的买卖价格。
+Scout is no longer considered a 'Military' Profession.	斥候不再归为军事职业。
+Tweaked rate at which Clans arrive.	调整新氏族到来的速度。
+Food no longer clusters nearly as much, especially near starting locations.	食物资源点不再像过去那样集中，起始位置附近尤其如此。
+Fixed bug where the Minstrel didn't do anything.	修复游唱艺人的效果完全未生效的问题。
+Fixed bug where Units would suddenly stop following full moves as ordered and instead move one tile at a time.	修复单位突然不再执行已下达的整段移动命令，改为一次只走一格的问题。
+Fixed bug where a Food shortage wouldn't reduce the Morale of Military Units.	修复食物短缺未降低军事单位士气的问题。
+Fixed bug where number of turns of Food left wasn't calculated correctly.	修复剩余食物可维持回合数的计算错误。
+Red flag glow indicating an Army will take supply damage now goes away if the Army encamps.	军队扎营后，表示即将因补给不足而受损的红旗光晕会消失。
+Building a Logging Camp no longer requires Timber.	建造伐木营地不再需要木材。
+Lorekeepers now require Cloth and Bards Alcohol.	传承守护者现在需要布料，吟游诗人需要酒。
+Renamed "Discipline" to "Discipline".	学科名称调整（原文中的新旧名称均为 Discipline）。
+Fixed crash when a blizzard on a mountain would go away.	修复山地上的暴风雪消散时游戏崩溃的问题。
+Clan Card is now used in the Selected Object Panel in the lower left.	左下角的所选对象面板现在使用氏族卡片。
+Cleaned up the appearance of the Selected Object Panel for 'minor' map objects like Goody Huts and Resource Deposits.	整理选择奖励小屋、矿藏等小型地图对象时面板的布局。
+Selected Object Panel 'medals' for Clan Traits are now hidden.	所选对象面板现在隐藏表示氏族特性的徽章。
+Fixed bug where it was impossible to build Stables.	修复马厩无法建造的问题。
+Unit no longer remains 'frozen' if it moves onto a river and is then forced to retreat after being attacked.	单位移上河流后若遭攻击而被迫撤退，不再一直处于无法行动的状态。
+Can now get mouseover info for hinted objects in the fog.	现在可悬停查看迷雾中已获位置线索的对象。
+Fixed crash when a Warrior Clan that was happy and the game would try to add an invalid font character to a tooltip.	修复战士氏族心情高兴时，游戏尝试向悬浮提示添加无效字体字符而崩溃的问题。
+Game now works on Linux again.	游戏恢复在 Linux 上运行。
+Fixed crash when clicking on anything in the main menu except for the {Random World} button.	修复点击主菜单中“随机世界”以外的选项时游戏崩溃的问题。
+Fixed bug where Structures would be flipped horizontally, which was most noticeable on the placeholders with text over the top of them.	修复建筑图像左右翻转的问题，在带文字的临时图像上尤其明显。
+Game now works on Mac again.	游戏恢复在 Mac 上运行。
+Fixed crash when a player's Food production and consumption were equal, resulting in a divide by zero in the AI.	修复玩家的食物产量恰好等于消耗量时，电脑对手执行除零运算而崩溃的问题。
+Removed the old 'Stability' system from the code, which fixes crash after selecting a Roman City.	从代码中移除旧稳定度系统，修复选择罗马城市后游戏崩溃的问题。
+Added and hooked up font icons for Resources.	为资源加入字体图标并接入显示系统。
+Started integrating font icons into the game.	开始在游戏中使用字体图标。
+The file buttons in the Load Save screen now have a tooltip which says how long ago the file was created.	在读取存档界面，将鼠标停在文件按钮上可查看该存档创建于多久以前。
+Added Help Tip which tells the player it's time to migrate after their starting Farm degrades for the first time.	新增帮助提示：初始农场首次退化后，会提醒玩家该考虑迁徙了。
+Added button to the Clan Management Screen which allows you to pick which Profession you want first, and then specify the Clan to train in it.	氏族管理界面新增按钮，可以先选择要训练的职业，再指定接受训练的氏族。
+Added line to the Food Resource stockpile label tooltip to note how many turns the current stockpile would feed one's Clans if winter were to arrive the following turn.	食物储备标签的悬浮提示新增一行，说明如果下回合入冬，当前库存可供所有氏族吃多少回合。
+New Tech Tree design. The Techs match the Professions (including layout), except for 'child' Techs underneath a few Professions which give non-Profession bonuses (e.g. permanent -1 turn to survey bonus).	重新设计科技树。科技与职业在内容和布局上一一对应；少数职业下设子科技，提供职业以外的加成，例如永久缩短1回合勘查时间。
+Players now start with 20 Iron, allowing them to either start creating new Weapons or sell it to buy something else they want from the Caravan.	玩家开局时拥有20份铁，可以直接制造武器，也可以把铁卖给商队，换购所需物资。
+Added a cool little feature: it is now possible to rename Clans!	现在可以为氏族改名了！
+Instead of requiring Techs, Professions must themselves be researched.	现在直接研究职业本身，取代先研究相应科技再解锁职业的做法。
+Added Notification and improved UI explaining Deposit depletion and Structure degradation.	新增通知并改进界面，说明矿藏耗尽和建筑退化的情况。
+Reduced cost of healing a Clan to 5 Cloth and 0 Weapons (from 10 Cloth and the same number of Weapons as it took to train the Clan in its Profession).	治疗氏族的费用降为5份布料，无须武器。此前需10份布料，加上训练该氏族当前职业时所需的等量武器。
+Iron Mines now produce 4 Iron (used to be 3), and Blacksmiths now need 3 Iron to make a Weapon (used to be 4).	铁矿场的铁产量从3份增至4份，铁匠制造一份武器所需的铁从4份降至3份。
+Fixed a bug where vision wouldn't be properly transferred from the Player to the Tiles after loading a save. This should HOPEFULLY take care of all remaining 'AI adding a Goody Hut a second time' error messages.	修复读档后玩家的视野信息未正确恢复到各地块上的问题。希望这能解决剩余的“电脑对手重复添加奖励小屋”报错。
+Fixed a "Assigning Goody that's been popped" error that was caused by another player popping a Goody before we had anyone to assign it to.	修复“正在分配已触发的奖励小屋”报错。此前，在我方还未指派单位前，奖励小屋可能已经被其他玩家触发。
+Fixed bug where AI Units wouldn't Encamp if they were trapped in a blizzard.	修复电脑控制的单位受困于暴风雪时不扎营的问题。
+Fixed bug where any Structure which was on the map at the start wouldn't have a resident (afflicting the Neutrals and Romans).	修复开局时地图上已有的建筑没有驻守氏族的问题，中立和罗马建筑受到影响。
+Fixed bug where movement range overlay would still be visible even after unpacking one's Settlement.	修复聚落展开后，移动范围仍然高亮的问题。
+Probable fix for "Goody already added to list" error message that would sometimes appear after popping a Goody Hut which reveals others nearby.	尝试修复触发一座奖励小屋、获知附近其他小屋位置后，偶尔出现“奖励小屋已在列表中”的报错。
+Fixed some minor text formatting bugs.	修正几处文字排版问题。
+Fixed bug where an empty Battle Forecast would be visible for a split second when first starting a game.	修复开局时空白的战斗预测面板会短暂闪现的问题。
+Units now remain facing in the last direction they moved.	单位现在会保持朝向上次移动的方向。
+Notifications now appear in the upper-left corner.	通知改在屏幕左上角显示。
+New fonts.	更换字体。
+Terrain now draws over the paper fog, instead of vice versa.	调整地形与纸面迷雾的绘制顺序，现在地形显示在迷雾上方。
+Can now load Settlements onto Galleys and transport them around.	现在可以把聚落装上桨帆船，通过水路迁移。
+Ctrl-S now brings up a popup where you can come up with a specific name for the save file to create.	按 Ctrl+S 会打开保存弹窗，可自行输入存档文件名。
+Added the 'Archer', which is now the military unit you can train at the start of the game. The next tier is the 'Warrior', the final late-game tier the 'Infantry'.	新增弓箭手，作为开局即可训练的军事单位。下一阶为战士，后期最高阶为步兵。
+Beaches are now constructed in pieces to allow for more variety.	海滩改用分块拼接生成，使外观更丰富。
+Hooked up placeholder Clan Portraits.	接入临时氏族肖像。
+Added correct art for Happiness Level icons.	为各幸福等级换上正确的图标。
+Hooked up placeholder art for Clan Traits.	接入氏族特性的临时图像。
+Made a few structures to summaries provided by the Battle Forecast.	调整战斗预测中的几处摘要。
+Structures no longer require Knowledge to build. This means if you somehow get ahold of an advanced Unit before you're 'supposed to' (e.g. from a Goody Hut) you can now use it right away.	建造建筑不再需要知识。若提前从奖励小屋等途径获得高级单位，现在可以立刻使用其建造能力。
+Fixed bug where Armies wouldn't retreat.	修复军队不会撤退的问题。
+AI can now prioritize taking out Bandit Camps that are really close to its capital.	电脑对手现在可以优先清除离首都很近的强盗营地。
+Turned the Help Tip system back on and updated its advice to properly reflect the game's current mechanics.	重新启用帮助提示系统，并按当前游戏机制更新提示内容。
+Switched the colors of the Rigor (red) and Animal Handling (blue) Disciplines.	互换两个学科的颜色：严训为红色，动物驯养为蓝色。
+Reverted back to the previous design for how Structures are built, removing the Builder in the process.	建筑的建造方式恢复为此前的设计，同时移除建造者单位。
+Clans are now shown as 'cards', which lay out information in a much cleaner way.	氏族现在以卡片显示，各项信息更容易辨认。
+Clans with Discipline leanings for Agriculture, Metalworking and Communication no longer ever Desire an Active Profession (as none exist any more).	倾向农业、金属加工或交流学科的氏族不再向往出动型职业，因为这些学科中已无此类职业。
+Increased amount of Cloth for sale at the Caravan from 5 to 10.	商队出售的布料从5份增至10份。
+Accumulation of Fame and Knowledge now stop if a player runs out of Food.	玩家耗尽食物时，声望和知识也会停止积累。
+Fixed a bug where blizzards could derail the AI's ability to pick a spot to migrate, resulting in the appearance of the "Couldn't Migrate" error message.	修复暴风雪干扰电脑对手选择迁徙地点并触发“无法迁徙”报错的问题。
+Fixed rare bug where game would get stuck in an infinite loop if a player's starting location was placed in a Zone that was almost entirely Hills, which would make it impossible to ever find a valid tile to place the Wheat everyone starts...	修复一个罕见的死循环：若玩家的起始区域几乎全是丘陵，游戏可能始终找不到有效地块，无法放置每位玩家开局都有的小麦……
+Fixed bug where Exploration AI could assign a Goody Hut more than once - hinted tiles weren't being accounted for when Goodies were added during new game init.	修复自动探索逻辑重复分配奖励小屋的问题。此前新游戏初始化并添加小屋时，没有计入已获位置线索的地块。
+Added Battle Forecast.	新增战斗预测。
+Fixed crash when Neutral Logging Camp would deplete and be abandoned. The game was trying to return the Resident to the player's capital, but the Neutrals don't have one.	修复中立伐木营地耗尽并废弃时的崩溃。游戏曾尝试把驻守氏族送回首都，但中立势力没有首都。
+Caravan Screen now remembers which level of complexity the player last set it to, even between games.	商队界面现在会记住玩家上次选用的详细程度，新开对局也会沿用。
+The tooltip for the "Pillage" option after capturing a Bandit Camp no longer refers to the effects on the "Settlement", as although the Camp is TECHNICALLY a Settlement pillaging it simply destroys it.	占领强盗营地后，“劫掠”选项的提示不再说明对聚落的影响。营地虽然在程序中属于聚落，但遭劫掠后会直接被摧毁。
+Added label detailing Resource production and consumption to the Selected Object Panel.	所选对象面板新增标签，列出资源的产量和消耗。
+Training a Clan in a new Profession now refunds half of the Resources spent training it in its previous Profession.	将氏族转训为新职业时，现在会返还上次职业训练所耗资源的一半。
+Healing a Clan now costs 10 Cloth and the number of Weapons originally spent training it. This will eventually be a better trade-off when Clans level up and get stronger with combat experience.	治疗氏族现在需要10份布料，以及与最初训练时等量的武器。今后氏族能靠战斗经验升级变强，保留并治疗老兵就更值得权衡。
+Tweaked Resource production of various Structures so that they don't go into decimal values as quickly when they deplete and their output is halved.	微调多种建筑的资源产量，使其退化、产量减半后不至于过早出现小数。
+Can no longer Abandon a Structure while it is still Occupied.	建筑仍处于占领期时不能将其废弃。
+Structures now properly turn into Wreckage when abandoned.	废弃的建筑现在会正确变为残骸。
+Fixed assert in pathfinder caused by AI Migration Mgr mixing up logic for the hypothetical pathfinder and what the Capital was capable of right at that moment.	修复电脑对手的迁徙管理器混淆假设路线与首都当下实际可走路线，导致寻路时触发断言的问题。
+Fixed bug where Clans created with a particular Profession could have their Discipline overridden to something else by their Traits (e.g. a Farmer with a Discipline of 'Rigor').	修复自带职业的氏族可能因特性而被改派到不相符学科的问题，例如农民被分到严训学科。
+Fixed phrasing of the Clan Desires to switch to an Active or Settled Professions to reflect that Farmer, Laborer, Trader, etc. are now all considered Settled Professions.	调整氏族希望改任出动型或定居职业时的愿望措辞。农民、劳工、商人等现在均归为定居职业。
+Renamed "Alerts" to "Notifications". It's more of a mouthful, but hell, its a term everyone is familiar with thanks to smartphones.	将“警报”更名为“通知”。虽然英文稍长，但有智能手机的人都熟悉这个说法。
+Pasture art now changes if on top of a special resource type (e.g. Aurochs instead of Cattle).	牧场建在特殊资源上时会改变外观，例如用原牛的图像取代普通牛。
+Rewrote the way the supply/movement flag glow is managed. This will likely fix a number of random, hard-to-reproduce crashes.	重写补给与移动状态旗帜光晕的管理逻辑，预计能修复若干随机且难以复现的崩溃。
+Fix for probable load crash that would result when a Clan's "feuding partner" was killed.	尝试修复氏族的世仇对家已经死亡时可能发生的读档崩溃。
+The height of the main World Screen Info Panel (in the upper right) now changes if the height of the user's window is 768 pixels or fewer.	窗口高度为768像素或更低时，世界地图右上角主信息面板会自动调整高度。
+AI can now attack vulnerable enemies nearby.	电脑对手现在会攻击附近防御薄弱的敌人。
+Automoves will now execute immediately once all blocking Notifications are dealt with, instead of when the turn ends (giving you no opportunity to, say, tell someone to build something after finishing a queued path).	处理完所有阻止结束回合的通知后，单位会立即执行自动移动。此前要等回合结束才移动，单位走完预定路线后，玩家已经没有机会在本回合下达建造等新命令。
+It now costs Alcohol to add an Apprentice to a Structure.	向建筑指派学徒现在需要消耗酒。
+Logging Camps and Pastures now take 2 turns to build, Farms 3 turns, and Mines 4 turns.	伐木营地和牧场的建造时间为2回合，农场为3回合，矿场为4回合。
+Animal Herds inside a player's Borders when a game starts are no longer shrouded.	开局时，玩家边界内的畜群不再处于未识别状态。
+All Deposits are now visible (but still shrouded) when a game starts.	现在开局就能看到所有矿藏的位置，但具体内容仍需识别。
+Flax now appears in clusters instead of completely spread out.	亚麻现在成片分布，此前则完全分散。
+Added new Resource Deposits: Deer, Pigs, Orchards, Berries, Beehives.	新增鹿群、猪群、果园、浆果和蜂巢等资源点。
+Added new Resources: Tools, Pigs, Fruit, Honey, Barley, Stone Blocks and Steel Tools/Weapons/Armor.	新增工具、猪、水果、蜂蜜、大麦、石块，以及钢制工具、武器和护甲。
+Apprentices now increase a Structure's output, instead of lowering its depletion rate.	学徒改为提高建筑产量，此前的作用是减缓资源耗尽。
+Updated the Research costs of Professions. Like Fame, it now generally ramps up much more quickly.	调整职业研究费用。和声望一样，所需数值现在通常会更快增长。
+Fixed bug where a Clan would continue on a path if it started building something.	修复氏族开始建造后仍会沿原定路线移动的问题。
+Fixed bug where a 'shortage warning' would appear if you spent all of your Treasure at a Caravan.	修复在商队花光财宝后误报短缺警告的问题。
+Fixed bug where Resource Stockpile Labels wouldn't update until the turn after a Structure degraded.	修复建筑退化后，资源储备标签迟至下一回合才更新的问题。
+Fixed bug where Scouts counted towards the number of Units available to besiege an enemy.	修复计算可参与围攻的单位数量时误将斥候计入的问题。
+Fixed bug where Notification Summary would remain in the same spot even after the Notification itself slid up to take the place of another one that was dismissed.	修复关闭一条通知后，另一条通知上移填补空位，其摘要却仍留在原处的问题。
+Fixed bug where after loading a save a Unit which had a queued path would stop after 1 tile.	修复读档后，已规划路线的单位只走一格就停下的问题。
+Fixed bug where Logging Camps would be abandoned as soon as ANY of their Forest tiles was empty (instead of all of them).	修复伐木营地周围任一森林地块耗尽就被废弃的问题。现在要等所有可用森林耗尽才会废弃。
+Fixed bug where it was possible to add Apprentices to Structures owned by other players (!).	修复可以向其他玩家的建筑指派学徒的问题。
+An autosave is now created at the end of every turn (but overwritten each time).	现在每回合结束时都会自动存档，新存档会覆盖上一次的自动存档。
+Hooked up new (placeholder) art for Bandits.	为强盗换上新的临时图像。
+Can now change Settings.xml to automatically have one's Settlement start unpacked at the start of a game.	现在可以修改 Settings.xml，让聚落在开局时自动展开。
+Names in the Selected Object Panel in the lower-right corner of the World Screen now split into multiple lines more sensibly.	世界地图右下角所选对象面板中的名称现在能更合理地分行显示。
+"Sparse Forest" is now called "Brush" and "Dense Forest" is now simply called "Forest".	“疏林”更名为“灌木丛”，“密林”简化为“森林”。
+"Wealth" is now called "Treasure".	“财富”更名为“财宝”。
+Renamed "Field" (back) to "Discipline".	将“领域”的名称改回“学科”。
+Food is now stored as turns instead of a spendable quantity.	食物现在按可维持的回合数储存，此前则以可供支用的数量计量。
+Greatly increased both the frequency and the depletion rate of Wheat.	大幅提高小麦的出现频率，同时加快其耗尽速度。
+Fixed crash when a Structure would deplete for the third time, be killed, then added to a list to have a Notification created for it.	修复建筑第三次耗尽资源被移除后，又被加入通知创建列表，引发游戏崩溃的问题。
+Fixed crash when adding an apprentice to an structure on a tile that also contains the settlement.	修复向与聚落同处一格的建筑指派学徒时游戏崩溃的问题。
+Changed Apprentice depletion reduction from -50% to -33%. DOUBLING the time was just too much!	学徒对资源消耗速度的减幅从50%降至33%。让资源能多用整整一倍，效果实在太强了！
+Probable fix for crash after capturing a civilian from the Bandits. The Bandits still thought the Unit was theirs, and would try to do something with it.	尝试修复从强盗手中俘获平民后游戏崩溃的问题。强盗仍将这个单位视为己方单位，并试图向其下令。
+Fixed crash when a clan became upset again, after the player grants its desire, then ungrants it	修复玩家先满足氏族愿望又撤销决定，导致氏族再次不满时发生的崩溃。
+Fixed crash when a Councilor with 'Profiteer of Peasants' was automatically removed from the Council.	修复拥有“盘剥农民”特性的议员被自动移出议会时发生的崩溃。
+The "Visit Caravan" blocking Notification is now automatically dismissed after viewing the Caravan screen, regardless of how you got there (previously you'd have to do so THROUGH the Notification for it to go away).	查看商队界面后，“拜访商队”通知会自动关闭，不再阻止结束回合。以前必须从通知本身打开商队界面才能消除它。
+Replaced the {x} close buttons in the top-right corners of screens with a text button placed in the bottom-right corner where it's more accessible (also added an option to Settings.xml to switch back, for those who prefer the way it was).	将界面右上角的关闭叉号改成右下角更容易点击的文字按钮。喜欢原布局的玩家可在 Settings.xml 中切换回去。
+Screens now always fit within the window regardless of resolution.	各界面现在都能完整显示在窗口内，不受分辨率影响。
+End Turn button can no longer be pushed off of the bottom edge of the screen due to the length of the Resource list.	资源列表再长，也不会把结束回合按钮挤出屏幕底部。
+Floating Text for end-of-turn Resource production and consumption now consolidated (in other words, you won't see five +2 Wealth in a row any more).	合并显示回合结束时资源生产和消耗的浮动文字，例如不会再连续出现五条“财富+2”。
+Tribe and Tech Screens now fit better in smaller screens.	调整部落和科技界面，使其更适合小屏幕。
+Disabled "Luminaries" Help Tip, as it hasn't been relevant for over six months now!	关闭“杰出人物”帮助提示，这项说明已经有半年多不适用于当前玩法了！
+Tile Mouseover info panel now disappears when cursor is over the UI.	当光标移到界面控件上时，地块悬浮信息面板会隐藏。
+Can no longer buy or sell Food at the Caravan. We'll probably bring it back soon once we've tried out the new Food system and the economy is fully settled.	商队暂时停止买卖食物。等新食物系统经过测试、经济机制稳定后，可能会恢复交易。
+Updated the Resource List panel so that Fame is now shown only as the number of turns until a new Clan arrives, and Food has a separator between it and the other Resources.	调整资源列表面板。声望现在只显示为距离下一个氏族到来的剩余回合数，食物与其他资源之间也加入了分隔线。
+Rewrote the logic for how Clan names are assigned, which should clean up the various errors people have been noticing. The game now creates a randomized, ordered list of Clan names at the start which are given out to Clans as needed.	重写氏族命名逻辑，以解决玩家遇到的各种命名错误。现在会在开局时生成一份随机排序的氏族名称列表，并按需依次分配。
+Added logic to hide accurate movement range overlay info on tiles you've never seen before.	移动范围叠加层不再泄露从未探索的地块上的准确移动信息。
+Wreckage is now cleared when you build another Structure on top of it.	在残骸上建造新建筑时会清除原有残骸。
+Various tweaks to the placement of Deposits, how many are visible at the start of the game, etc.	调整矿藏分布、开局时可见的矿藏数量等设置。
+Reduced number of turns needed to build Farms and Supply Depots from 5 to 2, and all other Structures from 5 to 4.	农场和补给站的建造时间从5回合缩短至2回合，其他建筑从5回合缩短至4回合。
+Decreased sell cost of Alcohol and Cloth but increased cost requirements.	降低酒和布料的卖价，同时提高需要消耗这些资源时的费用。
+Reduced amount of Wool produced by the Shearer from 0.25x to 0.1x.	剪羊毛工的羊毛产出倍率从0.25降至0.1。
+Councilors no longer have any effect when Unhappy.	议员处于不满状态时，其效果不再生效。
+Fixed bug where Bandit AI would randomly re-assign Camp defenders, resulting in the RNG seed being shifted by ~10 every time you loaded the game.	修复强盗的自动行动逻辑在读档时随机重新指派营地守军的问题。此前每次读档都会使随机数序列偏移约10步。
+Fixed bug where Clans 'on strike' would still reduce Resource Spoilage (e.g. Harvester) and the Resource conversion rate of other Clans (e.g. Overseer of {x} Council Traits).	修复罢工的氏族仍能减少资源腐坏（例如收获者），或降低其他氏族资源转化率（例如某些监工类议会特性）的问题。
+Fixed 'building path to same tile' error message when the Bandits would check to see if they should assign a Camp-less Unit to a Camp which it coincidentally happened to be sharing a tile with.	修复强盗为没有归属营地的单位分配营地时，若单位恰好已在该营地所在的地块上，就会报出“尝试寻路到当前地块”的错误。
+The Commands assigned to a Major AI player's Units are now cleared after that player has lost his Settlement. This prevents gameplay logic (e.g. pathing) from continuing to run after the AI logic had been turned off. This, in turn, fixes ...	主要电脑阵营失去聚落后，其单位的命令会被清除。这样，电脑决策停止后，寻路等行动逻辑也会随之停止，进而修复……
+Fixed some bugs with the calculation of starvation/bankruptcy.	修正饥荒和破产判定中的几处计算错误。
+Fixed bug where it was possible to Unpack your Settlement when it was out of moves by using the button in the Tribe Screen.	修复聚落用完移动点数后，仍能通过部落界面上的按钮展开聚落的问题。
+Fixed bug where it was possible to build two Structures on the same tile at one time.	修复同一地块上可以同时建造两座建筑的问题。
+Fixed bug where caravan cost modifiers weren't being applied.	修复商队交易费用未计入修正值的问题。
+Fixed bug where it was possible to START building two Logging Camps next to one another but not FINISH one of them.	修复可以在相邻地块上同时开工建造两座伐木营地，却有一座无法完工的问题。
+Wreckage in the fog now uses the normal Wreckage art as a placeholder, instead of showing up as "ERROR".	迷雾中的残骸暂时使用普通残骸图像，此前会显示“ERROR”。
+Added a basic Scoring system to the game.	新增基础计分系统。
+Fixed crash when selecting a Structure belonging to another player.	修复选择其他玩家的建筑时游戏崩溃的问题。
+AI Leaders now pay attention and respond to the Human breaking promises to not intrude.	如果玩家违背不侵入领地的承诺，电脑领袖现在会察觉并作出回应。
+AI Leader 'first greeting segue' now has two variants based on how long the Leader has known the Human.	电脑领袖在初次问候后转入正题的台词有了两种版本，取决于领袖与玩家相识的时间。
+If an AI Leader says something to the Human the same turn they meet the 'You Met {x}' Notification is now automatically dismissed when activated, instead of unnecessarily taking the Human (back) to the diplo screen.	若电脑领袖已在相遇当回合与玩家交谈，点击相遇通知就会将它关闭，避免把玩家再次带回外交界面。
+Can now add 'sticky notes' directly to a Clan by right-clicking on its card.	右键点击氏族卡片即可直接给该氏族添加便签。
+Right-clicking a Tech now adds or removes it from the research queue.	右键点击科技即可将它加入或移出研究队列。
+Added 'Forage Safely' Command, which tells a Clan to Forage on turns when it has enough supply, encamp on turns when it doesn't.	新增“安全采集”命令。氏族在补给充足的回合采集，补给不足的回合扎营。
+Added 'Encamp Until Spring' Command, which... well, does exactly what you think it would.	新增“扎营至春季”命令，氏族会留在营地直到春天。
+Reduced Reaper Tool cost (from 3 to 2).	训练收割者所需的工具从3份降至2份。
+Berries can now be foraged in the winter.	冬季现在也能采集浆果。
+Players now start with 20 Timber, which makes it possible to build a Food-producing Structure during year 1.	玩家开局时拥有20份木材，可以在第一年建成生产食物的建筑。
+Fixed bug where a Discipline being researched would have an "s" added to the end of its name.	修复正在研究的学科名称末尾多出字母 s 的问题。
+Deposits now have winter versions that fit the art style better	为矿藏加入更符合整体画风的冬季图像。
+Fixed v17.0 bug where I forgot to change all references to "Harvester" to "Reaper", which resulted in a crash when the unit was given out by a Goody Hut, and prevented some bonuses from applying to it (e.g. Basket Weavers).	修复 v17.0 中职业更名不完全的问题。一些地方仍将收割者称为旧名 Harvester，导致奖励小屋给予该单位时崩溃，篮匠等提供的部分加成也无法生效。
+Added in-game patch notes system... wait a sec, that's me!	新增游戏内更新日志系统……等等，说的就是我啊！
+Players are now grouped into clusters to encourage diplomatic intrigue.	各玩家的起始位置现在会成组分布，以便围绕相邻势力展开外交周旋。
+Warriors can now disguise themselves as Bandits, allowing them to attack other players without declaring war on them. The AI doesn't recognize or know how this works yet, but it should be fun to play around with!	战士可以伪装成强盗，无须宣战即可攻击其他玩家。电脑对手目前还不会识破或使用这项能力，玩家可以先试试看！
+Added input recording to allow games to be recorded and played back. Only useful for development purposes right now, but we might polish it up into something players can take advantage of as well.	加入输入录制功能，可记录并回放对局。目前主要供开发使用，以后也许会完善为面向玩家的功能。
+Game should now be fully deterministic (in other words, the same events should occur after taking the same actions, regardless of whether you've loaded from a save file or played straight through). This should make reproducing bugs from save files much easier!	游戏现在应当可以完全重现：只要采取相同行动，无论中途读档还是一口气玩到底，事件都应相同。这将大大方便利用存档复现问题。
+AI Leaders can now offer to swap pledges to keep one's distance from the other.	电脑领袖现在可以提议双方互相承诺保持距离。
+AI Leaders can now offer to swap rumored locations of Bandit Camps.	电脑领袖现在可以提议交换关于强盗营地位置的情报。
+If AI Leaders get upset with the Human they can now give him a chance to redeem himself by 'paying a fine'.	如果电脑领袖对玩家不满，现在可以给玩家缴纳罚金、弥补过失的机会。
+The 'First Greeting' Notification no longer blocks the turn, and AI Leaders now keep track of whether they've said hello to the Human that way or whether they need to do so when appearing for the first time to discuss real businsess.	初次问候通知不再阻止结束回合。电脑领袖会记住是否已经向玩家问好，以便在初次谈正事时决定是否补上问候。
+Holding down CTRL now makes the date visible.	按住 Ctrl 即可查看日期。
+Ctrl-Enter will now end the turn if no Notifications are blocking it, or if "Idle Unit" and/or "Idle Settlement" are the only ones that are.	如果没有通知阻止结束回合，或仅剩“单位闲置”和“聚落闲置”通知，按 Ctrl+Enter 即可结束回合。
+Game now recognizes when it's being launched on an ultra-high res screen and adjusts accordingly.	游戏启动时会识别超高分辨率屏幕并相应调整显示。
+The buttons in the "Choose Profession to Train SOMEONE in" screen now show the fewest number of turns it would take to Train ANY Clan in that Profession. The tooltip now also provides a full list of the training time for every Settled Clan.	先选职业再选氏族时，职业按钮现在会显示所有候选氏族中最短的训练时间。悬浮提示还会逐一列出每个定居氏族所需的回合数。
+The {G} key now toggles the grid, instead of cycling how dark it appears (you can now do this by pressing {1} instead).	G 键改为开关网格；循环调整网格深浅的操作改用数字键 1。
+When viewing the Clans Screen the Selection Panel in the lower-left corner is now hidden (except for the Command Buttons).	查看氏族界面时，左下角的选择面板会隐藏，仅保留命令按钮。
+Your Settlement is now automatically selected whenever the Clans Screen is brought up, and de-selected when it's closed.	打开氏族界面时会自动选中聚落，关闭界面时取消选中。
+Added Notification for when tiles are 'hinted' mid-turn (from a Goody Hut, trade, etc.).	在回合中通过奖励小屋、贸易等途径获得地块位置线索时，现在会收到通知。
+Border preview now uses flags instead of the janky stretched borders icon.	边界预览改用旗帜标示，取代此前拉伸变形的边界图标。
+A small number of Sheep are now consumed by Shearers to produce Wool. No more infinite Resources!	剪羊毛工生产羊毛时会消耗少量羊，不能再无限产出了！
+Bumped the level requirements of second and third-tier Professions back up to where they were a few months ago (2 to 3 and 4 to 5).	二阶和三阶职业的等级要求恢复到几个月前的数值，分别从2级升至3级、从4级升至5级。
+Increased Wood Bundler bonus from +2 to +3.	捆木工的加成从+2提高到+3。
+Players now start with fewer Tools but more Treasure.	开局时工具减少，财宝增加。
+Ships now start off docked after being built.	新造的船只会以停靠状态开始。
+Fixed bug where a "Deposit Identified" Notification would appear after constructing a Structure on a Deposit that was visible at the start of the game.	修复在开局时就已显示的矿藏上建造建筑后，又收到“已识别矿藏”通知的问题。
+Fixed crash when Clans would die while on a ship due to lack of supply.	修复氏族在船上因补给不足而死亡时游戏崩溃的问题。
+Fixed bug where the Family icons would extend far beyond the left edge of the Clan Card once you had more than a handful.	修复家庭数量较多时，家庭图标会远远伸出氏族卡片左边缘的问题。
+Fixed bug where the world screen was accepting input while another screen was up (e.g. the Clans Screen). This fixes an exploit where it was possible to end the turn while the Caravan Screen was open, and use it on subsequent turns.	修复打开氏族等其他界面时，世界地图仍然接收输入的问题。此前可在商队界面结束回合，之后几个回合仍能继续使用该商队。
+Fixed bug where a Clan's resource production bonuses or penalties (e.g. from an Upgrade) would be applied twice.	修复氏族的资源产量加成或惩罚（例如来自升级的修正）会计算两次的问题。
+Fixed bug where Clans would have their moves consumed after upgrading, but their ARMY wouldn't, which allowed them to still move that turn.	修复氏族升级后已用完移动点数，所属军队却仍保留移动点数，以致该氏族当回合还能移动的问题。
+Fixed bug where it was possible to unpack your Settlement on a Large River while it was frozen.	修复大河结冰时可以在河面展开聚落的问题。
+Fixed bug where Professions which increased the number of Apprentices Structures could have weren't increasing it by the right amount.	修复某些职业对建筑学徒容量的加成数值不正确的问题。
+Fixed bug where the cursor wouldn't change to the 'sundial' (waiting) version after clicking the Group Game button in the main menu.	修复在主菜单点击团体对局按钮后，光标未变为表示等待的日晷图案的问题。
+Fixed bug where Bandits could try to march captured civilians by enemy cities on their way home.	修复强盗押送被俘平民回营时，可能选择从敌方城市旁经过的路线的问题。
+Fixed bug where the tooltip for the {Forage} button wouldn't take bonuses into account (e.g. Wood Bundlers).	修复“采集”按钮的悬浮提示未计入捆木工等职业加成的问题。
+Fixed bug where tooltip wasn't appearing for Clan Trait Icons in the Training Screen.	修复训练界面的氏族特性图标不显示悬浮提示的问题。
+Added option to Settings.xml to have the IJKL keys move the camera around (probably not super useful for most people, but I find it handy while playtesting on my laptop on the couch!).	Settings.xml 新增用 I、J、K、L 键移动镜头的选项。对多数人也许用处不大，不过我坐在沙发上用笔记本测试时很喜欢！
+Structures are now "Constructed" instead of "Built", as the former term is more clearly associated with the term for what you're actually creating.	统一了建筑完工时的英文用词，由 Built 改为 Constructed，让动作与所造建筑更容易对应。
+Renamed the "Orchard" Deposit to "Fruit Trees" and the "Fruit Farm" Structure to "Orchard", as these names are more intuitive.	调整名称：原先名为“果园”的矿藏改称“果树”，原先的“水果农场”建筑改称“果园”。
+Fixed bug where 'turn countdown until a new Clan arrives' wasn't updating every turn.	修复新氏族到来的回合倒计时未逐回合更新的问题。
+Fixed bug where Clans would pile up in the top row of the Clans Screen and no longer fit on the screen (they'll down drop down to previous tiers if there's not enough room at the top).	修复氏族全挤在氏族界面最上排、超出屏幕的问题。上排空间不够时，卡片现在会回到下方的排位。
+Fixed crash when a Watchtower was pillaged. In the XML I forgot to change them from the default of being destroyed after getting pillaged instead of simply going offline and needing repair.	修复瞭望塔被劫掠时的崩溃。此前 XML 误用了遭劫掠后摧毁建筑的默认设置，现在瞭望塔只会停用，等待修理。
+Bumped the starting month back a couple turns so that people's first look at the game isn't the drab, cold palette.	将开局月份回拨了几个回合，让玩家初看地图时就能看到比寒季更丰富的色彩。
+Fish now work like other Animals, where larger Deposits last longer but don't produce any more.	鱼群现在与其他动物资源相同：较大的鱼群可以采收更久，每回合产量相同。
+Bandits can no longer get restless and start wandering around before turn 9.	强盗最早要到第9回合才会变得躁动并开始游荡。
+Fixed crash when unpacking Settlement.	修复展开聚落时的崩溃。
+The {Stop Working} button no longer ever appears in the Professions Screen if it wasn't opened by clicking on an actual Clan. This also resolves a bug where the game would crash if you clicked on said phantom button.	如果职业界面并非从某个具体氏族打开，就不会显示“停止工作”按钮。此前点击误显示的按钮还可能导致崩溃。
+Fixed common EoT crash when calcualting Surveyor command validity.	修复回合结束时检查勘探员命令是否可用经常引发的崩溃。
+Fixed EoT crash that would occur shortly after a Clan that had been feuding with someone died.	修复有世仇的氏族死亡后不久，在回合结束时出现的崩溃。
+Food Stockpile Label per-turn text now changes color when you're losing some to spoilage.	当库存食物因腐坏而减少时，食物储备标签的每回合变化量会改变颜色。
+Border preview now longer shows up when the Clans Screen is open.	打开氏族界面时不再显示边界预览。
+Fixed bug where all of the Clans wouldn't fit inside the Clans Screen.	修复氏族界面无法容纳全部氏族的问题。
+Fixed several bugs with ship docking.	修复船只停靠时的多个问题。
+All Builder/Forager Professions are now capable of spending 5 turns to survey an unidientified Deposit related to their field. Surveyors still work as they did before except they now only need 3 turns and can move through rough Terrain like a Scout.	所有建造类和采集类职业现在都能用5回合勘查本行相关的未识别矿藏。勘探员仍可勘查各类矿藏，耗时缩短为3回合，还能像斥候一样穿越崎岖地形。
+Fixed crash when a Neutral Structure would run out of Resources while pillaged.	修复遭劫掠的中立建筑在资源耗尽时引发的崩溃。
+Fixed end-of-turn hang when an AI player would try to move his Settlement and the game wouldn't let him because it was a civilian trapped underneath an enemy army.	修复回合结束时电脑对手试图移动被敌军压在同一地块上的聚落，导致游戏卡住的问题。聚落属于平民单位，此时无法移动。
+Fixed crash caused by the AI trying to attack someone with a Scout. What a silly AI!	修复电脑对手试图用斥候发起攻击时的崩溃。这电脑对手可真会出主意！
+Fixed crash in the Notification system when a unit (regardless of the situation?) would pop a free unit from a Goody Hut.	修复单位从奖励小屋获得免费单位时通知系统发生的崩溃，具体触发条件尚不明确。
+Fixed crash that would occur when a Forager died while Game logging was on.	修复启用游戏日志时采集类单位死亡会引发的崩溃。
+Added more details to the "path cost didn't match calculated cost" assert error message, which should hopefully help us track it down the next time someone spots it.	为“路径消耗与计算值不符”的断言报错增加细节，方便下次出现时追查原因。
+The game now highlights the tiles adjacent to an Army after clicking the Besiege button, making it clearer that the player has entered a new mode. ESC now also exits the mode.	点击“围攻”后会高亮军队相邻的地块，让玩家更容易认出已进入目标选择模式。按 Esc 即可退出。
+Fame breakdown is now back as part of the Popcap button tooltip.	人口上限按钮的悬浮提示恢复显示声望收支明细。
+Fishermen are now an Active Naval Profession. MOAR BOATZ!!1	渔夫现在是可出动的海上职业。又有船啦！
+An Army must now outnumber an enemy in order to besiege it, instead of simply needing to not be outnumbered itself.	围攻敌军现在要求己方人数严格多于敌方，此前人数持平也可以围攻。
+Horse Trainers/Breeders now CONVERT Horses into Warhorses again (more efficiently than before), instead of allowing you to create them from nothing ala Sheep->Wool.	驯马师和育马师恢复用普通马培育战马的机制，转化效率比原先更高。此前像羊产羊毛一样，生产战马不会消耗普通马。
+Swapped the position of the Watchman and Priest Profession lines, and tweaked the cost and benefits of each to be appropriate given each's new position in the tree.	互换守望者和祭司两条职业分支在职业树中的位置，并依照新位置调整各自的费用和收益。
+Foragers now produce less but also no longer degrade Deposits faster than Structures.	采集类职业的产量降低，消耗矿藏的速度也不再快于建筑。
+Can now tell Clans in Professions which convert Oil/Parchment into Knowledge/Fame to stop working.	将油或羊皮纸转化为知识或声望的职业，现在也可以接到停止工作的命令。
+Made Deer a fair bit more common.	提高鹿群的出现频率。
+Fixed bug where opening the Clans Screen manually after activating a "Choose Clan to Give Free Levels" Notification would cause it to disappear.	修复激活“选择获得免费等级的氏族”通知后，手动打开氏族界面会使该通知消失的问题。
+Fixed bug where Feast Masters reduced the amount of Stored Turns of Food by more than was expected.	修复宴会大师使库存食物的可维持回合数下降过多的问题。
+Fixed Food per turn rounding bug which would result in a "Calculated a deficit in production quantity of a {StoredInTurns} Resource" assert error.	修复每回合食物产量的舍入错误。此前会触发“按回合储存的资源产量出现短缺”的断言报错。
+Fixed Exploration AI "Adding duplicate Goody Hut" assert caused by flooded terrain being ignored by GameTile.IsEverPassable.	修复 GameTile.IsEverPassable 忽略被淹地形，导致自动探索逻辑重复添加奖励小屋并触发断言的问题。
+Fixed bug where you could get a new Clan while at the Popcap if you had enough Fame.	修复达到人口上限后，只要声望足够仍可获得新氏族的问题。
+Fixed bug where it wasn't actually possible for Supply Wagons to build Supply Depots.	修复补给车无法建造补给站的问题。
+Livestock bought from a Caravan now automatically join a Pasture if one exists. This fixes an exploit where it was possible to sell one's Livestock and then buy it back at a slightly higher price in order to 'de-link' them from the Pastur...	从商队购入的牲畜现在会自动加入已有的牧场。此前可以先卖掉牲畜，再以略高的价格买回，使其解除与牧场的关联……
+Fixed bug where Horses would be for sale at EVERY Caravan, instead of just 1/5 of the time.	修复每支商队都出售马匹的问题，原定概率为五分之一。
+Fixed bug where Deposits under Structures that started on the map would remain shrouded. This also fixes a related bug where mousing over such a tile would result in a "negative harvestable quantity" error message appearing.	修复开局时已有建筑覆盖的矿藏仍未揭示的问题。这也解决了悬停查看该地块时出现“可采收数量为负”的报错。
+Fixed bug where a Pasture would add its herd to a player's stockpile even if it was 'disabled' (outside borders, pillaged, occupied, etc.).	修复牧场已停用（例如处于境外、遭劫掠或被占领）时，仍将畜群加入玩家库存的问题。
+Fixed bug where a 'Discipline Feud' wouldn't end even after switching a Clan to something else.	修复氏族已更换学科后，由学科引发的世仇仍不结束的问题。
+Fixed bug where Gluttonous Clans were eating 10x as much Food as they were supposed to. Their Food consumption is now increased by 50% instead.	修复贪食氏族的食物消耗达到应有数值10倍的问题。其食物消耗加成现为50%。
+Fixed capitalization of some placeholder art files that would cause the Mac and Linux versions to crash.	修正部分临时美术文件名的大小写，解决由此引起的 Mac 和 Linux 版崩溃。
+Swapped the position of the World Screen's Resource Stockpile Labels and Notifications.	交换世界地图上资源储备标签与通知的位置。
+The date now appears on the World Screen when you move your mouse to the top-ish area of the screen, instead of always remaining visible (and taking up space).	将鼠标移到屏幕上部时，世界地图才显示日期，平时腾出这部分空间。
+Icons for several basic concepts like "Tile", "Turn" and "Clan" are no longer used next to the words.	“地块”“回合”“氏族”等基础概念的文字旁不再附带图标。
+The game's Professions have been completely redesigned from scratch. In general, there are now many more which tend to combo with one another. Additionally, several new Resources have been added (e.g. Tools, Honey, Pigs, Stone Blocks), and the roles of most which existed before have been changed considerably.	从头重做职业系统，大幅增加可相互配合的职业。新增工具、蜂蜜、猪和石块等资源，多数旧资源的用途也有明显变化。
+There are now several 'Foraging' Professions, which can harvest Resources while using the {Forage} Command. Foragers produce less than Structures and use up Resources faster, but are cheaper, available earlier and can work outside your borders.	新增多种采集职业，可通过“采集”命令收获资源。与建筑相比，采集者产量较低、消耗资源较快，但费用低、解锁早，还可以在境外作业。
+Clans now grow by 1 'Family' every year. Each Family eats 1 Food, resulting in the amount your tribe consumes continually increasing over time, instead of leveling off like the old design.	氏族现在每年增加一户家庭，每户消耗1份食物。部落的总食物消耗会随时间持续增长，原设计中则会逐渐趋稳。
+There is now a Clan 'Popcap' that, once reached, shuts down Fame production. An ever-growing amount of Cloth must be spent to raise the limit.	新增氏族人口上限。达到上限后会停止生产声望，提高上限所需的布料逐次增加。
+Each time a Caravan is available a few Resources are now 'on special', which increases or decreases buy/sell price/quantity.	每次商队到来时，都会有几种资源列为特价，买卖价格或可交易数量可能上升，也可能下降。
+Consolidated the Learning and Communication Disciplines into 'Discovery'.	将学习与交流两个学科合并为“探索”。
+Removed Council system. There are now so many things to do with Clans that it felt like an unwanted guest I had no interest in entertaining.	移除议会系统。氏族现在已有许多事情可做，议会显得多余。
+Added 'Notes' system, which allows you to write notes within the game that you can refer back to later. Hotkey: F5	新增笔记系统，可在游戏内记录并随时翻看。快捷键为 F5。
+Fixed crash where an enemy Army would enter a Settlement with a Clan that had received a Power bonus of some kind earlier in the game (e.g. from a goody hut).	修复敌军进入聚落时，若其中某氏族此前曾获得战斗力加成（例如来自奖励小屋），游戏就会崩溃的问题。
+Fixed bug where pillaging a Farm for Food would add something like 50 TURNS to the stockpile, instead of first converting the pillaged quantity into a reasonable number of turns.	修复劫掠农场时直接向库存添加约50回合食物的问题。现在先按掠得的食物数量换算可维持的回合数。
+Fixed bug where 'Immediately Add To Stockpile' Structures (e.g. Pastures) wouldn't provide you with anything when captured. They now provide their Resource once the Structure exits occupation.	修复占领牧场等将资源直接加入库存的建筑后得不到资源的问题。占领期结束时，这些建筑会交付资源。
+A warning now appears in the Selection Panel when an Army is unable to attack because its Morale is below 50%.	军队士气低于50%而无法攻击时，选择面板会显示警告。
+Added notifications for when research and long-term training projects are finished.	研究或长期训练完成后，现在会收到通知。
+Clan Card now has an icon when the Clan has been ordered to stop working.	氏族接到停止工作的命令后，卡片上会显示相应图标。
+Clans in the Clan Screen are now sorted by Discipline and Profession.	氏族界面现在按学科和职业为氏族排序。
+Condensed Resource Stockpile Labels by removing the name of the Resource.	资源储备标签不再重复显示资源名称，以节省空间。
+Improved resource stockpile label tooltips (especially the breakdown of how Food production is converted into Stored Turns).	改进资源储备标签的悬浮提示，尤其是将食物产量换算为库存可维持回合数的明细。
+UI now better adjusts to lower resolutions.	改进低分辨率下的界面布局。
+Updated possible Goody Hut rewards to better match the new economic system.	调整奖励小屋可能提供的奖励，使其更符合新的经济系统。
+Reduced minimum turns to research Techs from 4 to 3.	研究科技的最短时间从4回合缩至3回合。
+Players now start with 5 Treasure, allowing them to buy SOMETHING from the first Caravan.	玩家开局时拥有5份财宝，第一支商队到来时就能买些东西。
+To research Professions in a Discipline you must now first research a 1-turn 'wrapper', which, when finished, allows you to pick a Settled Clan to switch to that Discipline or give it +1 Level if already in it.	研究某学科的职业前，须先用1回合完成该学科的入门研究。完成后可选择一个定居氏族转入该学科；若已在该学科，则提升1级。
+Clan arrival rate is now very high during the first year, but slows down much more quickly (although there are several new ways to produce Fame in v16 to compensate).	第一年氏族到来得很频繁，之后到来速度会更快地下降。v16 也增加了几种生产声望的方式作为补偿。
+Some Professions now require a Clan to be 'Noble',  You can spend Oil to 'Ennoble' Clans, making it possible to train them in special Professions.	部分职业现在只向贵族氏族开放。花费油册封氏族后，就能训练这些特殊职业。
+Icons are now used EVERYWHERE. It will eventually be possible to turn them off or use ONLY them and no text.	游戏各处都加入了图标，今后计划支持关闭图标，或隐藏文字、只用图标显示。
+Reduced Food scale by 10x. Each Clan Family now consumes 0.1 instead of 1, and a Farm produces 2 Wheat instead of 20.	食物数值整体缩小到原来的十分之一。每户家庭的消耗从1降为0.1，农场的小麦产量从20降为2。
+Added system to allow Clans to be upgraded in multiple ways. Upgrades can be unlocked by training another Clan in a specific Profession, and the bonuses can be passed along to built Structures (e.g. the current Watchtower built by a Watch...	氏族现在有多种升级方式。训练其他氏族从事特定职业可解锁升级，加成还能传递给建成的建筑，例如守望者建造的瞭望塔……
+Can now spend 1 Parchment to retrain a Clan in a different Discipline (starting it at Level 2), or increase its Level by 1.	花费1份羊皮纸，可让氏族改学另一门学科并从2级开始，也可将现有学科提升1级。
+Added Game Events logging.	加入游戏事件日志。
+The random seeds which are used to build maps are now a sequence of up to 6 letters, instead of a big, long, unreadable number.	地图生成种子改为最多6个字母的组合，取代以往冗长难读的数字。
+Added 'Strategic View', where the map is zoomed out, owned tiles are highlighted, and the draw size of some map objects is greatly increased.	新增战略视图。地图会缩小，己方地块高亮，部分地图对象会放大显示。
+Added a preview of where your borders will be when you select your Settlement and mouse over nearby tiles.	选中聚落并将鼠标移至附近地块时，会预览迁移后的边界位置。
+Completely rewrote the Caravan Screen to be less of a nightmare.	全面重写商队界面，让交易操作更容易上手。
+Fixed bug where an assert error message would appear when clicking on the 'Increase Popcap' button while its tooltip was visible.	修复“提高人口上限”的悬浮提示显示期间点击按钮会触发断言报错的问题。
+The 'Training' buttons in the Clans Screen are now disabled if there are 0 Clans in your Settlement.	聚落中没有氏族时，氏族界面中的训练按钮会停用。
+Pressing CTRL will now show the number of turns left and score for a Challenge Game.	挑战对局中按 Ctrl 可查看剩余回合数和得分。
+Cannot give free Discipline Levels via Tech to Clans in the middle of being trained. This fixes exploit where it was possible for a Clan to receive a free level if being trained in a new Discipline.	正在训练的氏族不能通过科技免费获得学科等级。这修复了氏族在转训新学科时可以白得一级的问题。
+Added Challenge Game exploration scoring.	挑战对局新增探索得分。
+Made it possible to play the previous Challenge Game for fun.	现在可以重玩上一次挑战对局，供休闲游玩。
+Made a few improvements to the Challenge Game UI in the Main Menu.	改进主菜单中挑战对局的几处操作。
+Can now play a Challenge game for fun even after it's expired.	挑战过期后，仍可打开该对局自由游玩。
+Pushed back Challenge Game expiration from the next Friday (7 days) to the next Sunday (9 days).	将挑战对局的截止时间从下周五（7天后）延至下周日（9天后）。
+Fixed crash when more Clans were in the Settlement than could be displayed in the Clans Screen.	修复聚落中的氏族数量超过氏族界面的显示容量时游戏崩溃的问题。
+Fixed crash when all Clan portraits had already been used (currently 43) and an additional Clan tried to join.	修复所有氏族肖像（目前共43张）用尽后，又有新氏族加入时的崩溃。
+Added in-game infrastructure for Challenge Games (mostly visible in the main menu), which from now on will be replacing Group Games.	加入挑战对局的基础功能，主要入口在主菜单。今后挑战对局将取代团体对局。
+Sound is now enabled for the Mac & Linux versions of the game! It appears we've finally found a reliable a fix for the sinister threading crash on launch which long ago forced us to mute the game for our non-Windows friends.	Mac 和 Linux 版现在有声音了！当初迫使我们关闭非 Windows 版音效的启动线程崩溃问题，终于找到了可靠的解决办法。
+A 'New Clan Joined' Notification's icon now shows the portrait of the Clan.	“新氏族加入”通知现在使用该氏族的肖像作为图标。
+Right-clicking on an icon no longer causes the icon display mode to be cycled outside of debug mode, as some people did so on accident and had no idea what happened or how to go back to what they had before (although you can still change it via 'TextIconsMode' in Settings.xml should you be so inclined).	调试模式以外，右键点击图标不再切换图标显示方式，以免误触后无法恢复。仍可在 Settings.xml 中通过 TextIconsMode 自行调整。
+Fixed bug where Slave Infantry would appear on multiple tiles.	修复奴隶步兵同时出现在多个地块上的问题。
+Fixed bug where starting locations and Bandit Camps could be inside Roman territory.	修复玩家起始位置和强盗营地可能生成在罗马领土内的问题。
+Fixed bug where Clans could end up with the same portrait.	修复不同氏族可能使用同一张肖像的问题。
+Hooked up new art for main menu logo and application icon.	更新主菜单标志和应用程序图标。
+Fixed crash when a popup without background dimming was shown. The most noticeable manifestation of this was crashes which prevented the game from starting or when you'd pop a goody hut.	修复显示不带背景遮暗效果的弹窗时游戏崩溃的问题。此前最常见的表现是游戏无法开始，或触发奖励小屋时崩溃。
+Fixed crash where a Civilian that normally shouldn't be able to fight would be considered a valid combatant because the Clan had the 'Strong' trait (which provides +1 Power), and the game would blow up when an enemy army tried to move into the tile.	修复“强壮”特性提供的1点战斗力使原本不能作战的平民被判定为战斗单位，导致敌军进入其地块时游戏崩溃的问题。
+Fixed bug where the 'Stop Working' button in the 'Clan Profile Screen' was under the title label and couldn't be clicked.	修复氏族详情界面中“停止工作”按钮被标题遮挡而无法点击的问题。
+Fixed bug where a Trapper would start producing both Parchment and Cloth simultaneously from Foraging if they were doing so 'safely' and had automatically encamped at some point.	修复捕兽者使用安全采集命令并曾自动扎营后，会同时产出羊皮纸和布料的问题。
+Fixed bug where upgrading a Gatherer or Reaper would result in them producing more Fruit/Wheat even if they were Foraging for something else (e.g. Honey, Barley).	修复采集者或收割者升级后，即使正在采集蜂蜜、大麦等其他资源，也会额外产出水果或小麦的问题。
+Fixed bug where the Notification announcing that a Structure has run out of Resources and shut down would start with "a ".	修复建筑因资源耗尽而停产的通知开头多出英文冠词的问题。
+Trappers can now Forage for either Parchment OR Cloth (leather), adding an interesting new wrinkle to the early game.	捕兽者现在可以在采集时选择产出羊皮纸或布料（皮革），让前期多了一项取舍。
+A small colored flag now appears when a player identifies a Deposit - now you'll know when someone has their eye on 'your' stuff!	玩家识别出矿藏后，矿藏上会出现一面阵营颜色的小旗。这样就能看出谁盯上了你相中的资源！
+Fixed bug with alt-tabbing while in fullscreen and minimizing the game that would cause beaches, rivers and UI background textures to disappear. The graphics device was being lost and all render targets / shaders went with it. We now check in every Draw() to see if it's been lost and if so we recreate the graphics data.	修复全屏时按 Alt+Tab 切出或最小化游戏后，海滩、河流和界面背景纹理消失的问题。此前图形设备丢失时，渲染目标和着色器也会失效。现在每次 Draw() 都会检查设备状态，必要时重建图形数据。
+Fixed assert error message appearing when the cursor is kept over the End Turn button after clicking it.	修复点击结束回合按钮后，光标留在按钮上会触发断言报错的问题。
+Right-clicking the name of ANY object or concept now cycles the game-wide 'Text Icon Mode'. The default is pretty much identical to what everyone is used to, but it's also possible to hide all icons, show icons in front of concept names, or hide all names throughout the entire game and show only icons instead.	右键点击任意对象或概念的名称，可循环切换全局文字图标模式。默认外观与过去基本相同，也可隐藏所有图标、将图标放在概念名前，或在全游戏中只显示图标并隐藏名称。
+The Profession Tooltip now includes an 'Upgrades Unlocked' section, as before this information was contained only in the Description text (so if you hid that there was nowhere else to see that info). Right now it just contains an exact copy of the Profession description, but eventually its contents will be built dynamically.	职业悬浮提示新增“解锁的升级”一节。此前这部分信息只在职业说明中出现，隐藏说明后便无处查看。目前该节沿用职业说明，今后会动态生成内容。
+Tile tooltip now displays the owner of a Structure.	地块悬浮提示现在会标明建筑的所有者。
+Links to concepts that don't yet have a description written for them now have a purple highlight so that you can spot them ahead of time and not bother mousing over them.	尚未写好说明的概念链接改用紫色标出，在悬停前就能看出该链接没有内容可查。
+Rewrote much of the SelectionPanel class so that it looks nicer, and all of its text now properly has a red drop shadow and turns yellow when moused over (that which has a tooltip, anyways).	重写选择面板的大部分显示逻辑，调整外观。文字现在能正确显示红色阴影，带悬浮提示的文字在鼠标移入时会变黄。
+Rewrote much of the Load Save Screen to make it look nicer.	重新设计读取存档界面的大部分布局，改善外观。
+Tier 2 Professions (Blacksmith, Archer, Surveyor, etc.) now only take 1 turn to Learn instead of 2. In the past it was common to hit a pacing 'wall' around turn 15 where none of the existing Professions fit within your strategy or simply seemed like a waste (e.g. training a Hunter so you can identify a single herd of Animals), and you were just waiting for stuff to be unlocked before you could follow through on what you REALLY wanted to be doing.	铁匠、弓箭手、勘探员等二阶职业的学习时间从2回合缩短至1回合。此前到第15回合左右很容易陷入等待：现有职业不符合策略，或是为了识别一群动物而专门训练猎人，实在不划算。现在可以更早解锁真正想发展的职业。
+Basket Maker now costs 10 Timber to train instead of 5 Cloth, as this was redundant with the cost of the actual UPGRADE it allowed.	训练篮匠的费用从5份布料改为10份木材，避免训练和其解锁的升级都要消耗布料。
+Fixed bug where on-map Tile Tooltips would misbehave in various ways when a River or Road was on the tile.	修复地块上有河流或道路时，地图悬浮提示出现多种显示异常的问题。
+Fixed bug where the text color for the Caravan Screen Button turn countdown was so similar to the button itself that you couldn't actually see it.	修正商队按钮的倒计时文字颜色，此前文字与按钮底色太接近，难以辨认。
+Fixed bug where pressing the ( G ) key to turn the grid on or off wouldn't get saved to Settings.xml.	修复按 G 切换网格后，该设置没有保存到 Settings.xml 的问题。
+Fixed bug where it was possible for a Clan to be assigned mutually-exclusive Traits, e.g. popping a Digger from a Goody Hut that is then given the 'Imaginative' Trait, which knocks them out of their Discipline/Profession and leaves you with an invisible peasant trapped on the tile.	修复氏族可能获得互斥特性的问题。例如，奖励小屋给予的挖掘者若又获得“富想象”特性，就会失去学科和职业，成为困在地块上且不可见的平民。
+Fixed bug where Beehives would remain visible on top of Apiaries (this used to be intentional, as we were using the Farm art as a placeholder and it was the only way you could tell them apart).	修复蜂房建成后蜂巢图像仍叠在上面的问题。此前蜂房借用农场图像，保留蜂巢是为了让玩家区分两者。
+Fixed bug where the screen would flicker after closing one popup within a sequence which dimmed out everything in the background.	修复依次出现的多个弹窗带有背景遮暗时，关闭其中一页会造成屏幕闪烁的问题。
+Settings.xml now allows players to change the volume of various types of audio or disable the tooltip 'tap' sound completely.	现在可在 Settings.xml 中分别调节各类声音的音量，或完全关闭悬浮提示出现时的轻响。
+The 'paper' fog which obscures parts of the map you haven't seen yet is now much... fancier.	为地图上尚未探索的区域更新了纸面迷雾效果。
+Added new and improved a few existing descriptions for game objects (e.g. Terrain, Professions) and concepts.	为地形、职业等游戏对象和概念新增说明，并改进了一些已有条目。
+Greatly increased the number of Deposits placed near starting locations. The purpose behind this is to make sure there's always plenty to do in the first few turns. This was something I often felt was lacking before and usually because tr...	大幅增加起始位置附近的矿藏数量，确保开局几回合总有事可做。此前我经常觉得开局缺少事情可做，原因往往是……
+Probable fix for occasional but repeatable and unavoidable crash when opening the Caravan Screen.	尝试修复打开商队界面时偶尔遇到、且一旦出现就能稳定复现而无法绕过的崩溃。
+Removed square brackets from the patch notes text file which would confuse the new text system and result in a crash.	移除更新日志文件中的方括号，以免新文本系统误读并导致游戏崩溃。
+Added a button to the "Clan Has Joined" Screen which cycles to the next Clan, which is especially helpful on the first turn when you'd otherwise have to open and close it for each of the three Clans you start with.	在“氏族已加入”界面增加切换到下一个氏族的按钮。首回合尤其方便，查看三个初始氏族时无需反复开关界面。
+A gold tint is now applied in code to buttons which still need to be updated to the new art style so that they don't look QUITE so out of place.	为尚未换上新版美术的按钮暂时加上金色色调，让它们和其他按钮看起来更协调。
+Reduced the chance of Clans committing Crimes once more because these guys just can't seem to behave themselves. The criminal justice system in AtG is clearly dropping the ball somewhere!	再次降低氏族犯罪的概率。这些家伙总也不肯安分，我们的司法系统显然还有漏洞！
+Reduced the number of Move Points the Settlement has from 6 to 5. It just felt too big before and 5 is a much nicer, rounder number.	聚落的移动点数从6降至5。原来的移动范围有些过大，5这个数也更合适。
+It's now possible to spend a turn to switch a Clan's Discipline for free, though its starting level is now 1 instead of 2. This pretty much ensures there will always be SOMETHING useful to do on the training front, even if there isn't any Clan-Profession pairing you're terribly excited about.	现在可以用一个回合免费更换氏族的学科，新学科的起始等级从2级降为1级。即使眼下没有合适的氏族与职业组合，也可以安排有用的训练。
+Surveyors can now construct 'Paths' to speed movement through rough Terrain. Also moved Surveyors back in the Tech Tree and removed the now-redundant 'Trail Maker' Profession.	勘探员现在可以修建小径，加快在崎岖地形上的移动。勘探员在科技树中的位置相应后移，同时移除了职责重复的开路者职业。
+Fixed a handful of bugs with the Caravan Screen, including one crash after (IIRC) mousing over one of Resource buttons which hadn't had their tooltips converted over to the new system and the game really didn't like something about it. Still don't know exactly what was causing the crash, but all of that code has been replaced, so I ain't gonna worry about it too much!	修复商队界面的若干问题。其中一次崩溃似乎发生在悬停查看仍使用旧提示系统的资源按钮时。具体原因尚未查明，但相关代码已全部替换。
+Bumped the default Notification summary duration time from 10 seconds back up to 20.	通知摘要的默认显示时间从10秒恢复为20秒。
+Greatly reduced the chance of Crimes being committed. Silly random number generator...	大幅降低犯罪概率。这随机数生成器可真会捣乱……
+Fixed bug where Notifications which end up at the bottom of a big pile never had their tooltips enabled because there wasn't enough distance to slow down to the MinSpeed, which is the trigger.	修复多条通知堆叠时底部通知始终无法显示悬浮提示的问题。此前滑行距离不足，通知尚未减速至触发提示的最低速度便已停下。
+Fixed bug where the Caravan button would be hidden after the diplomacy button appeared once you met another player.	修复遇到另一名玩家后，外交按钮出现时商队按钮随之消失的问题。
+Fixed several bugs with the Professions Screen, including one where Profession Buttons wouldn't visually change when clicked, and another where 'ghost' buttons would remain visible and stuck in one place on the screen.	修复职业界面的多个问题，包括点击职业按钮时外观没有变化，以及失效的按钮残影一直停留在屏幕同一位置。
+Fixed bug where turn could get stuck on the "Clans Are Idle" Notification if the only Idle Clan was moved while a tutorial popup was up.	修复教程弹窗打开期间移动唯一闲置的氏族后，回合卡在“氏族闲置”通知上的问题。
+Fixed some bugs with the Study Screen not updating after picking Techs.	修复选择科技后研究界面有时未刷新的问题。
+Fixed inability to select a Clan to Train and associated crash.	修复无法选择要训练的氏族及其引发的崩溃。
+Updated tutorial messages to fit the current game design.	按当前玩法更新教程消息。
+Added fancy tooltip window for Terrain types.	为地形类型添加新的悬浮提示窗口。
+Tweaked some text and fixed some text key lookup errors.	调整部分文字，修复几处文本键查找错误。
+Completely revamped the user interface! Still rough and buggy, but includes a lot of cool new features like tooltips-within-tooltips and collapsible tooltip sections.	全面重做用户界面！目前还有粗糙之处和一些问题，但已支持在悬浮提示中继续查看提示，以及折叠提示中的章节。
+The Clan Traits have been completely revamped! Gone are the same uninspired twenty or so you've seen a thousand times before and taking their place are over 100 (!) brand new ones.	全面重做氏族特性！用100多项全新特性取代了以往那约20项反复出现的特性。
+Clans now make comments, the 'flavor' of which are driven by their Traits. At the moment they say stuff immediately after arriving and randomly when the Clans Screen is open. Writing dialogue for all of them is a massive task and not everything is in yet, so don't be surprised if you see empty speech bubbles for another few versions.	氏族现在会根据自身特性发言。目前会在刚到来时说话，也会在氏族界面打开期间随机发言。为所有特性撰写对话工作量很大，接下来几个版本中仍可能出现空白气泡。
+Clans with certain Traits (e.g. Greedy or Violent) can now commit 'Crimes', and when they do so all other Clans on the tile lose 1 Happiness Level. This penalty can stack if the Clan commits additional Crimes down the road. A Clan that's committed a Crime can be punished to nullify the Happiness penalty for other Clans on the tile, but doing so strips them of their Profession/Discipline, doubles their training time and permanently lowers their Happiness by 1.	有“贪婪”或“暴力”等特性的氏族现在可能犯罪。同一地块上的其他氏族都会降低1级幸福度，若再次犯罪则惩罚可叠加。惩处犯事氏族可消除其他氏族受到的幸福度惩罚，但受罚氏族会失去职业和学科，训练时间加倍，幸福度永久降低1级。
+Some Professions are now classified as 'Social', which several of the new Clan Traits speed up, slow down, or prevent training in.	部分职业现在归为社交类。某些新氏族特性可加快、减慢或完全阻止对这类职业的训练。
+The Training and Research Screens now have icons beneath the Profession buttons to give an at-a-glance idea of what the Profession provides and requires. If you don't like them you can disable them by changing <HideProfessionButtonIcons> to YES in Settings.xml.	训练和研究界面的职业按钮下方现在会用图标概括职业的收益与要求。若想隐藏图标，可在 Settings.xml 中将 HideProfessionButtonIcons 设为 YES。
+Notifications now slide in from the bottom with the summary fully extended, instead of being anchored to the right edge of the screen with the summaries sliding in from off-screen. I felt like the previous implementation for Notifications was too subtle and easy to miss... which, you know, kind of defeats the purpose!	通知现在从底部滑入，摘要从一开始就完整展开。此前通知固定在右侧，摘要从屏幕外滑入，动静太小，很容易错过提醒。
+Notifications are now also accompanied by a sound effect (although most are still placeholders).	通知现在也有音效，目前多数仍为临时音效。
+Added option to Settings.xml to disable the flash effect on the End Turn button, Clans Screen Unpack button, etc.	Settings.xml 新增选项，可关闭结束回合、氏族界面展开营地等按钮的闪烁效果。
+The Popcap Button tooltip now also includes info about when the next-next Clan will show up.	人口上限按钮的悬浮提示现在还会显示下下个氏族的预计到来时间。
+Added a subtle sound that plays when a tooltip appears after a UI control has been moused over.	将鼠标停在界面控件上并显示悬浮提示时，现在会播放一声轻响。
+If you start typing in the Save Game popup while the text field still says "Quicksave" it will now automatically erase the "Quicksave" from the front, cutting out the step of doing so manually first.	保存游戏时，如果文件名栏仍是“Quicksave”，开始输入就会自动清除默认名称，无须手动删除。
+The {Show More} button in the Training Screen now actually has an effect when you haven't researched anything yet (the Discipline 'wrapper' Techs were 'blocking' this before).	尚未研究任何科技时，训练界面的“显示更多”按钮现在也会生效。此前学科的外层科技条目会阻碍它。
+Training a Clan in foraging Professions no longer requires ANY Tools.	训练氏族从事采集类职业不再消耗工具。
+Two games played on the same map will now have 100% identical Clans, Goody Hut results, Caravan Specials and Weather - regardless of what the human player does. Additionally, many other things (e.g. Roman events, Bandit camp moods, diplomacy, and even Clan storylines/dialogue) now start off identical and will remain so for varying amounts of time based on the decisions the human player makes during the game. This should help enhance the 'story swapping' aspect of playing Group Games, as players should now have many more shared experiences in common.	使用同一张地图的两局游戏中，氏族、奖励小屋结果、商队特价和天气现在完全相同，不受玩家行动影响。罗马事件、强盗营地的心情、外交和氏族剧情对话等也会以相同状态开局，之后何时分化则取决于玩家的选择。这样，参加团体对局的玩家就有更多共同经历可供交流。
+A Clan now needs at least 1 move point remaining to enter the Settlement or become an Apprentice.	氏族至少要剩余1个移动点数才能进入聚落或成为学徒。
+Fixed bug where all but one Clan would continue surveying an identified Deposit if more than one was doing so once it was finally revealed.	修复多个氏族同时勘查同一矿藏时，矿藏已揭示却只有一个氏族停止勘查的问题。
+Fixed bug where the move cost of tiles that normally required multiple turns to enter was being calculated incorrectly for Clans that had a Property which eliminated the extra turn cost (e.g. Scouts).	修复斥候等能够免除额外回合消耗的氏族，进入通常需要多个回合才能进入的地块时，移动费用计算错误的问题。
+Fixed bug where Scouts weren't considered 'Civilian' Professions for training purposes.	修复训练时未将斥候归为平民职业的问题。
+Removed Borders from the game... Yes, you read that right! You can now only construct Structures under or adjacent to your Settlement, but once construction has started you can move your Settlement away and the Structure will continue functioning on its own forever. This allows and encourages more migration, which took a bit of a step back when Foraging Professions were given the ability to harvest Resources outside one's Borders. Additionally, Settlements now only provide Supply to adjacent tiles.	移除边界！现在只能在聚落所在或相邻地块上建造建筑，但只要已经开工，迁走聚落后建筑也能一直独立运作。这鼓励玩家再次迁徙；此前采集职业可以在境外收获资源后，迁徙的动力有所减弱。此外，聚落现在只向相邻地块提供补给。
+It is now possible to stop Identifying a Deposit midway through and pick up where you left off later without losing any progress. The removal of Borders pushed Identifying Deposits in the winter up from 'tough and possibly a bit annoying' to 'undeniably frustrating and tedious', and served as the impetus for finally biting the bullet and making this change!	识别矿藏现在可以中途暂停，之后继续时会保留进度。移除边界后，冬季识别矿藏从稍有些棘手变得过于繁琐，这促使我们终于做出这项改动。
+Deposits/Structures no longer degrade, and simply disappear once exhausted the first time. This mechanic is no longer necessary now that Borders are gone and migration is more 'free-form'.	矿藏和建筑不再逐步退化，首次耗尽时便直接消失。边界移除后迁徙更加自由，原有的退化机制也就不再必要。
+Increased Food cost ramp-up rate, but also added several new ways to deal with this challenge.	加快食物消耗的增长速度，同时新增几种应对办法。
+Reorganized the Professions Tree in order to improve pacing and balance.	重新编排职业树，调整游戏节奏与平衡。
+Can now add notes to tiles by right-clicking on them when nothing is selected.	未选中任何对象时，右键点击地块即可添加备注。
+Fixed the 'Identifying Deposit' unit animation stutter bug.	修复单位执行“识别矿藏”时动画卡顿的问题。
+Fixed bug where some Resources (e.g. Grapes and especially Olives) were far less common than intended.	修复某些资源的出现频率远低于预期的问题，尤其是橄榄，葡萄也受到了影响。
+Fixed bug where your first Clan would always have the 'Gluttonous' trait. Woops!	修复首个氏族总带有“贪食”特性的问题。
+By default, the Selection Panel Commmand buttons now order a Clan to perform the action (e.g. Foraging) when it has enough Supply and Encamp when it doesn't.	选择面板的默认命令现在会让氏族在补给充足时执行指定行动（如采集），补给不足时则扎营。
+Added hotkeys for several common Commands (e.g. Forage, Encamp, Identify Deposit), plus some hotkeys for 'advanced variants' like ordering a Clan to 'Identify Deposit Until Finished Even if Lacking Supply'.	为采集、扎营、识别矿藏等常用命令添加快捷键，部分进阶命令也有快捷键，例如“即使补给不足也继续识别矿藏，直到完成”。
+If there's at least one tile in a Clan's move radius which is below the minimum Supply threshold small green crates are now shown on the tiles which DO have enough.	如果氏族移动范围内至少有一格未达到最低补给要求，补给充足的地块上就会显示绿色小箱子。
+Tooltips for Builder Professions now note what is actually produced by the Structures they can construct, making it easier to judge their value vis-a-vis Foragers.	建造类职业的悬浮提示现在会列出其可建建筑的实际产出，便于和采集类职业比较收益。
+Upgrade buttons on the Clan Cards now flash so that they stand out more.	氏族卡片上的升级按钮现在会闪烁，方便发现。
+The Selection Panel's 'Apprentices Label' (for Structures) now flashes to help remind playesr that the mechanic, you know, exists!	选择建筑时，面板中的学徒标签会闪烁，提醒玩家可以安排学徒。
+Resource added or removed from the stockpile are now shown as floating text next to the Resource stockpile labels.	资源入库或出库时，储备标签旁会显示浮动文字。
+Lowered the default Notification summary slide speed. (If it's now too slow for your liking you can switch it back to the way it was before by setting {NotificationSlideSpeed} to 3 Settings.xml.)	降低通知摘要的默认滑动速度。若偏好原先的速度，可在 Settings.xml 中将 NotificationSlideSpeed 设为3。
+Left-clicking a Profession in the Study Screen that you can't start researching yet will now add it to the queue if its prereqs are either learned or already in the queue.	在研究界面左键点击尚不能立即研究的职业时，只要其前置条件均已学会或已排入队列，就会将该职业加入研究队列。
+The Caravan Screen Button now remains visible in the World Screen once a Caravan has shown up, and the button and tooltip now tells you when the next one will be arriving.	首支商队到来后，商队按钮会一直显示在世界地图上。按钮与悬浮提示都会告知下一支商队的抵达时间。
+The names of Noble Professions are now prefixed with the 'Noble' icon, instead of the 'Settled Profession' icon.	贵族职业名前改用贵族图标，此前使用定居职业图标。
+End Turn button now flashes.	结束回合按钮现在会闪烁。
+Can now upgrade Gatherers and Reapers with Cloth and Farmers with Tools to boost their production of Fruit and Wheat.	现在可以用布料升级采集者和收割者，用工具升级农民，提高水果和小麦产量。
+Increased the Power of Scouts and Hunters relative to other Warrior Professions (and in the process recalibrated the numbers across the board). This makes them better-suited for defensive purposes, and allows the Scout to take an extra hi...	相较其他战士职业，提高了斥候和猎人的战斗力，并相应调整了整体数值。他们现在更适合防御，斥候也可以多承受一次……
+All Professions which can Identify Deposits now do so in 4 turns. This weakens the Surveyor a bit, which is probably for the best given that it nearly always turned out to be my #1 research target. Its movement bonus combined with the fac...	所有能识别矿藏的职业现在都需4回合完成识别。这稍微削弱了勘探员；此前它几乎总是我的首选研究目标。它的移动加成，再加上……
+Increased early game Food production across the board.	全面提高前期食物产量。
+Increased base production of several tier 2+ Food-producing Structures.	提高多种二阶及以上食物生产建筑的基础产量。
+Added more variety to the Caravan Specials.	增加商队特价商品的种类。
+Greatly increased default Food conversion rate for stockpiled Animals (e.g. 1 Cow used to provide 2 Food, now each provides 5).	大幅提高库存牲畜的默认食物转化率，例如每头牛提供的食物从2份增至5份。
+Removed Nobility requirement from the 'Overseer' Professions (that allow Structures to be built from Boards).	移除监工类职业的贵族身份要求。这类职业允许使用木板建造建筑。
+Increased aggressiveness of Bandits. Reduced number of Bandit Camps placed during map generation, and spread them around more evenly. Greatly reduced spawn rate of 'Angry' Bandit Camps.	强盗更具攻击性。地图生成时会放置更少的强盗营地，分布也更均匀。“愤怒”强盗营地的生成概率大幅降低。
+Clans can now be upgraded anywhere on the map.	氏族现在可以在地图上的任何位置升级。
+Reduced Timber/Boards needed to construct Structures from 30 to 20. Since it's now much tougher to perfectly locate Logging Camps (due to the removal of Borders) there needs to be a bigger reward for doing so!	建造建筑所需的木材或木板从30份降至20份。移除边界后，伐木营地更难选到理想位置，因此也应给予更大的回报。
+Removed the Watchman Profession, as it lost its reason to exist with the removal of Borders.	移除守望者职业。取消边界后，这个职业原有的用途也随之消失。
+Fixed bug where Snow art for Large and Vast Deer Herds wasn't hooked up correctly.	修复大型和巨型鹿群的积雪图像未正确显示的问题。
+Fixed bug where if two Clans start feuding and it was the scheduled turn for the second Clan to have a storyline event Unhappiness from the feud would be applied twice.	修复两个氏族爆发世仇时，若恰逢第二个氏族原定触发剧情事件的回合，世仇带来的不满会重复计算的问题。
+Fixed bug where the 'New Turn' sound effect wouldn't always play or finish because the CPU was busy doing something else (probably creating the autosave).	修复处理器忙于其他任务（可能是自动存档）时，新回合音效有时不播放或播不完整的问题。
+Fixed bug where it was possible to queue up a Tech that was already in the queue, resulting in an assert error message appearing.	修复同一科技可以重复加入研究队列并触发断言报错的问题。
+Fixed bug where pillaging a Structure would give ~100x as much score as it was supposed to.	修复劫掠建筑所得分数约为应得数值100倍的问题。
+The selected Ressource in the Caravan Screen is now cleared whenever the screen is opened.	每次打开商队界面时，现在会清除上次选中的资源。
+Farmer, Rancher, Miner, Logger now cost 0 Tools to train (1 previously).	训练农民、牧场主、矿工和伐木工不再消耗工具，此前各需1份。
+Wool Collector, Weaponsmith now cost 0 Tools to train (3 previously).	训练羊毛采集者和武器匠不再消耗工具，此前各需3份。
+Bread Maker now costs 10 Timber to train (1 per turn previously).	训练面包师改为一次消耗10份木材，此前每回合消耗1份。
+Tinkerer now produces 2 Knowledge per turn (4 previously) and costs 10 Tools (1 per turn previously).	修补匠每回合产出的知识从4点降至2点。工具费用改为一次消耗10份，此前每回合消耗1份。
+Updated diplomacy screen for new design.	按新设计更新外交界面。
+Fixed crash resulting from there not being any 'pillaged' art file assigned to the Supply Depot Structure.	修复补给站未指定遭劫掠后的图像而引发的崩溃。
+Finished basic infrastructure for Influence, Reputation, and Leverage.	完成影响力、声望和谈判筹码的基础功能。
+Infrastructure for new Diplomacy system.	搭建新外交系统的基础框架。
+Increased research cost of Tier 2 techs from 2 Knowledge to 3.	二阶科技的研究费用从2点知识提高到3点。
+Reduced Popcap levels by 2 each (e.g. default lowered from 14 to 12).	各档人口上限均降低2，例如默认上限从14降至12。
+Increased number of Weapons for sale at Caravans (3 to 5) and increased their cost (3 to 4).	商队出售的武器数量从3增至5，单价从3涨至4。
+Lorekeeper now only provides +1 Knowledge per turn (previously +2) but no longer requires any Parchment to train (previous 5).	传承守护者每回合提供的知识从2点降至1点，训练时不再消耗原先所需的5份羊皮纸。
+Increased Wealth produced by Foraging from Gold and Gems Deposits.	在金矿和宝石矿藏上采集可获得更多财富。
+Increased Timber Forage bonus provided by Wood Bundlers from +2 to +3.	捆木工的木材采集加成从+2提高到+3。
+Reduced Fame produced by Woodcarvers from 5 to 3.	木雕师产出的声望从5点降至3点。
+Reduced Parchment cost of Discipline training.	减少学科训练所需的羊皮纸。
+Bowman now requires 7 Weapons to train (previous 5, identical to Archers).	训练弓兵现在需要7份武器，此前与弓箭手相同，均为5份。
+Bread Maker no longer requires Stone Blocks to train.	训练面包师不再需要石块。
+Coal Maker no longer requires Stone Blocks to train, and now converts 4 Timber into 2 Coal (previously 2 into 1).	训练烧炭工不再需要石块。每次加工改为消耗4份木材产出2份煤，此前为2份木材产出1份煤。
+A small number of Horses are now always available for purchase from Caravans (unless a world shortage occurs).	除非世界范围内出现短缺，商队现在一定会出售少量马匹。
+Reduced spoils of war earned from pillaging Bandit Camps and Fortresses.	减少劫掠强盗营地和要塞所得的战利品。
+Now using clean, sans-serif fonts throughout the game.	全游戏改用清晰的无衬线字体。
+Hid the 'SurveyedByPlayerFlags' which appeared next to surveyed Deposits. This was something I 'borrowed' from Imperialism's minor nation development system and was intended to show the progress of other player's surveying efforts, but I've decided it mostly just clutters up the map unnecessarily.	隐藏勘查过的矿藏旁用于标示勘查者的旗帜。这个设计借鉴了《帝国主义》的小国开发系统，原意是让玩家看到对手的勘查进度，实际却使地图显得杂乱。
+Health and Morale bars now always have a black background and a colored fill, and Health bar fill color changes based on how much damage has been taken.	生命条和士气条统一为黑底配彩色填充，生命条颜色会随受伤程度变化。
+Can now move Armies/Settlements via a Selection Panel button or hotkey (M).	现在可以点击选择面板上的按钮或按 M 移动军队和聚落。
+Added new Settings.xml option which allows the default button height to be increased from 40 to 70 pixels (mainly added so I can playtest in MS Surface tablet mode!).	在 Settings.xml 中新增选项，可将按钮默认高度从40像素提高到70像素，主要是为了方便在微软 Surface 的平板模式下测试。
+Increased duration of floating text and slowed it down (trying to time it such that it hangs around on the screen just long enough to be digested by the player, if desired). Darkened red for "negative" text (e.g. resources spent).	延长浮动文字的显示时间并减慢其移动速度，给玩家留出阅读时间。表示资源支出等负面变化的红色文字也已调深。
+Text placement tweaks based on new fonts.	按新字体微调文字位置。
+Removed parens from Not Training and Not Studying buttons.	移除“未在训练”和“未在学习”按钮文字外的括号。
+Main Menu tweaks.	微调主菜单。
+Re-enabled Group Game functionality.	重新启用团体对局功能。
+Added XML infrastructure for final diplo system.	为最终版外交系统加入 XML 基础配置。
+Framework for new tutorial tips.	搭建新版教程提示的框架。
+Tweaked speed of blizzard animation.	调整暴风雪动画的播放速度。
+Various text tweaks.	微调多处文字。
+Re-enabled old AI logic which brings Bandits back to life and opponent tribes moving and exploring again. The main effects of this will be to provide a greater military threat and increase competition for Ruins.	重新启用旧版电脑对手的决策逻辑。强盗恢复活动，对手部落也会再次移动和探索，带来更大的军事威胁，争夺遗迹的竞争也会更激烈。
+Fixed bug which prevented most map objects from spawning (doh!). Maps will now be far more populated with Resource Deposits, Bandits, etc.	修复大多数地图对象未能生成的问题。现在地图上会出现更多矿藏、强盗等内容。
+Reduced number of Clans which appear at the start of the game by a fair amount. There were more Clans showing up in the early going than anyone could really make use of, diluting their importance.	明显减少开局阶段出现的氏族数量。此前氏族来得太多，玩家难以充分利用，也削弱了每个氏族的重要性。
+Increased research cost of tier 1 Techs from 1 to 2, and reduced tier 2 Techs from 15 to 12.	一阶科技的研究费用从1提高到2，二阶科技则从15降至12。
+Greatly improved distribution of Stone Deposits.	大幅改善石料矿藏的分布。
+Decreased first and second Fortify (expand Control) costs by 5 Weapons (10 to 5 and 25 to 20).	前两次筑防扩张控制区的费用各减少5份武器，第一次从10降至5，第二次从25降至20。
+Increased Food from Goody Hut from 3 to 5.	奖励小屋提供的食物从3份增至5份。
+Fixed text bug with Peat Deposit descriptions.	修正泥炭矿藏说明中的文字错误。
+Debug tool tweaks.	微调调试工具。
+Reduced number of turns needed for a Surveyor to build a Path from 4 to 1. This is probably too few, but let's try it out and see!	勘探员修建小径所需的时间从4回合缩短至1回合。这个速度可能偏快，先试试看！
+Variety of text updates.	更新多处文字。
+Temporarily disabled Europe map until we're able to properly fix it.	暂时停用欧洲地图，待修复后恢复。
+Ensure proper execution of the AI chain. Added logging support for AI decisions.	确保电脑对手的各个处理环节按顺序执行，并为电脑决策添加日志。
+More AI logging stuff.	为电脑对手增添更多日志记录。
+Started AI serialization support.	开始为电脑对手加入序列化支持。
+Fixed AI serialization. Still needs improvements.	修复电脑决策状态的序列化问题，后续仍需改进。
+Fixed frequent crash related to the old World Diplomacy AI.	修复旧版世界自动外交逻辑频繁引发的崩溃。
+Can now 'Declare Kingdom', which causes the Settlement to become permanently immobilized and costs 25 Parchment, but provides +2 Control range and +10 Fame per turn.	现在可以宣布建国。建国消耗25份羊皮纸，聚落将永久无法移动，但控制范围增加2格，每回合声望增加10点。
+"Borders" are now back in the game, and all Structures (including Settlements) now have a default Border radius of 1. Borders are now called "Control" both in code and in-game text.	边界机制回归。所有建筑（包括聚落）的默认边界半径为1格，代码与游戏文字统一使用“控制”这一名称。
+All Structures must now be constructed within a player's Control.	所有建筑都必须在己方控制区内开工。
+Structures can now be "Fortified" by spending an increasing quantity of Weapons, allows their Control Range to be increased to a maximum of 4 tiles.	现在可以花费武器为建筑筑防，每次费用递增，最多可将控制半径扩大至4格。
+Apprentices can now only be assigned to a Structure after spending Boards in order to add "Apprentice Slots". The Resource cost of adding both an Apprentice Slot to a Structure and assigning a Clan as an Apprentice to a Structure increases by 50% each time (can be modified via XML).	先花费木板增设学徒位，才能向建筑指派学徒。每次增设学徒位或指派氏族担任学徒，对应的资源费用都会上涨50%，增长幅度可通过 XML 调整。
+Removed all level 3 and 4 Structures. There will now only be two versions of each structure: a basic Timber-based version that depletes the Resources on a tile, and a Stone Block-based upgraded version that lasts forever (WIP: currently only prototyped with Wheat Farms).	移除所有三级和四级建筑。每种建筑只保留两种：木制基础建筑会耗尽地块资源，石块建造的升级版则可持续使用。目前仍在开发，只有小麦农场完成了原型。
+Finished updating design implementation for all Structures (one Timber-based version that exhausts its Resource Deposit, plus a more advanced Stone Blocks-based version which does not).	所有建筑均已按新设计更新：木制基础版会耗尽所在矿藏，用石块建造的高级版则不会。
+Added basic conquest victory condition after capturing a Roman Capital.	新增基础征服胜利条件：攻占一座罗马首都即可获胜。
+Tutorial fully updated.	全面更新教程。
+Added new 'Game Help' Screen. Can be opened by pressing '?' or by using the new button in the upper-left corner of the screen.	新增“游戏帮助”界面。按问号键或点击屏幕左上角的新按钮即可打开。
+Brought back the Watchman Profession, which can construct Watch Towers outside of your Control.	恢复守望者职业，可在己方控制区以外建造瞭望塔。
+Added support for Resource-harvesting-but-non-depleting Stone Structures.	新增对石制建筑持续采收资源而不耗尽矿藏的支持。
+The Woodworks Structure (Logging Camp Mk. II) now requires only Stone Blocks to construct and does not deplete Forests.	木工作坊（二级伐木营地）现在只需石块即可建造，并且不会耗尽森林。
+Reduced number of Resource Deposits near starting locations, as it just felt like there were way too many.	减少起始位置附近的矿藏数量，此前分布过密。
+Added rudimentary victory screen.	新增初版胜利界面。
+Improved layout of Clans screen.	改进氏族界面的布局。
+Added tagline to main menu (mainly to help unwitting Civ players who expect a different kind of game from what AtG intends to deliver).	在主菜单加入一句游戏简介，让熟悉《文明》的玩家也能了解本作的玩法方向。
+Added new Structure Tooltip section which describes the benefits and costs of adding Apprentices to a Structure.	在建筑悬浮提示中新增一节，说明为建筑增派学徒的收益与费用。
+Increased Help Guide Tip popup text size and width.	增大帮助提示弹窗的字号，并加宽弹窗。
+"Fortifying" a Unit to give it a defensive bonus is now called "Digging In" (so as to not conflict with the new "Fortify" feature for Structures).	单位获得防御加成的命令由“筑防”更名为“挖掘战壕”，以便与建筑的新筑防功能区分。
+New AIPlugin implementation in AI2. Can switch between the new one and the old one by modifying Plugins.xml.	在 AI2 中实现新版 AIPlugin，可通过修改 Plugins.xml 切换新旧版本。
+Pressing F7 will now quit the game from the Main Menu and World Screen (for debugging purposes).	在主菜单或世界地图按 F7 现在会退出游戏，供调试使用。
+Can now modify the Control Range of a MapObject via the debug console.	现在可以通过调试控制台修改地图对象的控制范围。
+Expanding Control now makes full use of the localization and rich text formatting system. This will be utilized for all future changes to the Selection Panel (and elsewhere in the UI).	扩张控制区的界面文字已接入本地化和富文本格式系统。后续对选择面板及其他界面的修改也会使用这套系统。
+Added color override support to RichString.Append_RawTextToFormat().	为 RichString.Append_RawTextToFormat() 加入覆盖文字颜色的支持。
+When using the quickloading debug option while the quicksave is out-of-date the game will now show a popup informing you such, instead of simply aborting the game launch with no feedback.	使用调试选项快速读档时，如果快速存档版本过旧，游戏现在会弹窗说明原因。此前启动过程会直接中止，没有提示。
+Added help info to the new "CONTROL" debug console command.	为调试控制台的新命令 CONTROL 添加帮助说明。
+Added new CompositeString constructor which takes a raw string. Not super-useful in the long-run, but helpful while the text system is in transition from an older raw text-based format to the fancy new system.	新增可直接接收原始字符串的 CompositeString 构造函数。它主要用于帮助旧纯文本格式过渡到新的文本系统。
+Updated several Concept help text entries.	更新若干概念条目的帮助文字。
+Help Guide Tip popups now have the ability to link to other tips. These show up as buttons on the final popup.	帮助提示弹窗现在可以链接到其他提示，链接以按钮形式出现在最后一页。
+Added code which allows all the popups in a PopupSequence to have the same POPUP background height (previously this only worked for the popup MESSAGE background height, which doesn't really work once you start adding other stuff to the popup, e.g. follow-up buttons).	现在可以让同一 PopupSequence 中所有弹窗的背景等高。此前只能统一消息区域的背景高度，加入后续提示按钮等其他内容后就不适用。
+Clicking on a Help Tip follow-up button now activates the linked tip.	点击帮助提示中的后续按钮，现在会打开所链接的提示。
+Message Popups now accept RichStrings instead of raw strings.	消息弹窗现在接收 RichString 富文本字符串，此前只接受普通字符串。
+Added RichString constructor which accepts a StringBuilder (instead of just a raw string).	新增可接收 StringBuilder 的 RichString 构造函数，此前只接受原始字符串。
+Every Help Tip's PopupSequence object is now instantiated in HelpGuide, instead of each individual Tip.	每条帮助提示的 PopupSequence 对象改由 HelpGuide 统一创建，此前由各条提示自行创建。
+Help Screen now shows Tips in two columns so that they all fit on the screen.	帮助界面改为分两栏显示提示，使所有条目都能放进屏幕。
+Fixed bug where missing pillaged Watch Tower texture would cause the game to crash when constructed.	修复建造瞭望塔时因缺少遭劫掠状态的纹理而崩溃的问题。
+Fixed bug where the Resource cost check when allocating Apprentices would only be applied for a single Resource rather than the full list due to the check being static.	修复分配学徒时因使用静态费用检查，只核对一项资源而漏查其余费用的问题。
+It's now possible to select which faction to play (although the differentiating traits themselves aren't quite working yet).	现在可以选择扮演哪个阵营，不过用于区分阵营的特性尚未完全生效。
+Temporarily hiding the Challenge Game button until we, you know, have a new challenge available!	暂时隐藏挑战对局按钮，等新挑战准备好后再开放！
+Extended the "Treasure Hunt" challenge due date.	延后“寻宝”挑战的截止时间。
+New challenge "Treasure Hunt".	新增“寻宝”挑战。
+Fixed unavoidable crash when trying to launch the game after a fresh installation caused by the Settings.xml being corrupted and unreadable.	修复全新安装后因 Settings.xml 损坏且无法读取，导致游戏每次启动都会崩溃的问题。
+Updated the next challenge start and finish times.	更新下一次挑战的开始与结束时间。
+Fixed crash caused by missing 'Pillaged' and 'Offline' textures for the Barley Farm.	修复大麦农场缺少“遭劫掠”和“停产”状态纹理而引发的崩溃。
+New Challenge Game "Bandit Brawl".	新增挑战对局“强盗混战”。
+Pressing the spacebar now ALWAYS opens the Clans Screen. Previously, it would instead open the "New Clan Arrived" Screen if the Notification it was associated with hadn't yet been resolved.	按空格键现在一定会打开氏族界面。此前若仍有待处理的新氏族通知，空格键会改为打开“新氏族到来”界面。
+The title text for a "Resource Stockpile Tooltip" is now the plural form of the Resource's name (instead of the singular form).	资源储备悬浮提示的标题现在使用资源名称的复数形式，此前使用单数。
+Extended the current Challenge Game (Stars & Plantations) another week such that it will now end the night of January 24th.	将当前挑战“群星与种植园”延长一周，新的截止时间为1月24日晚。
+The version number can now include (but doesn't require) a third digit incremented after "minor updates" that don't affect how the game actually plays in any way (e.g. bugfixes).	版本号现在可以加上第三段编号，用于标记修复错误等不改变实际玩法的小型更新。这一段编号为可选项。
+Fixed various crashes associated with missing Structure art files.	修复缺少建筑美术文件引发的多处崩溃。
+Fixed issue where cavalry and artillery units would only be visible when paired with an infantry unit.	修复骑兵和炮兵单位只有与步兵编在一起时才会显示的问题。
+Terrain art is now consolidated in a few carefully-defined sprite sheets based on draw order, which has improved the framerate by ~25%. Still need to do the same for beaches, Rivers, and Roads, which should push that number even higher. Still a lot of graphical performance optimization planned though - this is only the first of many big changes to the graphics system!	按绘制顺序将地形图像整理到少数几张精灵图集中，帧率提高约25%。海滩、河流和道路以后也将采用相同处理，预计还能进一步提升帧率。这只是图形系统多项重大优化中的第一步。
+Fixed crash from missing Terrain transform fill texture.	修复缺少地形变换填充纹理时的崩溃。
+Game no longer crashes when trying to start an animation that doesn't actually exist.	尝试播放不存在的动画时，游戏不再崩溃。
+Fixed bug introduced in v20.9 where Rivers and Roads appear completely crazy and mixed-up.	修复 v20.9 引入的河流和道路图块错乱的问题。
+Fixed bug where Bandits (among others) would be so enormous in the selection panel that they didn't fit.	修复强盗等单位在选择面板中显示过大、超出边框的问题。
+Added (most, but not all) Unit animations for the Wood Collector, Farmer, Gatherer, Hunter, and Catapult.	为采木工、农民、采集者、猎人和投石机手加入大部分单位动画，仍有少数尚待完成。
+New Clan Card art.	更新氏族卡片美术。
+New art for several misc Structures and Deposits.	为若干建筑和矿藏换上新图像。
+Fixed crashes related to missing animations.	修复缺少动画时引发的多处崩溃。
+Updated Challenge Game to "Vanilla Granger".	将挑战对局更新为“朴素农庄主”。
+Fixed crash when attempting to activate the free discipline upgrade Notification.	修复点击免费学科升级通知时的崩溃。
+Fancy new multiplatform crash logging system is now online! Not the most sexy "major feature" in the world, but it should make everyone's lives much easier - developers and players alike. It's something we should have done years ago, but for some reason the thought never even entered my mind until recently. I swear I'm not actually new to this whole game dev thing...	新的跨平台崩溃日志系统上线了！它或许算不上最引人注目的“大功能”，但能给开发者和玩家都省下不少麻烦。其实早几年就该做了，只是我最近才想到这件事。我可真的不是第一次做游戏……
+Fixed several bugs with the Challenge Points system which would result in grossly inflated scores.	修复挑战积分系统中几处会使分数严重虚高的问题。
+Updated Challenge Game.	更新挑战对局。
+Fixed crash when opening the Clans Screen or ending the turn when there are 0 Clans in your Settlement.	修复聚落内没有氏族时打开氏族界面或结束回合会崩溃的问题。
+Fixed bug where max Health and Morale of an army would be calculated incorrectly because instead of a summation individual units could apply their modifiers over one another.	修复军队的生命值上限和士气上限计算错误的问题。此前个别单位的修正值会相互叠加套用，现在按单位求和。
+Disabled deprecated Deposit reveal system, which was implented way back when the design had new Deposits being revealed regularly.	停用旧矿藏揭示系统。它源于早期定期发现新矿藏的设计。
+Basic diplomacy system is now in-place! AI Leaders will now interact with one another and the Human, make friends and enemies, declare war, and behave differently depending on their personalities. The diplomacy screen has also been revamped to both support the new mechanics and look nicer. More work on this system to come!	基础外交系统现已可用！电脑领袖会与彼此及玩家往来，结交朋友、树立敌人、发动战争，并按各自的性格行事。外交界面也已重新设计，以配合新机制并改善外观。后续还会继续完善。
+It is now possible to select which Religion you follow, which affects your RL with other Leaders.	现在可以选择信仰的宗教，这会影响你与其他领袖的关系等级。
+Fixed crash related to seeing the Clan Card for a captured civilian. Caused by a bug where non-major units would be given a 'null' Mood instead of the default.	修复查看被俘平民的氏族卡片时的崩溃。此前部分非主要单位的心情为空，未能获得默认值。
+Fixed bug where the original owner of a Structure would be reset to the current owner every time the game was loaded from a save file.	修复每次读档都会把建筑的原主重置为现任所有者的问题。
+Fixed bug where static 'NewEvents' list in the WorldEventMgr wasn't being cleared when loading a game while another game was in-progress.	修复在对局进行中载入存档时，世界事件管理器未清空静态 NewEvents 列表的问题。
+Increased map size by about 30%.	地图面积增加约30%。
+Increased amount of breathing room between player starting locations - it's still possible to be quite close but there should now be more open avenues to expand away from neighbors.	拉开玩家起始位置之间的距离。邻居仍有可能离得很近，但现在通常有更多背向邻居扩张的空间。
+AI Leaders now start in contact with one another if within a short distance. This helps to compensate for the fact that factions are more spread out, ensuring there's a healthy amount of diplomatic intrigue in each game.	距离较近的电脑领袖会在开局时就认识彼此。这样即使各派系更加分散，每局仍会有足够的外交往来。
+Disabled error message that would pop up at the start of a new turn after mousing over the Research Button in the main world screen.	关闭了在世界地图上悬停查看研究按钮后，于下一回合开始时误弹出的错误消息。
+Adjusted watercolor shader to look more, well, like a watercolor painting! Also moved parameters which determine the look out of the shader and into the MapConstants.xml file (they'll enventually end up in Settings.xml).	调整水彩着色器，让地图更像水彩画。控制外观的参数已从着色器移至 MapConstants.xml，以后还会移至 Settings.xml。
+Decreased brightness of Steppe terrain by 30%, decreased Snow by 35%, and increased Desert by 20%. This helps everything fit together better after the new tweaks to the watercolor shader. ... NOTE ... This change has *only* been made to the sprite sheets, and not to the base art.	干草原的亮度降低30%，雪地降低35%，沙漠提高20%，让各种地形与调整后的水彩效果更协调。此次只修改精灵图集，原始美术素材保持原样。
+Debug Overlays are now toggled and cycled via the console, rather than hotkeys (in addition to being possible to turn on and off via caps lock).	现在通过控制台开启和轮换调试叠加层，原先的轮换快捷键已移除。Caps Lock 仍可切换显示。
+Added idle animations to Hunter and death animation to Man-at-Arms, and fixed idle animation for Miner.	为猎人新增待机动画，为重装步兵新增死亡动画，并修复矿工的待机动画。
+Fixed bug where internal screen resolution would default to 640 x 480, which caused various issues if it wasn't manually increased (e.g. the Professions Screen not being wide enough), though this didn't affect the actual size of the game window when in borderless window mode.	修复内部渲染分辨率默认降为640×480的问题。此前若不手动调高，职业界面等处会因宽度不足而显示异常。无边框模式下游戏窗口的实际大小不受影响。
+Added code to Caravan Screen to handle every screen resolution above 1024 x 768.	商队界面现在支持高于1024×768的各种分辨率。
+Improved fullscreen support (still WIP - please report any bugs).	改进全屏支持。此功能仍在开发中，欢迎反馈问题。
+Fixed crash when Ennobling a Clan which was already happy.	修复册封已处于高兴状态的氏族时发生的崩溃。
+Fixed crash when an angry Apprentice would change Moods and try to remove properties from their Home Structure that didn't exist (because Apprentices aren't supposed to add/remove properties). Please let me know if you notice any strange behavior from Apprentices in the future!	修复愤怒的学徒在心情变化时尝试移除所属建筑上并不存在的属性，从而引发的崩溃。学徒本来就不应增减这些属性。如再发现学徒行为异常，欢迎反馈。
+Game now displays an error message and uses first clan portrait if it ever ends up trying to load a clan portrait file that doesn't actually exist, instead of simply crashing.	找不到指定的氏族肖像文件时，游戏现在会显示错误消息，并使用第一张肖像继续运行。
+Fixed screen scaling issue on high-DPI monitors (still WIP - please report any bugs).	修复高像素密度显示器上的界面缩放问题。此项仍在完善，欢迎反馈。
+Reduced likelihood of Curious Clans desiring Active Professions.	降低好奇氏族向往活跃型职业的概率。
+Improved graphical performance (framerate).	改善图形性能，提高帧率。
+Unit animations for the Trapper, Miner, Trader, and Heavy Infantry.	为捕兽者、矿工、商人和重装步兵加入单位动画。
+Clan cards now have subtle background figures (they are "clans" after all, not simply individual characters).	氏族卡片的背景里现在隐约可见其他族人，体现一张卡片代表整个氏族。
+New Structure art.	更新建筑美术。
+Professions tree has been completely redesigned, and all Professions now include 2 'Upgrade Techs' which, once researched, allow you to spend additional Resources to improve Clans trained in the Profession. There are also 'Global Techs' not associated with any particular Profession (although only a couple for now - more soon). Not everything is in yet, but most things are in place. There are likely to be several bugs and undoubtedly several major balance issues given the scope of what's changed, so hang tight as we fix and iterate on things!	全面重做职业树。每个职业现在都有两项升级科技，研究后可花费资源强化受过该职业训练的氏族。另有少量独立于职业的全局科技，后续还会增加。多数内容已就位，但改动幅度很大，仍需继续修复问题、调整平衡。
+Professions can now have 'Upgrade Techs' which generally are cheap to research, but cost a decent number of Resources in order to upgrade the performance of a single Clan in that Profession (e.g. spending 5 Weapons to upgrade a Hunter's Meat-per-turn or Power by 2).	职业现在可以拥有升级科技。研究费用通常较低，但要强化单个该职业的氏族，还得投入一定数量的资源。例如花费5份武器，可使猎人每回合的肉产量或战斗力增加2点。
+Added 'Magister Militum' victory (and 'Victory Progress Screen', which can be opened via a button in the top-right part of the screen or by pressing F5). You can now send Clans to Rome to be trained as Roman Legions, and once you have 5 you can send them all back to seize military and political control.	新增“罗马军事统帅”胜利条件和胜利进度界面，可点击屏幕右上角按钮或按 F5 查看。把氏族送往罗马训练成罗马军团，集齐5个军团后即可将其一同派回罗马，夺取军政大权。
+Opposing factions now start the game at various levels of development.	对手阵营开局时的发展水平现在各不相同。
+Can now spend an increasing amount of Treasure to upgrade what's available in the Caravan (it now starts with a fairly limited selection, but grows to be much more extensive than was previously the case).	现在可以用财宝提升商队的供货水平，每次升级费用递增。起初商品种类有限，但最终可选品类比过去丰富得多。
+A Clan's 'Mood' (formerly AKA 'Happiness' or 'Happiness Level') now affects its Morale, Resource Production, and XP gain. Added a new 'Jubilant' Mood above 'Happy'.	氏族的“心情”（旧称“幸福度”或“幸福等级”）现在会影响士气、资源产量和经验获取。在“高兴”之上新增“欢欣”一级。
+Can now spend an increasing amount of Alcohol to improve the Mood of a Clan by 1 for 12 turns. The button to do so appears in the upper-right corner of a Clan Card when mousing over it.	现在可以花酒将一个氏族的心情提升1级，持续12回合，再次使用的费用会递增。将鼠标悬停在氏族卡片上，即可看到右上角的按钮。
+Overhauled the Clan Desires, Feuds, and Crimes system to be more prominent, integrated, and contextual. Resolving all Feuds now requires 'Punishing' one of the two Clans in the Settlement, which strips it of its Profession and Discipline and gives it a permanent -1 Mood penalty.	重做氏族愿望、世仇和罪行系统，使三者联系更紧密，也更能反映氏族处境。解决世仇须在聚落中惩处两方之一。受罚氏族会失去职业和学科，并永久降低1级心情。
+Can now Ennoble Clans by default (no longer need a Clan trained as an Honor Guard). Ennobling a Clan now costs 10 Armor and 10 Fine Cloth, and provides a permanent +1 Mood bonus, +5 Fame per turn bonus, and lets you choose a Discipline for it to receive +5 levels in (very handy in the mid and late game).	现在默认即可册封氏族，无需先训练荣誉卫士。册封花费10份护甲和10份精布，使氏族永久获得心情+1、每回合声望+5的加成，还可自选一门学科提升5级，在中后期尤其有用。
+Builders (e.g. Farmer, Miner) are no longer allowed to survey Deposits (now only Surveyors and Foragers).	农民、矿工等建造类职业不再能勘查矿藏，只有勘探员和采集者可以勘查。
+The game now works in fullscreen mode! (Well, borderless window, technically.)	现在可以全屏游玩了！确切地说，使用的是无边框窗口。
+Neutral-owned Structures now have a random defender, preventing them from being captured quite so easily. Attacking a Neutral-owned Unit now also results in it and all Units/Structures within a step distance of 2 flipping to Bandit ownership.	中立建筑现在会随机配备守军，更难被轻易占领。攻击中立单位会使该单位以及距它两步以内的所有单位和建筑转归强盗。
+Fixed bug where you could see the edge of the map before actually exploring to it because the fog of war looked different.	修复尚未探索到地图边缘，就能凭战争迷雾的外观差异看出边界的问题。
+Clan Families now eat 0.2 Food each instead of 0.1 (Food production has been scaled up dramatically, so this shouldn't hurt as much as it might seem like it would).	氏族每户家庭的食物消耗从0.1增至0.2。食物产量也已大幅提高，实际负担应该没有看起来那么重。
+It's now possible to start building Structures within your Control, and then move your Settlement away and have the construction continue. This is how it used to work a while ago, but I changed it so that borders = buildable, but being able to move and have things continue is just better for gameplay.	在控制区内开工后，即使迁走聚落，建筑也能继续施工。这恢复了早期的做法。此前施工受当前边界限制，让玩家能够迁徙而不必中断工程更合适。
+Clans captured from other factions now have a permanent 50% penalty to Resource Production and Morale.	从其他阵营俘获的氏族现在永久承受资源产量和士气各降低50%的惩罚。
+Reduced Morale Damage per turn when out of supply from 35 to 10. This now makes the main penalty the Health Damage suffered, which still seems like an appropriate penalty when running out of supply while campaigning, while making sieges last a fair bit longer, providing players with more of a trade-off as to when to assault the defenders, rather than making it a no-brainer to wait until they're at 0 Morale and suffer no damage attacking them.	断供时每回合损失的士气从35降至10，生命损失成为主要代价。远征仍需重视补给，围城却会持续更久，玩家需权衡何时强攻，难以再靠等守军士气归零而无伤取胜。
+Timber-based Structures now degrade once, which lowers their output by 50% (it no longer also reduces the amount of time before further degradation). When they degrade a second time they now shut down, but are no longer automatically abandoned - this allows the player to keep their Borders as-is, which is more important now than it used to be.	以木材为基础的建筑首次退化时产量降低50%，此后距再次退化的时间不会缩短。第二次退化后建筑停产，但仍归玩家所有，边界因而能够保留。现在维持边界比以往更重要。
+Clans now max out at 30 Families (previously 20).	氏族的家庭数量上限从20户提高到30户。
+Control can now extend over water (although not as far as on land).	控制区现在可以延伸到水面，但延伸距离比陆地短。
+Adding Apprentices to Structures now costs Parchment, instead of Alcohol.	向建筑增派学徒改为消耗羊皮纸，此前消耗酒。
+Replaced the 'Preserves' Resource with Cheese.	用奶酪替换原有的腌制食品资源。
+The Fame per turn bonus for founding your kingdom is now 15 (previously 10).	建国后的每回合声望加成从10提高到15。
+Now produce 4 Fame and 4 Knowledge per turn by default (with the costs of everything scaled up to match).	默认每回合产出4点声望和4点知识，各项费用也已按比例提高。
+Players now start with 40 Treasure, 10 Food, and no other Resources.	玩家以40份财宝和10份食物开局，其他资源为零。
+Made Deposits a bit more likely to be the large (now 75 normal, 20 large, 5 vast).	略微提高大型矿藏的出现概率。普通、大型和巨型矿藏的比例现在为75∶20∶5。
+Reduced Oil and Cloth cost to heal a Clan from 10 each to 5.	治疗氏族所需的油和布料从各10份降至各5份。
+All Clan Traits which increase or decrease resource production now also apply to Structures the Clan builds.	影响资源产量的氏族特性现在也会作用于该氏族建造的建筑，无论加成还是减益。
+The 'Curious' Clan Trait now provides a 50% bonus to XP, rather than a penalty to non-Discovery XP accumulation.	“好奇”特性改为提高50%的经验获取，原先对探索以外学科的经验惩罚已移除。
+It now costs 10 Boards to add an 'Apprentice Slot' to a Structure, and 5 Alcohol to assign an actual Apprentice (previously 20 and 10).	为建筑增设一个学徒位的费用从20份木板降至10份，指派学徒的费用从10份酒降至5份。
+The Woodworks now requires Boards to add an Apprentice Slot just like every other Structure.	木工作坊现在和其他建筑一样，需要木板才能增设学徒位。
+Bread Maker Profession now costs 2 Timber per turn (previously 20 when trained) and increases Wheat Farm production by 8 (previously 5).	面包师改为每回合消耗2份木材，此前在训练时一次消耗20份。其提供的小麦农场产量加成从5提高到8。
+Baker Profession now triples Wheat Farm production (previously +20 each).	烘焙师现在会使小麦农场的产量增至三倍，此前是每座增加20。
+Adjusted production rates of the Timber-to-Coal and Timber-to-Boards Professions (they're now all much more favorable).	调整将木材加工为煤或木板的职业产出率，这些加工现在都划算得多。
+Reduced Surveyor Profession's level from 5 to 3. I want it to be easier to justify training in the mid-game.	勘探员的职业等级从5降至3，使其更值得在中期训练。
+Reduced Spearman Profession's training cost from 20 Weapons to 15.	矛兵的训练费用从20份武器降至15份。
+All Structures now start with 2 Control (instead of 1). The Watchtower remains unchanged.	建筑的初始控制力从1提高到2，瞭望塔保持原值。
+Reduced Bandit infantry move range from 3 to 2.	强盗步兵的移动范围从3降至2。
+Units now drop Weapons and Armor after being killed in battle, rather than just raw iron. This is more fun and more realistic, as scavenging the battlefield for things you could use was a very common practice among pre-modern warriors.	单位在战斗中阵亡后会掉落武器和护甲，此前只掉落粗铁。这样既更有趣，也更符合前现代战士从战场回收可用装备的习惯。
+Converted 'Great Hall' into 'Fort'.	将“大厅”改为“堡垒”。
+The 'Disguise as Bandits' and 'Hire Mercenaries' buttons are now hidden and their functionality disabled (might come back later, but want to focus on core gameplay for now).	暂时隐藏“伪装成强盗”和“雇用佣兵”按钮，并关闭相应功能。现阶段优先完善核心玩法，这些功能可能在以后回归。
+Reduced Galley cargo capacity from 2 to 1 (the rewards for being able to transport units over water will be greatly increased soon).	桨帆船的运载容量从2降至1。水路运送单位的收益很快会大幅提高。
+Added Victory Progress Screen.	新增胜利进度界面。
+The Clan Card frame now turns gold when a Clan has been Ennobled.	氏族受封后，卡片边框会变为金色。
+Improved layout of the Clans Screen a bit.	微调氏族界面的布局。
+Improved Caravan Screen a bit (bigger improvements will come later in the project, time permitting).	小幅改进商队界面，后续如时间允许还会有更大调整。
+In Settings.xml it is now possible to reduce the number of 'hot' pixels away from the edge of the screen that camera edge scrolling begins.	现在可在 Settings.xml 中调窄屏幕边缘触发镜头滚动的感应区，宽度以像素计。
+Can no longer see Resource harvest meters for other players (unless they're in neutral territory, e.g. Foragers).	现在只能看到自己单位的资源采收进度条。其他玩家在中立地块上作业时仍可看到，例如在那里采集的单位。
+Reduced modal popup darkening effect.	调淡模态弹窗打开时的背景遮暗效果。
+Research screen button tooltips now tell you when you already have a Tech, rather than simply saying 'Hey, you can't research this!'.	若已掌握某项科技，研究界面按钮的悬浮提示现在会明确说明，此前只笼统提示无法研究。
+Improved Clan Card upgrade button art a bit.	微调氏族卡片升级按钮的图像。
+Fixed 'Exploration AI: Goody is being added to the unassigned list a second time' assert message.	修复自动探索逻辑把同一个奖励点重复加入未分配列表时触发的断言报错。
+Fixed bug where trying to open the Religion Screen (F4) would crash the game.	修复打开宗教界面（F4）时游戏崩溃的问题。
+Fixed some places where Deposit tooltips weren't being built correctly, and instead resulted in an assert (e.g. the Selection Panel gold medal icons).	修复部分矿藏悬浮提示生成失败并触发断言的问题，例如选择面板中的金色徽章图标。
+Fixed bug where 'random combat result' effects would be applied in reverse of what was intended.	修复随机战斗结果的效果与设计方向相反的问题。
+Fixed bug where text formatting error popup would appear when the 'Clan reveals Deposit to you' Notification would appear at the start of a turn.	修复回合开始时弹出“氏族为你发现矿藏”通知会同时触发文本格式错误的问题。
+Disabled warning message when running out of Clan portraits.	关闭氏族肖像用尽时的警告。
+Removed extra space in bottom-right corner mouseover panel when tile was affected by seasonal terrain.	去掉地块受季节性地形影响时，右下角悬浮信息面板中多余的空白。
+Fixed bug where a disabled Unit or Structure would display the "doesn't do anything during the winter or bad weather" message, instead of properly handling the IsDisabled case.	修复已停用的单位或建筑误显示“冬季或恶劣天气时不工作”的问题。现在会显示其实际停用状态。
+Fixed a couple unformatted-text-on-button bugs related to Ennobling a Clan.	修复册封氏族时几处按钮文字未应用格式的问题。
+Fixed bug where the World Screen's PopcapButton wouldn't refresh when Fame-per-turn changed mid-turn but the number of turns until the next Clan arrived remained the same (e.g. only 1 turn left both before and after Ennobling a Clan).	修复回合中声望产量改变、但下一个氏族抵达的剩余回合数不变时，世界地图上的人口上限按钮未刷新的问题。例如册封前后都只剩1回合时就会出现。
+Fixed bug where Selection Panel info label and stat tooltip text wasn't going through the text formatting logic which converted tags into fancy tooltips-in-tooltips.	修复选择面板的信息标签和数值提示跳过文本格式处理的问题。现在其中的标记可以正确展开为嵌套悬浮提示。
+Fixed bug where 'givePropertyToUnits' and 'givePropertyToStructures' payloads attached to Techs wouldn't be applied to Units/Structures created after the Tech was already researched.	修复科技的 givePropertyToUnits 和 givePropertyToStructures 效果未应用到研究完成后新建的单位和建筑上的问题。
+Can now exit from the Victory Screen and return to the game, instead of being forced to exit to the main menu or desktop.	现在可以关闭胜利界面并继续对局，此前只能退出到主菜单或桌面。
+Hooked up new art for the Logger and Rancher.	为伐木工和牧场主换上新图像。
+Tweaked Border graphics.	微调边界线的图形效果。
+Disabled the 'paper dimpling' texture on the fog of war, as this made it look darker and noisier than I'd like.	关闭战争迷雾上的纸面凹纹，此前该纹理使迷雾过暗、杂点过多。
+Hooked up new art for Catapult, Reaper, and Watchman units.	为投石机手、收割者和守望者单位换上新图像。
+Hunter now plays a basic looping attack animation while foraging (instead of standing idle).	猎人在采集时现在会循环播放基础攻击动画，此前只会站着不动。
+Minor game-wide grammar improvements.	修正游戏各处的几处语法问题。
+It is now possible to add and remove Clan Traits via the debug console.	现在可以通过调试控制台添加或移除氏族特性。
+Updated several Clan Trait icons.	更新若干氏族特性图标。
+Main Menu BG image now fills the screen instead of tiling, which makes the screen look a whole lot nicer on higher resolutions.	主菜单背景图改为铺满整个屏幕，高分辨率下不会再重复平铺。
+Diplomacy infrastructure: Weight object, FirstMeeting XML, Dialogue XML, first pass list of DiploTraits.	搭建外交系统的基础部分，包括权重对象、初次会面和对话的 XML，以及首批外交特性列表。
+All First Meeting XML is now loaded properly into the game.	游戏现在能正确载入全部初次会面的 XML 数据。
+Hooked up XML for new Faction Development Level and Faction Traits systems.	接入新阵营发展水平和阵营特性系统的 XML 数据。
+Wrote XML blueprint and XML parsing code for Faction Dev Level Types (e.g. what does being Lvl 3 in Economy or Knowledge mean).	为阵营发展等级编写 XML 定义及解析代码，例如规定经济或知识达到3级时的具体效果。
+Final XML content and parsing for the new Faction Starting Situation system.	完成新阵营开局条件系统的 XML 数据和解析逻辑。
+Added 'Mood' Property, which allows various things in XML to affect a Clan's Mood (e.g. Ennoblement, Clan Traits).	新增心情属性，使册封、氏族特性等 XML 配置可以改变氏族心情。
+Added 'RESOURCE_THRESHOLD_PRODUCTION' Property, which allows production of a Resource when a certain amount of 1 or more other Resources are in the stockpile (e.g. 4 Wool per turn with 20 Sheep).	新增 RESOURCE_THRESHOLD_PRODUCTION 属性。库存中一种或多种资源达到门槛后即可产出另一种资源，例如拥有20只羊时每回合产出4份羊毛。
+Players now start with 25 Wealth, 0 Tools, and 0 Timber (previously 10, 10, 10).	玩家现在以25份财富、0份工具和0份木材开局，此前三者各为10份。
+Fixed crash that occurred when opening the Clans Screen after capturing another player's Clan and the game tries to generate a comment for them, but fails to do so becuase they have no Traits.	修复俘获其他玩家的氏族后打开氏族界面时的崩溃。被俘氏族可能没有特性，导致游戏无法为其生成发言。
+Neutral, Bandit, and Roman Units now automatically have Personality Traits assigned to them. Previously they did not, which resulted in situations where players could capture a Clan which had no Traits.	中立、强盗和罗马单位现在会自动获得性格特性。此前这些单位没有特性，可能导致玩家俘获一个毫无特性的氏族。
+Increased text font size.	调大了正文字号。
+Added Roman Capital City art.	新增罗马首都的美术图像。
+Added Trading Post v2 art.	为二级贸易站新增美术图像。
+Increased size of the art used for Roman Cities and the Kingdom Founded version of the Settlement.	放大罗马城市以及建国后聚落的图像。
+Fixed Linux version crash on startup caused by differences in file name capitalization (grrr).	修复 Linux 版因文件名大小写不一致而在启动时崩溃的问题。
+Fixed Caravan Screen bug where buttons weren't clickable while a tooltip was visible. Finally got you, you bastard!	终于修好了商队界面的老问题：悬浮提示显示时，现在也能点击按钮。
+Fixed 'FEUD-DESC' text error, once and for all.	彻底修正“FEUD-DESC”文本错误。
+Fixed bug where modifiers applied to Resource conversion weren't applied correctly.	修复资源转换未正确计入修正值的问题。
+Increased cost of removing a Clan's Traits/Crimes via the Instructor from 20 Parchment to 50.	通过教官移除氏族特性或清除罪行的费用从20份羊皮纸提高到50份。
+Fixed issue where it was impossible to continue a game after researching all of the Professions/Techs.	修复研究完所有职业和科技后对局无法继续的问题。
+Fixed crash in the Popcap Panel when one step away from the max popcap.	修复人口上限距离最大值还差一级时，人口上限面板崩溃的问题。
+Fixed crash when 'Clan Greeting' screen would pop up for a Clan the player had already removed both Traits from.	修复“氏族问候”界面弹出时，如果玩家已移除该氏族的两项特性便会崩溃的问题。
+Fixed 'CLAN_ON_TILE' text error in the Clan Arrival screen.	修正氏族到来界面中的“CLAN_ON_TILE”文本错误。
+Fixed 'TRAINING_IN_PROFESSION' Clan Comment text error.	修正氏族发言中的“TRAINING_IN_PROFESSION”文本错误。
+Fixed 'Clan X is trying to generate a random Clan Comment but has 0 Traits to generate them from!' error message.	修复氏族没有任何特性可供生成随机发言时出现的报错。
+Fixed text tag error in the SeasonsAndWeather.3 Help Tip.	修正 SeasonsAndWeather.3 帮助提示中的文本标记。
+Fixed insanely large number showing up as turns until degradation after a Logging Camp had run out.	修复伐木营地的资源耗尽后，距离退化的剩余回合数显示为一个极大值的问题。
+Surveyors are no longer allowed to build a Path on tiles which already have one.	勘探员无法再在已有小径的地块上重复修建小径。
+Can no longer form an Alliance with a faction you're at war with (!).	交战中的阵营无法再彼此结盟。
+Caravan Screen Resources 'on special' are no longer listed first.	商队界面不再优先列出特价资源。
+Various small tweaks to improve the Caravan Screen.	对商队界面作了几处小调整。
+Improved layout of Clans Screen when there are a lot of clans to show on a smaller screen.	调整小屏幕上的氏族界面布局，使氏族较多时也更易查看。
+Clan cards for captured Clans are now tinted red.	被俘氏族的卡片现在以红色标出。
+Small UX improvements to the Victory and Kingdom Founded Screens.	改进胜利和建国界面的几处交互。
+Removed useless Upgrade Techs for the Rancher and Shepherd.	移除牧场主和牧羊人不起作用的升级科技。
+Added in-game music to important notifications and events.	为重要通知和事件添加配乐。
+All Professions are now implemented. Please test these and their Upgrades to make sure they work! Added or changed... Huntsman, Honor Guard, Guildmaster, Tariff Collector, Quartermaster, Harvester, Oil Presser, Ale Maker, Tiller, Gardener, Plougher, Coinmaker, Engineer, Guide, Surveyor, Tinkerer, Merchant	所有职业均已实现，欢迎测试职业及其升级能否正常生效！本次新增或调整了猎手、荣誉卫士、行会会长、关税官、军需官、收获者、榨油工、麦酒酿造者、耕作者、园丁、犁地者、铸币工、工程师、向导、勘探员、修补匠和大商人。
+The Instructor Profession now allows Clans in the Settlement to spend 20 Parchment and a turn to permanently remove a Trait or all Crimes (right-click on icon in question to perform action).	有了教官，聚落中的氏族可以花费20份羊皮纸和一个回合，永久移除一项特性或清除全部罪行。右键点击相应图标即可执行。
+Each additional Family a Clan contains now provides it with a 5% bonus to Resource Production and Combat Power.	氏族每增加一户家庭，资源产量和战斗力各提高5%。
+Upon reaching Level 10 in a Discipline a Clan can now acquire 1 Upgrade without paying the Resource cost (the Upgrade must still first be researched).	氏族的某个学科达到10级后，可免付资源费用获得一项升级。仍须先研究该升级。
+Tooltip textures are now generated each time they appear, saving a huge amount of memory and hopefully preventing future 'out of memory' crashes.	悬浮提示的纹理现在会在每次显示时生成，可大幅节省内存，希望也能避免今后因内存不足而崩溃。
+Fixed Profession Screen 'Position Config Buttons' crash when opening the Research Screen. This was being caused by the base Profession being hidden in the simple screen mode when an Upgrade Tech had already been researched, resulting in an invalid position for the Upgrade Tech's button.	修复打开研究界面时职业界面在定位按钮阶段崩溃的问题。在简易模式下，已研究某项升级科技会使其基础职业被隐藏，导致升级按钮的位置无效。
+Fixed infinite loop crash in tile meter sprite when a Hunter would deplete a Herd of Deer on a Dense Forest.	修复猎人耗尽密林中的鹿群后，地块计量条陷入死循环并引发的崩溃。
+Removed Professions... Nailsmith, Armorer, Saddler, Supply Wagon.	移除制钉匠、制甲匠、制鞍匠和补给车这四个职业。
+Tech Tree now contains only Professions and their upgrades (no more global bonus Techs).	科技树现在只包含职业及其升级，原有的全局加成科技已移除。
+No longer need any moves remaining for a Clan to re-enter the Settlement.	氏族即使已用完移动点数，也可以返回聚落。
+Increased Goths starting Treasure from 60 to 100.	哥特人的初始财宝从60增至100。
+Fixed 'Error in A (FEUD-DESC)' assert message.	修复世仇说明（FEUD-DESC）中的断言报错。
+Fixed mechanical clash between the 'Creative' Clan Trait and several Traits which start a Clan in a Profession.	修正“有创造力”与若干自带初始职业的氏族特性之间的规则冲突。
+Victory Screen finalized.	完成胜利界面的最终版。
+Added 'Kingdom Founded' screen.	新增建国界面。
+Settlement art now changes after declaring a kingdom.	宣布建国后，聚落的外观会随之改变。
+New art for Eastern and Western Roman Leaders.	更新东罗马和西罗马领袖的画像。
+Loading bar now displays when starting a game, loading a game, and during turn processing.	开始新游戏、载入存档和处理回合时，现在会显示进度条。
+New 'Current Turn' widget art.	更新“当前回合”控件的外观。
+Trying out new text-with-tooltip colors. The light blue text is temporary, and indicates a text entry that still needs to be written.	试用新的悬浮提示文字配色。浅蓝色为临时标记，表示该条目仍待撰写。
+Tweaked the art for Surveyor-built Paths so they're easier to see.	调整勘探员所建小径的图像，使小径更容易看清。
+Fixed crash that would regularly occur when starting the game. This appears to have been caused by putting the game setup logic on its own thread, and disabling it has fixed the issue. Unfortunately, it now means the game locks up again when starting a new map.	修复开始游戏时频繁发生的崩溃。问题似乎与单独在线程中初始化游戏有关，关闭该线程后已恢复正常。代价是新地图生成期间界面会暂时失去响应。
+Fixed 'Did not recognize Proximity' crash in the Invasion AI.	修复电脑在制定入侵计划时因无法识别邻近关系而崩溃的问题。
+Fixed crash where Invasion Strategy would have a null BasePriority value.	修复入侵策略的 BasePriority 值为空时引发的崩溃。
+Fixed occasional 'Giving player a Tech he already has' error message that would appear when starting a new game.	修复新游戏开始时偶尔提示“正在授予玩家已有的科技”的问题。
+Fixed cause of 'Error in A 'FEUD' has broken out between...' error message.	修复生成“两方爆发世仇”消息时出现的报错。
+Fixed bug where Selection Panel would be extremely shrunken when there was no additional info to display in the box (e.g. a Grape Plantation producing nothing during the winter).	修复选择面板在没有额外信息时缩得过小的问题，例如葡萄园冬季停产时就会出现这种情况。
+Fixed crash when clicking on 'Structure Pillaged' notification.	修复点击“建筑遭劫掠”通知时的崩溃。
+Fixed a few  more trait pairings that clash mechanically.	修正另外几组规则互相冲突的特性组合。
+Added additional debug code to help track down Professions Screen 'PositionConfigButtons' error message.	增加调试信息，以便追查职业界面的 PositionConfigButtons 报错。
+Greatly reduced end turn processing time.	大幅缩短回合结束时的处理时间。
+Added logic for remaining unique Faction abilities (Lombards, Franks, Slavs, Saxons, and Avars).	实现其余阵营的独有能力，涉及伦巴第人、法兰克人、斯拉夫人、撒克逊人和阿瓦尔人。
+Can now disable the conversion of 'base' Food types like Grapes and Honey into Food, allowing it to be stockpiled and/or used for other purposes later, such as conversion into Alcohol.	现在可以关闭葡萄、蜂蜜等原料自动转为食物的功能，将它们存起来供日后使用，例如用于酿酒。
+Added logic for AI invasions (still WIP).	加入电脑派系发动入侵的逻辑，仍在开发中。
+Game version number switched to relative-to-launch format.	版本号改为以正式发售为基准的编号方式。
+Added unique Faction abilities to the Goths, Huns, Vandals, Alemanni, and Picts. Logic for the remaining 5 Factions will be added soon.	为哥特人、匈人、汪达尔人、阿勒曼尼人和皮克特人加入独有阵营能力。其余五个阵营的能力将随后加入。
+All Factions but the Goths now start off as locked. Can unlock a Faction by forming an Alliance with it or conquering its capital. A notification appears when a Faction is unlocked during a game.	初始只解锁哥特人。与某个阵营结盟或攻占其首都即可解锁该阵营，在对局中解锁时会收到通知。
+Can now form alliances. Declaring war also means declaring war on all of someone's allies. Declaring war on allies isn't allowed.	现在可以结盟。向某个阵营宣战时，也会同时向它的所有盟友宣战。无法向自己的盟友宣战。
+Fixed several conflicting Clan Trait pairings as reported by clayffo.	修正玩家 clayffo 反馈的几组互相冲突的氏族特性。
+Fix for gaps in borders.	修复边界线出现缺口的问题。
+Added 'DisableAIPlanning' to Settings.xml, which basically disables all AI logic but significantly speeds up end turn processing time.	在 Settings.xml 中新增 DisableAIPlanning 设置。启用后会关闭几乎全部电脑决策逻辑，大幅缩短回合结束时的处理时间。
+Fixed bug in watercolor shader that made things look a bit off.	修复水彩着色器导致画面效果略有失真的问题。
+More new UI art.	继续更新界面美术。
+Reaper now has an idle animation.	收割者现在有待机动画。
+New user interface art is now mostly finished.	新版界面美术已基本完成。
+When your Settlement skips its turn it now produces +5 Treasure.	聚落跳过本回合的行动时，现在会产出5份财宝。
+A Clan's Mood no longer immediately drops when their Desire 'Intensity' is only level 1 or 2 (of 4).	当愿望强度只有1级或2级（最高4级）时，氏族的心情不再立刻下降。
+Bandits are now more aggressive but much weaker.	强盗现在更具攻击性，但实力大幅削弱。
+Reduced Wood Collector Resource depletion rate from 5 per turn to 2.	采木工每回合消耗的资源从5降至2。
+Disabled volcanoes.	关闭火山。
+Fixed bug where any time a Clan developed a Desire the 'Punish for Crime' button would appear on its card.	修复氏族一产生愿望，卡片上就会出现“惩处罪行”按钮的问题。
+Fixed bug in 'Mine' Concepts entry that resulted in an error message.	修正“矿井”概念条目引发的报错。
+Fixed bug where Clans Screen 'Unpack' button didn't actually do anything.	修复氏族界面中“展开营地”按钮无效的问题。
+Feuds are now much less likely. Also simplified the situations Feuds can occur in such that it's now based on Clans with specific Traits being on a tile with another Clan (previously there were a ton of Trait-pairing-specific conditions that were impossible to keep track of).	世仇发生的概率大幅降低，触发条件也已简化。现在取决于具有特定特性的氏族是否与其他氏族处于同一地块，此前则要逐一判断许多难以追踪的特性组合。
+Disabled political events system.	关闭政治事件系统。
+Help Tips that are supposed to appear at the start of a turn after X minutes have passed now actually appear.	修复应在经过指定分钟数后的回合开始时出现的帮助提示未显示的问题。
+Moved the 'Increase Popcap' button from the World Screen to the Clans Screen. The Clans Screen button has also been consolidated with the popcap info and grouped into a panel in the upper-left corner.	将“提高人口上限”按钮从世界地图移至氏族界面左上角，与人口上限信息合并显示。
+All Clan Traits now have proper icons.	所有氏族特性现在都有各自的图标。
+Help Tips no longer block input to the World Screen.	帮助提示不再阻挡对世界地图的操作。
+New help guide system! Tips can now automatically appear after a certain amount of time has elapsed. Tips that have been seen before (in both the tip popup follow-up options and the Help Screen) are now dimmed out. Functionality still WIP.	新增帮助引导系统！经过一定时间后可自动显示提示。已经看过的提示会在弹窗的后续选项和帮助界面中变暗。此功能仍在开发中。
+Fixed crash when moving a unit and meeting a new Leader mid-turn.	修复回合中移动单位并遇见新领袖时的崩溃。
+Game will no longer crash if an AI Leader has a null Approach (or visible Approach).	修复电脑领袖的实际或公开态度为空时游戏崩溃的问题。
+Fixed issue where a Clan's Mood could continue to decrease until the Clan became useless due to an unfulfilled Desire if a Feud was resolved against them.	修复世仇裁决对某氏族不利时，该氏族因愿望未满足而心情不断下降，最终无法发挥作用的问题。
+Fixed bug where Trawler Upgrade Techs had no effect.	修复拖网渔夫的升级科技未生效的问题。
+Fixed bug where Selection Panel portrait could be much larger than the space available.	修复选择面板中的头像超出可用空间的问题。
+Fixed error message when clicking on a Salt Deposit.	修复点击盐矿藏时出现的报错。
+Fixed bug where an error message would occur when a Deposit (e.g. Coal) on a Forest would run out and the meter would receive corrupted data.	修复森林地块上的煤等矿藏耗尽时，计量条收到损坏的数据并报错的问题。
+Game now gracefully handles errors in Clan Comments (though this will still result in an assert error message in debug builds).	游戏现在能在氏族发言出错时继续运行，调试版本仍会给出断言提示。
+Cleaned up positioning of refreshed Selection Panel elements.	调整选择面板刷新后各元素的位置。
+Improved UI for punishing Clans.	改进惩处氏族的操作界面。
+Fixed bug where the Diplo Screen 'Declare War' button only worked when responding to a message the AI Leader sent you.	修复外交界面的“宣战”按钮只有在回复电脑领袖的来信时才有效的问题。
+Fixed crash when a Trapper was visible on the screen caused by a misnamed art file.	修复捕兽者进入画面时，因美术文件命名错误而崩溃的问题。
+Fixed crash later in games with free Deposit reveal min and max turns being negative.	修复对局后期，免费揭示矿藏的最小与最大回合数为负值时引发的崩溃。
+Fixed bug where various meters (e.g. Army Morale Meter) could be much larger than they were supposed to be.	修复部分计量条（如军队士气条）显示得过大的问题。
+Minor text fixes.	修正几处文本。
+Resource stockpile now shows the current number of turns of food left, now that it's no longer automatically stored AS turns.	资源储备面板现在会按当前消耗量显示剩余食物可维持的回合数。食物已改为按数量储存。
+Brought back 'STARVATION' label in the resource stockpile panel.	资源储备面板恢复显示“饥荒”提示。
+Caravan Screen: re-ordered price and quantity labels, and softened gold-colored buttons for specials.	商队界面调整了价格与数量标签的顺序，并调淡了特价商品按钮的金色。
+Fix for most out-of-memory crashes.	修复大多数由内存不足引发的崩溃。
+Fix for game not launching in Turkish.	修复在土耳其语环境下无法启动游戏的问题。
+Fix for main menu title theme music not playing.	修复主菜单不播放主题音乐的问题。
+Purchasing Food from the Caravan now provides a turn quantity based on current food consumption. This will make Food a much better value early compared with later in the game.	从商队购买食物时，每份的数量现在按当前每回合的食物消耗量计算。这使得前期买粮比后期更划算。
+Fixed bug where capturing a Structure would result in it having no Borders afterwards.	修复占领建筑后其边界消失的问题。
+Fixed crash that could randomly occur when starting a new game roughly 1 in 26 times caused by null character in map seed.	修复地图种子中的空字符导致新游戏偶尔崩溃的问题。此前约每26次开局会遇到一次。
+Fixed bug where the Huns and Avars were unable to train Horse Archers.	修复匈人和阿瓦尔人无法训练骑射手的问题。
+Possible fix for end turn button getting stuck down after alt-tabbing (or possibly clicking) out of the game. This would often show up as a huge increase in the amount of treasure a player had (and a greatly advanced number of turns).	尝试修复用 Alt+Tab 切出游戏后结束回合按钮卡在按下状态的问题。点击其他窗口也可能触发。典型表现是回合数大幅推进，玩家的财宝随之暴增。
+Fix for infinite Treasure exploit when the Caravan would have a Resource on special but none for sale, resulting in the sell price being higher than the buy price.	修复商队的特价资源售罄后，卖价高于买价、可反复交易无限获取财宝的问题。
+Fixed bug where using the Fortify command to expand Borders wouldn't actually work if you gave your Settlement another order later in the turn. The effects of Fortifying are now instant.	修复下达筑防命令后又在同一回合给聚落下达其他命令，导致边界未能扩张的问题。筑防现在立即生效。
+Clans can no longer enter foreign Settlements or Cities.	氏族无法再进入外国的聚落或城市。
+Possible and purchased upgrades now disappear after retraining a Clan.	氏族转训后，原职业可选和已购买的升级都会清除。
+Can no longer train something and skip the Settlement's turn to generate free Treasure.	修复开始训练后跳过聚落回合即可白得财宝的问题。
+Fixed bug where victory screen would appear every turn after winning the game.	修复获胜后每回合都会弹出胜利界面的问题。
+Added missing description text for Clan Moods.	补上氏族心情的说明文字。
+Must now be in debug mode for the delete key to work.	现在只有在调试模式下才能使用 Delete 键。
+Fixed minor text bugs.	修正几处文本错误。
+Fixed Instructor description (claimed it cost 20 Parchment to use, when it's actually 50).	更正教官的说明：使用教官实际消耗50份羊皮纸，原说明误写为20份。
+Fixed reference to 'EMPHASISed' in text string.	修正一处误显示为“EMPHASISed”的文字。
+Can now change display settings from the in-game options screen.	现在可以在游戏内的选项界面更改显示设置。
+Improved Logging Camp description.	改进伐木营地的说明。
+Tweaked link text colors to be more subtle.	调淡了链接文字的颜色。
+Fix for rare crash in the Bandit AI wander logic.	修复强盗在地图上游荡时，其行动逻辑偶尔导致游戏崩溃的问题。
+Updated credits.	更新制作人员名单。
+Improved 'Social' concept text description.	改进“社交”概念的说明。
+Added message to the Option Screen directing uses to the Settings.xml file.	在选项界面添加提示，引导玩家查看 Settings.xml。
+Added description to Victory Progress Screen button.	为胜利进度界面的按钮添加说明。
+Fix for crash on startup for some Linux versions.	修复游戏在部分 Linux 版本上启动时崩溃的问题。
+Fix for missing road texture crash.	修复缺少道路纹理时游戏崩溃的问题。
+Fix for rare AI pathfinding crash.	修复电脑寻路时偶尔崩溃的问题。
+Training a Trader now requires 20 Timber (previously free).	训练商人现在需要20份木材，此前免费。
+Structure descriptions now note which Professions can actually construct them.	建筑说明现在会列出能建造该建筑的职业。
+Added Credits Screen.	新增制作人员界面。
+Text tweaks.	微调文本。
+Build reverted due to error. Changes rolled forward to v0.9.9.2.	该版本因错误已回退，相关改动已并入 v0.9.9.2。
+Fixed rare crash in the Invasion AI.	修复电脑发动入侵时偶尔崩溃的问题。
+Fixed 'SMALL' text tag error in Rivermen Clan Trait description.	修正河民氏族特性说明中的 SMALL 文本标记。
+Temporarily removed text tags from Faction descriptions in the main menu in order to prevent crashes when mousing over Professions.	暂时移除主菜单阵营说明中的文本标记，避免鼠标悬停在职业名称上时崩溃。
+Improved layout of 'New Clan Arrived' Screen.	调整“新氏族到来”界面的布局。
+Improved layout of Clans Screen on smaller displays.	改进氏族界面在小屏幕上的布局。
+Improved layout of Diplomacy Screen on smaller displays.	改进外交界面在小屏幕上的布局。
+Improved Clan tooltip. A new, much fancier version coming soon.	改进氏族的悬浮提示。后续还会推出内容更丰富的版本。
+Final version of in-game event music.	完成游戏内事件音乐的最终版。
+Help Tip text tweaks.	微调帮助提示的文字。
+Minor UI tweaks.	微调界面。
+Minor text tweaks.	微调几处措辞。
+Rewrote Clans Screen placement logic to be simpler and safer (no more crashes opening the screen now, hopefully!). I'll come back around after release and write some fancier placement logic to make things look more like they used to.	重写氏族界面的布局逻辑，让它更简单、更稳定，希望能解决打开界面时崩溃的问题。发售后我会再调整布局，让它更接近原来的外观。
+Possible fix for 'no instance' sound file crash.	尝试修复播放音效文件时因找不到实例而崩溃的问题。
+Fixed end turn crash when AI units would try and follow an invalid path.	修复电脑控制的单位试图沿无效路线移动时，在回合结束阶段引发的崩溃。
+More memory improvements.	进一步改善内存使用。
+Fixed crash when mousing over 'Horse Archers' in the Main Menu 'Choose a Faction' panel. There is still a known issue where you can navigate through several levels of tooltips in this panel will result in a crash. I'll take some time to dig into this soon, but for now just avoid mousing over Profession names, as that's what causes the crash.	修复在主菜单“选择阵营”面板中悬停查看“骑射手”时的崩溃。该面板仍有一项已知问题：连续展开多层悬浮提示可能崩溃。我会继续排查，在此之前请尽量避免将鼠标停在职业名称上。
+Removed screen resolution and fullscreen settings from the Options Screen, as changing this in-game was unstable. They can still be changed via Settings.xml.	由于游戏运行时调整显示设置不够稳定，暂时移除了选项界面的分辨率和全屏设置。仍可在 Settings.xml 中修改。
+Patch notes no longer automatically appear when launching the game. This will be re-enabled post-launch.	启动游戏时暂时不再自动弹出更新日志，正式发售后会重新启用。
+Fixed some broken text tags.	修正部分无效的文本标记。
+Various small UI/UX tweaks.	细调了几处界面和交互。
+Fixed 'index was outside the bounds' crash when opening the Clans Screen when it started getting full.	修复氏族界面快排满时，打开界面会因索引越界而崩溃的问题。
+Fixed crash/infinite loop caused by allies declaring war on their enemies an infinite number of times.	修复盟友对同一敌方无限重复宣战，导致游戏陷入死循环并崩溃的问题。
+Fixed infinite loop crash in tile meter sprite when a Hunter would deplete a Herd of Deer on a Dense Forest (round 2!).	再次修复猎人耗尽密林中的鹿群后，地块计量条陷入死循环并引发的崩溃。
+Fixed error message when mousing over or clicking on a Bandit Raider.	修复悬停查看或点击劫掠骑匪时出现报错的问题。
+Fixed 'SMALL is not a valid tag' error message.	修复提示“SMALL 不是有效标记”的错误。
+Fixed bug where Preserver, Meat Smoker, Cooper, Glassmaker, and Glassblower weren't working.	修复腌藏师、熏肉工、箍桶匠、玻璃工和吹玻璃工无法工作的问题。
+Fixed bug where Brickmaker Upgrades weren't working.	修复制砖工的升级未生效的问题。
+Fixed bug where Help Tip messages wouldn't line up with their proper parent tip.	修复帮助提示内容与所属提示不匹配的问题。
+Fixed bug where Help Tip follow-up buttons wouldn't work in the Help Screen.	修复帮助界面中展开后续提示的按钮无效的问题。
+Fixed bug where tutorial messages would pop up in other games.	修复教程消息出现在其他对局中的问题。
+Resource stockpile label text now fits in the panel again.	调整资源储备标签，使文字重新完整显示在面板内。
+Selection Panel text now fits again.	调整选择面板，使文字重新完整显示。
+Fixed bug where 'Cold' Terrain would show up as 'Tundra'.	修复“寒冷”地形误显示为“苔原”的问题。
+Fixed bug where a Clan reaching Level 10 gave it infinite free Upgrades.	修复氏族达到10级后可以无限免费升级的问题。
+Fixed bug where the human not having Treasure would make it impossible to accept a First Meeting gift of Treasure from another Leader.	修复玩家没有财宝时，无法接受其他领袖在初次会面时赠送的财宝的问题。
+Added ability to change screen resolution from the options screen.	新增在选项界面调整分辨率的功能。
+Help Tips with no title are now hidden from the Help Screen.	帮助界面现在隐藏没有标题的帮助提示。
+Temporarily disabled the tutorial while it's being finished.	教程仍在制作，暂时关闭。
+Added several new Clan intro comments.	新增几条氏族登场时的台词。
+More tooltip memory improvements.	进一步优化悬浮提示的内存占用。
+Reduced size of Kingdom Founded and Victory Screen landscape paintings to save memory (previously had been 4K, now 1080p).	为节省内存，将建国和胜利界面的风景画从4K缩小至1080p。
+Final fix for 'FEUD-DESC'! Maybe.	也许这次终于修好了“FEUD-DESC”！
+Removed all present boxes from the game (no more Christmas for you!).	移除了游戏中所有的礼物盒（圣诞节结束啦！）。
+Added big button to the Clans Screen which skips the Settlement's turn and Produces Treasure, since this was tripping up several players.	在氏族界面增加了一个大按钮，可跳过聚落本回合的行动并生产财宝。此前有些玩家一直没找到这个操作。
+Mousing over text box in Kingdom Founded and Victory Screens no longer hides it.	在建国和胜利界面中，将鼠标移到文字框上时，文字框会保持可见。
+Increased Power of Roman units, the Lancer, and Bandit Cavalry.	提高罗马单位、枪骑兵和劫掠骑匪的战斗力。
+Cursor no longer disappears in the Kingdom Founded or Victory screens.	修复建国和胜利界面中鼠标指针消失的问题。
+Finished writing all concept text entries (phew!).	终于写完了所有概念条目！
+Final descriptions for all Terrain, Resource, Deposit, Structure, and Profession types.	完成所有地形、资源、矿藏、建筑和职业类型的说明。
+All Roman cities now have proper names.	所有罗马城市现在都有正式名称。
+All Structures now have proper names.	所有建筑现在都有正式名称。
+Fixed all Diplomacy Screen tooltips which were missing proper formatting.	修正外交界面所有格式错误的悬浮提示。
+Clan Card tooltip now lists the Upgrades that have been purchased for a clan.	氏族卡片的提示现在会列出该氏族已购买的升级。
+NOTE ... Save compatibility has been broken with this update. Old save games will no longer load. You can use the 'unstable_old' beta branch to finish an ongoing game before upgrading to this version.	注意：本次更新不兼容旧存档。如需继续现有对局，请在升级前切换到 unstable_old 测试分支，完成对局后再更新。
+Food is no longer stored as turns, but is a normal stockpiled resource like all others. Surplus food production no longer spoils. Players now start the game with only 5 turns of food, which will disappear quickly!	食物现在和其他资源一样按数量入库，不再按可维持的回合数储存。多余产量也不会腐坏。开局只有够用5回合的食物，很快就会吃完！
+Starvation now results in the Mood of all Clans dropping by 1 per turn. All other penalties associated with starvation have been removed. If more than half of a player's Clans are Resentful when the turn ends the player will lose the game.	饥荒现在会使所有氏族的心情每回合下降1级，其他饥荒惩罚已移除。如果回合结束时，超过半数氏族心怀怨愤，玩家便会落败。
+Increased clan family food cost from 0.2 to 0.3. This makes keeping everyone fed a fair bit tougher. You also now start with 10 food instead of 5. Each subsequent Family now joins a Clan in 10% less time than the previous one. Families now provide a Clan with a Combat Power bonus, but no Resource Production bonus, as this ended up breaking the game's economy and food balance.	氏族中每户家庭的食物消耗从0.2增至0.3，养活所有人将更为困难。初始食物从5增至10。每一户新家庭加入氏族所需的时间比上一户缩短10%。家庭现在提供战斗力加成。原先的资源生产加成会破坏经济和食物平衡，已移除。
+Significantly rebalanced the cost and output of most Structures and several resource refinement Professions.	大幅调整了大多数建筑以及若干资源加工职业的成本和产出。
+Rewrote logic for clan desires, which makes their start softer, makes 'milder' desires more likely, and adds a chance of desires fading away.	重写氏族愿望的生成逻辑。初次出现的愿望较温和，强度较低的愿望更常见，已有愿望也可能自行消退。
+Rebuilt the core logic for the caravan resource availability system. The distribution of resources and the rate at which 'specials' are available should now be much better paced and balanced.	重写了商队供货逻辑。各类资源的供应应当会更均衡，特价商品出现的频率也会更合适。
+It's no longer possible to level up clans by spending Parchment, as this being possible skewed the economic pacing of the game too much. It is still possible to switch a clan to a different discipline.	花费羊皮纸让氏族升级的机制过度影响了经济发展节奏，现已移除。仍可让氏族转投其他学科。
+Caravan now has its own stockpile of Treasure, and will only buy resources from the player up to that price.	商队现在有自己的财宝库存，收购玩家资源的总价不能超过它持有的财宝。
+Increased cost of upgrading the caravan.	提高了升级商队的费用。
+Sell price for resources at the caravan is now fixed at 75% of the buy price. The sell values in XML are now ignored.	向商队出售资源时，售价固定为买价的75%。XML 中原有的售价设置不再生效。
+Number of caravan specials is now based on a percent of the total resources for sale, rather than a fixed count.	商队特价商品的数量现在按全部在售资源的一定比例计算。
+Reduced production of the Trading Depot (from 20 Treasure per turn to 15).	贸易仓站每回合产出的财宝从20降至15。
+Rebalanced several economic Professions and their upgrades. Added a few new 'synergy' professions, which are all generally less powerful now.	调整了若干经济职业及其升级，并新增了几种能与其他职业配合的职业。这类职业的整体强度有所降低。
+Reduced Morale recovery to 10 per turn (previously 20).	士气每回合的恢复量从20降至10。
+Increased vision range of all units.	扩大了所有单位的视野。
+Increased Cloth cost of raising the popcap.	提高人口上限需要更多布料。
+Increased Structure cost to 50 Timber or Stone Blocks.	建筑的建造费用提高至50木材或石块。
+Greatly increased the benefit provided by Warrior Profession Armor upgrades.	大幅提高战士职业护甲升级带来的收益。
+Clans no longer automatically level up to their Profession's level.	氏族不再自动升至所从事职业的等级。
+Clans now show up a bit more often.	氏族出现的频率略有提高。
+Reduced chance of the 'Find a Warm Place' clan desire.	降低了氏族产生“寻找暖和的地方”愿望的概率。
+Noble clans no longer produce Fame.	贵族氏族不再产出声望。
+Increased XP required to gain a Level in a Discipline. This means it will generally take longer to train Clans in the midgame.	提高了学科升级所需的经验值。因此在游戏中期，训练氏族通常需要更长时间。
+Increased rate at which new Clans arrive.	提高了新氏族到来的频率。
+Increased Cloth cost of increasing the Popcap.	提高人口上限所需的布料增加。
+Skipping the Settlement's turn now produces 1 Treasure and 1 Fame per resident Clan (previously always 5 Treasure).	聚落跳过回合时，每个定居于此的氏族会产出1财宝和1声望。原先固定产出5财宝。
+Stone Structure Apprentices now produce as much as the base version of the Structure. Adding an Apprentice slot now costs 20 Boards and 10 Parchment.	石质建筑中的每名学徒现在可提供相当于该建筑基础产量的产出。新增一个学徒席位需花费20木板和10羊皮纸。
+Paths now increase movement speed by 3x.	沿小径移动的速度现为平时的3倍。
+Caravan price balancing. More to come.	调整了商队价格，之后还会继续调整。
+All Plant and Mineral Resource Deposits now last for 24 turns (previously it was a mix between 24 and 18).	所有植物和矿物资源点现在都能维持24回合。此前有的只能维持18回合。
+'Resentful' Clan Mood is no longer permanent.	氏族的“心怀怨愤”状态不再永久持续。
+Free food goody hut result now provides 10 Food (previously 5).	在探索地点获得免费食物时，数量从5增至10。
+Increased cost of Tinkerer to 30 Tools (previously 20).	修补匠的费用从20件工具增至30件。
+Watchtower Apprentices now cost 20 Weapons (previously 5) and produce 20 Fame per turn (previously 5).	瞭望塔学徒的费用从5件武器增至20件，每回合产出的声望从5增至20。
+Cooper now provides 4x food (previously 2.5x) and costs 3 Boards per turn (previously 2).	箍桶匠的食物产量倍率从2.5倍增至4倍，每回合消耗的木板从2增至3。
+Armor upgrades for Warrior Professions now provide a larger bonus.	提高了战士职业护甲升级的加成。
+Farmer upgrades now apply to Apiaries as well.	农民的升级现在也对蜂房生效。
+Increased production and cost of Woodcarver and Stonecarver.	提高了木雕师和石雕师的产量与费用。
+Increased cost of founding kingdom to 50 Parchment (was 25) and Fame per turn for doing so to 20 (was 15).	建立王国所需的羊皮纸从25增至50，建国后每回合获得的声望从15增至20。
+Fixed rare crash in Goal AI.	修复电脑选择行动目标时偶尔崩溃的问题。
+Fixed crash where AI kill bandit camp operation would have a 'null' camp.	修复电脑执行清剿强盗营地的行动时，因目标营地为空而崩溃的问题。
+Fix for borders not visually updating after capturing structures.	修复占领建筑后边界显示未更新的问题。
+Fix for crash when loading a save file when a 'new faction unlocked' notification was up.	修复显示“解锁新派系”通知时读取存档导致的崩溃。
+Digger now immediately exhausts Deposits after degrading, similar to other foragers.	挖掘者现在和其他采集者一样，会在资源点退化后立刻将其耗尽。
+MAJOR BUGS FIXED	重大问题修复
+MINOR BUGS FIXED	小问题修复
+MISC	其他改动
+GAMEPLAY TWEAKS	玩法调整
+INTERFACE	界面
+MAJOR FEATURES	主要功能
+AI	人工智能
+Fixed unavoidable crash in Bandits AI caused by unit ownership change.	修复单位易主后强盗的行动逻辑必然导致游戏崩溃的问题。
+Fixed bug where game would get stuck on the GMG-FRO map seed.	修复使用地图种子 GMG-FRO 时游戏卡住的问题。
+Diplomacy system has been greatly updated. 'Emissaries' and 'gifts' now allow Relationship Level (RL) and Influence to be improved with other leaders, and it's now fairly easy to get leaders to attack one another. Neutral structures have been replaced with minor tribes. Factions close to one another now have an RL penalty, representing the natural competion over land and influence, and the penalty increases with proximity. Good luck out there!	外交系统大幅更新。现在可以派遣使者、赠送礼物，提高与其他领袖的关系等级和对他们的影响力，也更容易说服领袖彼此交战。中立建筑已由小部族取代。相邻派系会因争夺土地和影响力而降低关系等级，距离越近，惩罚越重。祝你好运！
+Fixed common crash when bandits would capture an AI unit that belonged to an ongoing operation.	修复强盗俘获正在执行任务的电脑控制单位时经常发生的崩溃。
+Fixed 'Update_ConfigButtons' crash in Professions Screen.	修复职业界面刷新配置按钮时发生的 Update_ConfigButtons 崩溃。
+Fixed crash when unit captured from bandits could still hold onto an invalid BanditPillageTarget.	修复从强盗手中俘获的单位仍保留失效的劫掠目标、导致游戏崩溃的问题。
+Fixed exploit where wraining a clan in a profession in the same discipline would give it a free level.	修复将氏族训练为同一学科内的其他职业时可免费升一级的问题。
+Fixed common crash caused by AI 'Destroy Bandit Camp' mission setting a value to negative when it wasn't supposed to be possible.	修复电脑执行“摧毁强盗营地”任务时将数值设为不应出现的负数，进而导致游戏崩溃的问题。
+AI factions are now greatly improved when it comes to declaring war, launching invasions, training units, and exploring.	电脑控制的派系在宣战、入侵、训练单位和探索方面的表现有了明显改善。
+Can now select one of 4 difficulty levels before starting a game which affects how much food each clan eats (0.1 per turn up to 0.4 per turn).	开局前可从四档难度中选择。难度决定每个氏族每回合消耗的食物，最低为0.1，最高为0.4。
+Fixed very common crash when loading a save file which became corrupted after upgrading the caravan. It is possible to continue old games affected by this bug by not upgrading the caravan. Not a perfect work-around, but it will keep the game going at least.	修复升级商队导致存档损坏、读档时频繁崩溃的问题。受影响的旧对局可以通过暂不升级商队继续游玩。这个办法虽不完美，至少能让游戏进行下去。
+Can no longer form alliances with Roman factions. This was a bit of a loophole in the Roman diplo system, and doing so would result in crashes and weird states where you could attack your own units later.	现在无法再与罗马派系结盟。罗马外交系统原先允许这样做，可能导致崩溃，或让玩家之后竟能攻击自己的单位。
+Fixed crash during the end turn process when an army pillaged a city on top of another structure.	修复军队劫掠与另一建筑重叠的城市后，在结束回合时发生的崩溃。
+Bandits are now more aggressive.	强盗现在更具侵略性。
+Fixed bug where the food production upgrade for the Glassmaker, Glassblower, and Cooper weren't working.	修复玻璃工、吹玻璃工和箍桶匠的食物生产升级不生效的问题。
+Fixed bug where the angry bandits icon would remain on bandit camps and units after they were no longer angry.	修复强盗平息怒火后，营地和单位上仍显示愤怒图标的问题。
+Fixed typo in Roman Road description tag.	修正罗马道路说明中的标签拼写。
+Fixed bug in diplo screen where diplomatic leverage would be hidden under diplo response buttons if there were too many buttons visible.	修复外交界面中答复按钮过多时遮住外交筹码的问题。
+Can now change the autosave creation interval from the load save screen.	现在可在读取存档界面调整自动存档间隔。
+Can now use the 'U' key to upgrade the Caravan in the Caravan Screen.	现在可在商队界面按 U 键升级商队。
+Fixed bug where amount of food purchased from the caravan wouldn't match what showed up in your stockpile.	修复从商队购买的食物数量与实际入库数量不一致的问题。
+Fixed crash where the Romans would declare war on you at the same time as having other plans with you, which conflicted with one another in the code.	修复罗马人向你宣战时仍保留与你有关的其他计划，两者冲突导致崩溃的问题。
+Fix for Clan list Screen crash caused by missing 'Movement' icon.	修复氏族列表因缺少移动图标而崩溃的问题。
+Added asserts to help catch a potential Caravan Package list index out of range crash.	新增断言，以便发现商队货包列表可能引起崩溃的下标越界问题。
+Reduced cost of Stone Cutter from 30 to 20 Tools.	切石工的费用从30件工具降至20件。
+Fixed bug where a notification would appear saying you'd received a gift from Rome when you actually hadn't.	修复实际未收到罗马礼物却出现收礼通知的问题。
+Other minor bug fixes.	修复其他小问题。
+The Romans now visit every January, and will make and follow up on requests. There are now Roman Forts scattered around the map, and the Romans will now invade their enemies when at war.	罗马人现在每年一月来访，会提出要求并在之后追问结果。地图各处新增了罗马要塞。罗马人也会在交战时入侵敌方领地。
+Pressing F10 now opens the new Clan List Screen, which helps with keeping track of your clans.	按 F10 可打开新的氏族列表，查看各氏族的情况。
+Fix for Linux version crash on launch related to the Steam overlay.	修复 Linux 版因 Steam 游戏内覆盖界面而无法启动的问题。
+Fix for save file becoming corrupted if the world screen notes panel included an blank line.	修复世界地图的记事面板含空行时导致存档损坏的问题。
+Reduced food cost of Families from 0.3 to 0.2.	每户家庭的食物消耗从0.3降至0.2。
+Greatly increased the amount of food for sale at the caravan, and reduced its cost.	商队出售的食物大幅增加，价格也有所降低。
+Reduced Structure cost from 50 Timber/Stone Blocks to 40.	建筑所需木材或石块从50降至40。
+Increased number of Stone deposits on the map.	增加了地图上的石料矿藏数量。
+Increased cost of diplomatic first meeting gifts.	提高了外交初次会面礼物的费用。
+MINOR FEATURES	小型功能
+ERROR - INVALID	错误：无效的更新类别

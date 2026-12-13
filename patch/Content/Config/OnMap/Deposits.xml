@@ -3,7 +3,7 @@
   <Iron_Treasure>
     <!--*******************************-->
     <!--                               -->
-    <!--      Iron                     -->
+    <!--      铁                     -->
     <!--                               -->
     <deposit>
       <ID>DEPOSIT_IRON</ID>
@@ -82,7 +82,7 @@
     </deposit>
     <!--*******************************-->
     <!--                               -->
-    <!--      Meteorite                -->
+    <!--      陨铁                -->
     <!--                               -->
     <deposit>
       <ID>DEPOSIT_METEORITE</ID>
@@ -161,7 +161,7 @@
     </deposit>
     <!--*******************************-->
     <!--                               -->
-    <!--      Gold                     -->
+    <!--      黄金                     -->
     <!--                               -->
     <deposit>
       <ID>DEPOSIT_GOLD</ID>
@@ -228,7 +228,7 @@
     </deposit>
     <!--*******************************-->
     <!--                               -->
-    <!--      Gems                     -->
+    <!--      宝石                     -->
     <!--                               -->
     <deposit>
       <ID>DEPOSIT_GEMS</ID>
@@ -310,7 +310,7 @@
   <Stone_Coal_Salt>
     <!--*******************************-->
     <!--                               -->
-    <!--      Stone                    -->
+    <!--      石料                    -->
     <!--                               -->
     <deposit>
       <ID>DEPOSIT_STONE</ID>
@@ -389,7 +389,7 @@
     </deposit>
     <!--*******************************-->
     <!--                               -->
-    <!--      Coal                     -->
+    <!--      煤                     -->
     <!--                               -->
     <deposit>
       <ID>DEPOSIT_COAL</ID>
@@ -468,7 +468,7 @@
     </deposit>
     <!--*******************************-->
     <!--                               -->
-    <!--      Peat                     -->
+    <!--      泥炭                     -->
     <!--                               -->
     <deposit>
       <ID>DEPOSIT_PEAT</ID>
@@ -535,7 +535,7 @@
     </deposit>
     <!--*******************************-->
     <!--                               -->
-    <!--      Salt                     -->
+    <!--      盐                     -->
     <!--                               -->
     <deposit>
       <ID>DEPOSIT_SALT</ID>
@@ -581,7 +581,7 @@
   <Animals>
     <!--*******************************-->
     <!--                               -->
-    <!--      Horses                   -->
+    <!--      马匹                   -->
     <!--                               -->
     <deposit>
       <ID>DEPOSIT_HORSES</ID>
@@ -651,7 +651,7 @@
     </deposit>
     <!--*******************************-->
     <!--                               -->
-    <!--      Purebreds                -->
+    <!--      纯种                -->
     <!--                               -->
     <deposit>
       <ID>DEPOSIT_PUREBREDS</ID>
@@ -721,12 +721,12 @@
     </deposit>
     <!--*******************************-->
     <!--                               -->
-    <!--      Cattle                   -->
+    <!--      牛群                   -->
     <!--                               -->
     <deposit>
       <ID>DEPOSIT_CATTLE</ID>
       <name>TEXT.Name.Deposit.HerdOfCattle</name>
-      <description>Herds of [CATTLE] can be [Harvested|HARVEST] for [MEAT] by a [HUNTER], for [PARCHMENT] or [CLOTH] by a [TRAPPER], or added to your [Stockpile|STOCKPILE] and then used for other purposes by [Constructing|CONSTRUCT] a [CATTLE-PASTURE-1] on them.</description>
+      <description>[HUNTER]可从[CATTLE]群中[采收|HARVEST][MEAT]，[TRAPPER]则可获取[PARCHMENT]或[CLOTH]。也可在此[建造|CONSTRUCT][CATTLE-PASTURE-1]，将牲畜纳入[库存|STOCKPILE]，供其他用途使用。</description>
       <fontIcon>61</fontIcon>
       <texturePath>Images/Deposits/Animals/Cattle</texturePath>
       <sketchPath>Images/Deposits/Sketches/UnknownAnimal</sketchPath>
@@ -752,7 +752,7 @@
     <deposit>
       <ID>DEPOSIT_CATTLE_LARGE</ID>
       <name>TEXT.Name.Deposit.LargeHerdOfCattle</name>
-      <description>Herds of [CATTLE] can be [Harvested|HARVEST] for [MEAT] by a [HUNTER], for [PARCHMENT] or [CLOTH] by a [TRAPPER], or added to your [Stockpile|STOCKPILE] and then used for other purposes by [Constructing|CONSTRUCT] a [CATTLE-PASTURE-1] on them.[BLANK-LINE]This is a particularly large herd!</description>
+      <description>[HUNTER]可从[CATTLE]群中[采收|HARVEST][MEAT]，[TRAPPER]则可获取[PARCHMENT]或[CLOTH]。也可在此[建造|CONSTRUCT][CATTLE-PASTURE-1]，将牲畜纳入[库存|STOCKPILE]，供其他用途使用。[BLANK-LINE]这个牛群格外大！</description>
       <fontIcon>61</fontIcon>
       <texturePath>Images/Deposits/Animals/Cattle_Large</texturePath>
       <sketchPath>Images/Deposits/Sketches/UnknownAnimal</sketchPath>
@@ -778,7 +778,7 @@
     <deposit>
       <ID>DEPOSIT_CATTLE_VAST</ID>
       <name>TEXT.Name.Deposit.VastHerdOfCattle</name>
-      <description>Herds of [CATTLE] can be [Harvested|HARVEST] for [MEAT] by a [HUNTER], for [PARCHMENT] or [CLOTH] by a [TRAPPER], or added to your [Stockpile|STOCKPILE] and then used for other purposes by [Constructing|CONSTRUCT] a [CATTLE-PASTURE-1] on them.[BLANK-LINE]This is among the largest herds ever found!</description>
+      <description>[HUNTER]可从[CATTLE]群中[采收|HARVEST][MEAT]，[TRAPPER]则可获取[PARCHMENT]或[CLOTH]。也可在此[建造|CONSTRUCT][CATTLE-PASTURE-1]，将牲畜纳入[库存|STOCKPILE]，供其他用途使用。[BLANK-LINE]这是迄今发现的最大牛群之一！</description>
       <fontIcon>61</fontIcon>
       <texturePath>Images/Deposits/Animals/Cattle_Vast</texturePath>
       <sketchPath>Images/Deposits/Sketches/UnknownAnimal</sketchPath>
@@ -803,12 +803,12 @@
     </deposit>
     <!--*******************************-->
     <!--                               -->
-    <!--      Aurochs                  -->
+    <!--      原牛                  -->
     <!--                               -->
     <deposit>
       <ID>DEPOSIT_AUROCHS</ID>
       <name>TEXT.Name.Deposit.HerdOfAurochs</name>
-      <description>Herds of [CATTLE] can be [Harvested|HARVEST] for [MEAT] by a [HUNTER], for [PARCHMENT] or [CLOTH] by a [TRAPPER], or added to your [Stockpile|STOCKPILE] and then used for other purposes by [Constructing|CONSTRUCT] a [CATTLE-PASTURE-1] on them.[BLANK-LINE]Auroch herds contain more useful animals than normal herds!</description>
+      <description>[HUNTER]可从[CATTLE]群中[采收|HARVEST][MEAT]，[TRAPPER]则可获取[PARCHMENT]或[CLOTH]。也可在此[建造|CONSTRUCT][CATTLE-PASTURE-1]，将牲畜纳入[库存|STOCKPILE]，供其他用途使用。[BLANK-LINE]与普通牛群相比，原牛群中可供利用的牲畜更多！</description>
       <fontIcon>61</fontIcon>
       <texturePath>Images/Deposits/Animals/CattleAurochs</texturePath>
       <sketchPath>Images/Deposits/Sketches/UnknownAnimal</sketchPath>
@@ -830,7 +830,7 @@
     <deposit>
       <ID>DEPOSIT_AUROCHS_LARGE</ID>
       <name>TEXT.Name.Deposit.LargeHerdOfAurochs</name>
-      <description>Herds of [CATTLE] can be [Harvested|HARVEST] for [MEAT] by a [HUNTER], for [PARCHMENT] or [CLOTH] by a [TRAPPER], or added to your [Stockpile|STOCKPILE] and then used for other purposes by [Constructing|CONSTRUCT] a [CATTLE-PASTURE-1] on them.[BLANK-LINE]Auroch herds contain more useful animals than normal herds![BLANK-LINE]This is a particularly large herd!</description>
+      <description>[HUNTER]可从[CATTLE]群中[采收|HARVEST][MEAT]，[TRAPPER]则可获取[PARCHMENT]或[CLOTH]。也可在此[建造|CONSTRUCT][CATTLE-PASTURE-1]，将牲畜纳入[库存|STOCKPILE]，供其他用途使用。[BLANK-LINE]与普通牛群相比，原牛群中可供利用的牲畜更多！[BLANK-LINE]这个牛群格外大！</description>
       <fontIcon>61</fontIcon>
       <texturePath>Images/Deposits/Animals/CattleAurochs_Large</texturePath>
       <sketchPath>Images/Deposits/Sketches/UnknownAnimal</sketchPath>
@@ -852,7 +852,7 @@
     <deposit>
       <ID>DEPOSIT_AUROCHS_VAST</ID>
       <name>TEXT.Name.Deposit.VastHerdOfAurochs</name>
-      <description>Herds of [CATTLE] can be [Harvested|HARVEST] for [MEAT] by a [HUNTER], for [PARCHMENT] or [CLOTH] by a [TRAPPER], or added to your [Stockpile|STOCKPILE] and then used for other purposes by [Constructing|CONSTRUCT] a [CATTLE-PASTURE-1] on them.[BLANK-LINE]Auroch herds contain more useful animals than normal herds![BLANK-LINE]This is among the largest herds ever found!</description>
+      <description>[HUNTER]可从[CATTLE]群中[采收|HARVEST][MEAT]，[TRAPPER]则可获取[PARCHMENT]或[CLOTH]。也可在此[建造|CONSTRUCT][CATTLE-PASTURE-1]，将牲畜纳入[库存|STOCKPILE]，供其他用途使用。[BLANK-LINE]与普通牛群相比，原牛群中可供利用的牲畜更多！[BLANK-LINE]这是迄今发现的最大牛群之一！</description>
       <fontIcon>61</fontIcon>
       <texturePath>Images/Deposits/Animals/CattleAurochs_Vast</texturePath>
       <sketchPath>Images/Deposits/Sketches/UnknownAnimal</sketchPath>
@@ -873,7 +873,7 @@
     </deposit>
     <!--*******************************-->
     <!--                               -->
-    <!--      Sheep                    -->
+    <!--      羊群                    -->
     <!--                               -->
     <deposit>
       <ID>DEPOSIT_SHEEP</ID>
@@ -955,12 +955,12 @@
     </deposit>
     <!--*******************************-->
     <!--                               -->
-    <!--      Pigs                     -->
+    <!--      猪                     -->
     <!--                               -->
     <deposit>
       <ID>DEPOSIT_PIGS</ID>
       <name>TEXT.Name.Deposit.HerdOfPigs</name>
-      <description>Herds of [PIGS] can be [Harvested|HARVEST] for [MEAT] by a [HUNTER], for [PARCHMENT] or [CLOTH] by a [TRAPPER], or added to your [Stockpile|STOCKPILE] and then used for other purposes by [Constructing|CONSTRUCT] a [PIG-PASTURE-1] on them.</description>
+      <description>[HUNTER]可从[PIGS]群中[采收|HARVEST][MEAT]，[TRAPPER]则可获取[PARCHMENT]或[CLOTH]。也可在此[建造|CONSTRUCT][PIG-PASTURE-1]，将牲畜纳入[库存|STOCKPILE]，供其他用途使用。</description>
       <fontIcon>61</fontIcon>
       <texturePath>Images/Deposits/Animals/Pigs</texturePath>
       <sketchPath>Images/Deposits/Sketches/UnknownAnimal</sketchPath>
@@ -982,7 +982,7 @@
     <deposit>
       <ID>DEPOSIT_PIGS_LARGE</ID>
       <name>TEXT.Name.Deposit.LargeHerdOfPigs</name>
-      <description>Herds of [PIGS] can be [Harvested|HARVEST] for [MEAT] by a [HUNTER], for [PARCHMENT] or [CLOTH] by a [TRAPPER], or added to your [Stockpile|STOCKPILE] and then used for other purposes by [Constructing|CONSTRUCT] a [PIG-PASTURE-1] on them.[BLANK-LINE]This is a particularly large herd!</description>
+      <description>[HUNTER]可从[PIGS]群中[采收|HARVEST][MEAT]，[TRAPPER]则可获取[PARCHMENT]或[CLOTH]。也可在此[建造|CONSTRUCT][PIG-PASTURE-1]，将牲畜纳入[库存|STOCKPILE]，供其他用途使用。[BLANK-LINE]这个猪群格外大！</description>
       <fontIcon>61</fontIcon>
       <texturePath>Images/Deposits/Animals/Pigs_Large</texturePath>
       <sketchPath>Images/Deposits/Sketches/UnknownAnimal</sketchPath>
@@ -1004,7 +1004,7 @@
     <deposit>
       <ID>DEPOSIT_PIGS_VAST</ID>
       <name>TEXT.Name.Deposit.VastHerdOfPigs</name>
-      <description>Herds of [PIGS] can be [Harvested|HARVEST] for [MEAT] by a [HUNTER], for [PARCHMENT] or [CLOTH] by a [TRAPPER], or added to your [Stockpile|STOCKPILE] and then used for other purposes by [Constructing|CONSTRUCT] a [PIG-PASTURE-1] on them.[BLANK-LINE]This is among the largest herds ever found!</description>
+      <description>[HUNTER]可从[PIGS]群中[采收|HARVEST][MEAT]，[TRAPPER]则可获取[PARCHMENT]或[CLOTH]。也可在此[建造|CONSTRUCT][PIG-PASTURE-1]，将牲畜纳入[库存|STOCKPILE]，供其他用途使用。[BLANK-LINE]这是迄今发现的最大猪群之一！</description>
       <fontIcon>61</fontIcon>
       <texturePath>Images/Deposits/Animals/Pigs_Vast</texturePath>
       <sketchPath>Images/Deposits/Sketches/UnknownAnimal</sketchPath>
@@ -1025,12 +1025,12 @@
     </deposit>
     <!--*******************************-->
     <!--                               -->
-    <!--      Deer                     -->
+    <!--      鹿群                     -->
     <!--                               -->
     <deposit>
       <ID>DEPOSIT_DEER_VISIBLE</ID>
       <name>TEXT.Name.Deposit.HerdOfDeer</name>
-      <description>Herds of [DEER] can be [Harvested|HARVEST] for [MEAT] by a [HUNTER], or for [PARCHMENT] or [CLOTH] by a [TRAPPER].[BLANK-LINE]Note that unlike other kinds of [Animals|ANIMAL] Deer cannot be added to your [Stockpile|STOCKPILE] by [Constructing|CONSTRUCT] a [Pasture|PASTURE] on them.</description>
+      <description>[HUNTER]可从[DEER]群中[采收|HARVEST][MEAT]，[TRAPPER]则可获取[PARCHMENT]或[CLOTH]。[BLANK-LINE]与其他[动物|ANIMAL]不同，即使在鹿群所在地[建造|CONSTRUCT][牧场|PASTURE]，也无法将鹿纳入[库存|STOCKPILE]。</description>
       <fontIcon>61</fontIcon>
       <texturePath>Images/Deposits/Animals/Deer</texturePath>
       <sketchPath>Images/Deposits/Sketches/UnknownAnimal</sketchPath>
@@ -1050,7 +1050,7 @@
     <deposit>
       <ID>DEPOSIT_DEER</ID>
       <name>TEXT.Name.Deposit.HerdOfDeer</name>
-      <description>Herds of [DEER] can be [Harvested|HARVEST] for [MEAT] by a [HUNTER], or for [PARCHMENT] or [CLOTH] by a [TRAPPER].[BLANK-LINE]Note that unlike other kinds of [Animals|ANIMAL] Deer cannot be added to your [Stockpile|STOCKPILE] by [Constructing|CONSTRUCT] a [Pasture|PASTURE] on them.</description>
+      <description>[HUNTER]可从[DEER]群中[采收|HARVEST][MEAT]，[TRAPPER]则可获取[PARCHMENT]或[CLOTH]。[BLANK-LINE]与其他[动物|ANIMAL]不同，即使在鹿群所在地[建造|CONSTRUCT][牧场|PASTURE]，也无法将鹿纳入[库存|STOCKPILE]。</description>
       <fontIcon>61</fontIcon>
       <texturePath>Images/Deposits/Animals/Deer</texturePath>
       <sketchPath>Images/Deposits/Sketches/UnknownAnimal</sketchPath>
@@ -1071,7 +1071,7 @@
     <deposit>
       <ID>DEPOSIT_DEER_LARGE</ID>
       <name>TEXT.Name.Deposit.LargeHerdOfDeer</name>
-      <description>Herds of [DEER] can be [Harvested|HARVEST] for [MEAT] by a [HUNTER], or for [PARCHMENT] or [CLOTH] by a [TRAPPER].[BLANK-LINE]Note that unlike other kinds of [Animals|ANIMAL] Deer cannot be added to your [Stockpile|STOCKPILE] by [Constructing|CONSTRUCT] a [Pasture|PASTURE] on them.[BLANK-LINE]This is a particularly large herd!</description>
+      <description>[HUNTER]可从[DEER]群中[采收|HARVEST][MEAT]，[TRAPPER]则可获取[PARCHMENT]或[CLOTH]。[BLANK-LINE]与其他[动物|ANIMAL]不同，即使在鹿群所在地[建造|CONSTRUCT][牧场|PASTURE]，也无法将鹿纳入[库存|STOCKPILE]。[BLANK-LINE]这个鹿群格外大！</description>
       <fontIcon>61</fontIcon>
       <texturePath>Images/Deposits/Animals/Deer_Large</texturePath>
       <sketchPath>Images/Deposits/Sketches/UnknownAnimal</sketchPath>
@@ -1093,7 +1093,7 @@
     <deposit>
       <ID>DEPOSIT_DEER_VAST</ID>
       <name>TEXT.Name.Deposit.VastHerdOfDeer</name>
-      <description>Herds of [DEER] can be [Harvested|HARVEST] for [MEAT] by a [HUNTER], or for [PARCHMENT] or [CLOTH] by a [TRAPPER].[BLANK-LINE]Note that unlike other kinds of [Animals|ANIMAL] Deer cannot be added to your [Stockpile|STOCKPILE] by [Constructing|CONSTRUCT] a [Pasture|PASTURE] on them.[BLANK-LINE]This is among the largest herds ever found!</description>
+      <description>[HUNTER]可从[DEER]群中[采收|HARVEST][MEAT]，[TRAPPER]则可获取[PARCHMENT]或[CLOTH]。[BLANK-LINE]与其他[动物|ANIMAL]不同，即使在鹿群所在地[建造|CONSTRUCT][牧场|PASTURE]，也无法将鹿纳入[库存|STOCKPILE]。[BLANK-LINE]这是迄今发现的最大鹿群之一！</description>
       <fontIcon>61</fontIcon>
       <texturePath>Images/Deposits/Animals/Deer_Vast</texturePath>
       <sketchPath>Images/Deposits/Sketches/UnknownAnimal</sketchPath>
@@ -1114,12 +1114,12 @@
     </deposit>
     <!--*******************************-->
     <!--                               -->
-    <!--      Beehives                 -->
+    <!--      蜂巢                 -->
     <!--                               -->
     <deposit>
       <ID>DEPOSIT_BEEHIVE</ID>
       <name>TEXT.Name.Deposit.Beehive</name>
-      <description>蜂巢可被[采收|HARVEST]，由[GATHERER]或[APIARY-1]进行，以[产出|PRODUCE][HONEY]。</description>
+      <description>可派[GATHERER]到蜂巢[采收|HARVEST]，也可用[APIARY-1]来采收，两种方式都能[产出|PRODUCE][HONEY]。</description>
       <texturePath>Images/Deposits/Animals/Beehive</texturePath>
       <sketchPath>Images/Deposits/Sketches/Beehive</sketchPath>
       <terrainTexturePath>
@@ -1139,7 +1139,7 @@
     <deposit>
       <ID>DEPOSIT_BEEHIVE_LARGE</ID>
       <name>TEXT.Name.Deposit.LargeBeehive</name>
-      <description>蜂巢可被[采收|HARVEST]，由[GATHERER]或[APIARY-1]进行，以[产出|PRODUCE][HONEY]。[BLANK-LINE]这是一座特别大的蜂巢！</description>
+      <description>可派[GATHERER]到蜂巢[采收|HARVEST]，也可用[APIARY-1]来采收，两种方式都能[产出|PRODUCE][HONEY]。[BLANK-LINE]这是一座特别大的蜂巢！</description>
       <texturePath>Images/Deposits/Animals/Beehive_Large</texturePath>
       <sketchPath>Images/Deposits/Sketches/Beehive</sketchPath>
       <terrainTexturePath>
@@ -1159,7 +1159,7 @@
     <deposit>
       <ID>DEPOSIT_BEEHIVE_VAST</ID>
       <name>TEXT.Name.Deposit.VastBeehive</name>
-      <description>蜂巢可被[采收|HARVEST]，由[GATHERER]或[APIARY-1]进行，以[产出|PRODUCE][HONEY]。[BLANK-LINE]这是迄今发现的最大蜂巢之一！</description>
+      <description>可派[GATHERER]到蜂巢[采收|HARVEST]，也可用[APIARY-1]来采收，两种方式都能[产出|PRODUCE][HONEY]。[BLANK-LINE]这是迄今发现的最大蜂巢之一！</description>
       <texturePath>Images/Deposits/Animals/Beehive_Vast</texturePath>
       <sketchPath>Images/Deposits/Sketches/Beehive</sketchPath>
       <terrainTexturePath>
@@ -1178,7 +1178,7 @@
     </deposit>
     <!--*******************************-->
     <!--                               -->
-    <!--      Fish                     -->
+    <!--      鱼                     -->
     <!--                               -->
     <deposit>
       <ID>DEPOSIT_FISH</ID>
@@ -1224,15 +1224,15 @@
   <Plants>
     <!--*******************************-->
     <!--                               -->
-    <!--      Berries                  -->
+    <!--      浆果                  -->
     <!--                               -->
     <deposit>
       <ID>DEPOSIT_BERRIES</ID>
       <name>TEXT.Name.Deposit.PatchOfBerries</name>
-      <description>浆果丛可被[采收|HARVEST]，由[GATHERER]进行，以[产出|PRODUCE][FRUIT]。</description>
+      <description>[GATHERER]可在浆果丛中[采收|HARVEST]浆果，[产出|PRODUCE][FRUIT]。</description>
       <texturePath>Images/Deposits/Plants/Berries</texturePath>
       <sketchPath>Images/Deposits/Sketches/Berries</sketchPath>
-      <!-- Terrain Textures -->
+      <!-- 地形纹理 -->
       <terrainTexturePath>
         <terrainID>TERRAIN_DRY</terrainID>
         <texturePath>Images/Deposits/Plants/Berries_Dry</texturePath>
@@ -1262,7 +1262,7 @@
     <deposit>
       <ID>DEPOSIT_BERRIES_LARGE</ID>
       <name>TEXT.Name.Deposit.LargePatchOfBerries</name>
-      <description>浆果丛可被[采收|HARVEST]，由[GATHERER]进行，以[产出|PRODUCE][FRUIT]。[BLANK-LINE]这是一大片浆果丛！</description>
+      <description>[GATHERER]可在浆果丛中[采收|HARVEST]浆果，[产出|PRODUCE][FRUIT]。[BLANK-LINE]这是一大片浆果丛！</description>
       <texturePath>Images/Deposits/Plants/Berries_Large</texturePath>
       <sketchPath>Images/Deposits/Sketches/Berries</sketchPath>
       <terrainTexturePath>
@@ -1294,10 +1294,10 @@
     <deposit>
       <ID>DEPOSIT_BERRIES_VAST</ID>
       <name>TEXT.Name.Deposit.VastPatchOfBerries</name>
-      <description>浆果丛可被[采收|HARVEST]，由[GATHERER]进行，以[产出|PRODUCE][FRUIT]。[BLANK-LINE]这是迄今发现的最大浆果丛之一！</description>
+      <description>[GATHERER]可在浆果丛中[采收|HARVEST]浆果，[产出|PRODUCE][FRUIT]。[BLANK-LINE]这是迄今发现的最大浆果丛之一！</description>
       <texturePath>Images/Deposits/Plants/Berries_Vast</texturePath>
       <sketchPath>Images/Deposits/Sketches/Berries</sketchPath>
-      <!-- Terrain Textures -->
+      <!-- 地形纹理 -->
       <terrainTexturePath>
         <terrainID>TERRAIN_DRY</terrainID>
         <texturePath>Images/Deposits/Plants/Berries_Vast_Dry</texturePath>
@@ -1326,12 +1326,12 @@
     </deposit>
     <!--*******************************-->
     <!--                               -->
-    <!--      Fruit Trees              -->
+    <!--      果树              -->
     <!--                               -->
     <deposit>
       <ID>DEPOSIT_FRUIT_TREES</ID>
       <name>TEXT.Name.Deposit.GroveOfFruitTrees</name>
-      <description>Groves of Fruit Truits can be [Harvested|HARVEST] by a [GATHERER] or [FRUIT-FARM-1] to [Produce|PRODUCE] [FRUIT].</description>
+      <description>[GATHERER]或[FRUIT-FARM-1]可在果树林中[采收|HARVEST]，以[产出|PRODUCE][FRUIT]。</description>
       <texturePath>Images/Deposits/Plants/FruitTrees</texturePath>
       <sketchPath>Images/Deposits/Sketches/UnknownPlant</sketchPath>
       <terrainTexturePath>
@@ -1364,7 +1364,7 @@
     <deposit>
       <ID>DEPOSIT_FRUIT_TREES_LARGE</ID>
       <name>TEXT.Name.Deposit.LargeGroveOfFruitTrees</name>
-      <description>Groves of Fruit Truits can be [Harvested|HARVEST] by a [GATHERER] or [FRUIT-FARM-1] to [Produce|PRODUCE] [FRUIT].[BLANK-LINE]This is a particularly large grove!</description>
+      <description>[GATHERER]或[FRUIT-FARM-1]可在果树林中[采收|HARVEST]，以[产出|PRODUCE][FRUIT]。[BLANK-LINE]这片果树林格外大！</description>
       <texturePath>Images/Deposits/Plants/FruitTrees_Large</texturePath>
       <sketchPath>Images/Deposits/Sketches/UnknownPlant</sketchPath>
       <terrainTexturePath>
@@ -1397,7 +1397,7 @@
     <deposit>
       <ID>DEPOSIT_FRUIT_TREES_VAST</ID>
       <name>TEXT.Name.Deposit.VastGroveOfFruitTrees</name>
-      <description>Groves of Fruit Truits can be [Harvested|HARVEST] by a [GATHERER] or [FRUIT-FARM-1] to [Produce|PRODUCE] [FRUIT].[BLANK-LINE]This is among the largest groves ever found!</description>
+      <description>[GATHERER]或[FRUIT-FARM-1]可在果树林中[采收|HARVEST]，以[产出|PRODUCE][FRUIT]。[BLANK-LINE]这是迄今发现的最大果树林之一！</description>
       <texturePath>Images/Deposits/Plants/FruitTrees_Vast</texturePath>
       <sketchPath>Images/Deposits/Sketches/UnknownPlant</sketchPath>
       <terrainTexturePath>
@@ -1429,7 +1429,7 @@
     </deposit>
     <!--*******************************-->
     <!--                               -->
-    <!--      Wheat                    -->
+    <!--      小麦                    -->
     <!--                               -->
     <deposit>
       <ID>DEPOSIT_WHEAT</ID>
@@ -1437,7 +1437,7 @@
       <description>小麦田可由[REAPER]或[WHEAT-FARM-1][采收|HARVEST]，以[产出|PRODUCE][WHEAT]。[BLANK-LINE]当[地块|TILE]变为[寒冷|COLD]时，小麦无法继续采收。</description>
       <texturePath>Images/Deposits/Plants/Wheat</texturePath>
       <sketchPath>Images/Deposits/Sketches/Wheat</sketchPath>
-      <!-- Terrain Textures -->
+      <!-- 地形纹理 -->
       <terrainTexturePath>
         <terrainID>TERRAIN_DRY</terrainID>
         <texturePath>Images/Deposits/Plants/Wheat_Cold_Dry</texturePath>
@@ -1462,7 +1462,7 @@
         <terrainID>TERRAIN_BLIZZARD</terrainID>
         <texturePath>Images/Deposits/Plants/Wheat_Snow</texturePath>
       </terrainTexturePath>
-      <!-- Deposit -->
+      <!-- 资源点 -->
       <depositTypeID>DEPOSIT_TYPE_WHEAT</depositTypeID>
       <depositTypeWeight>15</depositTypeWeight>
       <!-- 75% -->
@@ -1475,7 +1475,7 @@
       <description>小麦田可由[REAPER]或[WHEAT-FARM-1][采收|HARVEST]，以[产出|PRODUCE][WHEAT]。[BLANK-LINE]当[地块|TILE]变为[寒冷|COLD]时，小麦无法继续采收。[BLANK-LINE]这是一大片麦田！</description>
       <texturePath>Images/Deposits/Plants/Wheat_Large</texturePath>
       <sketchPath>Images/Deposits/Sketches/Wheat</sketchPath>
-      <!-- Terrain Textures -->
+      <!-- 地形纹理 -->
       <terrainTexturePath>
         <terrainID>TERRAIN_DRY</terrainID>
         <texturePath>Images/Deposits/Plants/Wheat_Large_Cold_Dry</texturePath>
@@ -1496,7 +1496,7 @@
         <terrainID>TERRAIN_BLIZZARD</terrainID>
         <texturePath>Images/Deposits/Plants/Wheat_Large_Snow</texturePath>
       </terrainTexturePath>
-      <!-- Deposit -->
+      <!-- 资源点 -->
       <depositTypeID>DEPOSIT_TYPE_WHEAT</depositTypeID>
       <depositTypeWeight>4</depositTypeWeight>
       <!-- 20% -->
@@ -1509,7 +1509,7 @@
       <description>小麦田可由[REAPER]或[WHEAT-FARM-1][采收|HARVEST]，以[产出|PRODUCE][WHEAT]。[BLANK-LINE]当[地块|TILE]变为[寒冷|COLD]时，小麦无法继续采收。[BLANK-LINE]这是迄今发现的最大麦田之一！</description>
       <texturePath>Images/Deposits/Plants/Wheat_Vast</texturePath>
       <sketchPath>Images/Deposits/Sketches/Wheat</sketchPath>
-      <!-- Terrain Textures -->
+      <!-- 地形纹理 -->
       <terrainTexturePath>
         <terrainID>TERRAIN_DRY</terrainID>
         <texturePath>Images/Deposits/Plants/Wheat_Vast_Cold_Dry</texturePath>
@@ -1530,7 +1530,7 @@
         <terrainID>TERRAIN_BLIZZARD</terrainID>
         <texturePath>Images/Deposits/Plants/Wheat_Vast_Snow</texturePath>
       </terrainTexturePath>
-      <!-- Deposit -->
+      <!-- 资源点 -->
       <depositTypeID>DEPOSIT_TYPE_WHEAT</depositTypeID>
       <depositTypeWeight>1</depositTypeWeight>
       <!-- 5% -->
@@ -1539,15 +1539,15 @@
     </deposit>
     <!--*******************************-->
     <!--                               -->
-    <!--      Barley                   -->
+    <!--      大麦                   -->
     <!--                               -->
     <deposit>
       <ID>DEPOSIT_BARLEY</ID>
       <name>TEXT.Name.Deposit.FieldOfBarley</name>
-      <description>Fields of Barley can be [Harvested|HARVEST] by a [REAPER] or [BARLEY-FARM-1] to [Produce|PRODUCE] [BARLEY].[BLANK-LINE]Barley can no longer be Harvested when a [Tile|TILE] becomes [Cold|COLD].</description>
+      <description>[REAPER]或[BARLEY-FARM-1]可在大麦田中[采收|HARVEST]，以[产出|PRODUCE][BARLEY]。[BLANK-LINE]当地[地块|TILE]进入[寒冷|COLD]状态后，将无法继续采收大麦。</description>
       <texturePath>Images/Deposits/Plants/Barley</texturePath>
       <sketchPath>Images/Deposits/Sketches/UnknownPlant</sketchPath>
-      <!-- Terrain Textures -->
+      <!-- 地形纹理 -->
       <terrainTexturePath>
         <terrainID>TERRAIN_DRY</terrainID>
         <texturePath>Images/Deposits/Plants/Barley_Dry</texturePath>
@@ -1574,10 +1574,10 @@
     <deposit>
       <ID>DEPOSIT_BARLEY_LARGE</ID>
       <name>TEXT.Name.Deposit.LargeFieldOfBarley</name>
-      <description>Fields of Barley can be [Harvested|HARVEST] by a [REAPER] or [BARLEY-FARM-1] to [Produce|PRODUCE] [BARLEY].[BLANK-LINE]Barley can no longer be Harvested when a [Tile|TILE] becomes [Cold|COLD].[BLANK-LINE]This is a particularly large field!</description>
+      <description>[REAPER]或[BARLEY-FARM-1]可在大麦田中[采收|HARVEST]，以[产出|PRODUCE][BARLEY]。[BLANK-LINE]当地[地块|TILE]进入[寒冷|COLD]状态后，将无法继续采收大麦。[BLANK-LINE]这片大麦田格外大！</description>
       <texturePath>Images/Deposits/Plants/Barley_Large</texturePath>
       <sketchPath>Images/Deposits/Sketches/UnknownPlant</sketchPath>
-      <!-- Terrain Textures -->
+      <!-- 地形纹理 -->
       <terrainTexturePath>
         <terrainID>TERRAIN_DRY</terrainID>
         <texturePath>Images/Deposits/Plants/Barley_Large_Dry</texturePath>
@@ -1604,10 +1604,10 @@
     <deposit>
       <ID>DEPOSIT_BARLEY_VAST</ID>
       <name>TEXT.Name.Deposit.VastFieldOfBarley</name>
-      <description>Fields of Barley can be [Harvested|HARVEST] by a [REAPER] or [BARLEY-FARM-1] to [Produce|PRODUCE] [BARLEY].[BLANK-LINE]Barley can no longer be Harvested when a [Tile|TILE] becomes [Cold|COLD].[BLANK-LINE]This is among the largest fields ever found!</description>
+      <description>[REAPER]或[BARLEY-FARM-1]可在大麦田中[采收|HARVEST]，以[产出|PRODUCE][BARLEY]。[BLANK-LINE]当地[地块|TILE]进入[寒冷|COLD]状态后，将无法继续采收大麦。[BLANK-LINE]这是迄今发现的最大大麦田之一！</description>
       <texturePath>Images/Deposits/Plants/Barley_Vast</texturePath>
       <sketchPath>Images/Deposits/Sketches/UnknownPlant</sketchPath>
-      <!-- Terrain Textures -->
+      <!-- 地形纹理 -->
       <terrainTexturePath>
         <terrainID>TERRAIN_DRY</terrainID>
         <texturePath>Images/Deposits/Plants/Barley_Vast_Dry</texturePath>
@@ -1633,12 +1633,12 @@
     </deposit>
     <!--*******************************-->
     <!--                               -->
-    <!--      Olives                   -->
+    <!--      橄榄                   -->
     <!--                               -->
     <deposit>
       <ID>DEPOSIT_OLIVES</ID>
       <name>TEXT.Name.Deposit.OliveGrove</name>
-      <description>Olive Groves can be [Harvested|HARVEST] by a [GATHERER] or [OLIVE-FARM-1] to [Produce|PRODUCE] [OLIVES].[BLANK-LINE]Olives can no longer be Harvested when a [Tile|TILE] becomes [Cold|COLD].</description>
+      <description>[GATHERER]或[OLIVE-FARM-1]可在橄榄林中[采收|HARVEST]，以[产出|PRODUCE][OLIVES]。[BLANK-LINE]当地[地块|TILE]进入[寒冷|COLD]状态后，将无法继续采收橄榄。</description>
       <texturePath>Images/Deposits/Plants/Olives</texturePath>
       <sketchPath>Images/Deposits/Sketches/UnknownPlant</sketchPath>
       <terrainTexturePath>
@@ -1671,7 +1671,7 @@
     <deposit>
       <ID>DEPOSIT_OLIVES_LARGE</ID>
       <name>TEXT.Name.Deposit.LargeOliveGrove</name>
-      <description>Olive Groves can be [Harvested|HARVEST] by a [GATHERER] or [OLIVE-FARM-1] to [Produce|PRODUCE] [OLIVES].[BLANK-LINE]Olives can no longer be Harvested when a [Tile|TILE] becomes [Cold|COLD].[BLANK-LINE]This is a particularly large grove!</description>
+      <description>[GATHERER]或[OLIVE-FARM-1]可在橄榄林中[采收|HARVEST]，以[产出|PRODUCE][OLIVES]。[BLANK-LINE]当地[地块|TILE]进入[寒冷|COLD]状态后，将无法继续采收橄榄。[BLANK-LINE]这片橄榄林格外大！</description>
       <texturePath>Images/Deposits/Plants/Olives_Large</texturePath>
       <sketchPath>Images/Deposits/Sketches/UnknownPlant</sketchPath>
       <terrainTexturePath>
@@ -1704,7 +1704,7 @@
     <deposit>
       <ID>DEPOSIT_OLIVES_VAST</ID>
       <name>TEXT.Name.Deposit.VastOliveGrove</name>
-      <description>Olive Groves can be [Harvested|HARVEST] by a [GATHERER] or [OLIVE-FARM-1] to [Produce|PRODUCE] [OLIVES].[BLANK-LINE]Olives can no longer be Harvested when a [Tile|TILE] becomes [Cold|COLD].[BLANK-LINE]This is among the largest groves ever found!</description>
+      <description>[GATHERER]或[OLIVE-FARM-1]可在橄榄林中[采收|HARVEST]，以[产出|PRODUCE][OLIVES]。[BLANK-LINE]当地[地块|TILE]进入[寒冷|COLD]状态后，将无法继续采收橄榄。[BLANK-LINE]这是迄今发现的最大橄榄林之一！</description>
       <texturePath>Images/Deposits/Plants/Olives_Vast</texturePath>
       <sketchPath>Images/Deposits/Sketches/UnknownPlant</sketchPath>
       <terrainTexturePath>
@@ -1736,12 +1736,12 @@
     </deposit>
     <!--*******************************-->
     <!--                               -->
-    <!--      Grapes                   -->
+    <!--      葡萄                   -->
     <!--                               -->
     <deposit>
       <ID>DEPOSIT_GRAPES</ID>
       <name>TEXT.Name.Deposit.FieldOfGrapes</name>
-      <description>Fields of Grapes can be [Harvested|HARVEST] by a [GATHERER] or [VINEYARD-1] to [Produce|PRODUCE] [GRAPES].[BLANK-LINE]Grapes can no longer be Harvested when a [Tile|TILE] becomes [Cold|COLD].</description>
+      <description>葡萄田可由[GATHERER]或[VINEYARD-1][采收|HARVEST]，以[产出|PRODUCE][GRAPES]。[BLANK-LINE]当地[地块|TILE]进入[寒冷|COLD]状态后，将无法再采收葡萄。</description>
       <texturePath>Images/Deposits/Plants/Grapes</texturePath>
       <sketchPath>Images/Deposits/Sketches/UnknownPlant</sketchPath>
       <terrainTexturePath>
@@ -1774,7 +1774,7 @@
     <deposit>
       <ID>DEPOSIT_GRAPES_LARGE</ID>
       <name>TEXT.Name.Deposit.LargeFieldOfGrapes</name>
-      <description>Fields of Grapes can be [Harvested|HARVEST] by a [GATHERER] or [VINEYARD-1] to [Produce|PRODUCE] [GRAPES].[BLANK-LINE]Grapes can no longer be Harvested when a [Tile|TILE] becomes [Cold|COLD].[BLANK-LINE]This is a particularly large field!</description>
+      <description>葡萄田可由[GATHERER]或[VINEYARD-1][采收|HARVEST]，以[产出|PRODUCE][GRAPES]。[BLANK-LINE]当地[地块|TILE]进入[寒冷|COLD]状态后，将无法再采收葡萄。[BLANK-LINE]这是一片特别大的葡萄田！</description>
       <texturePath>Images/Deposits/Plants/Grapes_Large</texturePath>
       <sketchPath>Images/Deposits/Sketches/UnknownPlant</sketchPath>
       <terrainTexturePath>
@@ -1807,7 +1807,7 @@
     <deposit>
       <ID>DEPOSIT_GRAPES_VAST</ID>
       <name>TEXT.Name.Deposit.VastFieldOfGrapes</name>
-      <description>Fields of Grapes can be [Harvested|HARVEST] by a [GATHERER] or [VINEYARD-1] to [Produce|PRODUCE] [GRAPES].[BLANK-LINE]Grapes can no longer be Harvested when a [Tile|TILE] becomes [Cold|COLD].[BLANK-LINE]This is among the largest fields ever found!</description>
+      <description>葡萄田可由[GATHERER]或[VINEYARD-1][采收|HARVEST]，以[产出|PRODUCE][GRAPES]。[BLANK-LINE]当地[地块|TILE]进入[寒冷|COLD]状态后，将无法再采收葡萄。[BLANK-LINE]这是迄今发现的最大葡萄田之一！</description>
       <texturePath>Images/Deposits/Plants/Grapes_Vast</texturePath>
       <sketchPath>Images/Deposits/Sketches/UnknownPlant</sketchPath>
       <terrainTexturePath>
@@ -1839,7 +1839,7 @@
     </deposit>
     <!--*******************************-->
     <!--                               -->
-    <!--      Flax                     -->
+    <!--      亚麻                     -->
     <!--                               -->
     <deposit>
       <ID>DEPOSIT_FLAX</ID>
@@ -1945,12 +1945,12 @@
   <Other>
     <!--*******************************-->
     <!--                               -->
-    <!--      Mineral Spring           -->
+    <!--      矿泉           -->
     <!--                               -->
     <deposit>
       <ID>DEPOSIT_MINERAL_SPRING</ID>
       <name>TEXT.Name.Deposit.MineralSpring</name>
-      <description>The water from Mineral Springs is known to improve health. Armies can heal [Damage|DAMAGE] while next to them.</description>
+      <description>矿泉水有益健康。军队驻扎在矿泉旁时可以治疗[伤势|DAMAGE]。</description>
       <texturePath>Images/Deposits/Minerals/MineralSpring</texturePath>
       <sketchPath>Images/Deposits/Sketches/_Special</sketchPath>
       <terrainTexturePath>
@@ -1970,12 +1970,12 @@
     </deposit>
     <!--*******************************-->
     <!--                               -->
-    <!--      Rare Forest              -->
+    <!--      珍稀森林              -->
     <!--                               -->
     <deposit>
       <ID>DEPOSIT_RARE_FOREST</ID>
       <name>TEXT.Name.Deposit.ForestOfRareTimber</name>
-      <description>Rare Forests can be [Harvested|HARVEST] for a great deal more [TIMBER] than the run-of-the-mill trees you can find just anywhere.</description>
+      <description>在稀有木材森林中[采收|HARVEST]，可获得远多于普通树林的[TIMBER]。</description>
       <texturePath>Images/Deposits/Plants/RareForest</texturePath>
       <sketchPath>Images/Deposits/Sketches/_Special</sketchPath>
       <terrainTexturePath>
@@ -1999,12 +1999,12 @@
   <Unknown>
     <!--*******************************-->
     <!--                               -->
-    <!--      Unknown Mineral          -->
+    <!--      未知矿物          -->
     <!--                               -->
     <deposit>
       <ID>DEPOSIT_UNKNOWN_MINERAL</ID>
       <name>TEXT.Name.Deposit.UnidentifiedMineral</name>
-      <description>Seeing this on a [Tile|TILE] means there's a [Mineral|MINERAL] there, but you don't know what kind yet.[BLANK-LINE]Once [Identified|UNIDENTIFIED] by a [DIGGER] or [SURVEYOR] you will be able to [Harvest|HARVEST] [Resources|RESOURCE] from it.</description>
+      <description>这个标记表明[地块|TILE]上有[矿物|MINERAL]，具体种类尚不明确。[BLANK-LINE]经[DIGGER]或[SURVEYOR][辨识|UNIDENTIFIED]后，即可在此[采收|HARVEST][资源|RESOURCE]。</description>
       <fontIcon>131</fontIcon>
       <texturePath>Images/Deposits/Minerals/_Unknown</texturePath>
       <terrainTexturePath>
@@ -2023,12 +2023,12 @@
     </deposit>
     <!--*******************************-->
     <!--                               -->
-    <!--      Unknown Animal           -->
+    <!--      未知动物           -->
     <!--                               -->
     <deposit>
       <ID>DEPOSIT_UNKNOWN_ANIMAL</ID>
       <name>TEXT.Name.Deposit.UnidentifiedAnimal</name>
-      <description>Seeing this on a [Tile|TILE] means there's a [Herd of Animals|ANIMAL] there, but you don't know what kind yet.[BLANK-LINE]Once [Identified|UNIDENTIFIED] by a [HUNTER], [TRAPPER], or [SURVEYOR] you will be able to [Harvest|HARVEST] [Resources|RESOURCE] from it.</description>
+      <description>这个标记表明[地块|TILE]上有一群[动物|ANIMAL]，具体种类尚不明确。[BLANK-LINE]经[HUNTER]、[TRAPPER]或[SURVEYOR][辨识|UNIDENTIFIED]后，即可在此[采收|HARVEST][资源|RESOURCE]。</description>
       <fontIcon>131</fontIcon>
       <texturePath>Images/Deposits/Animals/_Unknown</texturePath>
       <terrainTexturePath>
@@ -2047,12 +2047,12 @@
     </deposit>
     <!--*******************************-->
     <!--                               -->
-    <!--      Unknown Plant            -->
+    <!--      未知植物            -->
     <!--                               -->
     <deposit>
       <ID>DEPOSIT_UNKNOWN_PLANT</ID>
       <name>TEXT.Name.Deposit.UnidentifiedPlant</name>
-      <description>Seeing this on a [Tile|TILE] means there's a useful [Plant|PLANT] there, but you don't know what kind yet.[BLANK-LINE]Once [Identified|UNIDENTIFIED] by a [GATHERER], [REAPER], or [SURVEYOR] you will be able to [Harvest|HARVEST] [Resources|RESOURCE] from it.</description>
+      <description>这个标记表明[地块|TILE]上生长着可利用的[植物|PLANT]，具体种类尚不明确。[BLANK-LINE]经[GATHERER]、[REAPER]或[SURVEYOR][辨识|UNIDENTIFIED]后，即可在此[采收|HARVEST][资源|RESOURCE]。</description>
       <fontIcon>131</fontIcon>
       <texturePath>Images/Deposits/Plants/_Unknown</texturePath>
       <terrainTexturePath>

@@ -1,35 +1,35 @@
 <religions>
   <!--*****************************************-->
   <!--*                                       *-->
-  <!--*                NICENE                 *-->
+  <!--*                尼西亚派                 *-->
   <!--*                                       *-->
   <!--*****************************************-->
   <religion>
     <ID>RELIGION_NICENE</ID>
     <name>尼西亚基督教</name>
-    <description>TODO</description>
+    <description>待补充</description>
     <adjective>尼西亚基督徒</adjective>
   </religion>
   <!--*****************************************-->
   <!--*                                       *-->
-  <!--*                ARIAN                  *-->
+  <!--*                阿里乌派                  *-->
   <!--*                                       *-->
   <!--*****************************************-->
   <religion>
     <ID>RELIGION_ARIAN</ID>
     <name>阿里乌派基督教</name>
-    <description>TODO</description>
+    <description>待补充</description>
     <adjective>阿里乌派基督徒</adjective>
   </religion>
   <!--*****************************************-->
   <!--*                                       *-->
-  <!--*                PAGAN                  *-->
+  <!--*                多神教                  *-->
   <!--*                                       *-->
   <!--*****************************************-->
   <religion>
     <ID>RELIGION_PAGAN</ID>
     <name>异教</name>
-    <description>TODO</description>
+    <description>待补充</description>
     <adjective>异教徒</adjective>
   </religion>
 </religions>

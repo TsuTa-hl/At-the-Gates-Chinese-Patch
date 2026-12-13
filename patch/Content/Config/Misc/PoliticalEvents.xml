@@ -1,0 +1,314 @@
+<!--
+
+说明：待补充。
+
+事件清单
+奴隶起义
+军团哗变：陷入瘫痪
+军团哗变：内战
+政变：进行中
+政变：成功
+政变：企图发动
+行省叛乱
+将领叛逃
+瘟疫：小规模
+瘟疫：大规模
+
+-->
+<politicalEvents>
+  <Leader_Dies>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*             刺杀             *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <politicalEvent>
+      <ID>POLITICALEVENT_ASSASSINATION</ID>
+      <name>遭遇暗杀</name>
+      <description>原先的领袖遇刺身亡，由他人取而代之。</description>
+      <effects>
+        <violentSuccession>true</violentSuccession>
+      </effects>
+      <randSelection>
+        <baseWeight>1</baseWeight>
+        <bonusWeightWithTrait>
+          <ID>LEADERTRAIT_INSANE</ID>
+          <weight>4</weight>
+        </bonusWeightWithTrait>
+        <bonusWeightWithTrait>
+          <ID>LEADERTRAIT_UNPOPULAR</ID>
+          <weight>4</weight>
+        </bonusWeightWithTrait>
+        <bonusWeightWithTrait>
+          <ID>LEADERTRAIT_HERETIC</ID>
+          <weight>3</weight>
+        </bonusWeightWithTrait>
+        <bonusWeightWithTrait>
+          <ID>LEADERTRAIT_STRONG</ID>
+          <weight>3</weight>
+        </bonusWeightWithTrait>
+        <bonusWeightWithTrait>
+          <ID>LEADERTRAIT_PUPPET</ID>
+          <weight>2</weight>
+        </bonusWeightWithTrait>
+        <bonusWeightWithTrait>
+          <ID>LEADERTRAIT_USURPER</ID>
+          <weight>2</weight>
+        </bonusWeightWithTrait>
+        <bonusWeightWithTrait>
+          <ID>LEADERTRAIT_WEAK</ID>
+          <weight>2</weight>
+        </bonusWeightWithTrait>
+        <bonusWeightWithTrait>
+          <ID>LEADERTRAIT_COWARD</ID>
+          <weight>2</weight>
+        </bonusWeightWithTrait>
+        <bonusWeightWithTrait>
+          <ID>LEADERTRAIT_ILLEGITIMATE</ID>
+          <weight>1</weight>
+        </bonusWeightWithTrait>
+      </randSelection>
+    </politicalEvent>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*        领袖战死        *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <politicalEvent>
+      <ID>POLITICALEVENT_LEADER_KILLED_IN_BATTLE</ID>
+      <name>领袖战死</name>
+      <description>也许是勇敢，也许是鲁莽，无论如何，人们在不久前的战场上发现了领袖的遗体。</description>
+      <effects>
+        <violentSuccession>true</violentSuccession>
+      </effects>
+      <requirements>
+        <atWar>true</atWar>
+      </requirements>
+      <trigger>
+        <basePercent>5</basePercent>
+        <onCapitalSeized>true</onCapitalSeized>
+        <bonusPercentWithTrait>
+          <ID>LEADERTRAIT_AGGRESSIVE</ID>
+          <percent>20</percent>
+        </bonusPercentWithTrait>
+        <bonusPercentWithTrait>
+          <ID>LEADERTRAIT_INSANE</ID>
+          <percent>10</percent>
+        </bonusPercentWithTrait>
+        <bonusPercentWithTrait>
+          <ID>LEADERTRAIT_COWARD</ID>
+          <percent>5</percent>
+        </bonusPercentWithTrait>
+      </trigger>
+      <randSelection>
+        <baseWeight>1</baseWeight>
+        <bonusWeightWithTrait>
+          <ID>LEADERTRAIT_AGGRESSIVE</ID>
+          <weight>10</weight>
+        </bonusWeightWithTrait>
+        <bonusWeightWithTrait>
+          <ID>LEADERTRAIT_INSANE</ID>
+          <weight>5</weight>
+        </bonusWeightWithTrait>
+        <bonusWeightWithTrait>
+          <ID>LEADERTRAIT_COWARD</ID>
+          <weight>-50</weight>
+        </bonusWeightWithTrait>
+      </randSelection>
+    </politicalEvent>
+  </Leader_Dies>
+  <Civil_War>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*                 竞争对手                 *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <politicalEvent>
+      <ID>POLITICALEVENT_RIVAL</ID>
+      <name>争夺王位</name>
+      <description>一名野心勃勃或一心复仇的对手企图从现任领袖手中夺权。</description>
+      <effects>
+        <minZoneRebelPercent>33</minZoneRebelPercent>
+        <maxZoneRebelPercent>60</maxZoneRebelPercent>
+      </effects>
+      <requirements>
+        <noExistingRebels>true</noExistingRebels>
+      </requirements>
+      <trigger>
+        <basePercent>25</basePercent>
+        <previousTurnEvent>POLITICALEVENT_ASSASSINATION</previousTurnEvent>
+        <previousTurnEvent>POLITICALEVENT_LEADER_KILLED_IN_BATTLE</previousTurnEvent>
+      </trigger>
+      <randSelection>
+        <baseWeight>1</baseWeight>
+        <bonusWeightWithTrait>
+          <ID>LEADERTRAIT_USURPER</ID>
+          <weight>4</weight>
+        </bonusWeightWithTrait>
+        <bonusWeightWithTrait>
+          <ID>LEADERTRAIT_HERETIC</ID>
+          <weight>4</weight>
+        </bonusWeightWithTrait>
+        <bonusWeightWithTrait>
+          <ID>LEADERTRAIT_ILLEGITIMATE</ID>
+          <weight>4</weight>
+        </bonusWeightWithTrait>
+        <bonusWeightWithTrait>
+          <ID>LEADERTRAIT_CHILD</ID>
+          <weight>3</weight>
+        </bonusWeightWithTrait>
+        <bonusWeightWithTrait>
+          <ID>LEADERTRAIT_UNPOPULAR</ID>
+          <weight>2</weight>
+        </bonusWeightWithTrait>
+        <bonusWeightWithTrait>
+          <ID>LEADERTRAIT_PUPPET</ID>
+          <weight>2</weight>
+        </bonusWeightWithTrait>
+        <bonusWeightWithTrait>
+          <ID>LEADERTRAIT_WEAK</ID>
+          <weight>1</weight>
+        </bonusWeightWithTrait>
+        <bonusWeightWithTrait>
+          <ID>LEADERTRAIT_COWARD</ID>
+          <weight>1</weight>
+        </bonusWeightWithTrait>
+        <bonusWeightWithTrait>
+          <ID>LEADERTRAIT_POPULAR</ID>
+          <weight>-3</weight>
+        </bonusWeightWithTrait>
+        <bonusWeightWithTrait>
+          <ID>LEADERTRAIT_STRONG</ID>
+          <weight>-5</weight>
+        </bonusWeightWithTrait>
+      </randSelection>
+    </politicalEvent>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*              军队叛乱             *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <politicalEvent>
+      <ID>POLITICALEVENT_ARMY_REVOLT</ID>
+      <name>军队哗变</name>
+      <description>心怀不满的士兵联合起来，要推翻现任领袖，拥立自己选中的人。</description>
+      <effects>
+        <minZoneArmyRebel>2</minZoneArmyRebel>
+        <maxZoneArmyRebel>3</maxZoneArmyRebel>
+      </effects>
+      <randSelection>
+        <baseWeight>2</baseWeight>
+        <bonusWeightWithTrait>
+          <ID>LEADERTRAIT_COWARD</ID>
+          <weight>20</weight>
+        </bonusWeightWithTrait>
+        <bonusWeightWithTrait>
+          <ID>LEADERTRAIT_WEAK</ID>
+          <weight>5</weight>
+        </bonusWeightWithTrait>
+        <bonusWeightWithTrait>
+          <ID>LEADERTRAIT_CHILD</ID>
+          <weight>5</weight>
+        </bonusWeightWithTrait>
+        <bonusWeightWithTrait>
+          <ID>LEADERTRAIT_INSANE</ID>
+          <weight>2</weight>
+        </bonusWeightWithTrait>
+        <bonusWeightWithTrait>
+          <ID>LEADERTRAIT_UNPOPULAR</ID>
+          <weight>2</weight>
+        </bonusWeightWithTrait>
+        <bonusWeightWithTrait>
+          <ID>LEADERTRAIT_PUPPET</ID>
+          <weight>1</weight>
+        </bonusWeightWithTrait>
+        <bonusWeightWithTrait>
+          <ID>LEADERTRAIT_AGGRESSIVE</ID>
+          <weight>-10</weight>
+        </bonusWeightWithTrait>
+        <bonusWeightWithTrait>
+          <ID>LEADERTRAIT_STRONG</ID>
+          <weight>-10</weight>
+        </bonusWeightWithTrait>
+        <bonusWeightWithTrait>
+          <ID>LEADERTRAIT_POPULAR</ID>
+          <weight>-10</weight>
+        </bonusWeightWithTrait>
+      </randSelection>
+    </politicalEvent>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*         行省独立          *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <politicalEvent>
+      <ID>POLITICALEVENT_PROVINCE_BREAKS_FREE</ID>
+      <name>行省独立</name>
+      <description>一地的执政者心怀不满，与王国断绝关系，试图自立为王。</description>
+      <effects>
+        <minZoneIndependence>1</minZoneIndependence>
+        <maxZoneIndependence>1</maxZoneIndependence>
+      </effects>
+      <randSelection>
+        <baseWeight>2</baseWeight>
+        <bonusWeightWithTrait>
+          <ID>LEADERTRAIT_WEAK</ID>
+          <weight>5</weight>
+        </bonusWeightWithTrait>
+        <bonusWeightWithTrait>
+          <ID>LEADERTRAIT_HERETIC</ID>
+          <weight>4</weight>
+        </bonusWeightWithTrait>
+        <bonusWeightWithTrait>
+          <ID>LEADERTRAIT_INSANE</ID>
+          <weight>2</weight>
+        </bonusWeightWithTrait>
+        <bonusWeightWithTrait>
+          <ID>LEADERTRAIT_UNPOPULAR</ID>
+          <weight>2</weight>
+        </bonusWeightWithTrait>
+        <bonusWeightWithTrait>
+          <ID>LEADERTRAIT_COWARD</ID>
+          <weight>2</weight>
+        </bonusWeightWithTrait>
+        <bonusWeightWithTrait>
+          <ID>LEADERTRAIT_POPULAR</ID>
+          <weight>-10</weight>
+        </bonusWeightWithTrait>
+        <bonusWeightWithTrait>
+          <ID>LEADERTRAIT_STRONG</ID>
+          <weight>-4</weight>
+        </bonusWeightWithTrait>
+      </randSelection>
+    </politicalEvent>
+  </Civil_War>
+  <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+  <Other>
+    <!--*****************************************-->
+    <!--*                                       *-->
+    <!--*         不配合的傀儡          *-->
+    <!--*                                       *-->
+    <!--*****************************************-->
+    <politicalEvent>
+      <ID>POLITICALEVENT_UNCOOPERATIVE_PUPPET</ID>
+      <name>傀儡不再听命</name>
+      <description>幕后操纵者原想扶植一位温顺听话的君主，谁知这位新君远比他们预想的更有主见。</description>
+      <effects>
+        <minZoneRebelPercent>33</minZoneRebelPercent>
+        <maxZoneRebelPercent>60</maxZoneRebelPercent>
+      </effects>
+      <requirements>
+        <oncePerLeader>true</oncePerLeader>
+        <leaderTraitID>LEADERTRAIT_PUPPET</leaderTraitID>
+        <leaderTraitID>LEADERTRAIT_STRONG</leaderTraitID>
+      </requirements>
+      <trigger>
+        <basePercent>5</basePercent>
+      </trigger>
+      <randSelection>
+        <baseWeight>50</baseWeight>
+      </randSelection>
+    </politicalEvent>
+  </Other>
+  <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+</politicalEvents>

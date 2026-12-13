@@ -1,0 +1,82 @@
+<animations>
+  
+  <frameWidth>248</frameWidth>
+  <frameHeight>180</frameHeight>
+  
+	
+	
+  <!-- 待机 -->
+  <animation name="idle">
+    <texturePath framesPerRow="4">Images/Units/Watchman/Watchman_Idle</texturePath>
+    <frames>0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22</frames>
+    <frameDelays>84,84,84,84,84,84,84,84,84,84,84,84,84,84,84,84,84,84,84,84,84,84,84</frameDelays>
+  </animation>
+  
+	
+	
+  <!-- 向北行走 -->
+  <animation name="walkNorth">
+    <texturePath framesPerRow="4" randomStartFrame="true">Images/Units/Watchman/Watchman_Walk_N</texturePath>
+    <frames>1,2,3,4,5,6,7,8</frames>
+    <frameDelays>84,84,84,84,84,84,84,84</frameDelays>
+  </animation>
+  
+  <!-- 向东北行走 -->
+  <animation name="walkNortheast">
+    <texturePath framesPerRow="4" randomStartFrame="true">Images/Units/Watchman/Watchman_Walk_NW</texturePath>
+    <frames>1H,2H,3H,4H,5H,6H,7H,8H</frames>
+    <frameDelays>84,84,84,84,84,84,84,84</frameDelays>
+  </animation>
+  
+  <!-- 向东南行走 -->
+  <animation name="walkSoutheast">
+    <texturePath framesPerRow="4" randomStartFrame="true">Images/Units/Watchman/Watchman_Walk_SE</texturePath>
+    <frames>1,2,3,4,5,6,7,8</frames>
+    <frameDelays>84,84,84,84,84,84,84,84</frameDelays>
+  </animation>
+  
+  <!-- 向南行走 -->
+  <animation name="walkSouth">
+    <texturePath framesPerRow="4" randomStartFrame="true">Images/Units/Watchman/Watchman_Walk_S</texturePath>
+    <frames>1,2,3,4,5,6,7,8</frames>
+    <frameDelays>84,84,84,84,84,84,84,84</frameDelays>
+  </animation>
+  
+  <!-- 向西南行走 -->
+  <animation name="walkSouthwest">
+    <texturePath framesPerRow="4" randomStartFrame="true">Images/Units/Watchman/Watchman_Walk_SE</texturePath>
+    <frames>1H,2H,3H,4H,5H,6H,7H,8H</frames>
+    <frameDelays>84,84,84,84,84,84,84,84</frameDelays>
+  </animation>
+  
+  <!-- 向西北行走 -->
+  <animation name="walkNorthwest">
+    <texturePath framesPerRow="4" randomStartFrame="true">Images/Units/Watchman/Watchman_Walk_NW</texturePath>
+    <frames>1,2,3,4,5,6,7,8</frames>
+    <frameDelays>84,84,84,84,84,84,84,84</frameDelays>
+  </animation>
+
+	
+	
+	<!-- 建造：开始 -->
+	<animation name="buildStart">
+		<texturePath framesPerRow="4">Images/Units/Watchman/Watchman_Build</texturePath>
+		<frames>0,1,2,3,4,5,6,7,8,9,10,11</frames>
+		<frameDelays>105,105,105,105,105,105,105,105,105,105,105,105</frameDelays>
+	</animation>
+
+	<!-- 建造：循环 -->
+	<animation name="buildLoop">
+		<texturePath framesPerRow="4">Images/Units/Watchman/Watchman_Build</texturePath>
+		<frames>12,13,14,15,16,17,18,19,20,21</frames>
+		<frameDelays>105,105,105,105,105,105,105,105,105,105</frameDelays>
+	</animation>
+
+	<!-- 建造：结束 -->
+	<animation name="buildEnd">
+		<texturePath framesPerRow="4">Images/Units/Watchman/Watchman_Build</texturePath>
+		<frames>22,23,24,25,26,27,28,29</frames>
+		<frameDelays>105,105,105,105,105,105,105,105</frameDelays>
+	</animation>
+
+</animations>
