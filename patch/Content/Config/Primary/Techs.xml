@@ -5694,11 +5694,11 @@
           <propertyID>UPGRADE</propertyID>
           <resourceID>RESOURCE_HORSES</resourceID>
           <cost>5</cost>
-          <fromDescription>[EXPLORER] [移动点数|MOVE-POINT]升级</fromDescription>
+          <fromDescription>[EXPLORER] [移动力|MOVE-POINT]升级</fromDescription>
           <property>
             <propertyID>MOVES</propertyID>
             <num>1</num>
-            <fromDescription>[EXPLORER] [移动点数|MOVE-POINT]升级</fromDescription>
+            <fromDescription>[EXPLORER] [移动力|MOVE-POINT]升级</fromDescription>
           </property>
         </property>
       </givePropertyToUnits>
@@ -5750,11 +5750,11 @@
           <propertyID>UPGRADE</propertyID>
           <resourceID>RESOURCE_HORSES</resourceID>
           <cost>5</cost>
-          <fromDescription>[SURVEYOR] [移动点数|MOVE-POINT]升级</fromDescription>
+          <fromDescription>[SURVEYOR] [移动力|MOVE-POINT]升级</fromDescription>
           <property>
             <propertyID>MOVES</propertyID>
             <num>1</num>
-            <fromDescription>[SURVEYOR] [移动点数|MOVE-POINT]升级</fromDescription>
+            <fromDescription>[SURVEYOR] [移动力|MOVE-POINT]升级</fromDescription>
           </property>
         </property>
       </givePropertyToUnits>
@@ -6035,11 +6035,11 @@
           <propertyID>UPGRADE</propertyID>
           <resourceID>RESOURCE_CLOTH</resourceID>
           <cost>10</cost>
-          <fromDescription>[GALLEY] [移动点数|MOVE-POINT]升级</fromDescription>
+          <fromDescription>[GALLEY] [移动力|MOVE-POINT]升级</fromDescription>
           <property>
             <propertyID>MOVES</propertyID>
             <num>2</num>
-            <fromDescription>[GALLEY] [移动点数|MOVE-POINT]升级</fromDescription>
+            <fromDescription>[GALLEY] [移动力|MOVE-POINT]升级</fromDescription>
           </property>
         </property>
       </givePropertyToUnits>
@@ -6575,11 +6575,11 @@
           <propertyID>UPGRADE</propertyID>
           <resourceID>RESOURCE_HORSES</resourceID>
           <cost>20</cost>
-          <fromDescription>[CATAPULT] [移动点数|MOVE-POINT]升级</fromDescription>
+          <fromDescription>[CATAPULT] [移动力|MOVE-POINT]升级</fromDescription>
           <property>
             <propertyID>MOVES</propertyID>
             <num>2</num>
-            <fromDescription>[CATAPULT] [移动点数|MOVE-POINT]升级</fromDescription>
+            <fromDescription>[CATAPULT] [移动力|MOVE-POINT]升级</fromDescription>
           </property>
         </property>
       </givePropertyToUnits>

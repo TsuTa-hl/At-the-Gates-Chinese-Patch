@@ -4096,7 +4096,7 @@
     <structure>
       <ID>STRUCTURE_TRADING_POST_1</ID>
       <name>TEXT.Name.Structure.TradingPost</name>
-      <description>贸易站[产出|PRODUCE][TREASURE]。只有[TRADER:S]能在两条[小河|RIVER]交汇处，或小河注入大型[水域|WATER]的[地块|TILE]上[建造|CONSTRUCT]贸易站；贸易站之间不能相邻。</description>
+      <description>贸易站[产出|PRODUCE][TREASURE]。只有[TRADER:S]能在两条[溪流|RIVER]交汇处，或溪流注入大型[水域|WATER]的[地块|TILE]上[建造|CONSTRUCT]贸易站；贸易站之间不能相邻。</description>
       <texturePath>Images/Structures/Other/TradingPost</texturePath>
       <sketchPath>Images/Deposits/Sketches/_Special</sketchPath>
       <valuePriorityID>LOW-</valuePriorityID>
@@ -4157,7 +4157,7 @@
     <structure>
       <ID>STRUCTURE_TRADING_POST_2</ID>
       <name>TEXT.Name.Structure.TradingPost2</name>
-      <description>贸易仓站[产出|PRODUCE]巨量[TREASURE]。只有[TRADER:S]能在两条[小河|RIVER]交汇处，或小河注入大型[水域|WATER]的[地块|TILE]上[建造|CONSTRUCT]贸易仓站；贸易仓站之间不能相邻。以[STONE-BLOCKS]建造的建筑还可安排[学徒|APPRENTICE]，大幅提高[产出|PRODUCE]。</description>
+      <description>贸易仓站[产出|PRODUCE]巨量[TREASURE]。只有[TRADER:S]能在两条[溪流|RIVER]交汇处，或溪流注入大型[水域|WATER]的[地块|TILE]上[建造|CONSTRUCT]贸易仓站；贸易仓站之间不能相邻。以[STONE-BLOCKS]建造的建筑还可安排[学徒|APPRENTICE]，大幅提高[产出|PRODUCE]。</description>
       <texturePath>Images/Structures/Other/TradingPost_2</texturePath>
       <sketchPath>Images/Deposits/Sketches/_Special</sketchPath>
       <valuePriorityID>LOW-</valuePriorityID>

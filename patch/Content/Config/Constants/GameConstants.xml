@@ -59,7 +59,7 @@
     <property>
       <propertyID>Mood</propertyID>
       <num>1</num>
-      <fromDescription>[已册封|NOBLE]</fromDescription>
+      <fromDescription>[贵族册封|NOBLE]</fromDescription>
     </property>
     <!--
         
@@ -73,47 +73,47 @@
 		-->
     <property>
       <propertyID>Choose_Property</propertyID>
-      <fromDescription>[已册封|NOBLE]</fromDescription>
+      <fromDescription>[贵族册封|NOBLE]</fromDescription>
       <property>
         <propertyID>DISCIPLINE_LEVEL</propertyID>
         <ID>DISCIPLINE_HONOR</ID>
         <num>5</num>
-        <fromDescription>[已册封|NOBLE]</fromDescription>
+        <fromDescription>[贵族册封|NOBLE]</fromDescription>
         <usage>荣誉等级+5</usage>
       </property>
       <property>
         <propertyID>DISCIPLINE_LEVEL</propertyID>
         <ID>DISCIPLINE_AGRICULTURE</ID>
         <num>5</num>
-        <fromDescription>[已册封|NOBLE]</fromDescription>
-        <usage>农业等级+5</usage>
+        <fromDescription>[贵族册封|NOBLE]</fromDescription>
+        <usage>农耕等级+5</usage>
       </property>
       <property>
         <propertyID>DISCIPLINE_LEVEL</propertyID>
         <ID>DISCIPLINE_LIVESTOCK</ID>
         <num>5</num>
-        <fromDescription>[已册封|NOBLE]</fromDescription>
+        <fromDescription>[贵族册封|NOBLE]</fromDescription>
         <usage>畜牧等级+5</usage>
       </property>
       <property>
         <propertyID>DISCIPLINE_LEVEL</propertyID>
         <ID>DISCIPLINE_METALWORKING</ID>
         <num>5</num>
-        <fromDescription>[已册封|NOBLE]</fromDescription>
+        <fromDescription>[贵族册封|NOBLE]</fromDescription>
         <usage>冶金等级+5</usage>
       </property>
       <property>
         <propertyID>DISCIPLINE_LEVEL</propertyID>
         <ID>DISCIPLINE_CRAFTING</ID>
         <num>5</num>
-        <fromDescription>[已册封|NOBLE]</fromDescription>
+        <fromDescription>[贵族册封|NOBLE]</fromDescription>
         <usage>工艺等级+5</usage>
       </property>
       <property>
         <propertyID>DISCIPLINE_LEVEL</propertyID>
         <ID>DISCIPLINE_DISCOVERY</ID>
         <num>5</num>
-        <fromDescription>[已册封|NOBLE]</fromDescription>
+        <fromDescription>[贵族册封|NOBLE]</fromDescription>
         <usage>探索等级+5</usage>
       </property>
     </property>
