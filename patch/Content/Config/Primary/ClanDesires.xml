@@ -1092,8 +1092,8 @@
       <name>爱管闲事的邻居</name>
       <description>因有人觉得自己的隐私屡遭侵犯，(NAME)与(NAME2)之间发生了(FEUD-DESC)。双方都要求在[SETTLEMENT]惩罚对方。</description>
       <!-- （其[心情|MOOD]永久降低1点，该[氏族|CLAN]也会失去已有的[职业|PROFESSION]和[学科|DISCIPLINE]）。</description>-->
-      <descriptionForTrait>与具有“专注”或“喧闹”或“好奇”或“敏锐”特性的[氏族|CLAN]同处一块[地块|TILE]</descriptionForTrait>
-      <descriptionForTrait2>与具有“失誉”或“独立”或“多疑”或“离群索居”特性的[氏族|CLAN]同处一块[地块|TILE]</descriptionForTrait2>
+      <descriptionForTrait>与具有“专注”或“喧闹”或“好奇”或“敏锐”特质的[氏族|CLAN]同处一块[地块|TILE]</descriptionForTrait>
+      <descriptionForTrait2>与具有“失誉”或“独立”或“多疑”或“离群索居”特质的[氏族|CLAN]同处一块[地块|TILE]</descriptionForTrait2>
       <isFeud>true</isFeud>
       <!-- 前置条件 
 			<prereqCondition>
@@ -1136,8 +1136,8 @@
       <name>一山不容二虎</name>
       <description>因争论谁更优秀，(NAME)与(NAME2)之间发生了(FEUD-DESC)。双方都要求在[SETTLEMENT]惩罚对方。</description>
       <!-- （其[心情|MOOD]永久降低1点，该[氏族|CLAN]也会失去已有的[职业|PROFESSION]和[学科|DISCIPLINE]）。</description>-->
-      <descriptionForTrait>与具有“好胜”或“自信”特性的[氏族|CLAN]同处一块[地块|TILE]</descriptionForTrait>
-      <descriptionForTrait2>与具有“好胜”或“自信”特性的[氏族|CLAN]同处一块[地块|TILE]</descriptionForTrait2>
+      <descriptionForTrait>与具有“好胜”或“自信”特质的[氏族|CLAN]同处一块[地块|TILE]</descriptionForTrait>
+      <descriptionForTrait2>与具有“好胜”或“自信”特质的[氏族|CLAN]同处一块[地块|TILE]</descriptionForTrait2>
       <isFeud>true</isFeud>
       <!-- 前置条件 
 			<prereqCondition>
@@ -1171,8 +1171,8 @@
       <name>严加管教</name>
       <description>因有人指责对方品行不端，不配留在部族，(NAME)与(NAME2)之间发生了(FEUD-DESC)。双方都要求在[SETTLEMENT]惩罚对方。</description>
       <!-- （其[心情|MOOD]永久降低1点，该[氏族|CLAN]也会失去已有的[职业|PROFESSION]和[学科|DISCIPLINE]）。</description>-->
-      <descriptionForTrait>与具有“腐败”或“贪食”或“贪婪”或“囤积者”或“懒惰”或“浪费”特性的[氏族|CLAN]同处一块[地块|TILE]</descriptionForTrait>
-      <descriptionForTrait2>与具有“专注”或“苛求”或“尽责”或“高效”特性的[氏族|CLAN]同处一块[地块|TILE]</descriptionForTrait2>
+      <descriptionForTrait>与具有“腐败”或“贪食”或“贪婪”或“囤积者”或“懒惰”或“浪费”特质的[氏族|CLAN]同处一块[地块|TILE]</descriptionForTrait>
+      <descriptionForTrait2>与具有“专注”或“苛求”或“尽责”或“高效”特质的[氏族|CLAN]同处一块[地块|TILE]</descriptionForTrait2>
       <isFeud>true</isFeud>
       <!-- 前置条件 
 			<prereqCondition>
@@ -1214,8 +1214,8 @@
       <name>消消气</name>
       <description>因有人指责对方无能，(NAME)与(NAME2)之间发生了(FEUD-DESC)。双方都要求在[SETTLEMENT]惩罚对方。</description>
       <!-- （其[心情|MOOD]永久降低1点，该[氏族|CLAN]也会失去已有的[职业|PROFESSION]和[学科|DISCIPLINE]）。</description>-->
-      <descriptionForTrait>与具有“苛求”或“高效”或“挑剔”或“急躁”或“顽固”或“固执”或“细致”特性的[氏族|CLAN]同处一块[地块|TILE]</descriptionForTrait>
-      <descriptionForTrait2>与具有“享乐者”或“虚弱”或“贪食”或“懒惰”特性的[氏族|CLAN]同处一块[地块|TILE]</descriptionForTrait2>
+      <descriptionForTrait>与具有“苛求”或“高效”或“挑剔”或“急躁”或“顽固”或“固执”或“细致”特质的[氏族|CLAN]同处一块[地块|TILE]</descriptionForTrait>
+      <descriptionForTrait2>与具有“享乐者”或“虚弱”或“贪食”或“懒惰”特质的[氏族|CLAN]同处一块[地块|TILE]</descriptionForTrait2>
       <isFeud>true</isFeud>
       <!-- 前置条件 
 			<prereqCondition>

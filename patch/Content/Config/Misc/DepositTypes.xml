@@ -9,7 +9,7 @@
     <depositType>
       <ID>DEPOSIT_TYPE_IRON</ID>
       <name>TEXT.Name.Deposit.IronDeposit</name>
-      <description>待补充</description>
+      <description>铁矿床：挖掘者可在这里挖到铁。</description>
       <maxCyclesBetweenAppearances>4</maxCyclesBetweenAppearances>
       <requiredTerrainID>TERRAIN_HILL</requiredTerrainID>
     </depositType>
@@ -21,7 +21,7 @@
     <depositType>
       <ID>DEPOSIT_TYPE_METEORITE</ID>
       <name>TEXT.Name.Deposit.Meteorite</name>
-      <description>待补充</description>
+      <description>陨石：这种罕见的矿床能产出铁。</description>
     </depositType>
     <!--*****************************************-->
     <!--*                                       *-->
@@ -31,7 +31,7 @@
     <depositType>
       <ID>DEPOSIT_TYPE_GOLD</ID>
       <name>TEXT.Name.Deposit.GoldDeposit</name>
-      <description>待补充</description>
+      <description>金矿床：挖掘者可在这里挖到财宝。</description>
       <requiredTerrainID>TERRAIN_HILL</requiredTerrainID>
     </depositType>
     <!--*****************************************-->
@@ -42,7 +42,7 @@
     <depositType>
       <ID>DEPOSIT_TYPE_GEMS</ID>
       <name>TEXT.Name.Deposit.GemsDeposit</name>
-      <description>待补充</description>
+      <description>宝石矿床：挖掘者可在这里挖到财宝。</description>
       <requiredTerrainID>TERRAIN_HILL</requiredTerrainID>
     </depositType>
     <!--*****************************************-->
@@ -53,7 +53,7 @@
     <depositType>
       <ID>DEPOSIT_TYPE_STONE</ID>
       <name>TEXT.Name.Deposit.StoneDeposit</name>
-      <description>待补充</description>
+      <description>石料矿床：挖掘者可在这里挖到石料。</description>
       <requiredTerrainID>TERRAIN_HILL</requiredTerrainID>
     </depositType>
     <!--*****************************************-->
@@ -64,7 +64,7 @@
     <depositType>
       <ID>DEPOSIT_TYPE_COAL</ID>
       <name>TEXT.Name.Deposit.CoalDeposit</name>
-      <description>待补充</description>
+      <description>煤矿床：挖掘者可在这里挖到煤。</description>
       <requiredTerrainID>TERRAIN_HILL</requiredTerrainID>
     </depositType>
     <!--*****************************************-->
@@ -75,7 +75,7 @@
     <depositType>
       <ID>DEPOSIT_TYPE_PEAT</ID>
       <name>TEXT.Name.Deposit.PeatDeposit</name>
-      <description>待补充</description>
+      <description>泥炭矿床：挖掘者可在这里挖到煤。</description>
       <requiredTerrainID>TERRAIN_MARSH</requiredTerrainID>
     </depositType>
     <!--*****************************************-->
@@ -86,7 +86,7 @@
     <depositType>
       <ID>DEPOSIT_TYPE_SALT</ID>
       <name>TEXT.Name.Deposit.SaltDeposit</name>
-      <description>待补充</description>
+      <description>盐矿床：挖掘者可在这里挖到盐。</description>
       <requiredTerrainID>TERRAIN_HILL</requiredTerrainID>
     </depositType>
   </Minerals>
@@ -100,7 +100,7 @@
     <depositType>
       <ID>DEPOSIT_TYPE_HORSES</ID>
       <name>TEXT.Name.Deposit.HerdOfHorses</name>
-      <description>待补充</description>
+      <description>马群：猎人可获取肉，捕兽者可获取羊皮纸或布料。</description>
       <revealedOnControlledTiles>true</revealedOnControlledTiles>
       <withinTilesOfStart>3</withinTilesOfStart>
       <invalidTerrainID>TERRAIN_DESERT</invalidTerrainID>
@@ -119,7 +119,7 @@
     <depositType>
       <ID>DEPOSIT_TYPE_PUREBREDS</ID>
       <name>TEXT.Name.Deposit.HerdOfPurebreds</name>
-      <description>待补充</description>
+      <description>纯种马群：猎人可获取肉，捕兽者可获取羊皮纸或布料。</description>
       <revealedOnControlledTiles>true</revealedOnControlledTiles>
       <withinTilesOfStart>3</withinTilesOfStart>
       <invalidTerrainID>TERRAIN_DESERT</invalidTerrainID>
@@ -138,7 +138,7 @@
     <depositType>
       <ID>DEPOSIT_TYPE_CATTLE</ID>
       <name>TEXT.Name.Deposit.HerdOfCattle</name>
-      <description>待补充</description>
+      <description>牛群：猎人可获取肉，捕兽者可获取羊皮纸或布料。</description>
       <revealedOnControlledTiles>true</revealedOnControlledTiles>
       <maxWithinTilesOfStart>2</maxWithinTilesOfStart>
       <withinTilesOfStart>3</withinTilesOfStart>
@@ -158,7 +158,7 @@
     <depositType>
       <ID>DEPOSIT_TYPE_AUROCHS</ID>
       <name>TEXT.Name.Deposit.HerdOfAurochs</name>
-      <description>待补充</description>
+      <description>原牛群：猎人可获取肉，捕兽者可获取羊皮纸或布料。</description>
       <revealedOnControlledTiles>true</revealedOnControlledTiles>
       <maxWithinTilesOfStart>2</maxWithinTilesOfStart>
       <withinTilesOfStart>3</withinTilesOfStart>
@@ -178,7 +178,7 @@
     <depositType>
       <ID>DEPOSIT_TYPE_SHEEP</ID>
       <name>TEXT.Name.Deposit.HerdOfSheep</name>
-      <description>待补充</description>
+      <description>羊群：猎人可获取肉，捕兽者可获取羊皮纸或布料。</description>
       <revealedOnControlledTiles>true</revealedOnControlledTiles>
       <maxWithinTilesOfStart>2</maxWithinTilesOfStart>
       <withinTilesOfStart>3</withinTilesOfStart>
@@ -198,7 +198,7 @@
     <depositType>
       <ID>DEPOSIT_TYPE_PIGS</ID>
       <name>TEXT.Name.Deposit.HerdOfPigs</name>
-      <description>待补充</description>
+      <description>猪群：猎人可获取肉，捕兽者可获取羊皮纸或布料。</description>
       <revealedOnControlledTiles>true</revealedOnControlledTiles>
       <maxWithinTilesOfStart>2</maxWithinTilesOfStart>
       <withinTilesOfStart>3</withinTilesOfStart>
@@ -214,7 +214,7 @@
     <depositType>
       <ID>DEPOSIT_TYPE_DEER</ID>
       <name>TEXT.Name.Deposit.HerdOfDeer</name>
-      <description>待补充</description>
+      <description>鹿群：猎人可获取肉，捕兽者可获取羊皮纸或布料。</description>
       <revealedOnControlledTiles>true</revealedOnControlledTiles>
       <withinTilesOfStart>3</withinTilesOfStart>
       <invalidTerrainID>TERRAIN_DESERT</invalidTerrainID>
@@ -228,7 +228,7 @@
     <depositType>
       <ID>DEPOSIT_TYPE_BEEHIVE</ID>
       <name>TEXT.Name.Deposit.Beehive</name>
-      <description>待补充</description>
+      <description>蜂巢：采集者可在这里采集蜂蜜。</description>
       <maxWithinTilesOfStart>2</maxWithinTilesOfStart>
       <withinTilesOfStart>3</withinTilesOfStart>
       <invalidTerrainID>TERRAIN_DESERT</invalidTerrainID>
@@ -242,7 +242,7 @@
     <depositType>
       <ID>DEPOSIT_TYPE_FISH</ID>
       <name>TEXT.Name.Deposit.SchoolOfFish</name>
-      <description>待补充</description>
+      <description>鱼群：渔夫可在这里捕鱼。</description>
       <allowedOnWater>true</allowedOnWater>
       <requiredTerrainID>TERRAIN_SHALLOW_WATER</requiredTerrainID>
     </depositType>
@@ -257,7 +257,7 @@
     <depositType>
       <ID>DEPOSIT_TYPE_BERRIES</ID>
       <name>TEXT.Name.Deposit.PatchOfBerries</name>
-      <description>待补充</description>
+      <description>浆果丛：采集者可在这里采集水果。</description>
       <maxWithinTilesOfStart>2</maxWithinTilesOfStart>
       <withinTilesOfStart>3</withinTilesOfStart>
       <invalidTerrainID>TERRAIN_DESERT</invalidTerrainID>
@@ -272,7 +272,7 @@
     <depositType>
       <ID>DEPOSIT_TYPE_FRUIT_TREES</ID>
       <name>TEXT.Name.Deposit.GroveOfFruitTrees</name>
-      <description>待补充</description>
+      <description>果树林：采集者可在这里采集水果。</description>
       <withinTilesOfStart>3</withinTilesOfStart>
       <invalidTerrainID>TERRAIN_DESERT</invalidTerrainID>
       <invalidTerrainID>TERRAIN_BARREN</invalidTerrainID>
@@ -285,7 +285,7 @@
     <depositType>
       <ID>DEPOSIT_TYPE_WHEAT</ID>
       <name>TEXT.Name.Deposit.FieldOfWheat</name>
-      <description>待补充</description>
+      <description>小麦田：收割者可在这里收获小麦。</description>
       <maxWithinTilesOfStart>2</maxWithinTilesOfStart>
       <withinTilesOfStart>3</withinTilesOfStart>
       <invalidTerrainID>TERRAIN_DESERT</invalidTerrainID>
@@ -304,7 +304,7 @@
     <depositType>
       <ID>DEPOSIT_TYPE_BARLEY</ID>
       <name>TEXT.Name.Deposit.FieldOfBarley</name>
-      <description>待补充</description>
+      <description>大麦田：收割者可在这里收获大麦。</description>
       <withinTilesOfStart>3</withinTilesOfStart>
       <invalidTerrainID>TERRAIN_DESERT</invalidTerrainID>
       <invalidTerrainID>TERRAIN_MARSH</invalidTerrainID>
@@ -322,7 +322,7 @@
     <depositType>
       <ID>DEPOSIT_TYPE_OLIVES</ID>
       <name>TEXT.Name.Deposit.OliveGrove</name>
-      <description>待补充</description>
+      <description>橄榄林：采集者可在这里采集橄榄。</description>
       <withinTilesOfStart>3</withinTilesOfStart>
       <invalidTerrainID>TERRAIN_DESERT</invalidTerrainID>
       <invalidTerrainID>TERRAIN_MARSH</invalidTerrainID>
@@ -336,7 +336,7 @@
     <depositType>
       <ID>DEPOSIT_TYPE_GRAPES</ID>
       <name>TEXT.Name.Deposit.FieldOfGrapes</name>
-      <description>待补充</description>
+      <description>葡萄田：采集者可在这里采集葡萄。</description>
       <withinTilesOfStart>3</withinTilesOfStart>
       <invalidTerrainID>TERRAIN_DESERT</invalidTerrainID>
       <invalidTerrainID>TERRAIN_BARREN</invalidTerrainID>
@@ -349,7 +349,7 @@
     <depositType>
       <ID>DEPOSIT_TYPE_FLAX</ID>
       <name>TEXT.Name.Deposit.FieldOfFlax</name>
-      <description>待补充</description>
+      <description>亚麻田：收割者可在这里收获亚麻。</description>
       <invalidTerrainID>TERRAIN_DESERT</invalidTerrainID>
       <invalidTerrainID>TERRAIN_MARSH</invalidTerrainID>
       <invalidTerrainID>TERRAIN_BARREN</invalidTerrainID>
@@ -369,7 +369,7 @@
     <depositType>
       <ID>DEPOSIT_TYPE_MINERAL_SPRING</ID>
       <name>TEXT.Name.Deposit.MineralSpring</name>
-      <description>待补充</description>
+      <description>矿泉：驻扎在矿泉旁的军队可以疗伤。</description>
     </depositType>
     <!--*****************************************-->
     <!--*                                       *-->
@@ -379,7 +379,7 @@
     <depositType>
       <ID>DEPOSIT_TYPE_RARE_FOREST</ID>
       <name>TEXT.Name.Deposit.ForestOfRareTimber</name>
-      <description>待补充</description>
+      <description>稀有木材森林：采木工可在这里采集木材。</description>
     </depositType>
   </Other>
   <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
@@ -392,7 +392,7 @@
     <depositType>
       <ID>DEPOSIT_TYPE_SHROUD</ID>
       <name>TEXT.Name.Deposit.Unidentified</name>
-      <description>待补充</description>
+      <description>未辨识资源点：辨识后才能知道具体种类。</description>
     </depositType>
   </Shrouds>
 </depositTypes>

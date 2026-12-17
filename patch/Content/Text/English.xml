@@ -701,37 +701,39 @@ Mike Duncan 与《The History of Rome》播客
 [*]进入时额外消耗 1 点[移动力|MOVE-POINT]。
 [*]使[单位|UNIT]可用[补给|SUPPLY]减少 1。
 [*]提供 10% [防御|DEFENSE]加成。
-[*]需要额外 1 点[视野|VISION]才能看穿（除非站在附近的[HILL]上）。
+[*]看穿灌木丛需多 1 点[视野|VISION]。
+站在附近的[HILL]上则无需额外视野。
 
-不要把灌木丛与[森林|FOREST]混淆；森林更难穿越，但含有可[采收|HARVEST]的[TIMBER]。</e>
+别把灌木丛当成[森林|FOREST]。
+森林更难穿越，但有可[采收|HARVEST]的[TIMBER]。</e>
     <e ntry="TEXT.Description.Terrain.Snow">雪地是一种临时的、基于[季节|SEASON]的[地形|TERRAIN]，会替换[地块|TILE]上原本的内容。
 
 [*]进入需要 2 点[移动力|MOVE-POINT]。
 [*]不会为[单位|UNIT]提供[补给|SUPPLY]。</e>
-    <e ntry="TEXT.Description.Terrain.Blizzard">暴风雪是一种临时的、基于[天气|WEATHER]的[地形|TERRAIN]，可以添加到[地块|TILE]上。
+    <e ntry="TEXT.Description.Terrain.Blizzard">暴雪是由[天气|WEATHER]形成的临时[地形|TERRAIN]，可出现在[地块|TILE]上。
 
-[*]带有暴风雪的地块无法进入或离开。
+[*]无法进入或离开暴雪笼罩的地块。
 [*]不会为[单位|UNIT]提供[补给|SUPPLY]。
-[*]大幅增加看入和看出该地块所需的[视野|VISION]消耗。</e>
+[*]向地块内或地块外观察时，[视野|VISION]消耗大幅增加。</e>
     <e ntry="TEXT.Description.Terrain.Scorched">焦土地是一种临时的、基于[天气|WEATHER]的[地形|TERRAIN]，会替换[地块|TILE]上原本的内容。
 
 [*]焦土地块上的[建筑|STRUCTURE]会[停工|OFFLINE]。
 [*]不会为[单位|UNIT]提供[补给|SUPPLY]。</e>
-    <e ntry="TEXT.Description.Terrain.Rain">降雨是一种临时的、基于[天气|WEATHER]的[地形|TERRAIN]，可以添加到[地块|TILE]上。
+    <e ntry="TEXT.Description.Terrain.Rain">大雨是由[天气|WEATHER]形成的临时[地形|TERRAIN]，可出现在[地块|TILE]上。
 
 [*]进入时额外消耗 1 点[移动力|MOVE-POINT]。
-[*]大幅增加看入和看出该地块所需的[视野|VISION]消耗。</e>
-    <e ntry="TEXT.Description.Terrain.Flooded">洪水是一种临时的、基于[天气|WEATHER]的[地形|TERRAIN]，会在大量[RAIN]之后添加到[地块|TILE]上。
+[*]向地块内或地块外观察时，[视野|VISION]消耗大幅增加。</e>
+    <e ntry="TEXT.Description.Terrain.Flooded">洪水是由[天气|WEATHER]形成的临时[地形|TERRAIN]。[RAIN]过后，[地块|TILE]可能被淹。
 
-[*]被洪水淹没的地块无法进入或离开。
+[*]无法进入或离开被淹的地块。
 [*]不会为[单位|UNIT]提供[补给|SUPPLY]。
-[*]大幅增加看入和看出该地块所需的[视野|VISION]消耗。</e>
+[*]向地块内或地块外观察时，[视野|VISION]消耗大幅增加。</e>
     <e ntry="TEXT.Description.Terrain.Ice">冰面是一种临时的、基于[季节|SEASON]的水域[地形|TERRAIN]，可以添加到[地块|TILE]上。
 
 [*]带有冰面的地块无法进入或离开。</e>
-    <e ntry="TEXT.Description.Terrain.DormantVolcano">待补充</e>
-    <e ntry="TEXT.Description.Terrain.ActiveVolcano">待补充</e>
-    <e ntry="TEXT.Description.Terrain.EruptedVolcano">待补充</e>
+    <e ntry="TEXT.Description.Terrain.DormantVolcano">休眠火山无法通行，日后可能变为活火山。</e>
+    <e ntry="TEXT.Description.Terrain.ActiveVolcano">活火山无法通行，可能在之后的回合喷发。</e>
+    <e ntry="TEXT.Description.Terrain.EruptedVolcano">火山喷发后仍无法通行，日后可能重新进入休眠。</e>
     <e ntry="TEXT.Description.Terrain.River">河流（大河）是无法穿越的[地形|TERRAIN]障碍，冬季结冰时除外。
 
 不要把大河与更小、可穿越的[RIVER-SMALL:S]混淆。</e>
@@ -842,11 +844,17 @@ Mike Duncan 与《The History of Rome》播客
     <!--                                                                  -->
     <!--                            畜牧                             -->
     <!--                                                                  -->
-    <e ntry="TEXT.Description.Profession.Trapper">捕兽者可以通过[采集|FORAGE][动物群|ANIMAL]来[采收|HARVEST][PARCHMENT]或[CLOTH]（作为皮革）。不过，这样做会比借助[牧场|PASTURE]和[PARCHMENT-MAKER]等加工[职业|PROFESSION][产出|PRODUCE]资源更快耗尽兽群。
+    <e ntry="TEXT.Description.Profession.Trapper">捕兽者[采集|FORAGE][动物群|ANIMAL]时，
+可[采收|HARVEST][PARCHMENT]或[CLOTH]（皮革）。
 
-捕兽者还可以[识别|UNIDENTIFIED][DEPOSIT-UNKNOWN-ANIMAL:S]。
+直接采集会让兽群更快耗尽。
+若想让兽群维持更久，可建造[牧场|PASTURE]，
+让[PARCHMENT-MAKER]等加工[职业|PROFESSION][产出|PRODUCE]这些资源。
 
-游戏初期把一个[氏族|CLAN][训练|TRAIN]成捕兽者，是利用附近动物群、启动经济的好办法。</e>
+捕兽者还能[识别|UNIDENTIFIED][DEPOSIT-UNKNOWN-ANIMAL:S]。
+
+开局时若附近有兽群，可将一个[氏族|CLAN]
+[训练|TRAIN]成捕兽者，尽早发展经济。</e>
     <e ntry="TEXT.Description.Profession.Rancher">牧场主可以在[动物群|ANIMAL]上用[TIMBER]或[STONE-BLOCKS][建造|CONSTRUCT][牧场|PASTURE]，把它们加入你的[库存|STOCKPILE]，并允许其他[氏族|CLAN]从中[产出|PRODUCE]更高级的[资源|RESOURCE]（例如[MEAT-CUTTER:S]）。
 
 游戏后期，牧场主还可以作为[学徒|APPRENTICE]分配到高级的[STONE-BLOCKS:SINGULAR]牧场，每名学徒都会使加入[库存|STOCKPILE]的动物数量翻倍。</e>
@@ -961,9 +969,9 @@ Mike Duncan 与《The History of Rome》播客
     <e ntry="TEXT.Description.Profession.WoodCollector">采木工可以通过[移动|MOVE-POINT]到含有[森林|FOREST]的[地块|TILE]（但不能是外观相似的[BRUSH-LEAFY]）并进行[采集|FORAGE]来[采收|HARVEST][TIMBER]。
 
 游戏初期把一个[氏族|CLAN][训练|TRAIN]成采木工，是利用附近森林、启动经济的好办法。</e>
-    <e ntry="TEXT.Description.Profession.Logger">伐木工可以[建造|CONSTRUCT][LOGGING-CAMP-1:S]，从建筑所在以及相邻的含[森林|FOREST][地块|TILE][产出|PRODUCE][TIMBER]。
+    <e ntry="TEXT.Description.Profession.Logger">伐木工可以[建造|CONSTRUCT][LOGGING-CAMP-1:S]。营地所在[地块|TILE]及相邻地块上的[森林|FOREST]都能为营地[产出|PRODUCE][TIMBER]。
 
-伐木工也可以作为[学徒|APPRENTICE]分配到用[STONE-BLOCKS]建成的高级[LOGGING-CAMP-2]，每名学徒都会使[TIMBER]产量增加 4。</e>
+伐木工还可以在用[STONE-BLOCKS]建成的高级[LOGGING-CAMP-2]中担任[学徒|APPRENTICE]。每名学徒使[TIMBER]的基础产量增加 8。</e>
     <e ntry="TEXT.Description.Profession.Potter">陶工会提高你的[HUNTER:S]、[GATHERER:S]和[REAPER:S]的[产出|PRODUCE]。
 
 [训练|TRAIN]他们需要[TIMBER]。</e>
@@ -1024,11 +1032,11 @@ Mike Duncan 与《The History of Rome》播客
 探险者也极其脆弱，既不能[攻击|ATTACK]敌人，也不能占领[建筑|STRUCTURE]。
 
 第一回合把一个[氏族|CLAN][训练|TRAIN]成探险者通常是好选择，因为这会给你更多情报来制定策略。</e>
-    <e ntry="TEXT.Description.Profession.Surveyor">勘探员可以[识别|UNIDENTIFIED]任何种类的[资源点|DEPOSIT]（例如[DEPOSIT-UNKNOWN-PLANT:S]）。
+    <e ntry="TEXT.Description.Profession.Surveyor">勘探员能[识别|UNIDENTIFIED]各类[资源点|DEPOSIT]，如[DEPOSIT-UNKNOWN-PLANT:S]。
 
-和[EXPLORER:S]一样，他们会无视崎岖[地形|TERRAIN]带来的[移动|MOVE-POINT]惩罚。
+与[EXPLORER:S]一样，他们不受崎岖[地形|TERRAIN]的[移动|MOVE-POINT]惩罚。
 
-勘探员还可以在[地图地块|TILE]上修建[PATH:S]，大幅加快[移动|MOVE-POINT]速度，在[森林茂密|FOREST]的区域尤其有用。</e>
+勘探员还能在[地图地块|TILE]上修建[PATH:S]，大幅提高通行时的[移动|MOVE-POINT]速度，在[森林茂密|FOREST]的地区尤其有用。</e>
     <e ntry="TEXT.Description.Profession.Trader">商人可以在[溪流|RIVER]彼此交汇或汇入水体的地点，用[TIMBER]或[STONE-BLOCKS][建造|CONSTRUCT][TRADING-POST-1:S]，从而[产出|PRODUCE]大量[TREASURE]。
 
 额外的商人也可以作为[学徒|APPRENTICE]分配到[TRADING-POST-2:S]，每名学徒都会大幅提高财宝产出。
@@ -1055,7 +1063,7 @@ Mike Duncan 与《The History of Rome》播客
     <e ntry="TEXT.Description.Profession.Instructor">拥有教官后，你可以花费 50 [PARCHMENT]移除[SETTLEMENT]中[氏族|CLAN]的[特质|CLAN-TRAIT]或[罪行|CRIME]（右键点击氏族卡片图标执行此操作）。
 
 [训练|TRAIN]教官无需消耗物资。</e>
-    <e ntry="TEXT.Description.Profession.SupplyWagon">待补充</e>
+    <e ntry="TEXT.Description.Profession.SupplyWagon">补给车无法战斗，可能被敌军俘获。移动时请避开敌军。</e>
     <!--补给车可以使用[TIMBER][建造|CONSTRUCT][SUPPLY-DEPOT:S]，为[控制范围|CONTROL]以外的军队提供[补给|SUPPLY]。如果打算在冬季远离本土作战，这些补给站必不可少。-->
     <e ntry="TEXT.Description.Profession.Patron">赞助人会[产出|PRODUCE]极大量[FAME]。
 
@@ -1260,8 +1268,8 @@ Mike Duncan 与《The History of Rome》播客
   <techs>
     <e ntry="TEXT.Description.Tech.Upgrade.1">升级 #1</e>
     <e ntry="TEXT.Description.Tech.Upgrade.2">升级 #2</e>
-    <e ntry="TEXT.Description.Tech.MilitiaTraining">待补充</e>
-    <e ntry="TEXT.Description.Tech.CeremonialRites">待补充</e>
+    <e ntry="TEXT.Description.Tech.MilitiaTraining">学会民兵训练后，战士的士气提高25%。</e>
+    <e ntry="TEXT.Description.Tech.CeremonialRites">学会仪式礼法后，将氏族晋封为贵族的费用降低25%。</e>
   </techs>
   <factions>
     <!--		
@@ -1549,9 +1557,9 @@ Mike Duncan 与《The History of Rome》播客
 [*]成为“军事统帅”，派出五个[氏族|CLAN]成为罗马军团，从内部接管[罗马|ROME]。
 
 注意，罗马[派系|FACTION]有两个：曾经完整而辉煌的罗马帝国的东西两半，任意一方都能满足你的[胜利条件|WINNING]。</e>
-    <e ntry="TEXT.Tip.HowToWin.2">征服罗马首都需要先在地图上找到它，并做好大量军事准备。虽然罗马会遭遇各种挫折，但他们开局仍相当强大，也能打出一场硬仗。
+    <e ntry="TEXT.Tip.HowToWin.2">要攻占罗马首都，先在地图上找到它，再做好充分的军事准备。罗马日后虽会遭遇挫折，开局时却很强大，很难对付。
 
-成为军事统帅更像是一种经济胜利，因为派遣一个[氏族|CLAN]前往[罗马|ROME]不仅意味着让它离开一年，还要为它提供昂贵的后期装备。</e>
+成为军事统帅更像是经济胜利。每个派往[罗马|ROME]的[氏族|CLAN]都要离开一年，还得配备昂贵的后期装备。</e>
     <e ntry="TEXT.Tip.HowToWinContinued.1">在此过程中，你最好尽力让邻近[派系|FACTION]的[领袖|LEADER]保持高兴，因为如果惹恼他们，他们也可能非常强大而危险。他们的实力差异巨大，也不会与你争夺[胜利|WINNING]，但他们的[个性|LEADER-TRAIT]都非常独特，你绝对不想意外树错敌人！
 
 好的一面是，这些[领袖|LEADER]并不试图达成和你相同的目标，只是在彼此之间争夺支配地位。</e>
@@ -1570,13 +1578,14 @@ Mike Duncan 与《The History of Rome》播客
 
 最重要的按键是空格键，它会打开[氏族|CLAN]界面；回车键则会结束回合，或激活下一个尚未处理的高优先级通知。</e>
     <e ntry="TEXT.Tip.InterfaceAndBasicGameControlsContinued.1">世界界面是你花费最多时间的地方，主要由地图组成。最重要的 3 个按钮位于右上角，涉及影响部族的高层决策。当你点击地图对象时，选择面板会出现在左下角，提供相关信息和命令。</e>
-    <e ntry="TEXT.Tip.InterfaceAndBasicGameControlsContinued.2">游戏中最重要的 3 个界面是[氏族|CLAN]界面、[训练|TRAIN]界面和[知识界面|STUDY]。后两个都会显示[氏族|CLAN]可以被[训练|TRAIN]成的[职业|PROFESSION]“树”（前提是已经[研究|LEARN]）。
+    <e ntry="TEXT.Tip.InterfaceAndBasicGameControlsContinued.2">最重要的三个界面是[氏族|CLAN]、[训练|TRAIN]和[知识界面|STUDY]。
+后两个界面都显示职业树。先[研究|LEARN]一项[职业|PROFESSION]，才能让[氏族|CLAN]接受相应的[训练|TRAIN]。
 
-其他较不重要的游戏界面大多可以通过世界界面顶部的小按钮打开（或通过对应快捷键）。</e>
+大多数其他界面可用世界界面顶部的小按钮或快捷键打开。</e>
     <e ntry="TEXT.Tip.FoundingAKingdom.1">游戏最初几年，你会在某个区域的[资源|RESOURCE][耗尽|EXHAUST]后，寻找可以迁移[SETTLEMENT]的新地点。第一年这并非必要，但在第一个[冬季|COLD]之后就该开始考虑。</e>
-    <e ntry="TEXT.Tip.FoundingAKingdom.2">当你稍微发展经济，并找到一个拥有多个[资源点|DEPOSIT]、希望长期[采收|HARVEST]的地区后，可以在[氏族|CLAN]界面使用[“建立王国”|DECLARE-KINGDOM]命令。
+    <e ntry="TEXT.Tip.FoundingAKingdom.2">经济初具规模后，找一处有多个[资源点|DEPOSIT]、适合长期[采收|HARVEST]的地方，再到[氏族|CLAN]界面选择[“建立王国”|DECLARE-KINGDOM]。
 
-这会把你的[SETTLEMENT]永久固定在当前所在的地块上，但会大幅提高其[控制等级|CONTROL]（[边境|BORDERS]），并大幅提高你的[FAME]（帮助你更快获得新[氏族|CLAN]）。</e>
+建国后，[SETTLEMENT]将永久留在当前地块。定居点的[控制等级|CONTROL]（[边境|BORDERS]）和你的[FAME]都会大幅提升，新[氏族|CLAN]也会更快加入。</e>
     <e ntry="TEXT.Tip.FoundingAKingdom.3">[建立你的王国|DECLARE-KINGDOM]是一大步，需要花费 50 份[PARCHMENT]。你大概至少要到第 50 回合才会准备好这样做；在此之前，你的目标只是探索地图并发展经济，为中期更大的战略行动打开空间。</e>
     <e ntry="TEXT.Tip.TheSettlement.1">与你一样的 10 个主要部族各自拥有一个[SETTLEMENT]，其功能类似其他以探索、扩张、开发和征服为核心的战略游戏中的城市，最大区别是你永远只会拥有一个。</e>
     <e ntry="TEXT.Tip.TheSettlement.2">除了接受[活跃职业|ACTIVE][训练|TRAIN]的氏族，部族的所有[氏族|CLAN]都住在[SETTLEMENT]里。每次只能训练一个[氏族|CLAN]学习一种[职业|PROFESSION]。你只有一个[SETTLEMENT]，因此如何安排训练尤为重要。</e>
@@ -1602,9 +1611,10 @@ Mike Duncan 与《The History of Rome》播客
 
 你可以右键点击[氏族|CLAN]“卡片”来给它附加颜色标记的备注（例如记录之后想把它[训练|TRAIN]成什么）。</e>
     <!-- **************************************************************************************************************** -->
-    <e ntry="TEXT.Tip.Professions.1">每个[氏族|CLAN]都可以被[训练|TRAIN]成一个[职业|PROFESSION]，职业有两种基本类型：[活跃|ACTIVE]和[定居|SETTLED]。
+    <e ntry="TEXT.Tip.Professions.1">每个[氏族|CLAN]都能通过[训练|TRAIN]掌握一种[职业|PROFESSION]。职业分为[活跃|ACTIVE]和[定居|SETTLED]两类。
 
-处于[活跃职业|ACTIVE]的[氏族|CLAN]可以在地图上行动，例如战斗或[采收资源|HARVEST]。大多数[职业|PROFESSION]都是[定居|SETTLED]职业，意思是[氏族|CLAN]留在[SETTLEMENT]内，精炼[资源|RESOURCE]或提供其他经济效果。</e>
+从事[活跃职业|ACTIVE]的[氏族|CLAN]能在地图上行动，如战斗或[采收资源|HARVEST]。
+大多数[职业|PROFESSION]属于[定居|SETTLED]类。[氏族|CLAN]留在[SETTLEMENT]内，加工[资源|RESOURCE]或带来其他经济收益。</e>
     <e ntry="TEXT.Tip.Professions.2">整个部族同一时间只能[训练|TRAIN]一个[氏族|CLAN]，所以要仔细考虑你真正想要什么，以及训练顺序。
 
 将[氏族|CLAN][训练|TRAIN]成新职业所需的回合数取决于该氏族的[学科|DISCIPLINE]、它在该学科中的[等级|LEVEL]，以及目标[职业|PROFESSION]等级有多高。效率很重要，因此尽量不要让[氏族|CLAN]频繁切换[学科|DISCIPLINE]，因为这会把他们的[等级|LEVEL]重置为 0。</e>
@@ -1626,13 +1636,17 @@ Mike Duncan 与《The History of Rome》播客
     <e ntry="TEXT.Tip.Research.4">每个[学科|DISCIPLINE]（彩色分支）的第一项[科技|TECH]很特殊，它不会解锁新[职业|PROFESSION]，而是允许你选择一个[氏族|CLAN]在该[学科|DISCIPLINE]中[升级|LEVEL]（使他们在同一[学科|DISCIPLINE]中被[训练|TRAIN]成[职业|PROFESSION]更快）。
 
 你可以在世界界面按 F1，或使用最右上角的大按钮打开[知识界面|STUDY]。</e>
-    <e ntry="TEXT.Tip.TheOtherFactions.1">地图上分布着几个[其他部族|FACTION]，通常你会在游戏最初一两年内遇到其中几个。每个部族在实力和行为上都独一无二，后者由其[领袖|LEADER]的[性格|LEADER-TRAIT]决定。你不会与其他[派系|FACTION]直接争夺[胜利|WINNING]，但它们可能成为你获取[资源|RESOURCE]的严重障碍，也可能在战场上成为阻碍。</e>
+    <e ntry="TEXT.Tip.TheOtherFactions.1">地图各处分布着[其他部族|FACTION]，开局一两年内通常就能遇到几个。各部族实力不一，行事风格取决于[领袖|LEADER]的[性格|LEADER-TRAIT]。
+
+其他[派系|FACTION]不会直接与你争夺[胜利|WINNING]，但可能妨碍你获取[资源|RESOURCE]，也可能在战场上成为劲敌。</e>
     <e ntry="TEXT.Tip.TheOtherFactions.2">你会遇到两个特殊[派系|FACTION]：西罗马帝国和东罗马帝国，也就是[罗马帝国|ROME]的两半。近来帝国并不顺遂，虽然游戏开始时仍很强大，但会随着岁月推移逐渐衰弱。你的最终目标是：(1) 征服其中一个首都；或 (2) 派五个[氏族|CLAN]前往罗马接受训练，待军团集结后出征，取得“军事统帅”头衔。</e>
     <e ntry="TEXT.Tip.TheOtherFactions.3">另外两个特殊[派系|FACTION]是[强盗|BANDIT]和[中立者|NEUTRAL]。两者都没有[领袖|LEADER]，也不进行外交，你与它们永久交战。强盗会主动追杀你，而中立者各自为政，在地图上拥有各种有用[建筑|STRUCTURE]，你可以自由将其“并入”部族（前提是击败在场防御者）。</e>
     <e ntry="TEXT.Tip.Diplomacy.1">每个[派系|FACTION][领袖|LEADER]都有独特的[性格|LEADER-TRAIT]，会极大塑造其行为，尤其是对你的态度。让其他[领袖|LEADER]保持高兴（尤其是那些比你强得多的领袖）是游戏的重要部分。不过满足所有人的要求可能很难，因为领袖们常常想要相互矛盾的东西。</e>
     <e ntry="TEXT.Tip.Diplomacy.2">你与另一位[领袖|LEADER]的[关系等级|RL]表示对方有多喜欢你，范围从 -10 到 +10。[影响力|INFLUENCE]通常会与[关系等级|RL]一起获得，但它像金钱一样被“花费”，用来让领袖替你做事。[声誉|REPUTATION]是全局资源，难以获得，可以像影响力一样用于任何领袖。[筹码|LEVERAGE]是这三项属性的总和，用于判断领袖最终是否会同意你的提议。</e>
     <e ntry="TEXT.Tip.Diplomacy.3">初次遇见一位[领袖|LEADER]时，对方会依照[性格|LEADER-TRAIT]赠送礼物、提出要求或向你问好。你可以选择如何回应：回赠礼物有助于改善关系，强硬地拒绝要求则可能为你赢得[声誉|REPUTATION]。</e>
-    <e ntry="TEXT.Tip.BasicEconomics.1">你最重要的职责之一，是防止部族[挨饿|STARVE]。你开局在[库存|STOCKPILE]中有一些[FOOD]，但不足以熬过[冬季|COLD]，所以务必在几个月内派[GATHERER]或[HUNTER]去[采集|FORAGE]更多食物。</e>
+    <e ntry="TEXT.Tip.BasicEconomics.1">首要任务之一是防止部族[挨饿|STARVE]。
+开局时，[库存|STOCKPILE]里的[FOOD]不够撑过[冬季|COLD]。
+请在几个月内派[GATHERER]或[HUNTER]去[采集|FORAGE]食物。</e>
     <e ntry="TEXT.Tip.BasicEconomics.2">其他重要的早期[资源|RESOURCE]包括[KNOWLEDGE]，它让你能够[研究|STUDY]新的[职业|PROFESSION]；以及[FAME]，它帮助你更快获得新[氏族|CLAN]。[商队|CARAVAN]到访时，你也可以用[TREASURE]购买[资源|RESOURCE]，或出售自己过多的资源。[CLOTH]是扩大部族[人口上限|POPCAP]所必需的，这样部族才能继续成长并增加新[氏族|CLAN]。</e>
     <e ntry="TEXT.Tip.BasicEconomicsContinued.1">你有一个[SETTLEMENT]，一次可以把一个[氏族|CLAN][训练|TRAIN]成一个[职业|PROFESSION]，所以尽量提前规划。
 
@@ -1666,13 +1680,17 @@ Mike Duncan 与《The History of Rome》播客
     <e ntry="TEXT.Tip.BasicWarfare.3">[士气|MORALE]类似[生命值|HEALTH]，但每回合会自动恢复。进攻[单位|UNIT]在战斗中损失更多生命值，防御者则损失更多[士气|MORALE]。进攻方的目标是把防御者士气降到 0，这会使其混乱地从所在地块撤退，失去所有防御加成，并在逃跑时损失大量[生命值|HEALTH]。</e>
     <e ntry="TEXT.Tip.BasicWarfare.4">战争中另一个需要考虑的重要因素是[补给|SUPPLY]。每个地块会自动提供一定补给，并在[冬季|COLD]下降；如果超过一回合没有补给，[单位|UNIT]会失去[士气|MORALE]和[生命值|HEALTH]。[扎营|ENCAMP]会暂时为单位提供[补给|SUPPLY]，但会使其极易受到攻击，所以要谨慎规划战役！</e>
     <!-- **************************************************************************************************************** -->
-    <e ntry="TEXT.Tip.TheWorldScreen.1">你大部分时间会在世界界面查看并操作地图（其余大多用于管理[氏族|CLAN]）。点击带有非[地形|TERRAIN]对象的地块会打开选择面板，你可以了解该对象的更多信息，并可能与其互动（例如命令[单位|UNIT]开始[采收|HARVEST]）。</e>
+    <e ntry="TEXT.Tip.TheWorldScreen.1">你大部分时间都在世界界面查看和操作地图，其余时间主要用来管理[氏族|CLAN]。
+
+如果地块上除了[地形|TERRAIN]还有其他对象，点击该地块即可打开选择面板，查看详情。有些对象还可以操作，例如命令[单位|UNIT]开始[采收|HARVEST]。</e>
     <e ntry="TEXT.Tip.TheWorldScreen.2">最重要的 3 个按钮位于右上角。最大的按钮是“任务按钮”，会自动指向本回合下一个重要决策；如果所有事项都已处理，它会结束回合。重要通知也会显示在这里。另外两个大按钮让你可以轻松选择一个[氏族|CLAN][训练|TRAIN]成一个[职业|PROFESSION]，以及选择一项新[科技|TECH][研究|STUDY]。</e>
     <e ntry="TEXT.Tip.TheWorldScreen.3">世界界面上有各种小按钮，可打开提供更多信息的界面或其他有用工具，例如用于记录想法的记事本。
 
 还有其他一些很实用的高级界面功能，你可以在下方选择“高级界面概念”了解更多。</e>
     <e ntry="TEXT.Tip.OtherScreens.1">除世界界面外，游戏中最重要的界面是[氏族|CLAN]界面。你可以按空格键打开或关闭它。此界面会显示你[SETTLEMENT]中的所有[氏族|CLAN]，你可以把他们[训练|TRAIN]成各种[职业|PROFESSION]。它还包含少数重要但不常用的部族级行动，例如[建立王国|DECLARE-KINGDOM]。你会花很多时间在这个界面里！</e>
-    <e ntry="TEXT.Tip.OtherScreens.2">另外两个重要界面是[训练|TRAIN]界面（从[氏族|CLAN]界面进入）和[知识界面|STUDY]（快捷键：[HOTKEY:F1]）。两者都会显示你可以选择[训练|TRAIN][氏族|CLAN]或研究的[职业|PROFESSION]。知识界面还包含除解锁新[职业|PROFESSION]之外的其他多种可获得加成。</e>
+    <e ntry="TEXT.Tip.OtherScreens.2">从[氏族|CLAN]界面可进入[训练|TRAIN]界面。按 [HOTKEY:F1] 可打开[知识界面|STUDY]。
+
+这两个界面分别列出[氏族|CLAN]可以接受[训练|TRAIN]的[职业|PROFESSION]和可研究的职业。除了能解锁新[职业|PROFESSION]，知识界面还提供多种加成。</e>
     <e ntry="TEXT.Tip.OtherScreens.3">[胜利|WINNING]界面（[HOTKEY:F6]）会显示如何赢得游戏，以及你离胜利还有多远。外交界面（[HOTKEY:F3]）允许你与其他[领袖|LEADER]交谈。[氏族|CLAN]列表（[HOTKEY:F10]）提供一个统一位置，用来追踪你的[氏族|CLAN]，无论他们在[SETTLEMENT]内还是在外。</e>
     <e ntry="TEXT.Tip.AtGsTooltips.1">本作的提示框是学习玩法最强大的工具。只需把鼠标移到游戏中任何强调词语上，就会生成新的提示框解释该概念，甚至可以从其他提示框内部继续这样做！</e>
     <e ntry="TEXT.Tip.AtGsTooltips.2">一些特别精致的提示框，例如[职业|PROFESSION]提示框，可以直接在提示框内部自定义。各部分可以折叠，甚至（几乎）完全隐藏；比如当你已经熟悉所有基础说明，只想查看冷冰冰的数字时就很有用。</e>
@@ -1690,10 +1708,14 @@ Mike Duncan 与《The History of Rome》播客
 敌方[建筑|STRUCTURE]可以被[战士单位|WARRIOR][劫掠|PILLAGE]，甚至永久夺取，尽管[占领|OCCUPIED]建筑的产出会大幅降低。</e>
     <e ntry="TEXT.Tip.Structures.2">[建造|CONSTRUCT][建筑|STRUCTURE]会消耗[TIMBER]或[STONE-BLOCKS]，取决于你想要基础（临时）建筑还是高级（永久）建筑。基于[STONE-BLOCKS:SINGULAR]的建筑极其有用，因为它们永久存在，甚至可以分配学徒来提高[产出|PRODUCE]；但它们相当昂贵，所以至少到第 50 回合前别指望拥有。</e>
     <e ntry="TEXT.Tip.Structures.3">[TIMBER][建筑|STRUCTURE]也很有用，但通常先[训练|TRAIN]一两个[采集者|FORAGE]更合理，因为这样能让经济启动，而不会过早把你锁定在某个方向。若你开局在大片[森林|FOREST]中或附近，大量投资[建筑|STRUCTURE]也可能合理。</e>
-    <e ntry="TEXT.Tip.Terrain.1">一个地块包含一种或多种[地形|TERRAIN]，这些组合决定[移动|MOVE-POINT]进入该地块有多困难、它为[单位|UNIT]提供多少[补给|SUPPLY]，以及哪些类型的[资源|RESOURCE]和[资源点|DEPOSIT]可能出现。</e>
+    <e ntry="TEXT.Tip.Terrain.1">每个地块都有一种或多种[地形|TERRAIN]。地形组合决定了进入该地块的[移动|MOVE-POINT]消耗，以及[单位|UNIT]能获得多少[补给|SUPPLY]。
+
+地形还决定了这里可能出现哪些[资源|RESOURCE]和[资源点|DEPOSIT]。</e>
     <e ntry="TEXT.Tip.Terrain.2">[河流|RIVER]是重要的地图障碍，需要仔细规划。[单位|UNIT]进入有溪流的地块需要额外整整一回合，而大河无法穿越，除非在[冬季|COLD]，[河流|RIVER]结冰并基本变成没有额外[移动力消耗|MOVE-POINT]的平坦[地形|TERRAIN]。</e>
-    <e ntry="TEXT.Tip.Terrain.3">还有各种[季节性|SEASON]和不可预测的[天气|WEATHER]效果会影响地块，包括暴风雪、洪水和干旱。本作的地图非常动态，你需要把这一点纳入计划。特别严酷的[冬季|COLD]甚至会在经济和战场上摧毁准备充分的统治者。</e>
-    <e ntry="TEXT.Tip.SeasonsAndWeather.1">[季节|SEASON]变化会从 3 个方面影响地块：能否[采收|HARVEST][FOOD]、可供[单位|UNIT]使用的[补给|SUPPLY]数量，以及[移动|MOVE-POINT]进入地块有多困难。[天气|WEATHER]，例如降雨和暴风雪，也可能随机袭击地块并显著影响其[地形|TERRAIN]。</e>
+    <e ntry="TEXT.Tip.Terrain.3">还有各种[季节性|SEASON]和不可预测的[天气|WEATHER]效果会影响地块，包括暴雪、洪水和干旱。本作的地图非常动态，你需要把这一点纳入计划。特别严酷的[冬季|COLD]甚至会在经济和战场上摧毁准备充分的统治者。</e>
+    <e ntry="TEXT.Tip.SeasonsAndWeather.1">[季节|SEASON]变化会影响地块的三个方面：能否[采收|HARVEST][FOOD]、[单位|UNIT]能获得多少[补给|SUPPLY]，以及进入该地块的[移动|MOVE-POINT]消耗。
+
+大雨、暴雪等[天气|WEATHER]也会随机出现，显著改变当地的[地形|TERRAIN]。</e>
     <e ntry="TEXT.Tip.SeasonsAndWeather.2">一般来说，当地块变为[寒冷|COLD]时，它会停止[产出|PRODUCE][FOOD]（浆果和肉类例外）。当它变得更冷时，所有可用[补给|SUPPLY]都会消失（你的[边境|BORDERS]内除外）。当地块变为[SNOW]时，[移动|MOVE-POINT]穿越会更困难；但一旦[河流|RIVER]结冰，它们就会更容易通过。</e>
     <e ntry="TEXT.Tip.SeasonsAndWeather.3">以下是[季节性|SEASON]和[天气|WEATHER]效果的完整列表：
 
@@ -1709,8 +1731,12 @@ Mike Duncan 与《The History of Rome》播客
 
 非[冬季|COLD]时，你只需要特别注意[DESERT:S]。但一旦开始变得[寒冷|COLD]，情况就会完全不同；冬季意味着要用全新的方式思考地图。</e>
     <e ntry="TEXT.Tip.Supply.2">你[边境|BORDERS]内的地块始终提供所需的全部[补给|SUPPLY]。缺少补给时，为避免受伤，[单位|UNIT]可以[扎营|ENCAMP]。这也会为该单位额外提供一回合所需的[补给|SUPPLY]，使其能继续当前任务。这会让[单位|UNIT]稍微变慢，但真正的风险是会使它们极易受到攻击，所以当附近可能有敌人时，避免[扎营|ENCAMP]。</e>
-    <e ntry="TEXT.Tip.Supply.3">你可以通过围困消除地块上的可用[补给|SUPPLY]，从而慢慢削弱强大的敌军。这要求你至少比敌人多 1 个[战士单位|WARRIOR]，但这是攻下[强盗营地|BANDIT]和其他据点、同时几乎不受伤的绝佳方式。</e>
-    <e ntry="TEXT.Tip.Supply.4">最后要记住，虽然高级[骑兵单位|CAVALRY]又快又强，但它们需要 2 点[补给|SUPPLY]而不是 1 点，因此组建和指挥军队时务必考虑这一点。</e>
+    <e ntry="TEXT.Tip.Supply.3">围困会切断地块上的[补给|SUPPLY]，逐渐削弱强敌。要发动围困，你的[战士单位|WARRIOR]必须比对方至少多 1 个。
+
+用这种办法攻打[强盗营地|BANDIT]等据点，己方几乎可以毫发无伤。</e>
+    <e ntry="TEXT.Tip.Supply.4">高级[骑兵单位|CAVALRY]速度快、战力强，但每个单位需要的[补给|SUPPLY]从 1 点增至 2 点。
+
+组建和指挥军队时，别忘了这份额外消耗。</e>
     <!-- **************************************************************************************************************** -->
     <e ntry="TEXT.Tip.Sendoff.1">你现在已经看完了游戏的所有帮助提示，从这里开始，你继续学习游戏的主要工具就是提示框系统。如果你感到困惑或还有问题，可以到官方 At the Gates 论坛询问我们的社区。
 
@@ -1731,10 +1757,10 @@ Mike Duncan 与《The History of Rome》播客
 你的第一项事务是[训练|TRAIN] 3 个[氏族|CLAN]中的一个，让它开始为成长中的部族[采收|HARVEST][FOOD]。
 
 按 [HOTKEY:Esc] 关闭此消息框，然后按 [HOTKEY:Spacebar] 打开氏族界面。</e>
-    <e ntry="TEXT.Tip.Tutorial.ClansScreenOpened.1">点击右侧的雷琳迪斯[氏族|CLAN]，然后选择[HUNTER][职业|PROFESSION]，开始将该氏族[训练|TRAIN]成猎人。与其他[氏族|CLAN]不同，他们一开始就在[HONOR][学科|DISCIPLINE]中，因此所需时间会比平常短得多。
+    <e ntry="TEXT.Tip.Tutorial.ClansScreenOpened.1">点击右侧的雷琳迪斯[氏族|CLAN]，选择[HUNTER][职业|PROFESSION]，开始[训练|TRAIN]。与其他[氏族|CLAN]不同，雷琳迪斯一开始就专攻[HONOR][学科|DISCIPLINE]，所以训练用时会短得多。
 
-关闭氏族界面，然后查看你[SETTLEMENT]周围的地图。</e>
-    <e ntry="TEXT.Tip.Tutorial.ClansScreenOpened.2">你的[SETTLEMENT]旁边有[DEPOSIT-HORSES]，雷琳迪斯氏族可以从下回合开始从中[采集|FORAGE][MEAT]。</e>
+关闭氏族界面，查看[SETTLEMENT]周围的地图。</e>
+    <e ntry="TEXT.Tip.Tutorial.ClansScreenOpened.2">从下回合起，雷琳迪斯氏族就能在[SETTLEMENT]旁的[DEPOSIT-HORSES]处[采集|FORAGE][MEAT]。</e>
     <e ntry="TEXT.Tip.Tutorial.10sec.1">按 [HOTKEY:Spacebar] 回到氏族界面。
 
 点击威尔莫特氏族下方的“离开”按钮。他们抵达时已经处于[WOOD-COLLECTOR][职业|PROFESSION]。
@@ -1923,7 +1949,7 @@ AtG 是一款生存战略游戏，你将扮演一个蛮族部族，试图……
 占领一个[建筑|STRUCTURE]后，你可以选择保留它或[劫掠|PILLAGE]它。</e>
     <e ntry="TEXT.Tip.MeetingNeutralTribes.3">[劫掠|PILLAGE][建筑|STRUCTURE]会立即提供一笔[资源|RESOURCE]。
 
-保留[建筑|STRUCTURE]则允许你在其因占领而[离线|OFFLINE]几个[回合|TURN]后享受所有拥有它的好处。
+如果保留[建筑|STRUCTURE]，它会因被占领而[停工|OFFLINE]几个[回合|TURN]，之后你就能获得这座建筑的全部收益。
 
 通常拥有[建筑|STRUCTURE]更好，但如果你离家太远或急需资源，[劫掠|PILLAGE]也可能是好选择。</e>
     <e ntry="TEXT.Tip.TheChangingOfTheSeasons.1">冬天来了。

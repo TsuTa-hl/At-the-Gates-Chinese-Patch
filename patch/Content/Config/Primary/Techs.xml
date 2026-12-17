@@ -710,7 +710,7 @@
         <property>
           <propertyID>Ennoble_Cost</propertyID>
           <percent>-25</percent>
-          <fromDescription>已[学会|LEARN]“仪式礼制”</fromDescription>
+          <fromDescription>已[学会|LEARN]“仪式礼法”</fromDescription>
         </property>
       </givePropertyToUnits>
     </tech>
