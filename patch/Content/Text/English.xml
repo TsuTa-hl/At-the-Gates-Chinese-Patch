@@ -1042,7 +1042,7 @@ Mike Duncan 与《The History of Rome》播客
 额外的商人也可以作为[学徒|APPRENTICE]分配到[TRADING-POST-2:S]，每名学徒都会大幅提高财宝产出。
 
 [训练|TRAIN]他们需要[TIMBER]。</e>
-    <e ntry="TEXT.Description.Profession.Guide">向导能提高各[采集|FORAGE]职业的[产出|PRODUCE]，例如[HUNTER]、[GATHERER]和[DIGGER]。</e>
+    <e ntry="TEXT.Description.Profession.Guide">向导能提高各[采集|FORAGE]职业的[产出|PRODUCE]，如[HUNTER]、[GATHERER]和[DIGGER]。</e>
     <e ntry="TEXT.Description.Profession.Bard">吟游诗人会[产出|PRODUCE][FAME]。</e>
     <e ntry="TEXT.Description.Profession.Minstrel">游唱艺人会[产出|PRODUCE]大量[FAME]。
 
@@ -1104,7 +1104,7 @@ Mike Duncan 与《The History of Rome》播客
 [训练|TRAIN]他们需要[STEEL-WEAPONS]和[STEEL-ARMOR]。</e>
     <e ntry="TEXT.Description.Profession.RomanLightCavalry">罗马轻骑兵行动迅速，但[训练|TRAIN]费用高，在崎岖[地形|TERRAIN]上也难以发挥。他们适合侦察、劫掠、切断敌军[补给|SUPPLY]和应对突发状况。</e>
     <e ntry="TEXT.Description.Profession.RomanHeavyCavalry">铁甲骑兵擅长正面作战，但[训练|TRAIN]费用极高，在崎岖[地形|TERRAIN]上也难以发挥。厚重的铠甲使他们的行军速度和[步兵|INFANTRY]一样慢。敢与他们正面交锋的敌人可要遭殃了！</e>
-    <e ntry="TEXT.Description.Profession.BanditInfantry">[徒步|INFANTRY][强盗|BANDIT]因为[士气|MORALE]低，很容易被赶走，但仍会威胁无人防守的[建筑|STRUCTURE]和[平民|CIVILIAN]。</e>
+    <e ntry="TEXT.Description.Profession.BanditInfantry">[徒步|INFANTRY][强盗|BANDIT]的[士气|MORALE]低，容易赶走，但仍会威胁无人防守的[建筑|STRUCTURE]和[平民|CIVILIAN]。</e>
     <e ntry="TEXT.Description.Profession.BanditCavalry">劫掠骑匪的战力不及你可以[训练|TRAIN]的[LIGHT-CAVALRY:S]，但行动迅速，仍然危险。无人防守的[建筑|STRUCTURE]尤其容易遭殃，因为他们[劫掠|PILLAGE]的速度比[步兵|INFANTRY]更快。</e>
     <e ntry="TEXT.Description.Profession.SlaveInfantry">奴隶是[战力|POWER]很低的[战士|WARRIOR][单位|UNIT]，但仍能威胁无人防守的[平民|CIVILIAN]。他们的[士气|MORALE]很高。</e>
   </professions>
@@ -1204,7 +1204,7 @@ Mike Duncan 与《The History of Rome》播客
 石块是非常重要的[资源|RESOURCE]，可用于[建造|CONSTRUCT]永不[损耗|DEGRADE]的永久性[建筑|STRUCTURE]。部分[职业|PROFESSION][升级|UPGRADE]也需要石块。</e>
     <e ntry="TEXT.Description.Resource.Stone">石料由[DIGGER:S]或[STONE-QUARRY-1:S]从[矿藏|MINERAL]中[采收|HARVEST]。
 
-石料的主要用途是由[BLOCK-CUTTER]转化为[STONE-BLOCKS]，再用来[建造|CONSTRUCT]永不[损耗|DEGRADE]的[建筑|STRUCTURE]。它也能用于其他杂项用途，例如让[STONECARVER]把它转化为[FAME]。</e>
+石料主要由[BLOCK-CUTTER]加工成[STONE-BLOCKS]，用来[建造|CONSTRUCT]永不[损耗|DEGRADE]的[建筑|STRUCTURE]。石料还有其他用途，例如让[STONECARVER]将其转化为[FAME]。</e>
     <e ntry="TEXT.Description.Resource.Board">木板由[WOODSPLITTER:S]使用[TIMBER]制造，可用于几种用途：
 
 [*]花费它为高级[STONE-BLOCKS:SINGULAR][建筑|STRUCTURE]添加[学徒槽位|APPRENTICE]。
@@ -1760,7 +1760,7 @@ Mike Duncan 与《The History of Rome》播客
     <e ntry="TEXT.Tip.Tutorial.ClansScreenOpened.1">点击右侧的雷琳迪斯[氏族|CLAN]，选择[HUNTER][职业|PROFESSION]，开始[训练|TRAIN]。与其他[氏族|CLAN]不同，雷琳迪斯一开始就专攻[HONOR][学科|DISCIPLINE]，所以训练用时会短得多。
 
 关闭氏族界面，查看[SETTLEMENT]周围的地图。</e>
-    <e ntry="TEXT.Tip.Tutorial.ClansScreenOpened.2">从下回合起，雷琳迪斯氏族就能在[SETTLEMENT]旁的[DEPOSIT-HORSES]处[采集|FORAGE][MEAT]。</e>
+    <e ntry="TEXT.Tip.Tutorial.ClansScreenOpened.2">下回合起，雷琳迪斯氏族可在[SETTLEMENT]旁的[DEPOSIT-HORSES]处[采集|FORAGE][MEAT]。</e>
     <e ntry="TEXT.Tip.Tutorial.10sec.1">按 [HOTKEY:Spacebar] 回到氏族界面。
 
 点击威尔莫特氏族下方的“离开”按钮。他们抵达时已经处于[WOOD-COLLECTOR][职业|PROFESSION]。
@@ -1818,7 +1818,7 @@ AtG 是一款生存战略游戏，你将扮演一个蛮族部族，试图……
 
 按 [HOTKEY:G] 可切换网格显示，按 [HOTKEY:1] 可循环调整其透明度，使其更浅或更深。</e>
     <e ntry="TEXT.Tip.MoreBasicRules.1">每个月有两个[回合|TURN]，每年 24 回合。当前季节会极大影响玩法（例如[农场|FARM]在冬季停止产出[FOOD]）。</e>
-    <e ntry="TEXT.Tip.MoreBasicRules.2">第一年你的首要任务是在冬季到来前，找到一个可靠的[FOOD]来源并进行[采集|FORAGE]。获取[TIMBER]等其他[资源|RESOURCE]也很有用，因为这会让你开始建造[建筑|STRUCTURE]。</e>
+    <e ntry="TEXT.Tip.MoreBasicRules.2">第一年要优先在入冬前找到可靠的[FOOD]来源并开始[采集|FORAGE]。获取[TIMBER]等其他[资源|RESOURCE]也很有用，有了它们就能建造[建筑|STRUCTURE]。</e>
     <e ntry="TEXT.Tip.MoreBasicRules.3">你还需要开始探索周边区域，以寻找附近可能存在的[废弃地点|DESERTED-LOCATION]和[资源点|DEPOSIT]（以及威胁，例如[BANDIT-CAMP:S]）。
 
 你的部族一直在收集[传闻|RUMOR]，因此开局时你会有一些关于世界上有什么的“线索”。</e>
