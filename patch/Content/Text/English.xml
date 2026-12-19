@@ -1642,7 +1642,7 @@ Mike Duncan 与《The History of Rome》播客
     <e ntry="TEXT.Tip.TheOtherFactions.2">你会遇到两个特殊[派系|FACTION]：西罗马帝国和东罗马帝国，也就是[罗马帝国|ROME]的两半。近来帝国并不顺遂，虽然游戏开始时仍很强大，但会随着岁月推移逐渐衰弱。你的最终目标是：(1) 征服其中一个首都；或 (2) 派五个[氏族|CLAN]前往罗马接受训练，待军团集结后出征，取得“军事统帅”头衔。</e>
     <e ntry="TEXT.Tip.TheOtherFactions.3">另外两个特殊[派系|FACTION]是[强盗|BANDIT]和[中立者|NEUTRAL]。两者都没有[领袖|LEADER]，也不进行外交，你与它们永久交战。强盗会主动追杀你，而中立者各自为政，在地图上拥有各种有用[建筑|STRUCTURE]，你可以自由将其“并入”部族（前提是击败在场防御者）。</e>
     <e ntry="TEXT.Tip.Diplomacy.1">每个[派系|FACTION][领袖|LEADER]都有独特的[性格|LEADER-TRAIT]，会极大塑造其行为，尤其是对你的态度。让其他[领袖|LEADER]保持高兴（尤其是那些比你强得多的领袖）是游戏的重要部分。不过满足所有人的要求可能很难，因为领袖们常常想要相互矛盾的东西。</e>
-    <e ntry="TEXT.Tip.Diplomacy.2">你与另一位[领袖|LEADER]的[关系等级|RL]表示对方有多喜欢你，范围从 -10 到 +10。[影响力|INFLUENCE]通常会与[关系等级|RL]一起获得，但它像金钱一样被“花费”，用来让领袖替你做事。[声誉|REPUTATION]是全局资源，难以获得，可以像影响力一样用于任何领袖。[筹码|LEVERAGE]是这三项属性的总和，用于判断领袖最终是否会同意你的提议。</e>
+    <e ntry="TEXT.Tip.Diplomacy.2">你与另一位[领袖|LEADER]的[关系等级|RL]表示对方有多喜欢你，范围从 -10 到 +10。[影响力|INFLUENCE]通常会与[关系等级|RL]一起获得，但它像金钱一样被“花费”，用来让领袖替你做事。[声誉|REPUTATION]是全局资源，难以获得，可以像影响力一样用于任何领袖。[筹码|LEVERAGE]为这三项之和，再按对方的领袖特质调整。筹码会影响对方是否同意你的提议。</e>
     <e ntry="TEXT.Tip.Diplomacy.3">初次遇见一位[领袖|LEADER]时，对方会依照[性格|LEADER-TRAIT]赠送礼物、提出要求或向你问好。你可以选择如何回应：回赠礼物有助于改善关系，强硬地拒绝要求则可能为你赢得[声誉|REPUTATION]。</e>
     <e ntry="TEXT.Tip.BasicEconomics.1">首要任务之一是防止部族[挨饿|STARVE]。
 开局时，[库存|STOCKPILE]里的[FOOD]不够撑过[冬季|COLD]。
@@ -2221,7 +2221,7 @@ AtG 是一款生存战略游戏，你将扮演一个蛮族部族，试图……
       <e ntry="TEXT.Description.DiploApproach.Roman.Upset">开始埋怨</e>
     </diploApproaches>
     <leaderTraits>
-      <e ntry="TEXT.Description.LeaderTrait.Agreeable">随和的领袖更容易看到他人与机会的好处，而不是风险或危险。<!-- 与「多疑」相反。--></e>
+      <e ntry="TEXT.Description.LeaderTrait.Agreeable">随和的领袖更看重好处，较少顾虑风险。与其交涉时，你的[筹码|LEVERAGE]增加 1 点。<!-- 与「多疑」相反。--></e>
       <e ntry="TEXT.Description.LeaderTrait.Ambitious">野心勃勃的领袖志向远大，愿意冒险以取得巨大成功。<!-- 与「谨慎」相反。--></e>
       <e ntry="TEXT.Description.LeaderTrait.Ascetic">禁欲的领袖不在意世俗物质，也不需要礼物。<!-- 与「堕落」相反。--></e>
       <e ntry="TEXT.Description.LeaderTrait.Belligerent">好战的领袖更常提出要求，较少赠送礼物，通常也不太好打交道。<!-- 与「冷静」相反。--></e>
@@ -2253,7 +2253,7 @@ AtG 是一款生存战略游戏，你将扮演一个蛮族部族，试图……
       <e ntry="TEXT.Description.LeaderTrait.Sociable">健谈的领袖喜欢交谈，会频繁联系你。<!-- 与「矜持」相反。--></e>
       <e ntry="TEXT.Description.LeaderTrait.Stoic">坚忍的领袖顺其自然，不太会因任何事情过分欣喜或沮丧。<!-- 与「敏感」相反。--></e>
       <e ntry="TEXT.Description.LeaderTrait.Stubborn">固执的领袖一旦做出决定就会坚持到底，不顾后果。<!-- 与「务实」相反。--></e>
-      <e ntry="TEXT.Description.LeaderTrait.Suspicious">多疑的领袖很少同意提议，也很难完全信任任何人或任何事。<!-- 与「随和」相反。--></e>
+      <e ntry="TEXT.Description.LeaderTrait.Suspicious">多疑的领袖很难完全信任别人。与其交涉时，你的[筹码|LEVERAGE]减少 1 点。<!-- 与「随和」相反。--></e>
       <e ntry="TEXT.Description.LeaderTrait.Vindictive">记仇的领袖从不宽恕，也从不忘记。哪怕只是惹恼他们，你也会成为他们一生的敌人。<!-- 与「仁慈」相反。--></e>
     </leaderTraits>
     <firstMeetings>
