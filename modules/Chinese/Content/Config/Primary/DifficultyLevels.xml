@@ -1,0 +1,93 @@
+<difficultyLevels>
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                               指南                              -->
+	<!--                                                                  -->
+
+	<!--
+
+
+			待办
+				
+	-->
+	
+	
+	
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                              普通                              -->
+	<!--                                                                  -->
+	
+	<difficultyLevel>
+		
+		<ID>DIFFICULTYLEVEL_NORMAL</ID>
+		
+		<name>TEXT.Name.DifficultyLevel.Normal</name>
+		<description>TEXT.Description.DifficultyLevel.Normal</description>
+
+		<isDefault>true</isDefault>
+		
+		<familyFoodCost>0.1</familyFoodCost>
+		
+	</difficultyLevel>
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                               困难                               -->
+	<!--                                                                  -->
+
+	<difficultyLevel>
+
+		<ID>DIFFICULTYLEVEL_HARD</ID>
+
+		<name>TEXT.Name.DifficultyLevel.Hard</name>
+		<description>TEXT.Description.DifficultyLevel.Hard</description>
+
+		<familyFoodCost>0.2</familyFoodCost>
+
+	</difficultyLevel>
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                            非常困难                             -->
+	<!--                                                                  -->
+
+	<difficultyLevel>
+
+		<ID>DIFFICULTYLEVEL_VERYHARD</ID>
+
+		<name>TEXT.Name.DifficultyLevel.VeryHard</name>
+		<description>TEXT.Description.DifficultyLevel.VeryHard</description>
+
+		<familyFoodCost>0.3</familyFoodCost>
+
+	</difficultyLevel>
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                            噩梦                             -->
+	<!--                                                                  -->
+
+	<difficultyLevel>
+
+		<ID>DIFFICULTYLEVEL_NIGHTMARE</ID>
+
+		<name>TEXT.Name.DifficultyLevel.Nightmare</name>
+		<description>TEXT.Description.DifficultyLevel.Nightmare</description>
+
+		<familyFoodCost>0.4</familyFoodCost>
+
+	</difficultyLevel>
+
+
+
+</difficultyLevels>

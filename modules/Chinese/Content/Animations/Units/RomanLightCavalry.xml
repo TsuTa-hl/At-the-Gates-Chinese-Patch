@@ -1,0 +1,112 @@
+<animations>
+  
+  <frameWidth>248</frameWidth>
+  <frameHeight>180</frameHeight>
+  
+
+
+  <!-- 待机 -->
+  <animation name="idle">
+    <texturePath framesPerRow="4" randomStartFrame="true">Images/Units/RomanLightCavalry/RomanLightCavalry_Idle</texturePath>
+    <frames>0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22</frames>
+    <frameDelays>84,84,84,84,84,84,84,84,84,84,84,84,84,84,84,84,84,84,84,84,84,84,84</frameDelays>
+  </animation>
+  
+
+
+  <!-- 向北行走 -->
+  <animation name="walkNorth">
+    <texturePath framesPerRow="4" randomStartFrame="true">Images/Units/RomanLightCavalry/RomanLightCavalry_Walk_N</texturePath>
+    <frames>1,2,3,4,5,6,7,8</frames>
+    <frameDelays>84,84,84,84,84,84,84,84</frameDelays>
+  </animation>
+  
+  <!-- 向东北行走 -->
+  <animation name="walkNortheast">
+    <texturePath framesPerRow="4" randomStartFrame="true">Images/Units/RomanLightCavalry/RomanLightCavalry_Walk_NW</texturePath>
+    <frames>1H,2H,3H,4H,5H,6H,7H,8H</frames>
+    <frameDelays>84,84,84,84,84,84,84,84</frameDelays>
+  </animation>
+  
+  <!-- 向东南行走 -->
+  <animation name="walkSoutheast">
+    <texturePath framesPerRow="4" randomStartFrame="true">Images/Units/RomanLightCavalry/RomanLightCavalry_Walk_SE</texturePath>
+    <frames>1,2,3,4,5,6,7,8</frames>
+    <frameDelays>84,84,84,84,84,84,84,84</frameDelays>
+  </animation>
+  
+  <!-- 向南行走 -->
+  <animation name="walkSouth">
+    <texturePath framesPerRow="4" randomStartFrame="true">Images/Units/RomanLightCavalry/RomanLightCavalry_Walk_S</texturePath>
+    <frames>1,2,3,4,5,6,7,8</frames>
+    <frameDelays>84,84,84,84,84,84,84,84</frameDelays>
+  </animation>
+  
+  <!-- 向西南行走 -->
+  <animation name="walkSouthwest">
+    <texturePath framesPerRow="4" randomStartFrame="true">Images/Units/RomanLightCavalry/RomanLightCavalry_Walk_SE</texturePath>
+    <frames>1H,2H,3H,4H,5H,6H,7H,8H</frames>
+    <frameDelays>84,84,84,84,84,84,84,84</frameDelays>
+  </animation>
+  
+  <!-- 向西北行走 -->
+  <animation name="walkNorthwest">
+    <texturePath framesPerRow="4" randomStartFrame="true">Images/Units/RomanLightCavalry/RomanLightCavalry_Walk_NW</texturePath>
+    <frames>1,2,3,4,5,6,7,8</frames>
+    <frameDelays>84,84,84,84,84,84,84,84</frameDelays>
+  </animation>
+  
+
+
+  <!-- 向北攻击 -->
+  <animation name="attackNorth">
+    <texturePath framesPerRow="4" randomStartFrame="true">Images/Units/RomanLightCavalry/RomanLightCavalry_Attack_N</texturePath>
+    <frames>0,1,2,3,4,5,6,7,8,9,10,11,12,13</frames>
+    <frameDelays>42,84,42,84,84,84,84,84,84,84,84,42,42,42</frameDelays>
+  </animation>
+  
+  <!-- 向东北攻击 -->
+  <animation name="attackNortheast">
+    <texturePath framesPerRow="4" randomStartFrame="true">Images/Units/RomanLightCavalry/RomanLightCavalry_Attack_NW</texturePath>
+    <frames>0H,1H,2H,3H,4H,5H,6H,7H,8H,9H,10H,11H,12H,13H</frames>
+    <frameDelays>42,84,42,84,84,84,84,84,84,84,84,42,42,42</frameDelays>
+  </animation>
+  
+  <!-- 向东南攻击 -->
+  <animation name="attackSoutheast">
+    <texturePath framesPerRow="4" randomStartFrame="true">Images/Units/RomanLightCavalry/RomanLightCavalry_Attack_SE</texturePath>
+    <frames>0,1,2,3,4,5,6,7,8,9,10,11,12,13</frames>
+    <frameDelays>42,84,42,84,84,84,84,84,84,84,84,42,42,42</frameDelays>
+  </animation>
+  
+  <!-- 向南攻击 -->
+  <animation name="attackSouth">
+    <texturePath framesPerRow="4" randomStartFrame="true">Images/Units/RomanLightCavalry/RomanLightCavalry_Attack_S</texturePath>
+    <frames>0,1,2,3,4,5,6,7,8,9,10,11,12,13</frames>
+    <frameDelays>42,84,42,84,84,84,84,84,84,84,84,42,42,42</frameDelays>
+  </animation>
+  
+  <!-- 向西南攻击 -->
+  <animation name="attackSouthwest">
+    <texturePath framesPerRow="4" randomStartFrame="true">Images/Units/RomanLightCavalry/RomanLightCavalry_Attack_SE</texturePath>
+    <frames>0H,1H,2H,3H,4H,5H,6H,7H,8H,9H,10H,11H,12H,13H</frames>
+    <frameDelays>42,84,42,84,84,84,84,84,84,84,84,42,42,42</frameDelays>
+  </animation>
+  
+  <!-- 向西北攻击 -->
+  <animation name="attackNorthwest">
+    <texturePath framesPerRow="4" randomStartFrame="true">Images/Units/RomanLightCavalry/RomanLightCavalry_Attack_NW</texturePath>
+    <frames>0,1,2,3,4,5,6,7,8,9,10,11,12,13</frames>
+    <frameDelays>42,84,42,84,84,84,84,84,84,84,84,42,42,42</frameDelays>
+  </animation>
+  
+
+
+  <!-- 死亡 -->
+  <animation name="die">
+    <texturePath framesPerRow="4">Images/Units/LightCavalry/LightCavalry_Die_SE</texturePath>
+    <frames>0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31</frames>
+    <frameDelays>42,84,42,84,42,42,84,42,42,42,42,42,42,42,42,42,42,42,42,42,42,42,42,42,42,42,42,42,42,42,42,42</frameDelays>
+  </animation>
+  
+</animations>

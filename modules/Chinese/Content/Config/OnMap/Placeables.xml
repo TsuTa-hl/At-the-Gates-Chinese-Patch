@@ -1,0 +1,199 @@
+<placeables>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*         蛮族聚落          *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <placeable>
+    <ID>PLACEABLE_SETTLEMENT</ID>
+    <name>聚落</name>
+    <description>待补充</description>
+    <structureID>STRUCTURE_SETTLEMENT</structureID>
+    <adjacentWaterRequired>true</adjacentWaterRequired>
+    <requiredRiverID>RIVER_SMALL</requiredRiverID>
+    <invalidTerrainID>TERRAIN_MARSH</invalidTerrainID>
+    <invalidTerrainID>TERRAIN_DESERT</invalidTerrainID>
+    <invalidTerrainID>TERRAIN_BARREN</invalidTerrainID>
+    <removeTerrainID>TERRAIN_FOREST_LEAFY</removeTerrainID>
+    <removeTerrainID>TERRAIN_BRUSH_LEAFY</removeTerrainID>
+    <removeTerrainID>TERRAIN_FOREST_PINE</removeTerrainID>
+    <removeTerrainID>TERRAIN_BRUSH_PINE</removeTerrainID>
+  </placeable>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*          罗马城市：核心地区            *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <placeable>
+    <ID>PLACEABLE_CITY_CORE</ID>
+    <name>罗马城市（核心）</name>
+    <description>待补充</description>
+    <structureID>STRUCTURE_CITY</structureID>
+    <adjacentWaterRequired>true</adjacentWaterRequired>
+    <requiredRiverID>RIVER_SMALL</requiredRiverID>
+    <requiredOrTerrainID>TERRAIN_FERTILE</requiredOrTerrainID>
+    <requiredOrTerrainID>TERRAIN_DRY</requiredOrTerrainID>
+    <removeTerrainID>TERRAIN_FOREST_LEAFY</removeTerrainID>
+    <removeTerrainID>TERRAIN_BRUSH_LEAFY</removeTerrainID>
+    <removeTerrainID>TERRAIN_FOREST_PINE</removeTerrainID>
+    <removeTerrainID>TERRAIN_BRUSH_PINE</removeTerrainID>
+  </placeable>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*         罗马城市：殖民地           *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <placeable>
+    <ID>PLACEABLE_CITY_COLONY</ID>
+    <name>罗马城市（殖民地）</name>
+    <description>待补充</description>
+    <structureID>STRUCTURE_CITY</structureID>
+    <adjacentWaterRequired>true</adjacentWaterRequired>
+    <requiredRiverID>RIVER_SMALL</requiredRiverID>
+    <requiredOrTerrainID>TERRAIN_FERTILE</requiredOrTerrainID>
+    <requiredOrTerrainID>TERRAIN_DRY</requiredOrTerrainID>
+    <removeTerrainID>TERRAIN_FOREST_LEAFY</removeTerrainID>
+    <removeTerrainID>TERRAIN_BRUSH_LEAFY</removeTerrainID>
+    <removeTerrainID>TERRAIN_FOREST_PINE</removeTerrainID>
+    <removeTerrainID>TERRAIN_BRUSH_PINE</removeTerrainID>
+  </placeable>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*           农场：添加小麦            *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <placeable>
+    <ID>PLACEABLE_FARM_ADDS_FERTILE</ID>
+    <name>农场与沃土</name>
+    <description>待补充</description>
+    <structureID>STRUCTURE_WHEAT_FARM_1</structureID>
+    <adjacentWaterRequired>true</adjacentWaterRequired>
+    <requiredRiverID>RIVER_SMALL</requiredRiverID>
+    <invalidTerrainID>TERRAIN_HILL</invalidTerrainID>
+    <invalidTerrainID>TERRAIN_MARSH</invalidTerrainID>
+    <removeTerrainID>TERRAIN_FOREST_LEAFY</removeTerrainID>
+    <removeTerrainID>TERRAIN_BRUSH_LEAFY</removeTerrainID>
+    <removeTerrainID>TERRAIN_FOREST_PINE</removeTerrainID>
+    <removeTerrainID>TERRAIN_BRUSH_PINE</removeTerrainID>
+    <freeResourceDepositID>DEPOSIT_WHEAT</freeResourceDepositID>
+  </placeable>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*             伐木营地              *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <placeable>
+    <ID>PLACEABLE_LOGGING_CAMP</ID>
+    <name>伐木营地</name>
+    <description>待补充</description>
+    <structureID>STRUCTURE_LOGGING_CAMP_1</structureID>
+    <invalidTerrainID>TERRAIN_MARSH</invalidTerrainID>
+  </placeable>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*      伐木营地：添加森林       *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <placeable>
+    <ID>PLACEABLE_LOGGING_CAMP_ADDS_FOREST</ID>
+    <name>伐木营地与森林</name>
+    <description>待补充</description>
+    <structureID>STRUCTURE_LOGGING_CAMP_1</structureID>
+    <invalidTerrainID>TERRAIN_MARSH</invalidTerrainID>
+    <addTerrainID>TERRAIN_FOREST_PINE</addTerrainID>
+  </placeable>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*              铁矿场                *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <placeable>
+    <ID>PLACEABLE_IRON_MINE</ID>
+    <name>铁矿场</name>
+    <description>待补充</description>
+    <structureID>STRUCTURE_IRON_MINE_1</structureID>
+    <removeTerrainID>TERRAIN_FOREST_LEAFY</removeTerrainID>
+    <removeTerrainID>TERRAIN_BRUSH_LEAFY</removeTerrainID>
+    <removeTerrainID>TERRAIN_FOREST_PINE</removeTerrainID>
+    <removeTerrainID>TERRAIN_BRUSH_PINE</removeTerrainID>
+    <freeResourceDepositID>DEPOSIT_IRON</freeResourceDepositID>
+  </placeable>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*        铁矿场：添加丘陵          *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <placeable>
+    <ID>PLACEABLE_IRON_MINE_ADDS_HILL</ID>
+    <name>铁矿场与丘陵</name>
+    <description>待补充</description>
+    <structureID>STRUCTURE_IRON_MINE_1</structureID>
+    <invalidTerrainID>TERRAIN_MARSH</invalidTerrainID>
+    <addTerrainID>TERRAIN_HILL</addTerrainID>
+    <removeTerrainID>TERRAIN_FOREST_LEAFY</removeTerrainID>
+    <removeTerrainID>TERRAIN_BRUSH_LEAFY</removeTerrainID>
+    <removeTerrainID>TERRAIN_FOREST_PINE</removeTerrainID>
+    <removeTerrainID>TERRAIN_BRUSH_PINE</removeTerrainID>
+    <freeResourceDepositID>DEPOSIT_IRON</freeResourceDepositID>
+  </placeable>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*              修道院                *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <placeable>
+    <ID>PLACEABLE_MONASTERY</ID>
+    <name>修道院</name>
+    <description>待补充</description>
+    <structureID>STRUCTURE_MONASTERY</structureID>
+    <invalidTerrainID>TERRAIN_MARSH</invalidTerrainID>
+    <addTerrainID>TERRAIN_HILL</addTerrainID>
+  </placeable>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*           古代圣祠              *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <placeable>
+    <ID>PLACEABLE_ANCIENT_SHRINE</ID>
+    <name>古代神殿</name>
+    <description>待补充</description>
+    <structureID>STRUCTURE_ANCIENT_SHRINE</structureID>
+  </placeable>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*           毁坏的桥            *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <placeable>
+    <ID>PLACEABLE_DESTROYED_BRIDGE</ID>
+    <name>毁坏的桥梁</name>
+    <description>待补充</description>
+    <structureID>STRUCTURE_DESTROYED_BRIDGE</structureID>
+  </placeable>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*              罗马水坝                *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <placeable>
+    <ID>PLACEABLE_ROMAN_DAM</ID>
+    <name>罗马水坝</name>
+    <description>待补充</description>
+    <structureID>STRUCTURE_ROMAN_DAM</structureID>
+  </placeable>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*             罗马堡垒              *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <placeable>
+    <ID>PLACEABLE_ROMAN_FORT</ID>
+    <name>罗马要塞</name>
+    <description>待补充</description>
+    <structureID>STRUCTURE_ROMAN_FORT</structureID>
+    <freeUnitID>UNIT_ROMAN_LEGION</freeUnitID>
+    <freeUnitID>UNIT_ROMAN_LEGION</freeUnitID>
+    <invalidTerrainID>TERRAIN_MARSH</invalidTerrainID>
+  </placeable>
+</placeables>

@@ -1,0 +1,186 @@
+<moods>
+  <!--*******************************-->
+  <!--                               -->
+  <!--      心怀怨恨                -->
+  <!--                               -->
+  <mood>
+    <ID>MOOD_RESENTFUL</ID>
+    <name>心怀怨愤</name>
+    <description>TEXT.Description.Mood.Resentful</description>
+    <texturePath>Images/Interface/Icons/Mood/Resentful</texturePath>
+    <level>-3</level>
+    <!--<permanent>true</permanent>-->
+    <refusesToWork>true</refusesToWork>
+    <!--地块上的士气-->
+    <property>
+      <propertyID>Morale_On_Tile</propertyID>
+      <percent>-25</percent>
+    </property>
+    <!--士气-->
+    <property>
+      <propertyID>MORALE</propertyID>
+      <percent>-75</percent>
+    </property>
+    <!--资源产量
+		<property>
+			<propertyID>RESOURCE_PRODUCTION</propertyID>
+			<percent>-50</percent>
+		</property>
+
+		建筑的资源产量
+		<property>
+			<propertyID>RESOURCE_PRODUCTION</propertyID>
+			<percent>-50</percent>
+			<usage>ForStructure</usage>
+		</property>-->
+    <!--学科经验获取速度-->
+    <property>
+      <propertyID>DISCIPLINE_EXPERIENCE_RATE</propertyID>
+      <percent>-100</percent>
+    </property>
+  </mood>
+  <!--*******************************-->
+  <!--                               -->
+  <!--      愤怒                    -->
+  <!--                               -->
+  <mood>
+    <ID>MOOD_ANGRY</ID>
+    <name>愤怒</name>
+    <description>TEXT.Description.Mood.Angry</description>
+    <texturePath>Images/Interface/Icons/Mood/Angry</texturePath>
+    <level>-2</level>
+    <!--地块上的士气
+		<property>
+			<propertyID>Morale_On_Tile</propertyID>
+			<percent>-10</percent>
+		</property>-->
+    <!--士气-->
+    <property>
+      <propertyID>MORALE</propertyID>
+      <percent>-50</percent>
+    </property>
+    <!--资源产量-->
+    <property>
+      <propertyID>RESOURCE_PRODUCTION</propertyID>
+      <percent>-25</percent>
+    </property>
+    <!--建筑的资源产量-->
+    <property>
+      <propertyID>RESOURCE_PRODUCTION</propertyID>
+      <percent>-25</percent>
+      <usage>ForStructure</usage>
+    </property>
+    <!--学科经验获取速度-->
+    <property>
+      <propertyID>DISCIPLINE_EXPERIENCE_RATE</propertyID>
+      <percent>-100</percent>
+    </property>
+  </mood>
+  <!--*******************************-->
+  <!--                               -->
+  <!--      不满                    -->
+  <!--                               -->
+  <mood>
+    <ID>MOOD_UPSET</ID>
+    <name>不悦</name>
+    <description>TEXT.Description.Mood.Upset</description>
+    <texturePath>Images/Interface/Icons/Mood/Upset</texturePath>
+    <level>-1</level>
+    <!--士气-->
+    <property>
+      <propertyID>MORALE</propertyID>
+      <percent>-10</percent>
+    </property>
+    <!--资源产量-->
+    <property>
+      <propertyID>RESOURCE_PRODUCTION</propertyID>
+      <percent>-10</percent>
+    </property>
+    <!--建筑的资源产量-->
+    <property>
+      <propertyID>RESOURCE_PRODUCTION</propertyID>
+      <percent>-10</percent>
+      <usage>ForStructure</usage>
+    </property>
+    <!--学科经验获取速度-->
+    <property>
+      <propertyID>DISCIPLINE_EXPERIENCE_RATE</propertyID>
+      <percent>-25</percent>
+    </property>
+  </mood>
+  <!--*******************************-->
+  <!--                               -->
+  <!--      满足                  -->
+  <!--                               -->
+  <mood>
+    <ID>MOOD_CONTENT</ID>
+    <name>满足</name>
+    <description>TEXT.Description.Mood.Content</description>
+    <texturePath>Images/Interface/Icons/Mood/Content</texturePath>
+    <level>0</level>
+  </mood>
+  <!--*******************************-->
+  <!--                               -->
+  <!--      高兴                    -->
+  <!--                               -->
+  <mood>
+    <ID>MOOD_HAPPY</ID>
+    <name>高兴</name>
+    <description>TEXT.Description.Mood.Happy</description>
+    <texturePath>Images/Interface/Icons/Mood/Happy</texturePath>
+    <level>1</level>
+    <!--士气-->
+    <property>
+      <propertyID>MORALE</propertyID>
+      <percent>25</percent>
+    </property>
+    <!--资源产量-->
+    <property>
+      <propertyID>RESOURCE_PRODUCTION</propertyID>
+      <percent>25</percent>
+    </property>
+    <!--建筑的资源产量-->
+    <property>
+      <propertyID>RESOURCE_PRODUCTION</propertyID>
+      <percent>25</percent>
+      <usage>ForStructure</usage>
+    </property>
+    <!--学科经验获取速度-->
+    <property>
+      <propertyID>DISCIPLINE_EXPERIENCE_RATE</propertyID>
+      <percent>100</percent>
+    </property>
+  </mood>
+  <!--*******************************-->
+  <!--                               -->
+  <!--      欣喜                 -->
+  <!--                               -->
+  <mood>
+    <ID>MOOD_JUBILANT</ID>
+    <name>欢欣鼓舞</name>
+    <description>TEXT.Description.Mood.Jubilant</description>
+    <texturePath>Images/Interface/Icons/Mood/Jubilant</texturePath>
+    <level>2</level>
+    <!--士气-->
+    <property>
+      <propertyID>MORALE</propertyID>
+      <percent>50</percent>
+    </property>
+    <!--资源产量-->
+    <property>
+      <propertyID>RESOURCE_PRODUCTION</propertyID>
+      <percent>50</percent>
+    </property>
+    <!--建筑的资源产量-->
+    <property>
+      <propertyID>RESOURCE_PRODUCTION</propertyID>
+      <percent>50</percent>
+      <usage>ForStructure</usage>
+    </property>
+    <!--学科经验获取速度-->
+    <property>
+      <propertyID>DISCIPLINE_EXPERIENCE_RATE</propertyID>
+      <percent>200</percent>
+    </property>
+  </mood>
+</moods>

@@ -1,0 +1,147 @@
+
+<!--
+
+注意：已弃用
+
+-->
+
+
+<plagues>
+
+  
+  
+	<!--*****************************************-->
+	<!--*                                       *-->
+	<!--*            无关紧要            *-->
+	<!--*                                       *-->
+	<!--*****************************************-->
+
+	<!--<plague>
+		<ID>PLAGUE_INCONSEQUENTIAL</ID>
+		<name>影响轻微</name>
+		<description>看来，许多人私下谈论的天谴终究只是随风而散的流言。</description>
+    
+    <randWeight>5</randWeight>
+    
+	</plague>-->
+
+  
+  
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*                 轻度瘟疫                 *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+
+  <!--<plague>
+    <ID>PLAGUE_MINOR</ID>
+    <name>轻度</name>
+    <description>天谴的传闻……并非空穴来风。分散居住、时常迁徙的蛮族部落没有受到波及，但疾病侵袭了罗马人拥挤的城市，明显削弱了这个文明。</description>
+    
+    <randWeight>7</randWeight>
+
+    <cityAfflictionPercent>40</cityAfflictionPercent>
+    
+    <cityPopLoss>
+      <minPercent>10</minPercent>
+      <maxPercent>33</maxPercent>
+    </cityPopLoss>
+
+    <cityGarrisonUnitsKilled>
+      <percentIfSingleUnit>40</percentIfSingleUnit>
+      <minPercent>33</minPercent>
+      <maxPercent>67</maxPercent>
+    </cityGarrisonUnitsKilled>
+
+    <countrysideUnitsKilled>
+      <minPercent>10</minPercent>
+      <maxPercent>25</maxPercent>
+    </countrysideUnitsKilled>
+
+    <campaigningUnitsKilled>
+      <minPercent>0</minPercent>
+      <maxPercent>0</maxPercent>
+    </campaigningUnitsKilled>
+  </plague>-->
+
+  
+  
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*                 严重瘟疫                 *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+
+  <!--<plague>
+    <ID>PLAGUE_MAJOR</ID>
+    <name>严重</name>
+    <description>天谴的消息并非流言。分散居住、时常迁徙的蛮族部落没有受到波及，但肆虐的瘟疫重创了罗马人拥挤的城市，使这个文明元气大伤。</description>
+
+    <randWeight>6</randWeight>
+
+    <cityAfflictionPercent>75</cityAfflictionPercent>
+
+    <cityPopLoss>
+      <minPercent>20</minPercent>
+      <maxPercent>50</maxPercent>
+    </cityPopLoss>
+
+    <cityGarrisonUnitsKilled>
+      <percentIfSingleUnit>60</percentIfSingleUnit>
+      <minPercent>45</minPercent>
+      <maxPercent>67</maxPercent>
+    </cityGarrisonUnitsKilled>
+
+    <countrysideUnitsKilled>
+      <minPercent>20</minPercent>
+      <maxPercent>33</maxPercent>
+    </countrysideUnitsKilled>
+
+    <campaigningUnitsKilled>
+      <minPercent>0</minPercent>
+      <maxPercent>5</maxPercent>
+    </campaigningUnitsKilled>
+  </plague>-->
+
+  
+  
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*             灾难性结果              *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+
+  <!--<plague>
+    <ID>PLAGUE_CATASTROPHIC</ID>
+    <name>灾难性</name>
+    <description>关于瘟疫将至的传言成真了……即使是那些预言末日的人也没料到它会如此可怕。罗马人遭遇的是堪比《圣经》灾难的浩劫。分散居住、时常迁徙的蛮族部落没有受到波及，但这场无法控制的瘟疫席卷了罗马人拥挤的城市，使其文明彻底瘫痪。</description>
+    
+    <randWeight>2</randWeight>
+
+    <cityAfflictionPercent>90</cityAfflictionPercent>
+
+    <cityPopLoss>
+      <minPercent>33</minPercent>
+      <maxPercent>75</maxPercent>
+    </cityPopLoss>
+
+    <cityGarrisonUnitsKilled>
+      <percentIfSingleUnit>80</percentIfSingleUnit>
+      <minPercent>50</minPercent>
+      <maxPercent>75</maxPercent>
+    </cityGarrisonUnitsKilled>
+
+    <countrysideUnitsKilled>
+      <minPercent>33</minPercent>
+      <maxPercent>50</maxPercent>
+    </countrysideUnitsKilled>
+
+    <campaigningUnitsKilled>
+      <minPercent>10</minPercent>
+      <maxPercent>20</maxPercent>
+    </campaigningUnitsKilled>
+  </plague>-->
+
+  
+  
+</plagues>

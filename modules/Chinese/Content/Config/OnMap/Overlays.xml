@@ -1,0 +1,57 @@
+<overlays>
+	
+	<!-- 网格 -->
+	<overlay>
+		<ID>OVERLAY_GRID</ID>
+		<texturePath>Images/Interface/OnMap/HexOverlays/HexOutline_Grid</texturePath>
+		<drawsInBlackFog>true</drawsInBlackFog>
+		<drawsInGreyFog>true</drawsInGreyFog>
+	</overlay>
+
+  <!-- 白色六边形 -->
+  <overlay>
+    <ID>OVERLAY_WHITE_HEX</ID>
+    <texturePath>Images/Interface/OnMap/HexOverlays/HexFill</texturePath>
+    <drawsInBlackFog>true</drawsInBlackFog>
+    <drawsInGreyFog>true</drawsInGreyFog>
+  </overlay>
+
+  <!-- 白点 -->
+  <overlay>
+    <ID>OVERLAY_WHITE_DOT</ID>
+    <texturePath>Images/Interface/Icons/OnMap/Dot_White</texturePath>
+    <drawsInBlackFog>true</drawsInBlackFog>
+    <drawsInGreyFog>true</drawsInGreyFog>
+  </overlay>
+
+  <!-- 白色叉号 -->
+  <overlay>
+    <ID>OVERLAY_WHITE_X</ID>
+    <texturePath>Images/Interface/Icons/OnMap/X_White</texturePath>
+    <drawsInBlackFog>true</drawsInBlackFog>
+    <drawsInGreyFog>true</drawsInGreyFog>
+  </overlay>
+
+  <!-- 补给 -->
+	<overlay>
+		<ID>OVERLAY_SUPPLY_PRODUCED</ID>
+		<texturePath>Images/Interface/OnMap/HexOverlays/HexFill_FaintGreen</texturePath>
+		<drawsInBlackFog>true</drawsInBlackFog>
+		<drawsInGreyFog>true</drawsInGreyFog>
+	</overlay>
+	<overlay>
+		<ID>OVERLAY_SUPPLY_CARRIED</ID>
+		<texturePath>Images/Interface/OnMap/HexOverlays/HexFill_FaintYellow</texturePath>
+		<drawsInBlackFog>true</drawsInBlackFog>
+		<drawsInGreyFog>true</drawsInGreyFog>
+	</overlay>
+
+	<!-- 承诺 -->
+	<overlay>
+		<ID>OVERLAY_PLEDGE</ID>
+		<texturePath>Images/Interface/OnMap/HexOverlays/HexFill_Red</texturePath>
+    <drawsInBlackFog>true</drawsInBlackFog>
+    <drawsInGreyFog>true</drawsInGreyFog>
+  </overlay>
+
+</overlays>

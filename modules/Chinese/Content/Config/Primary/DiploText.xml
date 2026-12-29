@@ -1,0 +1,311 @@
+<diploText>
+  <!-- 同一句式中的各个条目按其排列顺序检查条件。第一个符合条件的条目就会被选中，因此应把要求最严格的排在最前，否则它们永远不会被用到！ -->
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*                过渡语：放在观察之前，向玩家交代谈话背景。 -->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <segues>
+    <!-- 某人遇到困难 -->
+    <phrase>
+      <ID>TEXT_SEGUE_SomeoneHasProblems</ID>
+      <entry>
+        <leaderID>LEADER_KROKUS</leaderID>
+        <topicID>LEADER_DREST</topicID>
+        <unfavorable>猜怎么着？[TOPIC]那个没骨气的蠢货又惹上麻烦了。</unfavorable>
+      </entry>
+      <entry>
+        <leaderID>LEADER_KROKUS</leaderID>
+        <neutral>听说[TOPIC]那条放肆的狗处境不妙。</neutral>
+        <favorable>我有些担心我的老伙计[TOPIC]。</favorable>
+        <unfavorable>[TOPIC]那倒霉蛋好像碰上了点麻烦。</unfavorable>
+      </entry>
+      <entry>
+        <neutral>听说[TOPIC]眼下处境艰难。</neutral>
+        <favorable>我很担心我的朋友[TOPIC]。</favorable>
+        <unfavorable>看来，我们那位可怜的朋友[TOPIC]碰上了点麻烦。</unfavorable>
+      </entry>
+    </phrase>
+    <!-- 某人再遇不幸 -->
+    <phrase>
+      <ID>TEXT_SEGUE_MoreMisfortune</ID>
+      <entry>
+        <leaderID>LEADER_KROKUS</leaderID>
+        <topicID>LEADER_GENSERIC</topicID>
+        <unfavorable>猜怎么着？[TOPIC]那个没骨气的蠢货又惹上麻烦了。</unfavorable>
+      </entry>
+      <entry>
+        <neutral>看来[TOPIC]的倒霉事就没断过。</neutral>
+        <favorable>可惜，我的朋友[TOPIC]又传来了坏消息。</favorable>
+        <unfavorable>看来[TOPIC]那混账当真是遭了天谴。</unfavorable>
+      </entry>
+    </phrase>
+    <!-- 首次问候：立即 -->
+    <phrase>
+      <ID>TEXT_SEGUE_FirstGreeting_Immediate</ID>
+      <entry>
+        <neutral>你好，朋友。</neutral>
+        <favorable>你好。听说你就是[HUMAN_FACTION]的国王。</favorable>
+        <unfavorable>哟，瞧瞧是谁来了？听说你自称国王。那就走着瞧。</unfavorable>
+      </entry>
+    </phrase>
+    <!-- 首次问候：延后 -->
+    <phrase>
+      <ID>TEXT_SEGUE_FirstGreeting_Delayed</ID>
+      <entry>
+        <neutral>你好。我一直在想，我们何时才会见面。</neutral>
+        <favorable>啊，久闻大名，今天总算见到你了。</favorable>
+        <unfavorable>看来我没法再拖下去了，只好来应付你了。</unfavorable>
+      </entry>
+    </phrase>
+  </segues>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*             观察：根据世界局势作出的评论。多数可以与观点搭配，部分必须附带观点。 -->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <observations>
+    <!-- 某人的军队薄弱 -->
+    <phrase>
+      <ID>TEXT_OBSRV_SomeonesWeakArmy</ID>
+      <entry>
+        <neutral>听说他的军队十分虚弱，而且盯着这件事的人可不少。</neutral>
+        <favorable>他疏于防备，我怕那些……心术不正的人会盯上他。</favorable>
+        <unfavorable>瞧他那支可怜的军队……简直是在求人打过来。</unfavorable>
+      </entry>
+    </phrase>
+  </observations>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*               观点：玩家可以表示认同或反对的看法。电脑领袖征求认同时使用这些台词。 -->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <judgments>
+    <!-- 近期内伤害某人 -->
+    <phrase>
+      <ID>TEXT_JUDGE_HarmSomeoneSoon</ID>
+      <entry>
+        <unfavorable>也许哪天咱们该去“拜访”他一下，顺便在他家……好好住上一阵。</unfavorable>
+      </entry>
+    </phrase>
+    <!-- 立即伤害某人 -->
+    <phrase>
+      <ID>TEXT_JUDGE_HarmSomeoneNow</ID>
+      <entry>
+        <unfavorable>来吧。眼下正好趁他落难，捞上一笔。</unfavorable>
+      </entry>
+    </phrase>
+    <!-- 近期内支持某人 -->
+    <phrase>
+      <ID>TEXT_JUDGE_SupportSomeoneSoon</ID>
+      <entry>
+        <favorable>我们应当考虑助他一臂之力。</favorable>
+      </entry>
+    </phrase>
+    <!-- 立即支持某人 -->
+    <phrase>
+      <ID>TEXT_JUDGE_SupportSomeoneNow</ID>
+      <entry>
+        <favorable>我们必须去帮他。</favorable>
+      </entry>
+    </phrase>
+  </judgments>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*              陈述：对特定对象说的话，各有明确目的，例如宣战。 -->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <statements>
+    <!-- 第三次侵入 -->
+    <phrase>
+      <ID>TEXT_STMNT_IntrusionStrikeThree</ID>
+      <entry>
+        <unfavorable>你似乎比我还喜欢我的土地，也好，等我把你的脑袋插上长矛，剩下的正好拿来肥田。[NEWLINE]改天再说吧。今天我已经受够你了。滚出我的视线。</unfavorable>
+      </entry>
+    </phrase>
+    <!-- 违背不侵犯领土的承诺 -->
+    <phrase>
+      <ID>TEXT_STMNT_RenegedOnIntrusionPledge</ID>
+      <entry>
+        <unfavorable>你说的话还不如我靴底的泥值钱。最后给你一次机会，离我的土地远点。</unfavorable>
+      </entry>
+    </phrase>
+    <!-- 离开我方领土 -->
+    <phrase>
+      <ID>TEXT_STMNT_LeaveOurBorders</ID>
+      <entry>
+        <unfavorable>离开我的领地。立刻。你再敢靠近一步，我可就不客气了。限你六回合。</unfavorable>
+      </entry>
+    </phrase>
+    <!-- 停止越界 -->
+    <phrase>
+      <ID>TEXT_STMNT_StopIntruding</ID>
+      <entry>
+        <unfavorable>别以为我没看见你穿过我的领地。到此为止。以后离我的土地远点。</unfavorable>
+      </entry>
+    </phrase>
+    <!-- 距离太近 -->
+    <phrase>
+      <ID>TEXT_STMNT_TooClose</ID>
+      <entry>
+        <unfavorable>你离我的领地太近了。马上离开这里。限你六回合。</unfavorable>
+      </entry>
+    </phrase>
+    <!-- 双方互不越界 -->
+    <phrase>
+      <ID>TEXT_STMNT_MutualAvoidBorders</ID>
+      <entry>
+        <unfavorable>你我都知道，这块地方太挤了。趁我们还没闹到刀兵相见，不如约定彼此保持距离，如何？</unfavorable>
+      </entry>
+    </phrase>
+    <!-- 首次问候 -->
+    <phrase>
+      <ID>TEXT_STMNT_FirstGreeting</ID>
+      <entry>
+        <leaderID>LEADER_ATTILA</leaderID>
+        <neutral>我是阿提拉，所向披靡的匈人帝国由我统治。你若够强，也许有一天我们能结盟。你若软弱，那就……呵。</neutral>
+      </entry>
+      <entry>
+        <leaderID>LEADER_GENSERIC</leaderID>
+        <neutral>我活了许多年，见过许多君王。有的伟大，有的孱弱，有的残暴。他们大多已不在人世了。唉……罢了，说说你吧。你是怎样的国王？</neutral>
+      </entry>
+      <entry>
+        <leaderID>LEADER_KROKUS</leaderID>
+        <neutral>嗯……你又是谁？是愿意同我对付罗马那群败类的盟友？还是又一个自以为了不起的吹牛大王？</neutral>
+      </entry>
+      <entry>
+        <leaderID>LEADER_DREST</leaderID>
+        <neutral>我是祂们的声音……我为此而生……守护……你在寻找祂们吗？你愿侍奉吗？</neutral>
+      </entry>
+      <entry>
+        <leaderID>LEADER_ALBOIN</leaderID>
+        <neutral>欢迎来到我的宫廷！我是阿尔博因，文明的伦巴第人的国王。多留一会儿，喝一杯！说不定我们能谈成一笔买卖！哈哈哈！</neutral>
+      </entry>
+      <entry>
+        <leaderID>LEADER_ALARIC</leaderID>
+        <neutral>我是阿拉里克，声名远扬的哥特国王，也是战功赫赫的将军。你最好记住我的名字。</neutral>
+      </entry>
+      <entry>
+        <leaderID>LEADER_CLOVIS</leaderID>
+        <neutral>愿上帝赐福于你。是什么把你带到这神圣的宫廷？你是来寻求正信之光的吗？</neutral>
+      </entry>
+      <entry>
+        <leaderID>LEADER_SAMO</leaderID>
+        <neutral>欢迎你，陌生人。我相信你是带着善意来的。心怀卑劣之念的人，我绝不与他往来。</neutral>
+      </entry>
+      <entry>
+        <leaderID>LEADER_CERDIC</leaderID>
+        <neutral>嚯！瞧瞧谁来了？又一桩趣事！来，给我讲讲你的旅程。我最想听远方的见闻。</neutral>
+      </entry>
+      <entry>
+        <leaderID>LEADER_BAYAN</leaderID>
+        <neutral>你是谁？想入伙？我保证你能找到乐子。起码比我们昨天碰上的那群村民快活。啊哈哈哈！</neutral>
+      </entry>
+      <entry>
+        <leaderID>LEADER_WESTERN_ROME</leaderID>
+        <neutral>你好，[HUMAN_FACTION]的首领。你在边境一切可还顺利？</neutral>
+      </entry>
+      <entry>
+        <leaderID>LEADER_EASTERN_ROME</leaderID>
+        <neutral>哟，瞧瞧是谁来了？记得放规矩些，别惹麻烦。</neutral>
+      </entry>
+    </phrase>
+    <!-- 首次问候：罗马宗主 -->
+    <phrase>
+      <ID>TEXT_STMNT_FirstGreeting_RomanOverlord</ID>
+      <entry>
+        <leaderID>LEADER_WESTERN_ROME</leaderID>
+        <neutral>啊！又见面了，你是那个……呃……[HUMAN_FACTION]的首领，对吧？你来得正好，过些日子我也许有一两件差事交给你。</neutral>
+      </entry>
+      <entry>
+        <leaderID>LEADER_EASTERN_ROME</leaderID>
+        <neutral>你总算来了。到底上哪儿去了？最好别让我知道你跟其他蛮子混在一起惹是生非。</neutral>
+      </entry>
+    </phrase>
+    <!-- 罗马请求已过期 -->
+    <phrase>
+      <ID>TEXT_STMNT_RomanRequestExpired</ID>
+      <entry>
+        <leaderID>LEADER_WESTERN_ROME</leaderID>
+        <neutral>嗯……看来你没能在我给的期限内办完那件事。真可惜。</neutral>
+      </entry>
+      <entry>
+        <leaderID>LEADER_EASTERN_ROME</leaderID>
+        <neutral>我交代你去办事的时候，你压根没在听吗？现在期限到了。</neutral>
+      </entry>
+    </phrase>
+    <!-- 罗马请求已完成 -->
+    <phrase>
+      <ID>TEXT_STMNT_RomanRequestSuccess</ID>
+      <entry>
+        <leaderID>LEADER_WESTERN_ROME</leaderID>
+        <neutral>很好，我交代的事你办得十分漂亮。为表谢意，我已让几位学者给你送去些技术资料。</neutral>
+      </entry>
+      <entry>
+        <leaderID>LEADER_EASTERN_ROME</leaderID>
+        <neutral>看来这事你办成了，总算没搞得太糟。作为回报，我赐你一点我们罗马人珍视的学识。好好用吧。</neutral>
+      </entry>
+    </phrase>
+    <!-- 罗马请求未完成 -->
+    <phrase>
+      <ID>TEXT_STMNT_RomanRequestFailure</ID>
+      <entry>
+        <leaderID>LEADER_WESTERN_ROME</leaderID>
+        <neutral>我收到消息，说另一位首领已经替我办完了。嗯，还是多谢了。</neutral>
+      </entry>
+      <entry>
+        <leaderID>LEADER_EASTERN_ROME</leaderID>
+        <neutral>看来有人抢先你一步了。有这么尽心的小仆从可真好。你可别再落后了。</neutral>
+      </entry>
+    </phrase>
+    <!-- 罗马人的请求：摧毁强盗营地 -->
+    <phrase>
+      <ID>TEXT_STMNT_RomanRequest_DestroyBanditCamp</ID>
+      <entry>
+        <leaderID>LEADER_WESTERN_ROME</leaderID>
+        <neutral>好消息！有件事用得着你了。有伙强盗一直在闹事。你去收拾他们，如何？一年应该绰绰有余。回头我再来找你。</neutral>
+      </entry>
+      <entry>
+        <leaderID>LEADER_EASTERN_ROME</leaderID>
+        <neutral>附近有一伙强盗扎营滋扰百姓，你替我去处理一下。这事应该很简单。我给你一年时间。</neutral>
+      </entry>
+    </phrase>
+    <!-- 第二次机会 -->
+    <phrase>
+      <ID>TEXT_STMNT_SecondChance</ID>
+      <entry>
+        <neutral>我知道我们相处得不太愉快，可我也不是不讲理的人。这样吧，你拿出点东西让我看看你修好的诚意，以前的事我就一笔勾销。</neutral>
+      </entry>
+    </phrase>
+    <!-- 交换强盗营地的位置情报 -->
+    <phrase>
+      <ID>TEXT_STMNT_TradeBanditCampLocations</ID>
+      <entry>
+        <favorable>那些该死的强盗是我们共同的威胁。你告诉我你知道的营地在哪儿，我也把我知道的告诉你。说不定能打他们个措手不及。</favorable>
+      </entry>
+    </phrase>
+    <!-- 再次交换强盗营地的位置情报 -->
+    <phrase>
+      <ID>TEXT_STMNT_TradeBanditCampLocations_Again</ID>
+      <entry>
+        <favorable>我又发现了几处强盗营地。你若也探到了什么消息，我很乐意与你交换。</favorable>
+      </entry>
+    </phrase>
+  </statements>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*               问询：接在观点之后的补充台词，用来把谈话焦点转向玩家。 -->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <inquiries>
+    <!-- 表示认同 -->
+    <phrase>
+      <ID>TEXT_INQUIRY_Affirm</ID>
+      <entry>
+        <neutral>我们说定了？</neutral>
+        <favorable>说说吧，你意下如何？</favorable>
+        <unfavorable>怎么样，你答不答应？</unfavorable>
+      </entry>
+    </phrase>
+  </inquiries>
+</diploText>

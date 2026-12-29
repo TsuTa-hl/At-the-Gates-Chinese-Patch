@@ -1,0 +1,2891 @@
+<rivers>
+
+  <!-- 更改图层后，也要更新 MapConstants.xml。 -->
+  
+	<!--*****************************************-->
+	<!--*                                       *-->
+	<!--*              大河              *-->
+	<!--*                                       *-->
+	<!--*****************************************-->
+
+	<tile>
+		<ID>RIVER_LARGE</ID>
+		<name>TEXT.Name.Terrain.River</name>
+		<description>TEXT.Description.Terrain.River</description>
+		<fontIcon>136</fontIcon>
+
+		<layer>8</layer>
+		
+    <textureSets>
+			
+      <default>
+
+				<!-- 小河通往大河的分岔 -->
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|Large_N_NE_Small_NW</path>
+					<north>RIVER_LARGE</north>
+					<northeast>RIVER_LARGE</northeast>
+					<northwest>RIVER_SMALL</northwest>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|Large_N_NE_Small_NW</path>
+					<south>RIVER_LARGE</south>
+					<southeast>RIVER_LARGE</southeast>
+					<southwest>RIVER_SMALL</southwest>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|Large_N_NE_Small_NW</path>
+					<north>RIVER_LARGE</north>
+					<northwest>RIVER_LARGE</northwest>
+					<northeast>RIVER_SMALL</northeast>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|Large_N_NE_Small_NW</path>
+					<south>RIVER_LARGE</south>
+					<southwest>RIVER_LARGE</southwest>
+					<southeast>RIVER_SMALL</southeast>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|Large_N_NE_Small_S</path>
+					<north>RIVER_LARGE</north>
+					<northeast>RIVER_LARGE</northeast>
+					<south>RIVER_SMALL</south>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|Large_N_NE_Small_S</path>
+					<south>RIVER_LARGE</south>
+					<southeast>RIVER_LARGE</southeast>
+					<north>RIVER_SMALL</north>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|Large_N_NE_Small_S</path>
+					<north>RIVER_LARGE</north>
+					<northwest>RIVER_LARGE</northwest>
+					<south>RIVER_SMALL</south>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|Large_N_NE_Small_S</path>
+					<south>RIVER_LARGE</south>
+					<southwest>RIVER_LARGE</southwest>
+					<north>RIVER_SMALL</north>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|Large_N_NE_Small_SE</path>
+					<north>RIVER_LARGE</north>
+					<northeast>RIVER_LARGE</northeast>
+					<southeast>RIVER_SMALL</southeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|Large_N_NE_Small_SE</path>
+					<south>RIVER_LARGE</south>
+					<southeast>RIVER_LARGE</southeast>
+					<northeast>RIVER_SMALL</northeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|Large_N_NE_Small_SE</path>
+					<north>RIVER_LARGE</north>
+					<northwest>RIVER_LARGE</northwest>
+					<southwest>RIVER_SMALL</southwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|Large_N_NE_Small_SE</path>
+					<south>RIVER_LARGE</south>
+					<southwest>RIVER_LARGE</southwest>
+					<northwest>RIVER_SMALL</northwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|Large_N_NE_Small_SW</path>
+					<north>RIVER_LARGE</north>
+					<northeast>RIVER_LARGE</northeast>
+					<southwest>RIVER_SMALL</southwest>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|Large_N_NE_Small_SW</path>
+					<south>RIVER_LARGE</south>
+					<southeast>RIVER_LARGE</southeast>
+					<northwest>RIVER_SMALL</northwest>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|Large_N_NE_Small_SW</path>
+					<north>RIVER_LARGE</north>
+					<northwest>RIVER_LARGE</northwest>
+					<southeast>RIVER_SMALL</southeast>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|Large_N_NE_Small_SW</path>
+					<south>RIVER_LARGE</south>
+					<southwest>RIVER_LARGE</southwest>
+					<northeast>RIVER_SMALL</northeast>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|Large_N_S_Small_NE</path>
+					<north>RIVER_LARGE</north>
+					<south>RIVER_LARGE</south>
+					<northeast>RIVER_SMALL</northeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|Large_N_S_Small_NE</path>
+					<south>RIVER_LARGE</south>
+					<north>RIVER_LARGE</north>
+					<southeast>RIVER_SMALL</southeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|Large_N_S_Small_NE</path>
+					<north>RIVER_LARGE</north>
+					<south>RIVER_LARGE</south>
+					<northwest>RIVER_SMALL</northwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|Large_N_S_Small_NE</path>
+					<south>RIVER_LARGE</south>
+					<north>RIVER_LARGE</north>
+					<southwest>RIVER_SMALL</southwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|Large_N_SE_Small_NE</path>
+					<north>RIVER_LARGE</north>
+					<southeast>RIVER_LARGE</southeast>
+					<northeast>RIVER_SMALL</northeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|Large_N_SE_Small_NE</path>
+					<south>RIVER_LARGE</south>
+					<northeast>RIVER_LARGE</northeast>
+					<southeast>RIVER_SMALL</southeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|Large_N_SE_Small_NE</path>
+					<north>RIVER_LARGE</north>
+					<southwest>RIVER_LARGE</southwest>
+					<northwest>RIVER_SMALL</northwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|Large_N_SE_Small_NE</path>
+					<south>RIVER_LARGE</south>
+					<northwest>RIVER_LARGE</northwest>
+					<southwest>RIVER_SMALL</southwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|Large_N_SE_Small_SW</path>
+					<north>RIVER_LARGE</north>
+					<southeast>RIVER_LARGE</southeast>
+					<southwest>RIVER_SMALL</southwest>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|Large_N_SE_Small_SW</path>
+					<south>RIVER_LARGE</south>
+					<northeast>RIVER_LARGE</northeast>
+					<northwest>RIVER_SMALL</northwest>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|Large_N_SE_Small_SW</path>
+					<north>RIVER_LARGE</north>
+					<southwest>RIVER_LARGE</southwest>
+					<southeast>RIVER_SMALL</southeast>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|Large_N_SE_Small_SW</path>
+					<south>RIVER_LARGE</south>
+					<northwest>RIVER_LARGE</northwest>
+					<northeast>RIVER_SMALL</northeast>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|Large_N_SW_Small_NE</path>
+					<north>RIVER_LARGE</north>
+					<southwest>RIVER_LARGE</southwest>
+					<northeast>RIVER_SMALL</northeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|Large_N_SW_Small_NE</path>
+					<south>RIVER_LARGE</south>
+					<northwest>RIVER_LARGE</northwest>
+					<southeast>RIVER_SMALL</southeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|Large_N_SW_Small_NE</path>
+					<north>RIVER_LARGE</north>
+					<southeast>RIVER_LARGE</southeast>
+					<northwest>RIVER_SMALL</northwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|Large_N_SW_Small_NE</path>
+					<south>RIVER_LARGE</south>
+					<northeast>RIVER_LARGE</northeast>
+					<southwest>RIVER_SMALL</southwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|Large_NE_S_Small_N</path>
+					<south>RIVER_LARGE</south>
+					<northeast>RIVER_LARGE</northeast>
+					<north>RIVER_SMALL</north>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|Large_NE_S_Small_N</path>
+					<north>RIVER_LARGE</north>
+					<southeast>RIVER_LARGE</southeast>
+					<south>RIVER_SMALL</south>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|Large_NE_S_Small_N</path>
+					<south>RIVER_LARGE</south>
+					<northwest>RIVER_LARGE</northwest>
+					<north>RIVER_SMALL</north>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|Large_NE_S_Small_N</path>
+					<north>RIVER_LARGE</north>
+					<southwest>RIVER_LARGE</southwest>
+					<south>RIVER_SMALL</south>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|Large_NE_SE_Small_N</path>
+					<northeast>RIVER_LARGE</northeast>
+					<southeast>RIVER_LARGE</southeast>
+					<north>RIVER_SMALL</north>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|Large_NE_SE_Small_N</path>
+					<southeast>RIVER_LARGE</southeast>
+					<northeast>RIVER_LARGE</northeast>
+					<south>RIVER_SMALL</south>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|Large_NE_SE_Small_N</path>
+					<northwest>RIVER_LARGE</northwest>
+					<southwest>RIVER_LARGE</southwest>
+					<north>RIVER_SMALL</north>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|Large_NE_SE_Small_N</path>
+					<southwest>RIVER_LARGE</southwest>
+					<northwest>RIVER_LARGE</northwest>
+					<south>RIVER_SMALL</south>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|Large_NE_SE_Small_NW</path>
+					<northeast>RIVER_LARGE</northeast>
+					<southeast>RIVER_LARGE</southeast>
+					<northwest>RIVER_SMALL</northwest>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|Large_NE_SE_Small_NW</path>
+					<southeast>RIVER_LARGE</southeast>
+					<northeast>RIVER_LARGE</northeast>
+					<southwest>RIVER_SMALL</southwest>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|Large_NE_SE_Small_NW</path>
+					<northwest>RIVER_LARGE</northwest>
+					<southwest>RIVER_LARGE</southwest>
+					<northeast>RIVER_SMALL</northeast>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|Large_NE_SE_Small_NW</path>
+					<southwest>RIVER_LARGE</southwest>
+					<northwest>RIVER_LARGE</northwest>
+					<southeast>RIVER_SMALL</southeast>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|Large_NW_NE_Small_N</path>
+					<northwest>RIVER_LARGE</northwest>
+					<northeast>RIVER_LARGE</northeast>
+					<north>RIVER_SMALL</north>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|Large_NW_NE_Small_N</path>
+					<southwest>RIVER_LARGE</southwest>
+					<southeast>RIVER_LARGE</southeast>
+					<south>RIVER_SMALL</south>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|Large_NW_NE_Small_N</path>
+					<northeast>RIVER_LARGE</northeast>
+					<northwest>RIVER_LARGE</northwest>
+					<north>RIVER_SMALL</north>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|Large_NW_NE_Small_N</path>
+					<southeast>RIVER_LARGE</southeast>
+					<southwest>RIVER_LARGE</southwest>
+					<south>RIVER_SMALL</south>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|Large_NW_NE_Small_SE</path>
+					<northwest>RIVER_LARGE</northwest>
+					<northeast>RIVER_LARGE</northeast>
+					<southeast>RIVER_SMALL</southeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|Large_NW_NE_Small_SE</path>
+					<southwest>RIVER_LARGE</southwest>
+					<southeast>RIVER_LARGE</southeast>
+					<northeast>RIVER_SMALL</northeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|Large_NW_NE_Small_SE</path>
+					<northeast>RIVER_LARGE</northeast>
+					<northwest>RIVER_LARGE</northwest>
+					<southwest>RIVER_SMALL</southwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|Large_NW_NE_Small_SE</path>
+					<southeast>RIVER_LARGE</southeast>
+					<southwest>RIVER_LARGE</southwest>
+					<northwest>RIVER_SMALL</northwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|Large_NW_SE_Small_NE</path>
+					<northwest>RIVER_LARGE</northwest>
+					<southeast>RIVER_LARGE</southeast>
+					<northeast>RIVER_SMALL</northeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|Large_NW_SE_Small_NE</path>
+					<southwest>RIVER_LARGE</southwest>
+					<northeast>RIVER_LARGE</northeast>
+					<southeast>RIVER_SMALL</southeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|Large_NW_SE_Small_NE</path>
+					<northeast>RIVER_LARGE</northeast>
+					<southwest>RIVER_LARGE</southwest>
+					<northwest>RIVER_SMALL</northwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|Large_NW_SE_Small_NE</path>
+					<southeast>RIVER_LARGE</southeast>
+					<northwest>RIVER_LARGE</northwest>
+					<southwest>RIVER_SMALL</southwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|Large_SW_NE_Small_N</path>
+					<southwest>RIVER_LARGE</southwest>
+					<northeast>RIVER_LARGE</northeast>
+					<north>RIVER_SMALL</north>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|Large_SW_NE_Small_N</path>
+					<northwest>RIVER_LARGE</northwest>
+					<southeast>RIVER_LARGE</southeast>
+					<south>RIVER_SMALL</south>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|Large_SW_NE_Small_N</path>
+					<southeast>RIVER_LARGE</southeast>
+					<northwest>RIVER_LARGE</northwest>
+					<north>RIVER_SMALL</north>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|Large_SW_NE_Small_N</path>
+					<northeast>RIVER_LARGE</northeast>
+					<southwest>RIVER_LARGE</southwest>
+					<south>RIVER_SMALL</south>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|Large_SW_SE_Small_N</path>
+					<southwest>RIVER_LARGE</southwest>
+					<southeast>RIVER_LARGE</southeast>
+					<north>RIVER_SMALL</north>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|Large_SW_SE_Small_N</path>
+					<northwest>RIVER_LARGE</northwest>
+					<northeast>RIVER_LARGE</northeast>
+					<south>RIVER_SMALL</south>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|Large_SW_SE_Small_N</path>
+					<southeast>RIVER_LARGE</southeast>
+					<southwest>RIVER_LARGE</southwest>
+					<north>RIVER_SMALL</north>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|Large_SW_SE_Small_N</path>
+					<northeast>RIVER_LARGE</northeast>
+					<northwest>RIVER_LARGE</northwest>
+					<south>RIVER_SMALL</south>
+				</conditional>
+
+				<!-- 纵向端点图块 -->
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Large_End_N_S</path>
+					<north>RIVER_LARGE</north>
+					<south>TERRAIN_SHALLOW_WATER</south>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Large_End_N_S</path>
+					<south>RIVER_LARGE</south>
+					<north>TERRAIN_SHALLOW_WATER</north>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Large_End_NW_S</path>
+					<northwest>RIVER_LARGE</northwest>
+					<south>TERRAIN_SHALLOW_WATER</south>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Large_End_NW_S</path>
+					<north>TERRAIN_SHALLOW_WATER</north>
+					<southwest>RIVER_LARGE</southwest>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|River_Large_End_NW_S</path>
+					<northeast>RIVER_LARGE</northeast>
+					<south>TERRAIN_SHALLOW_WATER</south>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|River_Large_End_NW_S</path>
+					<southeast>RIVER_LARGE</southeast>
+					<north>TERRAIN_SHALLOW_WATER</north>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Large_End_SW_S</path>
+					<southwest>RIVER_LARGE</southwest>
+					<south>TERRAIN_SHALLOW_WATER</south>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Large_End_SW_S</path>
+					<northwest>RIVER_LARGE</northwest>
+					<north>TERRAIN_SHALLOW_WATER</north>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|River_Large_End_SW_S</path>
+					<southeast>RIVER_LARGE</southeast>
+					<south>TERRAIN_SHALLOW_WATER</south>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|River_Large_End_SW_S</path>
+					<northeast>RIVER_LARGE</northeast>
+					<north>TERRAIN_SHALLOW_WATER</north>
+				</conditional>
+
+				<!-- 斜向端点图块 -->
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Large_End_N_SE</path>
+					<north>RIVER_LARGE</north>
+					<southeast>TERRAIN_SHALLOW_WATER</southeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Large_End_N_SE</path>
+					<south>RIVER_LARGE</south>
+					<northeast>TERRAIN_SHALLOW_WATER</northeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|River_Large_End_N_SE</path>
+					<north>RIVER_LARGE</north>
+					<southwest>TERRAIN_SHALLOW_WATER</southwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|River_Large_End_N_SE</path>
+					<south>RIVER_LARGE</south>
+					<northwest>TERRAIN_SHALLOW_WATER</northwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Large_End_NE_SE</path>
+					<northeast>RIVER_LARGE</northeast>
+					<southeast>TERRAIN_SHALLOW_WATER</southeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Large_End_NE_SE</path>
+					<southeast>RIVER_LARGE</southeast>
+					<northeast>TERRAIN_SHALLOW_WATER</northeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|River_Large_End_NE_SE</path>
+					<northwest>RIVER_LARGE</northwest>
+					<southwest>TERRAIN_SHALLOW_WATER</southwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|River_Large_End_NE_SE</path>
+					<southwest>RIVER_LARGE</southwest>
+					<northwest>TERRAIN_SHALLOW_WATER</northwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Large_End_NW_SE</path>
+					<northwest>RIVER_LARGE</northwest>
+					<southeast>TERRAIN_SHALLOW_WATER</southeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Large_End_NW_SE</path>
+					<southwest>RIVER_LARGE</southwest>
+					<northeast>TERRAIN_SHALLOW_WATER</northeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|River_Large_End_NW_SE</path>
+					<northeast>RIVER_LARGE</northeast>
+					<southwest>TERRAIN_SHALLOW_WATER</southwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|River_Large_End_NW_SE</path>
+					<southeast>RIVER_LARGE</southeast>
+					<northwest>TERRAIN_SHALLOW_WATER</northwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Large_End_S_SE</path>
+					<south>RIVER_LARGE</south>
+					<southeast>TERRAIN_SHALLOW_WATER</southeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Large_End_S_SE</path>
+					<north>RIVER_LARGE</north>
+					<northeast>TERRAIN_SHALLOW_WATER</northeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|River_Large_End_S_SE</path>
+					<south>RIVER_LARGE</south>
+					<southwest>TERRAIN_SHALLOW_WATER</southwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|River_Large_End_S_SE</path>
+					<north>RIVER_LARGE</north>
+					<northwest>TERRAIN_SHALLOW_WATER</northwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Large_End_SW_SE</path>
+					<southwest>RIVER_LARGE</southwest>
+					<southeast>TERRAIN_SHALLOW_WATER</southeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Large_End_SW_SE</path>
+					<northwest>RIVER_LARGE</northwest>
+					<northeast>TERRAIN_SHALLOW_WATER</northeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|River_Large_End_SW_SE</path>
+					<southeast>RIVER_LARGE</southeast>
+					<southwest>TERRAIN_SHALLOW_WATER</southwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|River_Large_End_SW_SE</path>
+					<northeast>RIVER_LARGE</northeast>
+					<northwest>TERRAIN_SHALLOW_WATER</northwest>
+				</conditional>
+
+				<!-- 分岔图块 -->
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Large_Fork_N_NE_S</path>
+					<north>RIVER_LARGE</north>
+					<northeast>RIVER_LARGE</northeast>
+					<south>RIVER_LARGE</south>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Large_Fork_N_NE_S</path>
+					<south>RIVER_LARGE</south>
+					<southeast>RIVER_LARGE</southeast>
+					<north>RIVER_LARGE</north>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|River_Large_Fork_N_NE_S</path>
+					<north>RIVER_LARGE</north>
+					<northwest>RIVER_LARGE</northwest>
+					<south>RIVER_LARGE</south>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|River_Large_Fork_N_NE_S</path>
+					<south>RIVER_LARGE</south>
+					<southwest>RIVER_LARGE</southwest>
+					<north>RIVER_LARGE</north>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Large_Fork_N_NE_SE</path>
+					<north>RIVER_LARGE</north>
+					<northeast>RIVER_LARGE</northeast>
+					<southeast>RIVER_LARGE</southeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Large_Fork_N_NE_SE</path>
+					<south>RIVER_LARGE</south>
+					<southeast>RIVER_LARGE</southeast>
+					<northeast>RIVER_LARGE</northeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|River_Large_Fork_N_NE_SE</path>
+					<north>RIVER_LARGE</north>
+					<northwest>RIVER_LARGE</northwest>
+					<southwest>RIVER_LARGE</southwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|River_Large_Fork_N_NE_SE</path>
+					<south>RIVER_LARGE</south>
+					<southwest>RIVER_LARGE</southwest>
+					<northwest>RIVER_LARGE</northwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Large_Fork_N_NE_SW</path>
+					<north>RIVER_LARGE</north>
+					<northeast>RIVER_LARGE</northeast>
+					<southwest>RIVER_LARGE</southwest>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Large_Fork_N_NE_SW</path>
+					<south>RIVER_LARGE</south>
+					<southeast>RIVER_LARGE</southeast>
+					<northwest>RIVER_LARGE</northwest>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|River_Large_Fork_N_NE_SW</path>
+					<north>RIVER_LARGE</north>
+					<northwest>RIVER_LARGE</northwest>
+					<southeast>RIVER_LARGE</southeast>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|River_Large_Fork_N_NE_SW</path>
+					<south>RIVER_LARGE</south>
+					<southwest>RIVER_LARGE</southwest>
+					<northeast>RIVER_LARGE</northeast>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Large_Fork_N_SE_SW</path>
+					<north>RIVER_LARGE</north>
+					<southeast>RIVER_LARGE</southeast>
+					<southwest>RIVER_LARGE</southwest>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Large_Fork_N_SE_SW</path>
+					<south>RIVER_LARGE</south>
+					<northeast>RIVER_LARGE</northeast>
+					<northwest>RIVER_LARGE</northwest>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|River_Large_Fork_N_SE_SW</path>
+					<north>RIVER_LARGE</north>
+					<southwest>RIVER_LARGE</southwest>
+					<southeast>RIVER_LARGE</southeast>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|River_Large_Fork_N_SE_SW</path>
+					<south>RIVER_LARGE</south>
+					<northwest>RIVER_LARGE</northwest>
+					<northeast>RIVER_LARGE</northeast>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Large_Fork_NW_N_NE</path>
+					<northwest>RIVER_LARGE</northwest>
+					<north>RIVER_LARGE</north>
+					<northeast>RIVER_LARGE</northeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Large_Fork_NW_N_NE</path>
+					<southwest>RIVER_LARGE</southwest>
+					<south>RIVER_LARGE</south>
+					<southeast>RIVER_LARGE</southeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|River_Large_Fork_NW_N_NE</path>
+					<northeast>RIVER_LARGE</northeast>
+					<north>RIVER_LARGE</north>
+					<northwest>RIVER_LARGE</northwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|River_Large_Fork_NW_N_NE</path>
+					<southeast>RIVER_LARGE</southeast>
+					<south>RIVER_LARGE</south>
+					<southwest>RIVER_LARGE</southwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Large_Fork_NW_NE_SE</path>
+					<northwest>RIVER_LARGE</northwest>
+					<northeast>RIVER_LARGE</northeast>
+					<southeast>RIVER_LARGE</southeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Large_Fork_NW_NE_SE</path>
+					<southwest>RIVER_LARGE</southwest>
+					<southeast>RIVER_LARGE</southeast>
+					<northeast>RIVER_LARGE</northeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|River_Large_Fork_NW_NE_SE</path>
+					<northeast>RIVER_LARGE</northeast>
+					<northwest>RIVER_LARGE</northwest>
+					<southwest>RIVER_LARGE</southwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|River_Large_Fork_NW_NE_SE</path>
+					<southeast>RIVER_LARGE</southeast>
+					<southwest>RIVER_LARGE</southwest>
+					<northwest>RIVER_LARGE</northwest>
+				</conditional>
+
+				<!-- 内部图块 -->
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Large_N_S</path>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Large_N_S</path>
+					<path>SpriteSheets/RiversSpriteSheet|River_Large_N_S_2</path>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Large_N_S_2</path>
+					<north>RIVER_LARGE</north>
+					<south>RIVER_LARGE</south>
+				</conditional>
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Large_NE_S</path>
+					<northeast>RIVER_LARGE</northeast>
+					<south>RIVER_LARGE</south>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|River_Large_SW_S</path>
+					<southeast>RIVER_LARGE</southeast>
+					<south>RIVER_LARGE</south>
+				</conditional>
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Large_SW_S</path>
+					<southwest>RIVER_LARGE</southwest>
+					<south>RIVER_LARGE</south>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|River_Large_NE_S</path>
+					<northwest>RIVER_LARGE</northwest>
+					<south>RIVER_LARGE</south>
+				</conditional>
+
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|River_Large_SW_S</path>
+					<north>RIVER_LARGE</north>
+					<northeast>RIVER_LARGE</northeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Large_NE_S</path>
+					<north>RIVER_LARGE</north>
+					<southeast>RIVER_LARGE</southeast>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|River_Large_NE_S</path>
+					<north>RIVER_LARGE</north>
+					<southwest>RIVER_LARGE</southwest>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Large_SW_S</path>
+					<north>RIVER_LARGE</north>
+					<northwest>RIVER_LARGE</northwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Large_SW_SE</path>
+					<southwest>RIVER_LARGE</southwest>
+					<southeast>RIVER_LARGE</southeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Large_SW_SE</path>
+					<northwest>RIVER_LARGE</northwest>
+					<northeast>RIVER_LARGE</northeast>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Large_SW_NE</path>
+					<southwest>RIVER_LARGE</southwest>
+					<northeast>RIVER_LARGE</northeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Large_SW_NE</path>
+					<southeast>RIVER_LARGE</southeast>
+					<northwest>RIVER_LARGE</northwest>
+				</conditional>
+
+				<!-- 起始图块 -->
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Large_VerticalStart</path>
+					<south>RIVER_LARGE</south>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Large_VerticalStart</path>
+					<north>RIVER_LARGE</north>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Large_DiagonalStart</path>
+					<northeast>RIVER_LARGE</northeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Large_DiagonalStart</path>
+					<southeast>RIVER_LARGE</southeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|River_Large_DiagonalStart</path>
+					<northwest>RIVER_LARGE</northwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|River_Large_DiagonalStart</path>
+					<southwest>RIVER_LARGE</southwest>
+				</conditional>
+
+				<!-- 默认值，正常情况下不应使用！ -->
+
+				<conditional>
+					<path>Images/Interface/OnMap/HexOverlays/HexFill_Red</path>
+				</conditional>
+
+			</default>
+			
+			<frozen layer="9">
+
+				<!-- 小河通往大河的分岔 -->
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|Large_N_NE_Small_NW</path>
+					<north>RIVER_LARGE</north>
+					<northeast>RIVER_LARGE</northeast>
+					<northwest>RIVER_SMALL</northwest>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|Large_N_NE_Small_NW</path>
+					<south>RIVER_LARGE</south>
+					<southeast>RIVER_LARGE</southeast>
+					<southwest>RIVER_SMALL</southwest>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|Large_N_NE_Small_NW</path>
+					<north>RIVER_LARGE</north>
+					<northwest>RIVER_LARGE</northwest>
+					<northeast>RIVER_SMALL</northeast>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|Large_N_NE_Small_NW</path>
+					<south>RIVER_LARGE</south>
+					<southwest>RIVER_LARGE</southwest>
+					<southeast>RIVER_SMALL</southeast>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|Large_N_NE_Small_S</path>
+					<north>RIVER_LARGE</north>
+					<northeast>RIVER_LARGE</northeast>
+					<south>RIVER_SMALL</south>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|Large_N_NE_Small_S</path>
+					<south>RIVER_LARGE</south>
+					<southeast>RIVER_LARGE</southeast>
+					<north>RIVER_SMALL</north>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|Large_N_NE_Small_S</path>
+					<north>RIVER_LARGE</north>
+					<northwest>RIVER_LARGE</northwest>
+					<south>RIVER_SMALL</south>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|Large_N_NE_Small_S</path>
+					<south>RIVER_LARGE</south>
+					<southwest>RIVER_LARGE</southwest>
+					<north>RIVER_SMALL</north>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|Large_N_NE_Small_SE</path>
+					<north>RIVER_LARGE</north>
+					<northeast>RIVER_LARGE</northeast>
+					<southeast>RIVER_SMALL</southeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|Large_N_NE_Small_SE</path>
+					<south>RIVER_LARGE</south>
+					<southeast>RIVER_LARGE</southeast>
+					<northeast>RIVER_SMALL</northeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|Large_N_NE_Small_SE</path>
+					<north>RIVER_LARGE</north>
+					<northwest>RIVER_LARGE</northwest>
+					<southwest>RIVER_SMALL</southwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|Large_N_NE_Small_SE</path>
+					<south>RIVER_LARGE</south>
+					<southwest>RIVER_LARGE</southwest>
+					<northwest>RIVER_SMALL</northwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|Large_N_NE_Small_SW</path>
+					<north>RIVER_LARGE</north>
+					<northeast>RIVER_LARGE</northeast>
+					<southwest>RIVER_SMALL</southwest>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|Large_N_NE_Small_SW</path>
+					<south>RIVER_LARGE</south>
+					<southeast>RIVER_LARGE</southeast>
+					<northwest>RIVER_SMALL</northwest>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|Large_N_NE_Small_SW</path>
+					<north>RIVER_LARGE</north>
+					<northwest>RIVER_LARGE</northwest>
+					<southeast>RIVER_SMALL</southeast>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|Large_N_NE_Small_SW</path>
+					<south>RIVER_LARGE</south>
+					<southwest>RIVER_LARGE</southwest>
+					<northeast>RIVER_SMALL</northeast>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|Large_N_S_Small_NE</path>
+					<north>RIVER_LARGE</north>
+					<south>RIVER_LARGE</south>
+					<northeast>RIVER_SMALL</northeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|Large_N_S_Small_NE</path>
+					<south>RIVER_LARGE</south>
+					<north>RIVER_LARGE</north>
+					<southeast>RIVER_SMALL</southeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|Large_N_S_Small_NE</path>
+					<north>RIVER_LARGE</north>
+					<south>RIVER_LARGE</south>
+					<northwest>RIVER_SMALL</northwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|Large_N_S_Small_NE</path>
+					<south>RIVER_LARGE</south>
+					<north>RIVER_LARGE</north>
+					<southwest>RIVER_SMALL</southwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|Large_N_SE_Small_NE</path>
+					<north>RIVER_LARGE</north>
+					<southeast>RIVER_LARGE</southeast>
+					<northeast>RIVER_SMALL</northeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|Large_N_SE_Small_NE</path>
+					<south>RIVER_LARGE</south>
+					<northeast>RIVER_LARGE</northeast>
+					<southeast>RIVER_SMALL</southeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|Large_N_SE_Small_NE</path>
+					<north>RIVER_LARGE</north>
+					<southwest>RIVER_LARGE</southwest>
+					<northwest>RIVER_SMALL</northwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|Large_N_SE_Small_NE</path>
+					<south>RIVER_LARGE</south>
+					<northwest>RIVER_LARGE</northwest>
+					<southwest>RIVER_SMALL</southwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|Large_N_SE_Small_SW</path>
+					<north>RIVER_LARGE</north>
+					<southeast>RIVER_LARGE</southeast>
+					<southwest>RIVER_SMALL</southwest>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|Large_N_SE_Small_SW</path>
+					<south>RIVER_LARGE</south>
+					<northeast>RIVER_LARGE</northeast>
+					<northwest>RIVER_SMALL</northwest>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|Large_N_SE_Small_SW</path>
+					<north>RIVER_LARGE</north>
+					<southwest>RIVER_LARGE</southwest>
+					<southeast>RIVER_SMALL</southeast>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|Large_N_SE_Small_SW</path>
+					<south>RIVER_LARGE</south>
+					<northwest>RIVER_LARGE</northwest>
+					<northeast>RIVER_SMALL</northeast>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|Large_N_SW_Small_NE</path>
+					<north>RIVER_LARGE</north>
+					<southwest>RIVER_LARGE</southwest>
+					<northeast>RIVER_SMALL</northeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|Large_N_SW_Small_NE</path>
+					<south>RIVER_LARGE</south>
+					<northwest>RIVER_LARGE</northwest>
+					<southeast>RIVER_SMALL</southeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|Large_N_SW_Small_NE</path>
+					<north>RIVER_LARGE</north>
+					<southeast>RIVER_LARGE</southeast>
+					<northwest>RIVER_SMALL</northwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|Large_N_SW_Small_NE</path>
+					<south>RIVER_LARGE</south>
+					<northeast>RIVER_LARGE</northeast>
+					<southwest>RIVER_SMALL</southwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|Large_NE_S_Small_N</path>
+					<south>RIVER_LARGE</south>
+					<northeast>RIVER_LARGE</northeast>
+					<north>RIVER_SMALL</north>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|Large_NE_S_Small_N</path>
+					<north>RIVER_LARGE</north>
+					<southeast>RIVER_LARGE</southeast>
+					<south>RIVER_SMALL</south>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|Large_NE_S_Small_N</path>
+					<south>RIVER_LARGE</south>
+					<northwest>RIVER_LARGE</northwest>
+					<north>RIVER_SMALL</north>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|Large_NE_S_Small_N</path>
+					<north>RIVER_LARGE</north>
+					<southwest>RIVER_LARGE</southwest>
+					<south>RIVER_SMALL</south>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|Large_NE_SE_Small_N</path>
+					<northeast>RIVER_LARGE</northeast>
+					<southeast>RIVER_LARGE</southeast>
+					<north>RIVER_SMALL</north>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|Large_NE_SE_Small_N</path>
+					<southeast>RIVER_LARGE</southeast>
+					<northeast>RIVER_LARGE</northeast>
+					<south>RIVER_SMALL</south>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|Large_NE_SE_Small_N</path>
+					<northwest>RIVER_LARGE</northwest>
+					<southwest>RIVER_LARGE</southwest>
+					<north>RIVER_SMALL</north>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|Large_NE_SE_Small_N</path>
+					<southwest>RIVER_LARGE</southwest>
+					<northwest>RIVER_LARGE</northwest>
+					<south>RIVER_SMALL</south>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|Large_NE_SE_Small_NW</path>
+					<northeast>RIVER_LARGE</northeast>
+					<southeast>RIVER_LARGE</southeast>
+					<northwest>RIVER_SMALL</northwest>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|Large_NE_SE_Small_NW</path>
+					<southeast>RIVER_LARGE</southeast>
+					<northeast>RIVER_LARGE</northeast>
+					<southwest>RIVER_SMALL</southwest>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|Large_NE_SE_Small_NW</path>
+					<northwest>RIVER_LARGE</northwest>
+					<southwest>RIVER_LARGE</southwest>
+					<northeast>RIVER_SMALL</northeast>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|Large_NE_SE_Small_NW</path>
+					<southwest>RIVER_LARGE</southwest>
+					<northwest>RIVER_LARGE</northwest>
+					<southeast>RIVER_SMALL</southeast>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|Large_NW_NE_Small_N</path>
+					<northwest>RIVER_LARGE</northwest>
+					<northeast>RIVER_LARGE</northeast>
+					<north>RIVER_SMALL</north>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|Large_NW_NE_Small_N</path>
+					<southwest>RIVER_LARGE</southwest>
+					<southeast>RIVER_LARGE</southeast>
+					<south>RIVER_SMALL</south>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|Large_NW_NE_Small_N</path>
+					<northeast>RIVER_LARGE</northeast>
+					<northwest>RIVER_LARGE</northwest>
+					<north>RIVER_SMALL</north>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|Large_NW_NE_Small_N</path>
+					<southeast>RIVER_LARGE</southeast>
+					<southwest>RIVER_LARGE</southwest>
+					<south>RIVER_SMALL</south>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|Large_NW_NE_Small_SE</path>
+					<northwest>RIVER_LARGE</northwest>
+					<northeast>RIVER_LARGE</northeast>
+					<southeast>RIVER_SMALL</southeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|Large_NW_NE_Small_SE</path>
+					<southwest>RIVER_LARGE</southwest>
+					<southeast>RIVER_LARGE</southeast>
+					<northeast>RIVER_SMALL</northeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|Large_NW_NE_Small_SE</path>
+					<northeast>RIVER_LARGE</northeast>
+					<northwest>RIVER_LARGE</northwest>
+					<southwest>RIVER_SMALL</southwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|Large_NW_NE_Small_SE</path>
+					<southeast>RIVER_LARGE</southeast>
+					<southwest>RIVER_LARGE</southwest>
+					<northwest>RIVER_SMALL</northwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|Large_NW_SE_Small_NE</path>
+					<northwest>RIVER_LARGE</northwest>
+					<southeast>RIVER_LARGE</southeast>
+					<northeast>RIVER_SMALL</northeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|Large_NW_SE_Small_NE</path>
+					<southwest>RIVER_LARGE</southwest>
+					<northeast>RIVER_LARGE</northeast>
+					<southeast>RIVER_SMALL</southeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|Large_NW_SE_Small_NE</path>
+					<northeast>RIVER_LARGE</northeast>
+					<southwest>RIVER_LARGE</southwest>
+					<northwest>RIVER_SMALL</northwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|Large_NW_SE_Small_NE</path>
+					<southeast>RIVER_LARGE</southeast>
+					<northwest>RIVER_LARGE</northwest>
+					<southwest>RIVER_SMALL</southwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|Large_SW_NE_Small_N</path>
+					<southwest>RIVER_LARGE</southwest>
+					<northeast>RIVER_LARGE</northeast>
+					<north>RIVER_SMALL</north>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|Large_SW_NE_Small_N</path>
+					<northwest>RIVER_LARGE</northwest>
+					<southeast>RIVER_LARGE</southeast>
+					<south>RIVER_SMALL</south>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|Large_SW_NE_Small_N</path>
+					<southeast>RIVER_LARGE</southeast>
+					<northwest>RIVER_LARGE</northwest>
+					<north>RIVER_SMALL</north>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|Large_SW_NE_Small_N</path>
+					<northeast>RIVER_LARGE</northeast>
+					<southwest>RIVER_LARGE</southwest>
+					<south>RIVER_SMALL</south>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|Large_SW_SE_Small_N</path>
+					<southwest>RIVER_LARGE</southwest>
+					<southeast>RIVER_LARGE</southeast>
+					<north>RIVER_SMALL</north>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|Large_SW_SE_Small_N</path>
+					<northwest>RIVER_LARGE</northwest>
+					<northeast>RIVER_LARGE</northeast>
+					<south>RIVER_SMALL</south>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|Large_SW_SE_Small_N</path>
+					<southeast>RIVER_LARGE</southeast>
+					<southwest>RIVER_LARGE</southwest>
+					<north>RIVER_SMALL</north>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|Large_SW_SE_Small_N</path>
+					<northeast>RIVER_LARGE</northeast>
+					<northwest>RIVER_LARGE</northwest>
+					<south>RIVER_SMALL</south>
+				</conditional>
+
+				<!-- 纵向端点图块 -->
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_End_N_S</path>
+					<north>RIVER_LARGE</north>
+					<south>TERRAIN_SHALLOW_WATER</south>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_End_N_S</path>
+					<south>RIVER_LARGE</south>
+					<north>TERRAIN_SHALLOW_WATER</north>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_End_NW_S</path>
+					<northwest>RIVER_LARGE</northwest>
+					<south>TERRAIN_SHALLOW_WATER</south>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_End_NW_S</path>
+					<north>TERRAIN_SHALLOW_WATER</north>
+					<southwest>RIVER_LARGE</southwest>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_End_NW_S</path>
+					<northeast>RIVER_LARGE</northeast>
+					<south>TERRAIN_SHALLOW_WATER</south>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_End_NW_S</path>
+					<southeast>RIVER_LARGE</southeast>
+					<north>TERRAIN_SHALLOW_WATER</north>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_End_SW_S</path>
+					<southwest>RIVER_LARGE</southwest>
+					<south>TERRAIN_SHALLOW_WATER</south>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_End_SW_S</path>
+					<northwest>RIVER_LARGE</northwest>
+					<north>TERRAIN_SHALLOW_WATER</north>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_End_SW_S</path>
+					<southeast>RIVER_LARGE</southeast>
+					<south>TERRAIN_SHALLOW_WATER</south>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_End_SW_S</path>
+					<northeast>RIVER_LARGE</northeast>
+					<north>TERRAIN_SHALLOW_WATER</north>
+				</conditional>
+
+				<!-- 斜向端点图块 -->
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_End_N_SE</path>
+					<north>RIVER_LARGE</north>
+					<southeast>TERRAIN_SHALLOW_WATER</southeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_End_N_SE</path>
+					<south>RIVER_LARGE</south>
+					<northeast>TERRAIN_SHALLOW_WATER</northeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_End_N_SE</path>
+					<north>RIVER_LARGE</north>
+					<southwest>TERRAIN_SHALLOW_WATER</southwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_End_N_SE</path>
+					<south>RIVER_LARGE</south>
+					<northwest>TERRAIN_SHALLOW_WATER</northwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_End_NE_SE</path>
+					<northeast>RIVER_LARGE</northeast>
+					<southeast>TERRAIN_SHALLOW_WATER</southeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_End_NE_SE</path>
+					<southeast>RIVER_LARGE</southeast>
+					<northeast>TERRAIN_SHALLOW_WATER</northeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_End_NE_SE</path>
+					<northwest>RIVER_LARGE</northwest>
+					<southwest>TERRAIN_SHALLOW_WATER</southwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_End_NE_SE</path>
+					<southwest>RIVER_LARGE</southwest>
+					<northwest>TERRAIN_SHALLOW_WATER</northwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_End_NW_SE</path>
+					<northwest>RIVER_LARGE</northwest>
+					<southeast>TERRAIN_SHALLOW_WATER</southeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_End_NW_SE</path>
+					<southwest>RIVER_LARGE</southwest>
+					<northeast>TERRAIN_SHALLOW_WATER</northeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_End_NW_SE</path>
+					<northeast>RIVER_LARGE</northeast>
+					<southwest>TERRAIN_SHALLOW_WATER</southwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_End_NW_SE</path>
+					<southeast>RIVER_LARGE</southeast>
+					<northwest>TERRAIN_SHALLOW_WATER</northwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_End_S_SE</path>
+					<south>RIVER_LARGE</south>
+					<southeast>TERRAIN_SHALLOW_WATER</southeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_End_S_SE</path>
+					<north>RIVER_LARGE</north>
+					<northeast>TERRAIN_SHALLOW_WATER</northeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_End_S_SE</path>
+					<south>RIVER_LARGE</south>
+					<southwest>TERRAIN_SHALLOW_WATER</southwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_End_S_SE</path>
+					<north>RIVER_LARGE</north>
+					<northwest>TERRAIN_SHALLOW_WATER</northwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_End_SW_SE</path>
+					<southwest>RIVER_LARGE</southwest>
+					<southeast>TERRAIN_SHALLOW_WATER</southeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_End_SW_SE</path>
+					<northwest>RIVER_LARGE</northwest>
+					<northeast>TERRAIN_SHALLOW_WATER</northeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_End_SW_SE</path>
+					<southeast>RIVER_LARGE</southeast>
+					<southwest>TERRAIN_SHALLOW_WATER</southwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_End_SW_SE</path>
+					<northeast>RIVER_LARGE</northeast>
+					<northwest>TERRAIN_SHALLOW_WATER</northwest>
+				</conditional>
+
+				<!-- 分岔图块 -->
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_Fork_N_NE_S</path>
+					<north>RIVER_LARGE</north>
+					<northeast>RIVER_LARGE</northeast>
+					<south>RIVER_LARGE</south>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_Fork_N_NE_S</path>
+					<south>RIVER_LARGE</south>
+					<southeast>RIVER_LARGE</southeast>
+					<north>RIVER_LARGE</north>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_Fork_N_NE_S</path>
+					<north>RIVER_LARGE</north>
+					<northwest>RIVER_LARGE</northwest>
+					<south>RIVER_LARGE</south>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_Fork_N_NE_S</path>
+					<south>RIVER_LARGE</south>
+					<southwest>RIVER_LARGE</southwest>
+					<north>RIVER_LARGE</north>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_Fork_N_NE_SE</path>
+					<north>RIVER_LARGE</north>
+					<northeast>RIVER_LARGE</northeast>
+					<southeast>RIVER_LARGE</southeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_Fork_N_NE_SE</path>
+					<south>RIVER_LARGE</south>
+					<southeast>RIVER_LARGE</southeast>
+					<northeast>RIVER_LARGE</northeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_Fork_N_NE_SE</path>
+					<north>RIVER_LARGE</north>
+					<northwest>RIVER_LARGE</northwest>
+					<southwest>RIVER_LARGE</southwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_Fork_N_NE_SE</path>
+					<south>RIVER_LARGE</south>
+					<southwest>RIVER_LARGE</southwest>
+					<northwest>RIVER_LARGE</northwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_Fork_N_NE_SW</path>
+					<north>RIVER_LARGE</north>
+					<northeast>RIVER_LARGE</northeast>
+					<southwest>RIVER_LARGE</southwest>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_Fork_N_NE_SW</path>
+					<south>RIVER_LARGE</south>
+					<southeast>RIVER_LARGE</southeast>
+					<northwest>RIVER_LARGE</northwest>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_Fork_N_NE_SW</path>
+					<north>RIVER_LARGE</north>
+					<northwest>RIVER_LARGE</northwest>
+					<southeast>RIVER_LARGE</southeast>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_Fork_N_NE_SW</path>
+					<south>RIVER_LARGE</south>
+					<southwest>RIVER_LARGE</southwest>
+					<northeast>RIVER_LARGE</northeast>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_Fork_N_SE_SW</path>
+					<north>RIVER_LARGE</north>
+					<southeast>RIVER_LARGE</southeast>
+					<southwest>RIVER_LARGE</southwest>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_Fork_N_SE_SW</path>
+					<south>RIVER_LARGE</south>
+					<northeast>RIVER_LARGE</northeast>
+					<northwest>RIVER_LARGE</northwest>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_Fork_N_SE_SW</path>
+					<north>RIVER_LARGE</north>
+					<southwest>RIVER_LARGE</southwest>
+					<southeast>RIVER_LARGE</southeast>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_Fork_N_SE_SW</path>
+					<south>RIVER_LARGE</south>
+					<northwest>RIVER_LARGE</northwest>
+					<northeast>RIVER_LARGE</northeast>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_Fork_NW_N_NE</path>
+					<northwest>RIVER_LARGE</northwest>
+					<north>RIVER_LARGE</north>
+					<northeast>RIVER_LARGE</northeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_Fork_NW_N_NE</path>
+					<southwest>RIVER_LARGE</southwest>
+					<south>RIVER_LARGE</south>
+					<southeast>RIVER_LARGE</southeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_Fork_NW_N_NE</path>
+					<northeast>RIVER_LARGE</northeast>
+					<north>RIVER_LARGE</north>
+					<northwest>RIVER_LARGE</northwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_Fork_NW_N_NE</path>
+					<southeast>RIVER_LARGE</southeast>
+					<south>RIVER_LARGE</south>
+					<southwest>RIVER_LARGE</southwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_Fork_NW_NE_SE</path>
+					<northwest>RIVER_LARGE</northwest>
+					<northeast>RIVER_LARGE</northeast>
+					<southeast>RIVER_LARGE</southeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_Fork_NW_NE_SE</path>
+					<southwest>RIVER_LARGE</southwest>
+					<southeast>RIVER_LARGE</southeast>
+					<northeast>RIVER_LARGE</northeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_Fork_NW_NE_SE</path>
+					<northeast>RIVER_LARGE</northeast>
+					<northwest>RIVER_LARGE</northwest>
+					<southwest>RIVER_LARGE</southwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_Fork_NW_NE_SE</path>
+					<southeast>RIVER_LARGE</southeast>
+					<southwest>RIVER_LARGE</southwest>
+					<northwest>RIVER_LARGE</northwest>
+				</conditional>
+
+				<!-- 内部图块 -->
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_N_S</path>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_N_S</path>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_N_S_2</path>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_N_S_2</path>
+					<north>RIVER_LARGE</north>
+					<south>RIVER_LARGE</south>
+				</conditional>
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_NE_S</path>
+					<northeast>RIVER_LARGE</northeast>
+					<south>RIVER_LARGE</south>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_SW_S</path>
+					<southeast>RIVER_LARGE</southeast>
+					<south>RIVER_LARGE</south>
+				</conditional>
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_SW_S</path>
+					<southwest>RIVER_LARGE</southwest>
+					<south>RIVER_LARGE</south>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_NE_S</path>
+					<northwest>RIVER_LARGE</northwest>
+					<south>RIVER_LARGE</south>
+				</conditional>
+
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_SW_S</path>
+					<north>RIVER_LARGE</north>
+					<northeast>RIVER_LARGE</northeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_NE_S</path>
+					<north>RIVER_LARGE</north>
+					<southeast>RIVER_LARGE</southeast>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_NE_S</path>
+					<north>RIVER_LARGE</north>
+					<southwest>RIVER_LARGE</southwest>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_SW_S</path>
+					<north>RIVER_LARGE</north>
+					<northwest>RIVER_LARGE</northwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_SW_SE</path>
+					<southwest>RIVER_LARGE</southwest>
+					<southeast>RIVER_LARGE</southeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_SW_SE</path>
+					<northwest>RIVER_LARGE</northwest>
+					<northeast>RIVER_LARGE</northeast>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_SW_NE</path>
+					<southwest>RIVER_LARGE</southwest>
+					<northeast>RIVER_LARGE</northeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_SW_NE</path>
+					<southeast>RIVER_LARGE</southeast>
+					<northwest>RIVER_LARGE</northwest>
+				</conditional>
+
+				<!-- 起始图块 -->
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_VerticalStart</path>
+					<south>RIVER_LARGE</south>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_VerticalStart</path>
+					<north>RIVER_LARGE</north>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_DiagonalStart</path>
+					<northeast>RIVER_LARGE</northeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_DiagonalStart</path>
+					<southeast>RIVER_LARGE</southeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_DiagonalStart</path>
+					<northwest>RIVER_LARGE</northwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|River_Large_Frozen_DiagonalStart</path>
+					<southwest>RIVER_LARGE</southwest>
+				</conditional>
+
+				<!-- 默认值，正常情况下不应使用！ -->
+
+				<conditional>
+					<path>Images/Interface/OnMap/HexOverlays/HexFill_Red</path>
+				</conditional>
+
+			</frozen>
+
+		</textureSets>
+
+		<impassable>true</impassable>
+		<extraMoveCost>0</extraMoveCost>
+		<extraTurnsToEnter>0</extraTurnsToEnter>
+		<defenseBonus>0</defenseBonus>
+
+		<frozenImpassable>false</frozenImpassable>
+		<frozenExtraMoveCost>666</frozenExtraMoveCost>
+		<frozenExtraTurnsToEnter>0</frozenExtraTurnsToEnter>
+		<frozenDefenseBonus>-25</frozenDefenseBonus>
+
+		<invalidTerrains>
+			<terrainID>TERRAIN_SCORCHED</terrainID>
+		</invalidTerrains>
+
+    <!-- 地图生成 -->
+    
+		<mapPercent>0.3</mapPercent>
+    
+    <startTileRainfallRequired>60</startTileRainfallRequired>
+    
+	</tile>
+
+	
+	
+	<!--*****************************************-->
+	<!--*                                       *-->
+	<!--*              小河              *-->
+	<!--*                                       *-->
+	<!--*****************************************-->
+	
+	<tile>
+		<ID>RIVER_SMALL</ID>
+		<name>TEXT.Name.Terrain.Stream</name>
+		<description>TEXT.Description.Terrain.Stream</description>
+		<fontIcon>135</fontIcon>
+
+		<layer>8</layer>
+
+		<textureSets>
+			
+			<default>
+
+				<!-- 小河通往大河的分岔一 -->
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Small_N_S</path>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Small_N_S</path>
+					<path>SpriteSheets/RiversSpriteSheet|River_Small_N_S_2</path>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Small_N_S_2</path>
+					<north>RIVER_LARGE</north>
+					<south>RIVER_SMALL</south>
+				</conditional>
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Small_NE_S</path>
+					<northeast>RIVER_LARGE</northeast>
+					<south>RIVER_SMALL</south>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|River_Small_SW_S</path>
+					<southeast>RIVER_LARGE</southeast>
+					<south>RIVER_SMALL</south>
+				</conditional>
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Small_SW_S</path>
+					<southwest>RIVER_LARGE</southwest>
+					<south>RIVER_SMALL</south>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|River_Small_NE_S</path>
+					<northwest>RIVER_LARGE</northwest>
+					<south>RIVER_SMALL</south>
+				</conditional>
+
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|River_Small_SW_S</path>
+					<north>RIVER_LARGE</north>
+					<northeast>RIVER_SMALL</northeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Small_NE_S</path>
+					<north>RIVER_LARGE</north>
+					<southeast>RIVER_SMALL</southeast>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|River_Small_NE_S</path>
+					<north>RIVER_LARGE</north>
+					<southwest>RIVER_SMALL</southwest>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Small_SW_S</path>
+					<north>RIVER_LARGE</north>
+					<northwest>RIVER_SMALL</northwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Small_SW_SE</path>
+					<southwest>RIVER_LARGE</southwest>
+					<southeast>RIVER_SMALL</southeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Small_SW_SE</path>
+					<northwest>RIVER_LARGE</northwest>
+					<northeast>RIVER_SMALL</northeast>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Small_SW_NE</path>
+					<southwest>RIVER_LARGE</southwest>
+					<northeast>RIVER_SMALL</northeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Small_SW_NE</path>
+					<southeast>RIVER_LARGE</southeast>
+					<northwest>RIVER_SMALL</northwest>
+				</conditional>
+
+				<!-- 小河通往大河的分岔二 -->
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Small_N_S</path>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Small_N_S</path>
+					<path>SpriteSheets/RiversSpriteSheet|River_Small_N_S_2</path>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Small_N_S_2</path>
+					<north>RIVER_SMALL</north>
+					<south>RIVER_LARGE</south>
+				</conditional>
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Small_NE_S</path>
+					<northeast>RIVER_SMALL</northeast>
+					<south>RIVER_LARGE</south>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|River_Small_SW_S</path>
+					<southeast>RIVER_SMALL</southeast>
+					<south>RIVER_LARGE</south>
+				</conditional>
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Small_SW_S</path>
+					<southwest>RIVER_SMALL</southwest>
+					<south>RIVER_LARGE</south>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|River_Small_NE_S</path>
+					<northwest>RIVER_SMALL</northwest>
+					<south>RIVER_LARGE</south>
+				</conditional>
+
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|River_Small_SW_S</path>
+					<north>RIVER_SMALL</north>
+					<northeast>RIVER_LARGE</northeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Small_NE_S</path>
+					<north>RIVER_SMALL</north>
+					<southeast>RIVER_LARGE</southeast>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|River_Small_NE_S</path>
+					<north>RIVER_SMALL</north>
+					<southwest>RIVER_LARGE</southwest>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Small_SW_S</path>
+					<north>RIVER_SMALL</north>
+					<northwest>RIVER_LARGE</northwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Small_SW_SE</path>
+					<southwest>RIVER_SMALL</southwest>
+					<southeast>RIVER_LARGE</southeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Small_SW_SE</path>
+					<northwest>RIVER_SMALL</northwest>
+					<northeast>RIVER_LARGE</northeast>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Small_SW_NE</path>
+					<southwest>RIVER_SMALL</southwest>
+					<northeast>RIVER_LARGE</northeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Small_SW_NE</path>
+					<southeast>RIVER_SMALL</southeast>
+					<northwest>RIVER_LARGE</northwest>
+				</conditional>
+
+				<!-- 纵向端点图块 -->
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Small_End_N_S</path>
+					<north>RIVER_SMALL</north>
+					<south>TERRAIN_SHALLOW_WATER</south>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Small_End_N_S</path>
+					<south>RIVER_SMALL</south>
+					<north>TERRAIN_SHALLOW_WATER</north>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Small_End_NW_S</path>
+					<northwest>RIVER_SMALL</northwest>
+					<south>TERRAIN_SHALLOW_WATER</south>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Small_End_NW_S</path>
+					<north>TERRAIN_SHALLOW_WATER</north>
+					<southwest>RIVER_SMALL</southwest>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|River_Small_End_NW_S</path>
+					<northeast>RIVER_SMALL</northeast>
+					<south>TERRAIN_SHALLOW_WATER</south>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|River_Small_End_NW_S</path>
+					<southeast>RIVER_SMALL</southeast>
+					<north>TERRAIN_SHALLOW_WATER</north>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Small_End_SW_S</path>
+					<southwest>RIVER_SMALL</southwest>
+					<south>TERRAIN_SHALLOW_WATER</south>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Small_End_SW_S</path>
+					<northwest>RIVER_SMALL</northwest>
+					<north>TERRAIN_SHALLOW_WATER</north>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|River_Small_End_SW_S</path>
+					<southeast>RIVER_SMALL</southeast>
+					<south>TERRAIN_SHALLOW_WATER</south>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|River_Small_End_SW_S</path>
+					<northeast>RIVER_SMALL</northeast>
+					<north>TERRAIN_SHALLOW_WATER</north>
+				</conditional>
+
+				<!-- 斜向端点图块 -->
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Small_End_N_SE</path>
+					<north>RIVER_SMALL</north>
+					<southeast>TERRAIN_SHALLOW_WATER</southeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Small_End_N_SE</path>
+					<south>RIVER_SMALL</south>
+					<northeast>TERRAIN_SHALLOW_WATER</northeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|River_Small_End_N_SE</path>
+					<north>RIVER_SMALL</north>
+					<southwest>TERRAIN_SHALLOW_WATER</southwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|River_Small_End_N_SE</path>
+					<south>RIVER_SMALL</south>
+					<northwest>TERRAIN_SHALLOW_WATER</northwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Small_End_NE_SE</path>
+					<northeast>RIVER_SMALL</northeast>
+					<southeast>TERRAIN_SHALLOW_WATER</southeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Small_End_NE_SE</path>
+					<southeast>RIVER_SMALL</southeast>
+					<northeast>TERRAIN_SHALLOW_WATER</northeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|River_Small_End_NE_SE</path>
+					<northwest>RIVER_SMALL</northwest>
+					<southwest>TERRAIN_SHALLOW_WATER</southwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|River_Small_End_NE_SE</path>
+					<southwest>RIVER_SMALL</southwest>
+					<northwest>TERRAIN_SHALLOW_WATER</northwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Small_End_NW_SE</path>
+					<northwest>RIVER_SMALL</northwest>
+					<southeast>TERRAIN_SHALLOW_WATER</southeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Small_End_NW_SE</path>
+					<southwest>RIVER_SMALL</southwest>
+					<northeast>TERRAIN_SHALLOW_WATER</northeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|River_Small_End_NW_SE</path>
+					<northeast>RIVER_SMALL</northeast>
+					<southwest>TERRAIN_SHALLOW_WATER</southwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|River_Small_End_NW_SE</path>
+					<southeast>RIVER_SMALL</southeast>
+					<northwest>TERRAIN_SHALLOW_WATER</northwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Small_End_S_SE</path>
+					<south>RIVER_SMALL</south>
+					<southeast>TERRAIN_SHALLOW_WATER</southeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Small_End_S_SE</path>
+					<north>RIVER_SMALL</north>
+					<northeast>TERRAIN_SHALLOW_WATER</northeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|River_Small_End_S_SE</path>
+					<south>RIVER_SMALL</south>
+					<southwest>TERRAIN_SHALLOW_WATER</southwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|River_Small_End_S_SE</path>
+					<north>RIVER_SMALL</north>
+					<northwest>TERRAIN_SHALLOW_WATER</northwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Small_End_SW_SE</path>
+					<southwest>RIVER_SMALL</southwest>
+					<southeast>TERRAIN_SHALLOW_WATER</southeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Small_End_SW_SE</path>
+					<northwest>RIVER_SMALL</northwest>
+					<northeast>TERRAIN_SHALLOW_WATER</northeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|River_Small_End_SW_SE</path>
+					<southeast>RIVER_SMALL</southeast>
+					<southwest>TERRAIN_SHALLOW_WATER</southwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|River_Small_End_SW_SE</path>
+					<northeast>RIVER_SMALL</northeast>
+					<northwest>TERRAIN_SHALLOW_WATER</northwest>
+				</conditional>
+
+				<!-- 分岔图块 -->
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Small_Fork_N_NE_S</path>
+					<north>RIVER_SMALL</north>
+					<northeast>RIVER_SMALL</northeast>
+					<south>RIVER_SMALL</south>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Small_Fork_N_NE_S</path>
+					<south>RIVER_SMALL</south>
+					<southeast>RIVER_SMALL</southeast>
+					<north>RIVER_SMALL</north>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|River_Small_Fork_N_NE_S</path>
+					<north>RIVER_SMALL</north>
+					<northwest>RIVER_SMALL</northwest>
+					<south>RIVER_SMALL</south>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|River_Small_Fork_N_NE_S</path>
+					<south>RIVER_SMALL</south>
+					<southwest>RIVER_SMALL</southwest>
+					<north>RIVER_SMALL</north>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Small_Fork_N_NE_SE</path>
+					<north>RIVER_SMALL</north>
+					<northeast>RIVER_SMALL</northeast>
+					<southeast>RIVER_SMALL</southeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Small_Fork_N_NE_SE</path>
+					<south>RIVER_SMALL</south>
+					<southeast>RIVER_SMALL</southeast>
+					<northeast>RIVER_SMALL</northeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|River_Small_Fork_N_NE_SE</path>
+					<north>RIVER_SMALL</north>
+					<northwest>RIVER_SMALL</northwest>
+					<southwest>RIVER_SMALL</southwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|River_Small_Fork_N_NE_SE</path>
+					<south>RIVER_SMALL</south>
+					<southwest>RIVER_SMALL</southwest>
+					<northwest>RIVER_SMALL</northwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Small_Fork_N_NE_SW</path>
+					<north>RIVER_SMALL</north>
+					<northeast>RIVER_SMALL</northeast>
+					<southwest>RIVER_SMALL</southwest>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Small_Fork_N_NE_SW</path>
+					<south>RIVER_SMALL</south>
+					<southeast>RIVER_SMALL</southeast>
+					<northwest>RIVER_SMALL</northwest>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|River_Small_Fork_N_NE_SW</path>
+					<north>RIVER_SMALL</north>
+					<northwest>RIVER_SMALL</northwest>
+					<southeast>RIVER_SMALL</southeast>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|River_Small_Fork_N_NE_SW</path>
+					<south>RIVER_SMALL</south>
+					<southwest>RIVER_SMALL</southwest>
+					<northeast>RIVER_SMALL</northeast>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Small_Fork_N_SE_SW</path>
+					<north>RIVER_SMALL</north>
+					<southeast>RIVER_SMALL</southeast>
+					<southwest>RIVER_SMALL</southwest>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Small_Fork_N_SE_SW</path>
+					<south>RIVER_SMALL</south>
+					<northeast>RIVER_SMALL</northeast>
+					<northwest>RIVER_SMALL</northwest>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|River_Small_Fork_N_SE_SW</path>
+					<north>RIVER_SMALL</north>
+					<southwest>RIVER_SMALL</southwest>
+					<southeast>RIVER_SMALL</southeast>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|River_Small_Fork_N_SE_SW</path>
+					<south>RIVER_SMALL</south>
+					<northwest>RIVER_SMALL</northwest>
+					<northeast>RIVER_SMALL</northeast>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Small_Fork_NW_N_NE</path>
+					<northwest>RIVER_SMALL</northwest>
+					<north>RIVER_SMALL</north>
+					<northeast>RIVER_SMALL</northeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Small_Fork_NW_N_NE</path>
+					<southwest>RIVER_SMALL</southwest>
+					<south>RIVER_SMALL</south>
+					<southeast>RIVER_SMALL</southeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|River_Small_Fork_NW_N_NE</path>
+					<northeast>RIVER_SMALL</northeast>
+					<north>RIVER_SMALL</north>
+					<northwest>RIVER_SMALL</northwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|River_Small_Fork_NW_N_NE</path>
+					<southeast>RIVER_SMALL</southeast>
+					<south>RIVER_SMALL</south>
+					<southwest>RIVER_SMALL</southwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Small_Fork_NW_NE_SE</path>
+					<northwest>RIVER_SMALL</northwest>
+					<northeast>RIVER_SMALL</northeast>
+					<southeast>RIVER_SMALL</southeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Small_Fork_NW_NE_SE</path>
+					<southwest>RIVER_SMALL</southwest>
+					<southeast>RIVER_SMALL</southeast>
+					<northeast>RIVER_SMALL</northeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|River_Small_Fork_NW_NE_SE</path>
+					<northeast>RIVER_SMALL</northeast>
+					<northwest>RIVER_SMALL</northwest>
+					<southwest>RIVER_SMALL</southwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|River_Small_Fork_NW_NE_SE</path>
+					<southeast>RIVER_SMALL</southeast>
+					<southwest>RIVER_SMALL</southwest>
+					<northwest>RIVER_SMALL</northwest>
+				</conditional>
+
+				<!-- 内部图块 -->
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Small_N_S</path>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Small_N_S</path>
+					<path>SpriteSheets/RiversSpriteSheet|River_Small_N_S_2</path>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Small_N_S_2</path>
+					<north>RIVER_SMALL</north>
+					<south>RIVER_SMALL</south>
+				</conditional>
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Small_NE_S</path>
+					<northeast>RIVER_SMALL</northeast>
+					<south>RIVER_SMALL</south>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|River_Small_SW_S</path>
+					<southeast>RIVER_SMALL</southeast>
+					<south>RIVER_SMALL</south>
+				</conditional>
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Small_SW_S</path>
+					<southwest>RIVER_SMALL</southwest>
+					<south>RIVER_SMALL</south>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|River_Small_NE_S</path>
+					<northwest>RIVER_SMALL</northwest>
+					<south>RIVER_SMALL</south>
+				</conditional>
+
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|River_Small_SW_S</path>
+					<north>RIVER_SMALL</north>
+					<northeast>RIVER_SMALL</northeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Small_NE_S</path>
+					<north>RIVER_SMALL</north>
+					<southeast>RIVER_SMALL</southeast>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|River_Small_NE_S</path>
+					<north>RIVER_SMALL</north>
+					<southwest>RIVER_SMALL</southwest>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Small_SW_S</path>
+					<north>RIVER_SMALL</north>
+					<northwest>RIVER_SMALL</northwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Small_SW_SE</path>
+					<southwest>RIVER_SMALL</southwest>
+					<southeast>RIVER_SMALL</southeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Small_SW_SE</path>
+					<northwest>RIVER_SMALL</northwest>
+					<northeast>RIVER_SMALL</northeast>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Small_SW_NE</path>
+					<southwest>RIVER_SMALL</southwest>
+					<northeast>RIVER_SMALL</northeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Small_SW_NE</path>
+					<southeast>RIVER_SMALL</southeast>
+					<northwest>RIVER_SMALL</northwest>
+				</conditional>
+
+				<!-- 起始图块 -->
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Small_VerticalStart</path>
+					<south>RIVER_SMALL</south>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Small_VerticalStart</path>
+					<north>RIVER_SMALL</north>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RiversSpriteSheet|River_Small_DiagonalStart</path>
+					<northeast>RIVER_SMALL</northeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RiversSpriteSheet|River_Small_DiagonalStart</path>
+					<southeast>RIVER_SMALL</southeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RiversSpriteSheet|River_Small_DiagonalStart</path>
+					<northwest>RIVER_SMALL</northwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RiversSpriteSheet|River_Small_DiagonalStart</path>
+					<southwest>RIVER_SMALL</southwest>
+				</conditional>
+
+				<!-- 默认值，正常情况下不应使用！ -->
+
+				<conditional>
+					<path>Images/Interface/OnMap/HexOverlays/HexFill_Red</path>
+				</conditional>
+
+			</default>
+
+			<frozen layer="9">
+
+				<!-- 小河通往大河的分岔一 -->
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_N_S</path>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_N_S</path>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_N_S_2</path>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_N_S_2</path>
+					<north>RIVER_LARGE</north>
+					<south>RIVER_SMALL</south>
+				</conditional>
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_NE_S</path>
+					<northeast>RIVER_LARGE</northeast>
+					<south>RIVER_SMALL</south>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_SW_S</path>
+					<southeast>RIVER_LARGE</southeast>
+					<south>RIVER_SMALL</south>
+				</conditional>
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_SW_S</path>
+					<southwest>RIVER_LARGE</southwest>
+					<south>RIVER_SMALL</south>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_NE_S</path>
+					<northwest>RIVER_LARGE</northwest>
+					<south>RIVER_SMALL</south>
+				</conditional>
+
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_SW_S</path>
+					<north>RIVER_LARGE</north>
+					<northeast>RIVER_SMALL</northeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_NE_S</path>
+					<north>RIVER_LARGE</north>
+					<southeast>RIVER_SMALL</southeast>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_NE_S</path>
+					<north>RIVER_LARGE</north>
+					<southwest>RIVER_SMALL</southwest>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_SW_S</path>
+					<north>RIVER_LARGE</north>
+					<northwest>RIVER_SMALL</northwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_SW_SE</path>
+					<southwest>RIVER_LARGE</southwest>
+					<southeast>RIVER_SMALL</southeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_SW_SE</path>
+					<northwest>RIVER_LARGE</northwest>
+					<northeast>RIVER_SMALL</northeast>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_SW_NE</path>
+					<southwest>RIVER_LARGE</southwest>
+					<northeast>RIVER_SMALL</northeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_SW_NE</path>
+					<southeast>RIVER_LARGE</southeast>
+					<northwest>RIVER_SMALL</northwest>
+				</conditional>
+
+				<!-- 小河通往大河的分岔二 -->
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_N_S</path>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_N_S</path>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_N_S_2</path>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_N_S_2</path>
+					<north>RIVER_SMALL</north>
+					<south>RIVER_LARGE</south>
+				</conditional>
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_NE_S</path>
+					<northeast>RIVER_SMALL</northeast>
+					<south>RIVER_LARGE</south>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_SW_S</path>
+					<southeast>RIVER_SMALL</southeast>
+					<south>RIVER_LARGE</south>
+				</conditional>
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_SW_S</path>
+					<southwest>RIVER_SMALL</southwest>
+					<south>RIVER_LARGE</south>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_NE_S</path>
+					<northwest>RIVER_SMALL</northwest>
+					<south>RIVER_LARGE</south>
+				</conditional>
+
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_SW_S</path>
+					<north>RIVER_SMALL</north>
+					<northeast>RIVER_LARGE</northeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_NE_S</path>
+					<north>RIVER_SMALL</north>
+					<southeast>RIVER_LARGE</southeast>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_NE_S</path>
+					<north>RIVER_SMALL</north>
+					<southwest>RIVER_LARGE</southwest>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_SW_S</path>
+					<north>RIVER_SMALL</north>
+					<northwest>RIVER_LARGE</northwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_SW_SE</path>
+					<southwest>RIVER_SMALL</southwest>
+					<southeast>RIVER_LARGE</southeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_SW_SE</path>
+					<northwest>RIVER_SMALL</northwest>
+					<northeast>RIVER_LARGE</northeast>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_SW_NE</path>
+					<southwest>RIVER_SMALL</southwest>
+					<northeast>RIVER_LARGE</northeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_SW_NE</path>
+					<southeast>RIVER_SMALL</southeast>
+					<northwest>RIVER_LARGE</northwest>
+				</conditional>
+
+				<!-- 纵向端点图块 -->
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_End_N_S</path>
+					<north>RIVER_SMALL</north>
+					<south>TERRAIN_SHALLOW_WATER</south>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_End_N_S</path>
+					<south>RIVER_SMALL</south>
+					<north>TERRAIN_SHALLOW_WATER</north>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_End_NW_S</path>
+					<northwest>RIVER_SMALL</northwest>
+					<south>TERRAIN_SHALLOW_WATER</south>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_End_NW_S</path>
+					<north>TERRAIN_SHALLOW_WATER</north>
+					<southwest>RIVER_SMALL</southwest>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_End_NW_S</path>
+					<northeast>RIVER_SMALL</northeast>
+					<south>TERRAIN_SHALLOW_WATER</south>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_End_NW_S</path>
+					<southeast>RIVER_SMALL</southeast>
+					<north>TERRAIN_SHALLOW_WATER</north>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_End_SW_S</path>
+					<southwest>RIVER_SMALL</southwest>
+					<south>TERRAIN_SHALLOW_WATER</south>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_End_SW_S</path>
+					<northwest>RIVER_SMALL</northwest>
+					<north>TERRAIN_SHALLOW_WATER</north>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_End_SW_S</path>
+					<southeast>RIVER_SMALL</southeast>
+					<south>TERRAIN_SHALLOW_WATER</south>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_End_SW_S</path>
+					<northeast>RIVER_SMALL</northeast>
+					<north>TERRAIN_SHALLOW_WATER</north>
+				</conditional>
+
+				<!-- 斜向端点图块 -->
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_End_N_SE</path>
+					<north>RIVER_SMALL</north>
+					<southeast>TERRAIN_SHALLOW_WATER</southeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_End_N_SE</path>
+					<south>RIVER_SMALL</south>
+					<northeast>TERRAIN_SHALLOW_WATER</northeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_End_N_SE</path>
+					<north>RIVER_SMALL</north>
+					<southwest>TERRAIN_SHALLOW_WATER</southwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_End_N_SE</path>
+					<south>RIVER_SMALL</south>
+					<northwest>TERRAIN_SHALLOW_WATER</northwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_End_NE_SE</path>
+					<northeast>RIVER_SMALL</northeast>
+					<southeast>TERRAIN_SHALLOW_WATER</southeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_End_NE_SE</path>
+					<southeast>RIVER_SMALL</southeast>
+					<northeast>TERRAIN_SHALLOW_WATER</northeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_End_NE_SE</path>
+					<northwest>RIVER_SMALL</northwest>
+					<southwest>TERRAIN_SHALLOW_WATER</southwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_End_NE_SE</path>
+					<southwest>RIVER_SMALL</southwest>
+					<northwest>TERRAIN_SHALLOW_WATER</northwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_End_NW_SE</path>
+					<northwest>RIVER_SMALL</northwest>
+					<southeast>TERRAIN_SHALLOW_WATER</southeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_End_NW_SE</path>
+					<southwest>RIVER_SMALL</southwest>
+					<northeast>TERRAIN_SHALLOW_WATER</northeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_End_NW_SE</path>
+					<northeast>RIVER_SMALL</northeast>
+					<southwest>TERRAIN_SHALLOW_WATER</southwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_End_NW_SE</path>
+					<southeast>RIVER_SMALL</southeast>
+					<northwest>TERRAIN_SHALLOW_WATER</northwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_End_S_SE</path>
+					<south>RIVER_SMALL</south>
+					<southeast>TERRAIN_SHALLOW_WATER</southeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_End_S_SE</path>
+					<north>RIVER_SMALL</north>
+					<northeast>TERRAIN_SHALLOW_WATER</northeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_End_S_SE</path>
+					<south>RIVER_SMALL</south>
+					<southwest>TERRAIN_SHALLOW_WATER</southwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_End_S_SE</path>
+					<north>RIVER_SMALL</north>
+					<northwest>TERRAIN_SHALLOW_WATER</northwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_End_SW_SE</path>
+					<southwest>RIVER_SMALL</southwest>
+					<southeast>TERRAIN_SHALLOW_WATER</southeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_End_SW_SE</path>
+					<northwest>RIVER_SMALL</northwest>
+					<northeast>TERRAIN_SHALLOW_WATER</northeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_End_SW_SE</path>
+					<southeast>RIVER_SMALL</southeast>
+					<southwest>TERRAIN_SHALLOW_WATER</southwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_End_SW_SE</path>
+					<northeast>RIVER_SMALL</northeast>
+					<northwest>TERRAIN_SHALLOW_WATER</northwest>
+				</conditional>
+
+				<!-- 分岔图块 -->
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_Fork_N_NE_S</path>
+					<north>RIVER_SMALL</north>
+					<northeast>RIVER_SMALL</northeast>
+					<south>RIVER_SMALL</south>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_Fork_N_NE_S</path>
+					<south>RIVER_SMALL</south>
+					<southeast>RIVER_SMALL</southeast>
+					<north>RIVER_SMALL</north>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_Fork_N_NE_S</path>
+					<north>RIVER_SMALL</north>
+					<northwest>RIVER_SMALL</northwest>
+					<south>RIVER_SMALL</south>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_Fork_N_NE_S</path>
+					<south>RIVER_SMALL</south>
+					<southwest>RIVER_SMALL</southwest>
+					<north>RIVER_SMALL</north>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_Fork_N_NE_SE</path>
+					<north>RIVER_SMALL</north>
+					<northeast>RIVER_SMALL</northeast>
+					<southeast>RIVER_SMALL</southeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_Fork_N_NE_SE</path>
+					<south>RIVER_SMALL</south>
+					<southeast>RIVER_SMALL</southeast>
+					<northeast>RIVER_SMALL</northeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_Fork_N_NE_SE</path>
+					<north>RIVER_SMALL</north>
+					<northwest>RIVER_SMALL</northwest>
+					<southwest>RIVER_SMALL</southwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_Fork_N_NE_SE</path>
+					<south>RIVER_SMALL</south>
+					<southwest>RIVER_SMALL</southwest>
+					<northwest>RIVER_SMALL</northwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_Fork_N_NE_SW</path>
+					<north>RIVER_SMALL</north>
+					<northeast>RIVER_SMALL</northeast>
+					<southwest>RIVER_SMALL</southwest>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_Fork_N_NE_SW</path>
+					<south>RIVER_SMALL</south>
+					<southeast>RIVER_SMALL</southeast>
+					<northwest>RIVER_SMALL</northwest>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_Fork_N_NE_SW</path>
+					<north>RIVER_SMALL</north>
+					<northwest>RIVER_SMALL</northwest>
+					<southeast>RIVER_SMALL</southeast>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_Fork_N_NE_SW</path>
+					<south>RIVER_SMALL</south>
+					<southwest>RIVER_SMALL</southwest>
+					<northeast>RIVER_SMALL</northeast>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_Fork_N_SE_SW</path>
+					<north>RIVER_SMALL</north>
+					<southeast>RIVER_SMALL</southeast>
+					<southwest>RIVER_SMALL</southwest>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_Fork_N_SE_SW</path>
+					<south>RIVER_SMALL</south>
+					<northeast>RIVER_SMALL</northeast>
+					<northwest>RIVER_SMALL</northwest>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_Fork_N_SE_SW</path>
+					<north>RIVER_SMALL</north>
+					<southwest>RIVER_SMALL</southwest>
+					<southeast>RIVER_SMALL</southeast>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_Fork_N_SE_SW</path>
+					<south>RIVER_SMALL</south>
+					<northwest>RIVER_SMALL</northwest>
+					<northeast>RIVER_SMALL</northeast>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_Fork_NW_N_NE</path>
+					<northwest>RIVER_SMALL</northwest>
+					<north>RIVER_SMALL</north>
+					<northeast>RIVER_SMALL</northeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_Fork_NW_N_NE</path>
+					<southwest>RIVER_SMALL</southwest>
+					<south>RIVER_SMALL</south>
+					<southeast>RIVER_SMALL</southeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_Fork_NW_N_NE</path>
+					<northeast>RIVER_SMALL</northeast>
+					<north>RIVER_SMALL</north>
+					<northwest>RIVER_SMALL</northwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_Fork_NW_N_NE</path>
+					<southeast>RIVER_SMALL</southeast>
+					<south>RIVER_SMALL</south>
+					<southwest>RIVER_SMALL</southwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_Fork_NW_NE_SE</path>
+					<northwest>RIVER_SMALL</northwest>
+					<northeast>RIVER_SMALL</northeast>
+					<southeast>RIVER_SMALL</southeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_Fork_NW_NE_SE</path>
+					<southwest>RIVER_SMALL</southwest>
+					<southeast>RIVER_SMALL</southeast>
+					<northeast>RIVER_SMALL</northeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_Fork_NW_NE_SE</path>
+					<northeast>RIVER_SMALL</northeast>
+					<northwest>RIVER_SMALL</northwest>
+					<southwest>RIVER_SMALL</southwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_Fork_NW_NE_SE</path>
+					<southeast>RIVER_SMALL</southeast>
+					<southwest>RIVER_SMALL</southwest>
+					<northwest>RIVER_SMALL</northwest>
+				</conditional>
+
+				<!-- 内部图块 -->
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_N_S</path>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_N_S</path>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_N_S_2</path>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_N_S_2</path>
+					<north>RIVER_SMALL</north>
+					<south>RIVER_SMALL</south>
+				</conditional>
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_NE_S</path>
+					<northeast>RIVER_SMALL</northeast>
+					<south>RIVER_SMALL</south>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_SW_S</path>
+					<southeast>RIVER_SMALL</southeast>
+					<south>RIVER_SMALL</south>
+				</conditional>
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_SW_S</path>
+					<southwest>RIVER_SMALL</southwest>
+					<south>RIVER_SMALL</south>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_NE_S</path>
+					<northwest>RIVER_SMALL</northwest>
+					<south>RIVER_SMALL</south>
+				</conditional>
+
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_SW_S</path>
+					<north>RIVER_SMALL</north>
+					<northeast>RIVER_SMALL</northeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_NE_S</path>
+					<north>RIVER_SMALL</north>
+					<southeast>RIVER_SMALL</southeast>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_NE_S</path>
+					<north>RIVER_SMALL</north>
+					<southwest>RIVER_SMALL</southwest>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_SW_S</path>
+					<north>RIVER_SMALL</north>
+					<northwest>RIVER_SMALL</northwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_SW_SE</path>
+					<southwest>RIVER_SMALL</southwest>
+					<southeast>RIVER_SMALL</southeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_SW_SE</path>
+					<northwest>RIVER_SMALL</northwest>
+					<northeast>RIVER_SMALL</northeast>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_SW_NE</path>
+					<southwest>RIVER_SMALL</southwest>
+					<northeast>RIVER_SMALL</northeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_SW_NE</path>
+					<southeast>RIVER_SMALL</southeast>
+					<northwest>RIVER_SMALL</northwest>
+				</conditional>
+
+				<!-- 起始图块 -->
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_VerticalStart</path>
+					<south>RIVER_SMALL</south>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_VerticalStart</path>
+					<north>RIVER_SMALL</north>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_DiagonalStart</path>
+					<northeast>RIVER_SMALL</northeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_DiagonalStart</path>
+					<southeast>RIVER_SMALL</southeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_DiagonalStart</path>
+					<northwest>RIVER_SMALL</northwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/FrozenRiversSpriteSheet|River_Small_Frozen_DiagonalStart</path>
+					<southwest>RIVER_SMALL</southwest>
+				</conditional>
+
+				<!-- 默认值，正常情况下不应使用！ -->
+
+				<conditional>
+					<path>Images/Interface/OnMap/HexOverlays/HexFill_Red</path>
+				</conditional>
+
+			</frozen>
+
+		</textureSets>
+
+		<impassable>false</impassable>
+		<extraMoveCost>666</extraMoveCost>
+		<extraTurnsToEnter>1</extraTurnsToEnter>
+		<defenseBonus>-25</defenseBonus>
+
+		<frozenImpassable>false</frozenImpassable>
+		<frozenExtraMoveCost>0</frozenExtraMoveCost>
+		<frozenExtraTurnsToEnter>0</frozenExtraTurnsToEnter>
+		<frozenDefenseBonus>0</frozenDefenseBonus>
+
+		<invalidTerrains>
+			<terrainID>TERRAIN_SCORCHED</terrainID>
+		</invalidTerrains>
+
+    <!-- 地图生成 -->
+
+    <mapPercent>2.5</mapPercent>
+    
+    <startTileRainfallRequired>35</startTileRainfallRequired>
+
+  </tile>
+	
+</rivers>

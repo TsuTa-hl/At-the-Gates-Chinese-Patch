@@ -1,0 +1,1774 @@
+
+<interactions>
+
+
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                               测试                               -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+	<interaction>
+		<ID>INTERACTION_TEST</ID>
+		<name>测试</name>
+		<description>测试</description>
+
+		<dialogueID>DIALOGUE_INTERACTION_PRAISE</dialogueID>
+
+		<interactionTagIDs>
+			<interactionTagID>INTERACTIONTAG_PLEASANT</interactionTagID>
+		</interactionTagIDs>
+
+
+		<isInvalidFromHuman>true</isInvalidFromHuman>
+		<isInvalidAgainstHuman>false</isInvalidAgainstHuman>
+
+
+		<effects>
+			<reputation>-1</reputation>
+			<influence>1</influence>
+			<relationshipLevel>1</relationshipLevel>
+		</effects>
+
+
+		<weights>
+
+			<defaultWeight>20</defaultWeight>
+			
+		</weights>
+
+
+	</interaction>-->
+
+
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                           赠送礼物                             -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<interaction>
+		<ID>INTERACTION_OFFERGIFT_TREASURE</ID>
+		<name>TEXT.Name.Interaction.OfferGift.Treasure</name>
+		<description>TEXT.Description.Interaction.OfferGift.Treasure</description>
+
+		<dialogueID>DIALOGUE_INTERACTION_OFFERGIFT</dialogueID>
+		
+		<interactionTagIDs>
+			<interactionTagID>INTERACTIONTAG_GENEROUS</interactionTagID>
+		</interactionTagIDs>
+
+
+		<!-- 权重 -->
+
+		<weights>
+						
+			<defaultWeight>10</defaultWeight>
+
+
+			<weight_Approach>
+				<approachID>APPROACH_DECEIVE</approachID>
+				<value>20</value>
+			</weight_Approach>
+
+			<weight_Approach>
+				<approachID>APPROACH_APPEASE</approachID>
+				<value>30</value>
+			</weight_Approach>
+
+			<weight_Approach>
+				<approachID>APPROACH_PARTNER</approachID>
+				<value>10</value>
+			</weight_Approach>
+
+			<weight_Approach>
+				<approachID>APPROACH_SUPPORT</approachID>
+				<value>20</value>
+			</weight_Approach>
+
+			<weight_Approach>
+				<approachID>APPROACH_FRIEND</approachID>
+				<value>20</value>
+			</weight_Approach>
+
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_ERRATIC</leaderTraitID>
+				<value>10</value>
+			</weight_LeaderTrait>
+
+<!--			
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_AGREEABLE</leaderTraitID>
+				<mod>25</mod>
+			</weight_LeaderTrait>
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_HELPFUL</leaderTraitID>
+				<mod>25</mod>
+			</weight_LeaderTrait>
+			
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_PRAGMATIC</leaderTraitID>
+				<mod>25</mod>
+			</weight_LeaderTrait>
+-->
+			
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_CRUEL</leaderTraitID>
+				<DISABLED>true</DISABLED>
+			</weight_LeaderTrait>
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_CYNICAL</leaderTraitID>
+				<DISABLED>true</DISABLED>
+			</weight_LeaderTrait>
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_SUSPICIOUS</leaderTraitID>
+				<DISABLED>true</DISABLED>
+			</weight_LeaderTrait>
+						
+		</weights>
+
+		
+		<responses>
+
+			<!-- 回应：接受礼物 -->
+			<response>
+				<ID>RESPONSE_INTERACTION_OFFERGIFT_TREASURE_ACCEPT</ID>
+				<name>TEXT.Name.Interaction.OfferGift.Treasure.Accept</name>
+				<description>TEXT.Description.Interaction.OfferGift.Treasure.Accept</description>
+
+				<dialogueID>DIALOGUE_INTERACTION_OFFERGIFT_ACCEPT</dialogueID>
+
+				<interactionTagIDs>
+					<interactionTagID>INTERACTIONTAG_NEUTRAL</interactionTagID>
+				</interactionTagIDs>
+
+				<transactionItems>
+					<transactionItem>
+						<fromSender>false</fromSender>
+						<typeID>TRANSACTIONTYPE_RESOURCE</typeID>
+						<itemConfigID>RESOURCE_TREASURE</itemConfigID>
+						<quantity>10</quantity>
+					</transactionItem>
+				</transactionItems>
+			</response>
+
+			<!-- 回应：委婉拒收礼物 -->
+			<response>
+				<ID>RESPONSE_INTERACTION_OFFERGIFT_TREASURE_REFUSE_WEAK</ID>
+				<name>TEXT.Name.Interaction.OfferGift.Treasure.Refuse.Weak</name>
+				<description>TEXT.Description.Interaction.OfferGift.Treasure.Refuse.Weak</description>
+
+				<dialogueID>DIALOGUE_INTERACTION_OFFERGIFT_REFUSE_WEAK</dialogueID>
+
+				<interactionTagIDs>
+					<interactionTagID>INTERACTIONTAG_RUDE</interactionTagID>
+				</interactionTagIDs>
+
+				<effects>
+					<reputation>0</reputation>
+					<influence>-1</influence>
+					<relationshipLevel>-1</relationshipLevel>
+
+					<effect_LeaderTrait>
+						<leaderTraitID>LEADERTRAIT_VINDICTIVE</leaderTraitID>
+						<influence>-2</influence>
+						<relationshipLevel>-2</relationshipLevel>
+					</effect_LeaderTrait>
+
+					<effect_LeaderTrait>
+						<leaderTraitID>LEADERTRAIT_SENSITIVE</leaderTraitID>
+						<influence>-3</influence>
+						<relationshipLevel>-3</relationshipLevel>
+					</effect_LeaderTrait>
+				</effects>
+			</response>
+
+			<!-- 回应：强硬拒收礼物 -->
+			<response>
+				<ID>RESPONSE_INTERACTION_OFFERGIFT_TREASURE_REFUSE_STRONG</ID>
+				<name>TEXT.Name.Interaction.OfferGift.Treasure.Refuse.Strong</name>
+				<description>TEXT.Description.Interaction.OfferGift.Treasure.Refuse.Strong</description>
+
+				<dialogueID>DIALOGUE_INTERACTION_OFFERGIFT_REFUSE_STRONG</dialogueID>
+
+				<interactionTagIDs>
+					<interactionTagID>INTERACTIONTAG_RUDE</interactionTagID>
+					<interactionTagID>INTERACTIONTAG_HOSTILE</interactionTagID>
+				</interactionTagIDs>
+
+				<effects>
+					<reputation>1</reputation>
+					<influence>-3</influence>
+					<relationshipLevel>-3</relationshipLevel>
+
+					<effect_LeaderTrait>
+						<leaderTraitID>LEADERTRAIT_VINDICTIVE</leaderTraitID>
+						<influence>-2</influence>
+						<relationshipLevel>-2</relationshipLevel>
+					</effect_LeaderTrait>
+
+					<effect_LeaderTrait>
+						<leaderTraitID>LEADERTRAIT_SENSITIVE</leaderTraitID>
+						<influence>-3</influence>
+						<relationshipLevel>-3</relationshipLevel>
+					</effect_LeaderTrait>
+				</effects>
+			</response>
+			
+		</responses>
+		
+	</interaction>
+
+
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                  要求进贡财宝                  -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<interaction>
+		<ID>INTERACTION_DEMAND_TRIBUTE_TREASURE</ID>
+		<name>TEXT.Name.Interaction.Demand.TributeTreasure</name>
+		<description>TEXT.Description.Interaction.Demand.TributeTreasure</description>
+
+		<dialogueID>DIALOGUE_INTERACTION_DEMAND_TRIBUTE_TREASURE</dialogueID>
+
+		<interactionTagIDs>
+			<interactionTagID>INTERACTIONTAG_BULLYING</interactionTagID>
+		</interactionTagIDs>
+
+
+		<!-- 权重 -->
+
+		<weights>
+
+			<defaultWeight>0</defaultWeight>
+
+
+			<weight_Approach>
+				<approachID>APPROACH_ENEMY</approachID>
+				<DISABLED>true</DISABLED>
+			</weight_Approach>
+
+			<weight_Approach>
+				<approachID>APPROACH_ADVERSARY</approachID>
+				<value>30</value>
+			</weight_Approach>
+
+			<weight_Approach>
+				<approachID>APPROACH_BULLY_ACTIVE</approachID>
+				<value>40</value>
+			</weight_Approach>
+
+			<weight_Approach>
+				<approachID>APPROACH_DECEIVE</approachID>
+				<DISABLED>true</DISABLED>
+			</weight_Approach>
+
+			<weight_Approach>
+				<approachID>APPROACH_APPEASE</approachID>
+				<DISABLED>true</DISABLED>
+			</weight_Approach>
+
+			<weight_Approach>
+				<approachID>APPROACH_PARTNER</approachID>
+				<DISABLED>true</DISABLED>
+			</weight_Approach>
+
+			<weight_Approach>
+				<approachID>APPROACH_SUPPORT</approachID>
+				<DISABLED>true</DISABLED>
+			</weight_Approach>
+
+			<weight_Approach>
+				<approachID>APPROACH_FRIEND</approachID>
+				<DISABLED>true</DISABLED>
+			</weight_Approach>
+
+		</weights>
+
+
+		<responses>
+
+			<!-- 回应：接受 -->
+			<response>
+				<ID>RESPONSE_INTERACTION_DEMAND_TRIBUTE_TREASURE_ACCEPT</ID>
+				<name>TEXT.Name.Interaction.Demand.TributeTreasure.Accept</name>
+				<description>TEXT.Description.Interaction.Demand.TributeTreasure.Accept</description>
+
+				<dialogueID>DIALOGUE_INTERACTION_DEMAND_TRIBUTE_TREASURE_ACCEPT</dialogueID>
+
+				<interactionTagIDs>
+					<interactionTagID>INTERACTIONTAG_SUBMISSIVE</interactionTagID>
+				</interactionTagIDs>
+
+				<transactionItems>
+					<transactionItem>
+						<fromSender>true</fromSender>
+						<typeID>TRANSACTIONTYPE_RESOURCE</typeID>
+						<itemConfigID>RESOURCE_TREASURE</itemConfigID>
+						<quantity>10</quantity>
+					</transactionItem>
+				</transactionItems>
+
+				<effects>
+					<reputation>-1</reputation>
+					<influence>1</influence>
+					<relationshipLevel>1</relationshipLevel>
+				</effects>
+			</response>
+
+			<!-- 回应：委婉拒绝 -->
+			<response>
+
+				<ID>RESPONSE_INTERACTION_DEMAND_TRIBUTE_TREASURE_REFUSE_WEAK</ID>
+				<name>TEXT.Name.Interaction.Demand.TributeTreasure.Refuse.Weak</name>
+				<description>TEXT.Description.Interaction.Demand.TributeTreasure.Refuse.Weak</description>
+
+				<dialogueID>DIALOGUE_INTERACTION_DEMAND_TRIBUTE_TREASURE_REFUSE_WEAK</dialogueID>
+
+				<interactionTagIDs>
+					<interactionTagID>INTERACTIONTAG_DEFIANT</interactionTagID>
+				</interactionTagIDs>
+
+				<effects>
+					<reputation>1</reputation>
+					<influence>-2</influence>
+					<relationshipLevel>-2</relationshipLevel>
+
+					<effect_LeaderTrait>
+						<leaderTraitID>LEADERTRAIT_VINDICTIVE</leaderTraitID>
+						<influence>-1</influence>
+						<relationshipLevel>-1</relationshipLevel>
+					</effect_LeaderTrait>
+				</effects>
+			</response>
+
+			<!-- 回应：强硬拒绝 -->
+			<response>
+				<ID>RESPONSE_INTERACTION_DEMAND_TRIBUTE_TREASURE_REFUSE_STRONG</ID>
+				<name>TEXT.Name.Interaction.Demand.TributeTreasure.Refuse.Strong</name>
+				<description>TEXT.Description.Interaction.Demand.TributeTreasure.Refuse.Strong</description>
+
+				<dialogueID>DIALOGUE_INTERACTION_DEMAND_TRIBUTE_TREASURE_REFUSE_STRONG</dialogueID>
+
+				<interactionTagIDs>
+					<interactionTagID>INTERACTIONTAG_DEFIANT</interactionTagID>
+					<interactionTagID>INTERACTIONTAG_HOSTILE</interactionTagID>
+				</interactionTagIDs>
+
+				<effects>
+					<reputation>2</reputation>
+					<influence>-4</influence>
+					<relationshipLevel>-4</relationshipLevel>
+
+					<effect_LeaderTrait>
+						<leaderTraitID>LEADERTRAIT_VINDICTIVE</leaderTraitID>
+						<influence>-2</influence>
+						<relationshipLevel>-2</relationshipLevel>
+					</effect_LeaderTrait>
+					<effect_LeaderTrait>
+						<leaderTraitID>LEADERTRAIT_SENSITIVE</leaderTraitID>
+						<influence>-3</influence>
+						<relationshipLevel>-3</relationshipLevel>
+					</effect_LeaderTrait>
+				</effects>
+			</response>
+
+		</responses>
+
+	</interaction>
+
+
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                    要求改宗                    -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<interaction>
+		<ID>INTERACTION_DEMAND_SWITCHRELIGION</ID>
+		<name>TEXT.Name.Interaction.Demand.SwitchReligion</name>
+		<description>TEXT.Description.Interaction.Demand.SwitchReligion</description>
+
+		<dialogueID>DIALOGUE_INTERACTION_DEMAND_SWITCHRELIGION</dialogueID>
+
+		<interactionTagIDs>
+			<interactionTagID>INTERACTIONTAG_BULLYING</interactionTagID>
+		</interactionTagIDs>
+
+
+		<!-- 权重 -->
+
+		<weights>
+						
+			<defaultWeight>0</defaultWeight>
+			
+			
+			<weight_BasicCondition>
+				<isOfSameReligion>true</isOfSameReligion>
+				<DISABLED>true</DISABLED>
+			</weight_BasicCondition>
+
+
+			<weight_Approach>
+				<approachID>APPROACH_ENEMY</approachID>
+				<DISABLED>true</DISABLED>
+			</weight_Approach>
+
+			<weight_Approach>
+				<approachID>APPROACH_ADVERSARY</approachID>
+				<value>20</value>
+			</weight_Approach>
+
+			<weight_Approach>
+				<approachID>APPROACH_BULLY_ACTIVE</approachID>
+				<value>30</value>
+			</weight_Approach>
+
+			<weight_Approach>
+				<approachID>APPROACH_DECEIVE</approachID>
+				<DISABLED>true</DISABLED>
+			</weight_Approach>
+			
+			<weight_Approach>
+				<approachID>APPROACH_APPEASE</approachID>
+				<DISABLED>true</DISABLED>
+			</weight_Approach>
+
+			<weight_Approach>
+				<approachID>APPROACH_PARTNER</approachID>
+				<DISABLED>true</DISABLED>
+			</weight_Approach>
+
+			<weight_Approach>
+				<approachID>APPROACH_SUPPORT</approachID>
+				<DISABLED>true</DISABLED>
+			</weight_Approach>
+
+			<weight_Approach>
+				<approachID>APPROACH_FRIEND</approachID>
+				<DISABLED>true</DISABLED>
+			</weight_Approach>
+
+			
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_PIOUS</leaderTraitID>
+				<value>20</value>
+			</weight_LeaderTrait>
+						
+		</weights>
+		
+		
+		<responses>
+
+			<!-- 回应：接受 -->
+			<response>
+				<ID>RESPONSE_INTERACTION_DEMAND_SWITCHRELIGION_ACCEPT</ID>
+				<name>TEXT.Name.Interaction.Demand.SwitchReligion.Accept</name>
+				<description>TEXT.Description.Interaction.Demand.SwitchReligion.Accept</description>
+
+				<dialogueID>DIALOGUE_INTERACTION_DEMAND_SWITCHRELIGION_ACCEPT</dialogueID>
+
+				<interactionTagIDs>
+					<interactionTagID>INTERACTIONTAG_SUBMISSIVE</interactionTagID>
+				</interactionTagIDs>
+
+				<transactionItems>
+					<transactionItem>
+						<fromSender>true</fromSender>
+						<typeID>TRANSACTIONTYPE_SWITCHRELIGION</typeID>
+					</transactionItem>
+				</transactionItems>
+
+				<effects>
+					<reputation>-1</reputation>
+					<influence>1</influence>
+					<relationshipLevel>1</relationshipLevel>
+				</effects>
+			</response>
+
+			<!-- 回应：委婉拒绝 -->
+			<response>
+
+				<ID>RESPONSE_INTERACTION_DEMAND_SWITCHRELIGION_REFUSE_WEAK</ID>
+				<name>TEXT.Name.Interaction.Demand.SwitchReligion.Refuse.Weak</name>
+				<description>TEXT.Description.Interaction.Demand.SwitchReligion.Refuse.Weak</description>
+
+				<dialogueID>DIALOGUE_INTERACTION_DEMAND_SWITCHRELIGION_REFUSE_WEAK</dialogueID>
+
+				<interactionTagIDs>
+					<interactionTagID>INTERACTIONTAG_DEFIANT</interactionTagID>
+				</interactionTagIDs>
+
+				<effects>
+					<reputation>1</reputation>
+					<influence>-2</influence>
+					<relationshipLevel>-2</relationshipLevel>
+
+					<effect_LeaderTrait>
+						<leaderTraitID>LEADERTRAIT_VINDICTIVE</leaderTraitID>
+						<influence>-1</influence>
+						<relationshipLevel>-1</relationshipLevel>
+					</effect_LeaderTrait>
+				</effects>
+			</response>
+
+			<!-- 回应：强硬拒绝 -->
+			<response>
+				<ID>RESPONSE_INTERACTION_DEMAND_SWITCHRELIGION_REFUSE_STRONG</ID>
+				<name>TEXT.Name.Interaction.Demand.SwitchReligion.Refuse.Strong</name>
+				<description>TEXT.Description.Interaction.Demand.SwitchReligion.Refuse.Strong</description>
+
+				<dialogueID>DIALOGUE_INTERACTION_DEMAND_SWITCHRELIGION_REFUSE_STRONG</dialogueID>
+
+				<interactionTagIDs>
+					<interactionTagID>INTERACTIONTAG_DEFIANT</interactionTagID>
+					<interactionTagID>INTERACTIONTAG_HOSTILE</interactionTagID>
+				</interactionTagIDs>
+
+				<effects>
+					<reputation>2</reputation>
+					<influence>-4</influence>
+					<relationshipLevel>-4</relationshipLevel>
+
+					<effect_LeaderTrait>
+						<leaderTraitID>LEADERTRAIT_VINDICTIVE</leaderTraitID>
+						<influence>-2</influence>
+						<relationshipLevel>-2</relationshipLevel>
+					</effect_LeaderTrait>
+					<effect_LeaderTrait>
+						<leaderTraitID>LEADERTRAIT_SENSITIVE</leaderTraitID>
+						<influence>-3</influence>
+						<relationshipLevel>-3</relationshipLevel>
+					</effect_LeaderTrait>
+				</effects>
+			</response>
+
+		</responses>
+
+	</interaction>
+
+
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                             谴责                             -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<interaction>
+		<ID>INTERACTION_DENOUNCE</ID>
+		<name>TEXT.Name.Interaction.Denounce</name>
+		<description>TEXT.Description.Interaction.Denounce</description>
+
+		<dialogueID>DIALOGUE_INTERACTION_DENOUNCE</dialogueID>
+
+		<interactionTagIDs>
+			<interactionTagID>INTERACTIONTAG_HOSTILE</interactionTagID>
+		</interactionTagIDs>
+		
+		
+		<isInvalidFromHuman>true</isInvalidFromHuman>
+		<isInvalidAgainstHuman>false</isInvalidAgainstHuman>
+
+		
+		<effects>
+			<reputation>1</reputation>
+			<influence>-3</influence>
+			<relationshipLevel>-3</relationshipLevel>
+
+			<effect_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_VINDICTIVE</leaderTraitID>
+				<influence>-2</influence>
+				<relationshipLevel>-2</relationshipLevel>
+			</effect_LeaderTrait>
+
+			<effect_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_SENSITIVE</leaderTraitID>
+				<influence>-3</influence>
+				<relationshipLevel>-3</relationshipLevel>
+			</effect_LeaderTrait>
+		</effects>
+
+
+		<!-- 权重 -->
+
+		<weights>
+
+			<defaultWeight>0</defaultWeight>
+
+			
+			<weight_Approach>
+				<approachID>APPROACH_ENEMY</approachID>
+				<value>75</value>
+			</weight_Approach>
+
+			<weight_Approach>
+				<approachID>APPROACH_ADVERSARY</approachID>
+				<value>40</value>
+			</weight_Approach>
+
+			<weight_Approach>
+				<approachID>APPROACH_BULLY_ACTIVE</approachID>
+				<value>40</value>
+			</weight_Approach>
+
+			<weight_Approach>
+				<approachID>APPROACH_DECEIVE</approachID>
+				<DISABLED>true</DISABLED>
+			</weight_Approach>
+
+			<weight_Approach>
+				<approachID>APPROACH_APPEASE</approachID>
+				<DISABLED>true</DISABLED>
+			</weight_Approach>
+
+			<weight_Approach>
+				<approachID>APPROACH_PARTNER</approachID>
+				<DISABLED>true</DISABLED>
+			</weight_Approach>
+
+			<weight_Approach>
+				<approachID>APPROACH_SUPPORT</approachID>
+				<DISABLED>true</DISABLED>
+			</weight_Approach>
+
+			<weight_Approach>
+				<approachID>APPROACH_FRIEND</approachID>
+				<DISABLED>true</DISABLED>
+			</weight_Approach>
+
+			
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_COMPETITIVE</leaderTraitID>
+				<mod>50</mod>
+			</weight_LeaderTrait>
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_CRUEL</leaderTraitID>
+				<mod>50</mod>
+			</weight_LeaderTrait>
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_DARING</leaderTraitID>
+				<mod>50</mod>
+			</weight_LeaderTrait>
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_HAUGHTY</leaderTraitID>
+				<mod>50</mod>
+			</weight_LeaderTrait>
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_SOCIABLE</leaderTraitID>
+				<mod>50</mod>
+			</weight_LeaderTrait>
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_SUSPICIOUS</leaderTraitID>
+				<mod>50</mod>
+			</weight_LeaderTrait>
+
+<!--			
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_CALM</leaderTraitID>
+				<DISABLED>true</DISABLED>
+			</weight_LeaderTrait>
+-->
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_MEEK</leaderTraitID>
+				<DISABLED>true</DISABLED>
+			</weight_LeaderTrait>
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_NERVOUS</leaderTraitID>
+				<DISABLED>true</DISABLED>
+			</weight_LeaderTrait>
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_STOIC</leaderTraitID>
+				<DISABLED>true</DISABLED>
+			</weight_LeaderTrait>
+
+		</weights>
+		
+		
+	</interaction>
+
+
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                              称赞                              -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<interaction>
+		<ID>INTERACTION_PRAISE</ID>
+		<name>TEXT.Name.Interaction.Praise</name>
+		<description>TEXT.Description.Interaction.Praise</description>
+
+		<dialogueID>DIALOGUE_INTERACTION_PRAISE</dialogueID>
+
+		<interactionTagIDs>
+			<interactionTagID>INTERACTIONTAG_PLEASANT</interactionTagID>
+		</interactionTagIDs>
+
+
+		<isInvalidFromHuman>true</isInvalidFromHuman>
+		<isInvalidAgainstHuman>false</isInvalidAgainstHuman>
+
+
+		<effects>
+			<reputation>-1</reputation>
+			<influence>1</influence>
+			<relationshipLevel>1</relationshipLevel>
+
+			<effect_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_SUSPICIOUS</leaderTraitID>
+				<relationshipLevel>-1</relationshipLevel> <!-- 此项会移除上述加成。 -->
+			</effect_LeaderTrait>
+		</effects>
+
+
+		<!-- 权重 -->
+
+		<weights>
+
+			<defaultWeight>0</defaultWeight>
+
+
+			<weight_Approach>
+				<approachID>APPROACH_ENEMY</approachID>
+				<DISABLED>true</DISABLED>
+			</weight_Approach>
+
+			<weight_Approach>
+				<approachID>APPROACH_ADVERSARY</approachID>
+				<DISABLED>true</DISABLED>
+			</weight_Approach>
+
+			<weight_Approach>
+				<approachID>APPROACH_BULLY_ACTIVE</approachID>
+				<DISABLED>true</DISABLED>
+			</weight_Approach>
+
+			<weight_Approach>
+				<approachID>APPROACH_DECEIVE</approachID>  <!-- 这可能让玩家看出领袖采用的外交策略！ -->
+				<value>20</value>
+			</weight_Approach>
+
+			<weight_Approach>
+				<approachID>APPROACH_APPEASE</approachID>
+				<value>30</value>
+			</weight_Approach>
+
+			<weight_Approach>
+				<approachID>APPROACH_PARTNER</approachID>
+				<value>20</value>
+			</weight_Approach>
+
+			<weight_Approach>
+				<approachID>APPROACH_SUPPORT</approachID>
+				<value>30</value>
+			</weight_Approach>
+
+			<weight_Approach>
+				<approachID>APPROACH_FRIEND</approachID>
+				<value>40</value>
+			</weight_Approach>
+
+			
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_AGREEABLE</leaderTraitID>
+				<mod>50</mod>
+			</weight_LeaderTrait>
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_PRAGMATIC</leaderTraitID>
+				<mod>50</mod>
+			</weight_LeaderTrait>
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_SOCIABLE</leaderTraitID>
+				<mod>50</mod>
+			</weight_LeaderTrait>
+
+			
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_COMPETITIVE</leaderTraitID>
+				<DISABLED>true</DISABLED>
+			</weight_LeaderTrait>
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_CYNICAL</leaderTraitID>
+				<DISABLED>true</DISABLED>
+			</weight_LeaderTrait>
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_MEEK</leaderTraitID>
+				<DISABLED>true</DISABLED>
+			</weight_LeaderTrait>
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_NERVOUS</leaderTraitID>
+				<DISABLED>true</DISABLED>
+			</weight_LeaderTrait>
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_STOIC</leaderTraitID>
+				<DISABLED>true</DISABLED>
+			</weight_LeaderTrait>
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_STUBBORN</leaderTraitID>
+				<DISABLED>true</DISABLED>
+			</weight_LeaderTrait>
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_SUSPICIOUS</leaderTraitID>
+				<DISABLED>true</DISABLED>
+			</weight_LeaderTrait>
+
+		</weights>
+
+
+	</interaction>
+
+
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                      摧毁强盗营地                         -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<interaction>
+		<ID>INTERACTION_REQUEST_DESTROY_BANDIT_CAMP</ID>
+		<name>TEXT.Name.Request.DestroyBanditCamp</name>
+		<description>TEXT.Description.Request.DestroyBanditCamp</description>
+		
+		
+		<isDestroyBanditCampRequest>true</isDestroyBanditCampRequest>
+
+		<dialogueID>DIALOGUE_REQUEST_DESTROY_BANDIT_CAMP</dialogueID>
+		
+		<followUpVisitDialogueID>DIALOGUE_REQUEST_DESTROY_BANDIT_CAMP_FOLLOWUP</followUpVisitDialogueID>
+
+
+		<limitedToLeaders>
+			<ID>LEADER_WESTERN_ROME</ID>
+			<ID>LEADER_EASTERN_ROME</ID>
+		</limitedToLeaders>
+
+		
+		<interactionTagIDs>
+			<interactionTagID>INTERACTIONTAG_BULLYING</interactionTagID>
+		</interactionTagIDs>
+
+
+		<!-- 权重 -->
+
+		<weights>
+
+			<defaultWeight>0</defaultWeight>
+
+
+			<weight_BasicCondition>
+				<beforeGameTurn>72</beforeGameTurn>
+				<DISABLED>true</DISABLED>
+			</weight_BasicCondition>
+
+
+			<weight_Approach>
+				<approachID>APPROACH_PARTNER</approachID>
+				<DISABLED>true</DISABLED>
+			</weight_Approach>
+			<weight_Approach>
+				<approachID>APPROACH_SUPPORT</approachID>
+				<DISABLED>true</DISABLED>
+			</weight_Approach>
+			<weight_Approach>
+				<approachID>APPROACH_FRIEND</approachID>
+				<DISABLED>true</DISABLED>
+			</weight_Approach>
+
+			
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_ROMAN</leaderTraitID>
+				<value>60</value>
+			</weight_LeaderTrait>
+
+		</weights>
+
+
+		<responses>
+
+			<!-- 回应：确认 -->
+			<response>
+				<ID>RESPONSE_REQUEST_DESTROY_BANDIT_CAMP_OK</ID>
+				<name>TEXT.Name.Request.DestroyBanditCamp.OK</name>
+				<description>TEXT.Description.Request.DestroyBanditCamp.OK</description>
+				<dialogueID>DIALOGUE_REQUEST_DESTROY_BANDIT_CAMP_OK</dialogueID>
+			</response>
+
+			<!-- 回应：委婉拒绝 -->
+			<response>
+				<ID>RESPONSE_REQUEST_DESTROY_BANDIT_CAMP_REFUSE_WEAK</ID>
+				<name>TEXT.Name.Request.DestroyBanditCamp.Refuse.Immediate.Weak</name>
+				<description>TEXT.Description.Request.DestroyBanditCamp.Refuse.Immediate.Weak</description>
+
+				<cancelFollowUp>true</cancelFollowUp>
+				
+				<dialogueID>DIALOGUE_REQUEST_DESTROY_BANDIT_CAMP_REFUSE_IMMEDIATE_WEAK</dialogueID>
+				
+				<interactionTagIDs>
+					<interactionTagID>INTERACTIONTAG_DEFIANT</interactionTagID>
+				</interactionTagIDs>
+
+				<effects>
+					<reputation>0</reputation>
+					<influence>-1</influence>
+					<relationshipLevel>-1</relationshipLevel>
+
+					<effect_LeaderTrait>
+						<leaderTraitID>LEADERTRAIT_VINDICTIVE</leaderTraitID>
+						<influence>-1</influence>
+						<relationshipLevel>-1</relationshipLevel>
+					</effect_LeaderTrait>
+				</effects>
+			</response>
+
+			<!-- 回应：强硬拒绝 -->
+			<response>
+				<ID>RESPONSE_REQUEST_DESTROY_BANDIT_CAMP_REFUSE_STRONG</ID>
+				<name>TEXT.Name.Request.DestroyBanditCamp.Refuse.Immediate.Strong</name>
+				<description>TEXT.Description.Request.DestroyBanditCamp.Refuse.Immediate.Strong</description>
+
+				<cancelFollowUp>true</cancelFollowUp>
+
+				<dialogueID>DIALOGUE_REQUEST_DESTROY_BANDIT_CAMP_REFUSE_IMMEDIATE_STRONG</dialogueID>
+
+				<interactionTagIDs>
+					<interactionTagID>INTERACTIONTAG_DEFIANT</interactionTagID>
+					<interactionTagID>INTERACTIONTAG_HOSTILE</interactionTagID>
+				</interactionTagIDs>
+
+				<effects>
+					<reputation>2</reputation>
+					<influence>-2</influence>
+					<relationshipLevel>-2</relationshipLevel>
+
+					<effect_LeaderTrait>
+						<leaderTraitID>LEADERTRAIT_VINDICTIVE</leaderTraitID>
+						<influence>-2</influence>
+						<relationshipLevel>-2</relationshipLevel>
+					</effect_LeaderTrait>
+					<effect_LeaderTrait>
+						<leaderTraitID>LEADERTRAIT_SENSITIVE</leaderTraitID>
+						<influence>-2</influence>
+						<relationshipLevel>-2</relationshipLevel>
+					</effect_LeaderTrait>
+				</effects>
+			</response>
+
+		</responses>
+
+
+		<followUpVisitResponses>
+
+			<!-- 回应：接受 -->
+			<response>
+				<ID>RESPONSE_REQUEST_DESTROY_BANDIT_CAMP_FOLLOWUP_ACCEPT</ID>
+				<name>TEXT.Name.Request.DestroyBanditCamp.Accept</name>
+				<description>TEXT.Description.Request.DestroyBanditCamp.Accept</description>
+				
+				<requestConditionMustBeSatisfied>true</requestConditionMustBeSatisfied>
+				
+				<dialogueID>DIALOGUE_REQUEST_DESTROY_BANDIT_CAMP_ACCEPT</dialogueID>
+
+				<interactionTagIDs>
+					<interactionTagID>INTERACTIONTAG_SUBMISSIVE</interactionTagID>
+				</interactionTagIDs>
+
+<!--			<transactionItems>
+					<transactionItem>
+						<fromSender>true</fromSender>
+						<typeID>TRANSACTIONTYPE_RESOURCE</typeID>
+						<itemConfigID>RESOURCE_TREASURE</itemConfigID>
+						<quantity>10</quantity>
+					</transactionItem>
+				</transactionItems>-->
+
+				<effects>
+					<reputation>0</reputation>
+					<influence>1</influence>
+					<relationshipLevel>1</relationshipLevel>
+				</effects>
+			</response>
+
+			<!-- 回应：委婉拒绝 -->
+			<response>
+
+				<ID>RESPONSE_REQUEST_DESTROY_BANDIT_CAMP_FOLLOWUP_REFUSE_WEAK</ID>
+				<name>TEXT.Name.Request.DestroyBanditCamp.Refuse.Delayed.Weak</name>
+				<description>TEXT.Description.Request.DestroyBanditCamp.Refuse.Delayed.Weak</description>
+				
+				<dialogueID>DIALOGUE_REQUEST_DESTROY_BANDIT_CAMP_REFUSE_DELAYED_WEAK</dialogueID>
+
+				<interactionTagIDs>
+					<interactionTagID>INTERACTIONTAG_DEFIANT</interactionTagID>
+				</interactionTagIDs>
+
+				<effects>
+					<reputation>0</reputation>
+					<influence>-2</influence>
+					<relationshipLevel>-2</relationshipLevel>
+
+					<effect_LeaderTrait>
+						<leaderTraitID>LEADERTRAIT_VINDICTIVE</leaderTraitID>
+						<influence>-1</influence>
+						<relationshipLevel>-1</relationshipLevel>
+					</effect_LeaderTrait>
+				</effects>
+			</response>
+
+			<!-- 回应：强硬拒绝 -->
+			<response>
+				<ID>RESPONSE_REQUEST_DESTROY_BANDIT_CAMP_FOLLOWUP_REFUSE_STRONG</ID>
+				<name>TEXT.Name.Request.DestroyBanditCamp.Refuse.Delayed.Strong</name>
+				<description>TEXT.Description.Request.DestroyBanditCamp.Refuse.Delayed.Strong</description>
+				
+				<dialogueID>DIALOGUE_REQUEST_DESTROY_BANDIT_CAMP_REFUSE_DELAYED_STRONG</dialogueID>
+
+				<interactionTagIDs>
+					<interactionTagID>INTERACTIONTAG_DEFIANT</interactionTagID>
+					<interactionTagID>INTERACTIONTAG_HOSTILE</interactionTagID>
+				</interactionTagIDs>
+
+				<effects>
+					<reputation>1</reputation>
+					<influence>-3</influence>
+					<relationshipLevel>-3</relationshipLevel>
+
+					<effect_LeaderTrait>
+						<leaderTraitID>LEADERTRAIT_VINDICTIVE</leaderTraitID>
+						<influence>-2</influence>
+						<relationshipLevel>-2</relationshipLevel>
+					</effect_LeaderTrait>
+					<effect_LeaderTrait>
+						<leaderTraitID>LEADERTRAIT_SENSITIVE</leaderTraitID>
+						<influence>-2</influence>
+						<relationshipLevel>-2</relationshipLevel>
+					</effect_LeaderTrait>
+				</effects>
+			</response>
+
+		</followUpVisitResponses>
+
+	</interaction>
+
+
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                       进贡财宝                         -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<interaction>
+		<ID>INTERACTION_REQUEST_TRIBUTE_TREASURE</ID>
+		<name>TEXT.Name.Request.TributeTreasure</name>
+		<description>TEXT.Description.Request.TributeTreasure</description>
+		
+		
+		<dialogueID>DIALOGUE_REQUEST_TRIBUTE_TREASURE</dialogueID>
+		
+		<followUpVisitDialogueID>DIALOGUE_REQUEST_TRIBUTE_TREASURE_FOLLOWUP</followUpVisitDialogueID>
+
+		<interactionTagIDs>
+			<interactionTagID>INTERACTIONTAG_BULLYING</interactionTagID>
+		</interactionTagIDs>
+
+
+		<!-- 权重 -->
+
+		<weights>
+
+			<defaultWeight>0</defaultWeight>
+
+
+			<weight_BasicCondition>
+				<beforeGameTurn>72</beforeGameTurn>
+				<DISABLED>true</DISABLED>
+			</weight_BasicCondition>
+
+
+			<weight_Approach>
+				<approachID>APPROACH_PARTNER</approachID>
+				<DISABLED>true</DISABLED>
+			</weight_Approach>
+			<weight_Approach>
+				<approachID>APPROACH_SUPPORT</approachID>
+				<DISABLED>true</DISABLED>
+			</weight_Approach>
+			<weight_Approach>
+				<approachID>APPROACH_FRIEND</approachID>
+				<DISABLED>true</DISABLED>
+			</weight_Approach>
+
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_ROMAN</leaderTraitID>
+				<value>20</value>
+			</weight_LeaderTrait>
+
+		</weights>
+
+
+		<responses>
+
+			<!-- 回应：确认 -->
+			<response>
+				<ID>RESPONSE_REQUEST_TRIBUTE_TREASURE_OK</ID>
+				<name>TEXT.Name.Request.TributeTreasure.OK</name>
+				<description>TEXT.Description.Request.TributeTreasure.OK</description>
+				<dialogueID>DIALOGUE_REQUEST_TRIBUTE_TREASURE_OK</dialogueID>
+			</response>
+
+			<!-- 回应：委婉拒绝 -->
+			<response>
+				<ID>RESPONSE_REQUEST_TRIBUTE_TREASURE_REFUSE_WEAK</ID>
+				<name>TEXT.Name.Request.TributeTreasure.Refuse.Immediate.Weak</name>
+				<description>TEXT.Description.Request.TributeTreasure.Refuse.Immediate.Weak</description>
+
+				<cancelFollowUp>true</cancelFollowUp>
+
+				<dialogueID>DIALOGUE_REQUEST_TRIBUTE_TREASURE_REFUSE_IMMEDIATE_WEAK</dialogueID>
+
+				<interactionTagIDs>
+					<interactionTagID>INTERACTIONTAG_DEFIANT</interactionTagID>
+				</interactionTagIDs>
+
+				<effects>
+					<reputation>0</reputation>
+					<influence>-1</influence>
+					<relationshipLevel>-1</relationshipLevel>
+
+					<effect_LeaderTrait>
+						<leaderTraitID>LEADERTRAIT_VINDICTIVE</leaderTraitID>
+						<influence>-1</influence>
+						<relationshipLevel>-1</relationshipLevel>
+					</effect_LeaderTrait>
+				</effects>
+			</response>
+
+			<!-- 回应：强硬拒绝 -->
+			<response>
+				<ID>RESPONSE_REQUEST_TRIBUTE_TREASURE_REFUSE_STRONG</ID>
+				<name>TEXT.Name.Request.TributeTreasure.Refuse.Immediate.Strong</name>
+				<description>TEXT.Description.Request.TributeTreasure.Refuse.Immediate.Strong</description>
+
+				<cancelFollowUp>true</cancelFollowUp>
+
+				<dialogueID>DIALOGUE_REQUEST_TRIBUTE_TREASURE_REFUSE_IMMEDIATE_STRONG</dialogueID>
+
+				<interactionTagIDs>
+					<interactionTagID>INTERACTIONTAG_DEFIANT</interactionTagID>
+					<interactionTagID>INTERACTIONTAG_HOSTILE</interactionTagID>
+				</interactionTagIDs>
+
+				<effects>
+					<reputation>2</reputation>
+					<influence>-2</influence>
+					<relationshipLevel>-2</relationshipLevel>
+
+					<effect_LeaderTrait>
+						<leaderTraitID>LEADERTRAIT_VINDICTIVE</leaderTraitID>
+						<influence>-2</influence>
+						<relationshipLevel>-2</relationshipLevel>
+					</effect_LeaderTrait>
+					<effect_LeaderTrait>
+						<leaderTraitID>LEADERTRAIT_SENSITIVE</leaderTraitID>
+						<influence>-2</influence>
+						<relationshipLevel>-2</relationshipLevel>
+					</effect_LeaderTrait>
+				</effects>
+			</response>
+
+		</responses>
+
+
+		<followUpVisitResponses>
+
+			<!-- 回应：接受财宝 -->
+			<response>
+				<ID>RESPONSE_REQUEST_TRIBUTE_TREASURE_ACCEPT</ID>
+				<name>TEXT.Name.Request.TributeTreasure.Accept</name>
+				<description>TEXT.Description.Request.TributeTreasure.Accept</description>
+				<dialogueID>DIALOGUE_REQUEST_TRIBUTE_TREASURE_ACCEPT</dialogueID>
+
+				<interactionTagIDs>
+					<interactionTagID>INTERACTIONTAG_SUBMISSIVE</interactionTagID>
+				</interactionTagIDs>
+
+				<transactionItems>
+					<transactionItem>
+						<fromSender>true</fromSender>
+						<typeID>TRANSACTIONTYPE_RESOURCE</typeID>
+						<itemConfigID>RESOURCE_TREASURE</itemConfigID>
+						<quantity>100</quantity>
+					</transactionItem>
+				</transactionItems>
+
+				<effects>
+					<reputation>0</reputation>
+					<influence>1</influence>
+					<relationshipLevel>1</relationshipLevel>
+				</effects>
+			</response>
+
+			<!-- 回应：委婉拒绝 -->
+			<response>
+
+				<ID>RESPONSE_REQUEST_TRIBUTE_TREASURE_REFUSE_WEAK</ID>
+				<name>TEXT.Name.Request.TributeTreasure.Refuse.Delayed.Weak</name>
+				<description>TEXT.Description.Request.TributeTreasure.Refuse.Delayed.Weak</description>
+				<dialogueID>DIALOGUE_REQUEST_TRIBUTE_TREASURE_REFUSE_DELAYED_WEAK</dialogueID>
+
+				<interactionTagIDs>
+					<interactionTagID>INTERACTIONTAG_DEFIANT</interactionTagID>
+				</interactionTagIDs>
+
+				<effects>
+					<reputation>0</reputation>
+					<influence>-2</influence>
+					<relationshipLevel>-2</relationshipLevel>
+
+					<effect_LeaderTrait>
+						<leaderTraitID>LEADERTRAIT_VINDICTIVE</leaderTraitID>
+						<influence>-1</influence>
+						<relationshipLevel>-1</relationshipLevel>
+					</effect_LeaderTrait>
+				</effects>
+			</response>
+
+			<!-- 回应：强硬拒绝 -->
+			<response>
+				<ID>RESPONSE_REQUEST_TRIBUTE_TREASURE_REFUSE_STRONG</ID>
+				<name>TEXT.Name.Request.TributeTreasure.Refuse.Delayed.Strong</name>
+				<description>TEXT.Description.Request.TributeTreasure.Refuse.Delayed.Strong</description>
+				<dialogueID>DIALOGUE_REQUEST_TRIBUTE_TREASURE_REFUSE_DELAYED_STRONG</dialogueID>
+
+				<interactionTagIDs>
+					<interactionTagID>INTERACTIONTAG_DEFIANT</interactionTagID>
+					<interactionTagID>INTERACTIONTAG_HOSTILE</interactionTagID>
+				</interactionTagIDs>
+
+				<effects>
+					<reputation>1</reputation>
+					<influence>-3</influence>
+					<relationshipLevel>-3</relationshipLevel>
+
+					<effect_LeaderTrait>
+						<leaderTraitID>LEADERTRAIT_VINDICTIVE</leaderTraitID>
+						<influence>-2</influence>
+						<relationshipLevel>-2</relationshipLevel>
+					</effect_LeaderTrait>
+					<effect_LeaderTrait>
+						<leaderTraitID>LEADERTRAIT_SENSITIVE</leaderTraitID>
+						<influence>-2</influence>
+						<relationshipLevel>-2</relationshipLevel>
+					</effect_LeaderTrait>
+				</effects>
+			</response>
+
+		</followUpVisitResponses>
+
+	</interaction>
+
+
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                         进贡食物                           -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<interaction>
+		<ID>INTERACTION_REQUEST_TRIBUTE_FOOD</ID>
+		<name>TEXT.Name.Request.TributeFood</name>
+		<description>TEXT.Description.Request.TributeFood</description>
+
+		
+		<dialogueID>DIALOGUE_REQUEST_TRIBUTE_FOOD</dialogueID>
+		<followUpVisitDialogueID>DIALOGUE_REQUEST_TRIBUTE_FOOD_FOLLOWUP</followUpVisitDialogueID>
+
+		<interactionTagIDs>
+			<interactionTagID>INTERACTIONTAG_BULLYING</interactionTagID>
+		</interactionTagIDs>
+
+
+		<!-- 权重 -->
+
+		<weights>
+
+			<defaultWeight>0</defaultWeight>
+
+
+			<weight_BasicCondition>
+				<beforeGameTurn>72</beforeGameTurn>
+				<DISABLED>true</DISABLED>
+			</weight_BasicCondition>
+
+			
+			<weight_Approach>
+				<approachID>APPROACH_PARTNER</approachID>
+				<DISABLED>true</DISABLED>
+			</weight_Approach>
+			<weight_Approach>
+				<approachID>APPROACH_SUPPORT</approachID>
+				<DISABLED>true</DISABLED>
+			</weight_Approach>
+			<weight_Approach>
+				<approachID>APPROACH_FRIEND</approachID>
+				<DISABLED>true</DISABLED>
+			</weight_Approach>
+
+
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_ROMAN</leaderTraitID>
+				<value>20</value>
+			</weight_LeaderTrait>
+
+		</weights>
+
+
+		<responses>
+
+			<!-- 回应：确认 -->
+			<response>
+				<ID>RESPONSE_REQUEST_TRIBUTE_FOOD_OK</ID>
+				<name>TEXT.Name.Request.TributeFood.OK</name>
+				<description>TEXT.Description.Request.TributeFood.OK</description>
+				<dialogueID>DIALOGUE_REQUEST_TRIBUTE_FOOD_OK</dialogueID>
+			</response>
+
+			<!-- 回应：委婉拒绝 -->
+			<response>
+				<ID>RESPONSE_REQUEST_TRIBUTE_FOOD_REFUSE_WEAK</ID>
+				<name>TEXT.Name.Request.TributeFood.Refuse.Immediate.Weak</name>
+				<description>TEXT.Description.Request.TributeFood.Refuse.Immediate.Weak</description>
+
+				<cancelFollowUp>true</cancelFollowUp>
+
+				<dialogueID>DIALOGUE_REQUEST_TRIBUTE_FOOD_REFUSE_IMMEDIATE_WEAK</dialogueID>
+
+				<interactionTagIDs>
+					<interactionTagID>INTERACTIONTAG_DEFIANT</interactionTagID>
+				</interactionTagIDs>
+
+				<effects>
+					<reputation>0</reputation>
+					<influence>-1</influence>
+					<relationshipLevel>-1</relationshipLevel>
+
+					<effect_LeaderTrait>
+						<leaderTraitID>LEADERTRAIT_VINDICTIVE</leaderTraitID>
+						<influence>-1</influence>
+						<relationshipLevel>-1</relationshipLevel>
+					</effect_LeaderTrait>
+				</effects>
+			</response>
+
+			<!-- 回应：强硬拒绝 -->
+			<response>
+				<ID>RESPONSE_REQUEST_TRIBUTE_FOOD_REFUSE_STRONG</ID>
+				<name>TEXT.Name.Request.TributeFood.Refuse.Immediate.Strong</name>
+				<description>TEXT.Description.Request.TributeFood.Refuse.Immediate.Strong</description>
+
+				<cancelFollowUp>true</cancelFollowUp>
+
+				<dialogueID>DIALOGUE_REQUEST_TRIBUTE_FOOD_REFUSE_IMMEDIATE_STRONG</dialogueID>
+
+				<interactionTagIDs>
+					<interactionTagID>INTERACTIONTAG_DEFIANT</interactionTagID>
+					<interactionTagID>INTERACTIONTAG_HOSTILE</interactionTagID>
+				</interactionTagIDs>
+
+				<effects>
+					<reputation>2</reputation>
+					<influence>-2</influence>
+					<relationshipLevel>-2</relationshipLevel>
+
+					<effect_LeaderTrait>
+						<leaderTraitID>LEADERTRAIT_VINDICTIVE</leaderTraitID>
+						<influence>-2</influence>
+						<relationshipLevel>-2</relationshipLevel>
+					</effect_LeaderTrait>
+					<effect_LeaderTrait>
+						<leaderTraitID>LEADERTRAIT_SENSITIVE</leaderTraitID>
+						<influence>-2</influence>
+						<relationshipLevel>-2</relationshipLevel>
+					</effect_LeaderTrait>
+				</effects>
+			</response>
+
+		</responses>
+
+
+		<followUpVisitResponses>
+
+			<!-- 回应：接受 -->
+			<response>
+				<ID>RESPONSE_REQUEST_TRIBUTE_FOOD_ACCEPT</ID>
+				<name>TEXT.Name.Request.TributeFood.Accept</name>
+				<description>TEXT.Description.Request.TributeFood.Accept</description>
+				<dialogueID>DIALOGUE_REQUEST_TRIBUTE_FOOD_ACCEPT</dialogueID>
+
+				<interactionTagIDs>
+					<interactionTagID>INTERACTIONTAG_SUBMISSIVE</interactionTagID>
+				</interactionTagIDs>
+
+				<transactionItems>
+					<transactionItem>
+						<fromSender>true</fromSender>
+						<typeID>TRANSACTIONTYPE_RESOURCE</typeID>
+						<itemConfigID>RESOURCE_FOOD</itemConfigID>
+						<quantity>20</quantity>
+					</transactionItem>
+				</transactionItems>
+
+				<effects>
+					<reputation>0</reputation>
+					<influence>1</influence>
+					<relationshipLevel>1</relationshipLevel>
+				</effects>
+			</response>
+
+			<!-- 回应：委婉拒绝 -->
+			<response>
+
+				<ID>RESPONSE_REQUEST_TRIBUTE_FOOD_REFUSE_WEAK</ID>
+				<name>TEXT.Name.Request.TributeFood.Refuse.Delayed.Weak</name>
+				<description>TEXT.Description.Request.TributeFood.Refuse.Delayed.Weak</description>
+				<dialogueID>DIALOGUE_REQUEST_TRIBUTE_FOOD_REFUSE_DELAYED_WEAK</dialogueID>
+
+				<interactionTagIDs>
+					<interactionTagID>INTERACTIONTAG_DEFIANT</interactionTagID>
+				</interactionTagIDs>
+
+				<effects>
+					<reputation>0</reputation>
+					<influence>-2</influence>
+					<relationshipLevel>-2</relationshipLevel>
+
+					<effect_LeaderTrait>
+						<leaderTraitID>LEADERTRAIT_VINDICTIVE</leaderTraitID>
+						<influence>-1</influence>
+						<relationshipLevel>-1</relationshipLevel>
+					</effect_LeaderTrait>
+				</effects>
+			</response>
+
+			<!-- 回应：强硬拒绝 -->
+			<response>
+				<ID>RESPONSE_REQUEST_TRIBUTE_FOOD_REFUSE_STRONG</ID>
+				<name>TEXT.Name.Request.TributeFood.Refuse.Delayed.Strong</name>
+				<description>TEXT.Description.Request.TributeFood.Refuse.Delayed.Strong</description>
+				<dialogueID>DIALOGUE_REQUEST_TRIBUTE_FOOD_REFUSE_DELAYED_STRONG</dialogueID>
+
+				<interactionTagIDs>
+					<interactionTagID>INTERACTIONTAG_DEFIANT</interactionTagID>
+					<interactionTagID>INTERACTIONTAG_HOSTILE</interactionTagID>
+				</interactionTagIDs>
+
+				<effects>
+					<reputation>1</reputation>
+					<influence>-3</influence>
+					<relationshipLevel>-3</relationshipLevel>
+
+					<effect_LeaderTrait>
+						<leaderTraitID>LEADERTRAIT_VINDICTIVE</leaderTraitID>
+						<influence>-2</influence>
+						<relationshipLevel>-2</relationshipLevel>
+					</effect_LeaderTrait>
+					<effect_LeaderTrait>
+						<leaderTraitID>LEADERTRAIT_SENSITIVE</leaderTraitID>
+						<influence>-2</influence>
+						<relationshipLevel>-2</relationshipLevel>
+					</effect_LeaderTrait>
+				</effects>
+			</response>
+
+		</followUpVisitResponses>
+
+	</interaction>
+
+
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                    越界警告                      -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<interaction>
+		<ID>INTERACTION_BORDERINTRUSIONWARNING</ID>
+		<name>TEXT.Name.Interaction.BorderIntrusionWarning</name>
+		<description>TEXT.Description.Interaction.BorderIntrusionWarning</description>
+
+		<dialogueID>DIALOGUE_INTERACTION_BORDERINTRUSIONWARNING</dialogueID>
+
+		<isIntrusionWarning>true</isIntrusionWarning>
+
+		<interactionTagIDs>
+			<interactionTagID>INTERACTIONTAG_HOSTILE</interactionTagID>
+		</interactionTagIDs>
+
+		<effects>
+			<relationshipLevel>-4</relationshipLevel>
+		</effects>
+
+		<weights>
+			<defaultWeight>0</defaultWeight>
+		</weights>
+
+	</interaction>
+
+
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                     距离严重过近警告                        -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<interaction>
+		<ID>INTERACTION_WAYTOOCLOSEWARNING</ID>
+		<name>TEXT.Name.Interaction.TooCloseWarning</name>
+		<description>TEXT.Description.Interaction.TooCloseWarning</description>
+
+		<dialogueID>DIALOGUE_INTERACTION_TOOCLOSEWARNING</dialogueID>
+
+		<isWayTooCloseWarning>true</isWayTooCloseWarning>
+
+		<interactionTagIDs>
+			<interactionTagID>INTERACTIONTAG_HOSTILE</interactionTagID>
+		</interactionTagIDs>
+
+		<weights>
+			<defaultWeight>0</defaultWeight>
+		</weights>
+
+
+		<responses>
+
+			<!-- 回应：接受 -->
+			<response>
+				<ID>RESPONSE_INTERACTION_TOOCLOSEWARNING_ACCEPT</ID>
+				<name>TEXT.Name.Interaction.TooCloseWarning.Accept</name>
+				<description>TEXT.Description.Interaction.Demand.TributeTreasure.Accept</description>
+
+				<dialogueID>DIALOGUE_INTERACTION_TOOCLOSEWARNING_ACCEPT</dialogueID>
+
+				<interactionTagIDs>
+					<interactionTagID>INTERACTIONTAG_SUBMISSIVE</interactionTagID>
+				</interactionTagIDs>
+
+				<effects>
+					<reputation>-1</reputation>
+					<influence>1</influence>
+					<relationshipLevel>1</relationshipLevel>
+				</effects>
+			</response>
+
+			<!-- 回应：委婉拒绝 -->
+			<response>
+
+				<ID>RESPONSE_INTERACTION_TOOCLOSEWARNING_REFUSEWEAK</ID>
+				<name>TEXT.Name.Interaction.TooCloseWarning.RefuseWeak</name>
+				<description>TEXT.Description.Interaction.TooCloseWarning.RefuseWeak</description>
+
+				<dialogueID>DIALOGUE_INTERACTION_TOOCLOSEWARNING_REFUSEWEAK</dialogueID>
+
+				<interactionTagIDs>
+					<interactionTagID>INTERACTIONTAG_DEFIANT</interactionTagID>
+				</interactionTagIDs>
+
+				<effects>
+					<reputation>1</reputation>
+					<influence>-1</influence>
+					<relationshipLevel>-1</relationshipLevel>
+
+					<effect_LeaderTrait>
+						<leaderTraitID>LEADERTRAIT_VINDICTIVE</leaderTraitID>
+						<influence>-1</influence>
+						<relationshipLevel>-1</relationshipLevel>
+					</effect_LeaderTrait>
+				</effects>
+			</response>
+
+			<!-- 回应：强硬拒绝 -->
+			<response>
+				<ID>RESPONSE_INTERACTION_TOOCLOSEWARNING_REFUSESTRONG</ID>
+				<name>TEXT.Name.Interaction.TooCloseWarning.RefuseStrong</name>
+				<description>TEXT.Description.Interaction.TooCloseWarning.RefuseStrong</description>
+
+				<dialogueID>DIALOGUE_INTERACTION_TOOCLOSEWARNING_REFUSESTRONG</dialogueID>
+
+				<interactionTagIDs>
+					<interactionTagID>INTERACTIONTAG_DEFIANT</interactionTagID>
+					<interactionTagID>INTERACTIONTAG_HOSTILE</interactionTagID>
+				</interactionTagIDs>
+
+				<effects>
+					<reputation>2</reputation>
+					<influence>-4</influence>
+					<relationshipLevel>-4</relationshipLevel>
+
+					<effect_LeaderTrait>
+						<leaderTraitID>LEADERTRAIT_VINDICTIVE</leaderTraitID>
+						<influence>-2</influence>
+						<relationshipLevel>-2</relationshipLevel>
+					</effect_LeaderTrait>
+					<effect_LeaderTrait>
+						<leaderTraitID>LEADERTRAIT_SENSITIVE</leaderTraitID>
+						<influence>-3</influence>
+						<relationshipLevel>-3</relationshipLevel>
+					</effect_LeaderTrait>
+				</effects>
+			</response>
+
+		</responses>
+
+	</interaction>
+
+
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                    违背保持距离的承诺                      -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<interaction>
+		<ID>INTERACTION_STAYAWAYPROMISEBROKEN</ID>
+		<name>TEXT.Name.Interaction.StayAwayPromiseBroken</name>
+		<description>TEXT.Description.Interaction.StayAwayPromiseBroken</description>
+
+		<dialogueID>DIALOGUE_INTERACTION_STAYAWAYPROMISEBROKEN</dialogueID>
+
+		<isStayAwayPromiseBroken>true</isStayAwayPromiseBroken>
+
+		<interactionTagIDs>
+			<interactionTagID>INTERACTIONTAG_HOSTILE</interactionTagID>
+		</interactionTagIDs>
+
+		<effects>
+			<relationshipLevel>-3</relationshipLevel>
+		</effects>
+
+		<weights>
+			<defaultWeight>0</defaultWeight>
+		</weights>
+
+	</interaction>
+
+	
+
+	
+
+</interactions>
+
+
+
+
+
+<!--
+
+
+****************************************************************************************************************
+*****************************************                            *******************************************
+*****************************************       设计笔记
+
+另请参阅 DiploApproaches.xml 中的设计笔记。
+
+总体原则
+只有外交策略与领袖特性这两种权重条件应直接影响互动。其他局势因素统一在选择外交策略时考虑。
+
+随机性
+互动本身一般应该几乎没有随机性。应当让策略的选择难以预测，而不是让选定策略下的行为难以预测。
+
+设计回应权重
+回应的权重主要由策略、特性与随机性决定。单项互动太细，我希望这里有些变化。关系等级、相对实力等已在选择策略时计入。还应让人容易理解领袖为什么这样回应，因为与其他外交选项相比，回应更受当下情况左右，也更难预测。
+
+检查互动的回合怎样掷骰？
+如果最高选项的权重至少为20%，先按照该权重进行一次随机判定。若成功，再从所有超过20%的选项中随机选出一个。举例说，一位大约每24回合检查一次的领袖，如果要求或请求疏远另一位领袖的概率为25%，那他就会相当可靠地采取这一行动，这正是我想要的感觉。每局发生的时机应有所不同，但仍可预期。我不希望外交像随机冒险游戏那样充满不对称与偶然性；可预期本身就是目标。
+
+互动标签
+我希望标签尽可能少，也尽量减少彼此重叠，以节省接入其他系统所需的精力和代码。“无礼”和“不愉快”似乎有些重复，先保留观察，再作决定。一次互动如果兼具“敌对”“反抗”和“无礼”，会比只有“敌对”更糟，但不是三倍之糟。
+
+实现指引
+区段按以下顺序排列：
+1）dialogueID（对话标识）、interactionTagIDs（互动标签标识）、transactionItems（交易项目），三项都属于 InteractionConfig。
+2）isInvalidFromHuman（不能由玩家发起）、isInvalidAgainstHuman（不能以玩家为对象）。
+3）effects（效果）、weights（权重），两项都属于 外交选项配置。
+4）responses（回应），属于 InteractionConfig。
+
+互动标签说明
+敌对：侮辱、索求或公然敌视。不愉快：谈不上恶劣，但冷淡、无助于对方。中立：没有实质内容。愉快：热情，但不会刻意迁就。慷慨：友好到愿意牺牲自身利益。
+恫吓：强提要求。屈从：向恫吓让步。反抗：挺身抵制恫吓。
+背叛：用武力或言语攻击朋友。
+无礼（待定）：向对方索取东西。
+摇摆不定（待定）：……
+
+互动清单
+宣战、谴责、称赞、赠送食物、赠送财宝。
+要求对方宣战、谴责或称赞；要求进贡食物、进贡财宝或改宗。
+请求结盟、宣战、谴责、称赞、赠送食物、赠送财宝或改宗。
+			
+			
+-->
+
+
+
+
+
+
+
+
+

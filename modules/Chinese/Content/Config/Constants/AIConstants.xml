@@ -1,0 +1,9 @@
+<constants>
+
+  <!-- 宗教 -->
+	<sharedReligionRelations>3</sharedReligionRelations>
+	<differentReligionRelations>-3</differentReligionRelations>
+	<abandonedReligionRelations>-2</abandonedReligionRelations>
+	<abandonedReligionMemory>24</abandonedReligionMemory>
+
+</constants>

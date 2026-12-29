@@ -1,0 +1,105 @@
+<animations>
+  
+  <frameWidth>248</frameWidth>
+  <frameHeight>180</frameHeight>
+  
+	
+	
+  <!-- 待机 -->
+  <animation name="idle">
+    <texturePath framesPerRow="4" randomStartFrame="true">Images/Units/Farmer/Idle</texturePath>
+    <frames>0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23</frames>
+    <frameDelays>84,84,84,84,84,84,84,84,84,84,84,84,84,84,84,84,84,84,84,84,84,84,84,84</frameDelays>
+  </animation>
+  
+	
+	
+  <!-- 向北行走 -->
+  <animation name="walkNorth">
+    <texturePath framesPerRow="4" randomStartFrame="true">Images/Units/Farmer/Walk_N</texturePath>
+    <frames>1,2,3,4,5,6,7,8</frames>
+    <frameDelays>84,84,84,84,84,84,84,84</frameDelays>
+  </animation>
+  
+  <!-- 向东北行走 -->
+  <animation name="walkNortheast">
+    <texturePath framesPerRow="4" randomStartFrame="true">Images/Units/Farmer/Walk_NW</texturePath>
+    <frames>1H,2H,3H,4H,5H,6H,7H,8H</frames>
+    <frameDelays>84,84,84,84,84,84,84,84</frameDelays>
+  </animation>
+  
+  <!-- 向东南行走 -->
+  <animation name="walkSoutheast">
+    <texturePath framesPerRow="4" randomStartFrame="true">Images/Units/Farmer/Walk_SE</texturePath>
+    <frames>1,2,3,4,5,6,7,8</frames>
+    <frameDelays>84,84,84,84,84,84,84,84</frameDelays>
+  </animation>
+  
+  <!-- 向南行走 -->
+  <animation name="walkSouth">
+    <texturePath framesPerRow="4" randomStartFrame="true">Images/Units/Farmer/Walk_S</texturePath>
+    <frames>1,2,3,4,5,6,7,8</frames>
+    <frameDelays>84,84,84,84,84,84,84,84</frameDelays>
+  </animation>
+  
+  <!-- 向西南行走 -->
+  <animation name="walkSouthwest">
+    <texturePath framesPerRow="4" randomStartFrame="true">Images/Units/Farmer/Walk_SE</texturePath>
+    <frames>1H,2H,3H,4H,5H,6H,7H,8H</frames>
+    <frameDelays>84,84,84,84,84,84,84,84</frameDelays>
+  </animation>
+  
+  <!-- 向西北行走 -->
+  <animation name="walkNorthwest">
+    <texturePath framesPerRow="4" randomStartFrame="true">Images/Units/Farmer/Walk_NW</texturePath>
+    <frames>1,2,3,4,5,6,7,8</frames>
+    <frameDelays>84,84,84,84,84,84,84,84</frameDelays>
+  </animation>
+
+
+
+  <!-- 建造：开始 -->
+  <animation name="buildStart">
+    <texturePath framesPerRow="4">Images/Units/Farmer/Build</texturePath>
+    <frames>3,4,5,6,7,8,9,10,11</frames>
+    <frameDelays>105,105,105,105,105,105,105,105,105</frameDelays>
+  </animation>
+
+  <!-- 建造：循环 -->
+  <animation name="buildLoop">
+    <texturePath framesPerRow="4">Images/Units/Farmer/Build</texturePath>
+    <frames>12,13,14,15,16</frames><!--,17,18,19,20,21-->
+    <frameDelays>105,105,105,105,105</frameDelays><!--,105,105,105,105,105-->
+  </animation>
+
+  <!-- 建造：结束 -->
+  <animation name="buildEnd">
+    <texturePath framesPerRow="4">Images/Units/Farmer/Build</texturePath>
+    <frames>22,23,24,25,26,27,28</frames>
+    <frameDelays>105,105,105,105,105,105,105</frameDelays>
+  </animation>
+
+
+
+	<!-- 勘测动画：开始 
+	<animation name="surveyStart">
+		<texturePath framesPerRow="4">Images/Units/Farmer/Build</texturePath>
+		<frames>3,4,5,6,7,8,9,10,11</frames>
+		<frameDelays>105,105,105,105,105,105,105,105,105</frameDelays>
+	</animation>-->
+
+	<!-- 勘测动画：循环 
+	<animation name="surveyLoop">
+		<texturePath framesPerRow="4">Images/Units/Farmer/Build</texturePath>
+		<frames>12,13,14,15,16,17,18,19,20,21</frames>
+		<frameDelays>105,105,105,105,105,105,105,105,105,105</frameDelays>
+	</animation>-->
+
+	<!-- 勘测动画：结束 
+	<animation name="surveyEnd">
+		<texturePath framesPerRow="4">Images/Units/Farmer/Build</texturePath>
+		<frames>22,23,24,25,26,27,28</frames>
+		<frameDelays>105,105,105,105,105,105,105</frameDelays>
+	</animation>-->
+
+</animations>

@@ -1,0 +1,648 @@
+
+<firstMeetings>
+
+	
+	
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                             要求                               -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<firstMeeting>
+		<ID>FIRSTMEETING_DEMAND</ID>
+		<name>TEXT.Name.FirstMeeting.Demand</name>
+		<description>TEXT.Description.FirstMeeting.Demand</description>
+		
+		<dialogueID>DIALOGUE_FIRSTMEETING_DEMAND</dialogueID>
+				
+		<interactionTagIDs>
+			<interactionTagID>INTERACTIONTAG_BULLYING</interactionTagID>
+		</interactionTagIDs>
+
+		
+		<weights>
+						
+			<defaultWeight>0</defaultWeight>
+			
+						
+			<!-- 提高电脑领袖在前24回合只打招呼的概率  
+			
+			<weight_BasicCondition>
+				<maxGameTurn>24</maxGameTurn>
+				<mod>50</mod>
+			</weight_BasicCondition>-->
+
+<!--		
+			<weight_Approach>
+				<approachID>APPROACH_ENEMY</approachID>
+				<withinTurns>200</withinTurns>  - 初次会面时不会用到这个条件，此处保留它以供测试。 -
+				<value>50</value>
+			</weight_Approach>
+-->
+			<weight_Approach>
+				<approachID>APPROACH_ADVERSARY</approachID>
+				<value>30</value>
+<!--			<possibleRandValues>
+					<value>0</value>
+					<value>10</value>
+					<value>10</value>
+				</possibleRandValues>-->
+			</weight_Approach>
+
+			<weight_Approach>
+				<approachID>APPROACH_BULLY_ACTIVE</approachID>
+				<value>40</value>
+			</weight_Approach>
+			
+<!--			
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_BELLIGERENT</leaderTraitID>
+				<value>20</value>
+			</weight_LeaderTrait>
+			
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_HAUGHTY</leaderTraitID>
+				<value>20</value>
+			</weight_LeaderTrait>
+-->
+			
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_CAUTIOUS</leaderTraitID>
+				<DISABLED>true</DISABLED>
+			</weight_LeaderTrait>
+			
+			
+			<weight_WorldEvent>
+				<worldEventID>ReligionSwitch</worldEventID>
+				<withinTurns>10</withinTurns>
+				<mod>100</mod>
+			</weight_WorldEvent>
+			
+			
+			<weight_RelativeStrength>
+				<relativeStrengthID>STRENGTH_VERYSTRONG</relativeStrengthID>
+				<mod>100</mod>
+			</weight_RelativeStrength>
+			
+			<weight_RelativeStrength>
+				<relativeStrengthID>STRENGTH_STRONG</relativeStrengthID>
+				<mod>50</mod>
+			</weight_RelativeStrength>
+			
+			<weight_RelativeStrength>
+				<relativeStrengthID>STRENGTH_WEAK</relativeStrengthID>
+				<mod>-666</mod>
+			</weight_RelativeStrength>
+		
+			
+			<weight_Proximity>
+				<proximityID>PROXIMITY_ADJACENT</proximityID>
+				<mod>50</mod>
+			</weight_Proximity>
+			
+			<weight_Proximity>
+				<proximityID>PROXIMITY_CLOSE</proximityID>
+				<mod>0</mod>
+			</weight_Proximity>
+			
+			<weight_Proximity>
+				<proximityID>PROXIMITY_DISTANT</proximityID>
+				<mod>-50</mod>
+			</weight_Proximity>
+			
+			<weight_Proximity>
+				<proximityID>PROXIMITY_VERYDISTANT</proximityID>
+				<mod>-666</mod>
+			</weight_Proximity>
+			
+			
+		</weights>
+		
+		
+		<responses>
+			
+			<!-- 回应：接受财宝 -->
+			<response>
+				<ID>RESPONSE_FIRSTMEETING_DEMAND_ACCEPT_TREASURE</ID>
+				<name>TEXT.Name.FirstMeeting.Demand.Accept.Treasure</name>
+				<description>TEXT.Description.FirstMeeting.Demand.Accept.Treasure</description>
+
+				<dialogueID>DIALOGUE_FIRSTMEETING_DEMAND_ACCEPT</dialogueID>
+
+				<interactionTagIDs>
+					<interactionTagID>INTERACTIONTAG_SUBMISSIVE</interactionTagID>
+				</interactionTagIDs>
+
+				<transactionItems>
+					<transactionItem>
+						<fromSender>true</fromSender>
+						<typeID>TRANSACTIONTYPE_RESOURCE</typeID>
+						<itemConfigID>RESOURCE_TREASURE</itemConfigID>
+						<quantity>10</quantity>
+					</transactionItem>
+				</transactionItems>
+
+				<effects>
+					<reputation>-1</reputation>
+					<influence>1</influence>
+					<relationshipLevel>1</relationshipLevel>
+				</effects>
+			</response>
+			
+			<!-- 回应：接受食物 -->
+			<response>
+				<ID>RESPONSE_FIRSTMEETING_DEMAND_ACCEPT_FOOD</ID>
+				<name>TEXT.Name.FirstMeeting.Demand.Accept.Food</name>
+				<description>TEXT.Description.FirstMeeting.Demand.Accept.Food</description>
+
+				<dialogueID>DIALOGUE_FIRSTMEETING_DEMAND_ACCEPT</dialogueID>
+
+				<interactionTagIDs>
+					<interactionTagID>INTERACTIONTAG_SUBMISSIVE</interactionTagID>
+				</interactionTagIDs>
+
+				<transactionItems>
+					<transactionItem>
+						<fromSender>true</fromSender>
+						<typeID>TRANSACTIONTYPE_RESOURCE</typeID>
+						<itemConfigID>RESOURCE_FOOD</itemConfigID>
+						<quantity>5</quantity>
+					</transactionItem>
+				</transactionItems>
+
+				<effects>
+					<reputation>-1</reputation>
+					<influence>1</influence>
+					<relationshipLevel>1</relationshipLevel>
+				</effects>
+			</response>
+		
+			<!-- 回应：委婉拒绝 -->
+			<response>
+				
+				<ID>RESPONSE_FIRSTMEETING_DEMAND_REFUSE_WEAK</ID>
+				<name>TEXT.Name.FirstMeeting.Demand.Refuse.Weak</name>
+				<description>TEXT.Description.FirstMeeting.Demand.Refuse.Weak</description>
+
+				<dialogueID>DIALOGUE_FIRSTMEETING_DEMAND_REFUSE_WEAK</dialogueID>
+
+				<interactionTagIDs>
+					<interactionTagID>INTERACTIONTAG_DEFIANT</interactionTagID>
+				</interactionTagIDs>
+
+				<effects>
+					<reputation>1</reputation>
+					<influence>-2</influence>
+					<relationshipLevel>-2</relationshipLevel>
+
+					<effect_LeaderTrait>
+						<leaderTraitID>LEADERTRAIT_VINDICTIVE</leaderTraitID>
+						<influence>-1</influence>
+						<relationshipLevel>-1</relationshipLevel>
+					</effect_LeaderTrait>
+				</effects>
+			</response>
+			
+			<!-- 回应：强硬拒绝 -->
+			<response>
+				<ID>RESPONSE_FIRSTMEETING_DEMAND_REFUSE_STRONG</ID>
+				<name>TEXT.Name.FirstMeeting.Demand.Refuse.Strong</name>
+				<description>TEXT.Description.FirstMeeting.Demand.Refuse.Strong</description>
+
+				<dialogueID>DIALOGUE_FIRSTMEETING_DEMAND_REFUSE_STRONG</dialogueID>
+
+				<interactionTagIDs>
+					<interactionTagID>INTERACTIONTAG_DEFIANT</interactionTagID>
+					<interactionTagID>INTERACTIONTAG_HOSTILE</interactionTagID>
+				</interactionTagIDs>
+
+				<effects>
+					<reputation>2</reputation>
+					<influence>-4</influence>
+					<relationshipLevel>-4</relationshipLevel>
+				
+					<effect_LeaderTrait>
+						<leaderTraitID>LEADERTRAIT_VINDICTIVE</leaderTraitID>
+						<influence>-2</influence>
+						<relationshipLevel>-2</relationshipLevel>
+					</effect_LeaderTrait>
+					<effect_LeaderTrait>
+						<leaderTraitID>LEADERTRAIT_SENSITIVE</leaderTraitID>
+						<influence>-3</influence>
+						<relationshipLevel>-3</relationshipLevel>
+					</effect_LeaderTrait>
+				</effects>
+			</response>
+
+		</responses>
+	
+	</firstMeeting>
+
+
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                        友好问候                         -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<firstMeeting>
+		<ID>FIRSTMEETING_FRIENDLYGREETING</ID>
+		<name>TEXT.Name.FirstMeeting.FriendlyGreeting</name>
+		<description>TEXT.Description.FirstMeeting.FriendlyGreeting</description>
+
+		<dialogueID>DIALOGUE_FIRSTMEETING_FRIENDLYGREETING</dialogueID>
+		
+		<interactionTagIDs>
+			<interactionTagID>INTERACTIONTAG_NEUTRAL</interactionTagID>
+		</interactionTagIDs>
+		
+		
+		<weights>
+			
+			<defaultWeight>20</defaultWeight>
+			
+		</weights>
+		
+		
+		<responses>
+
+			<!-- 回应：回礼问候 -->
+			<response>
+				<ID>RESPONSE_FIRSTMEETING_FRIENDLYGREETING_RETURNGREETING</ID>
+				<name>TEXT.Name.FirstMeeting.FriendlyGreeting.ReturnGreeting</name>
+				<description>TEXT.Description.FirstMeeting.FriendlyGreeting.ReturnGreeting</description>
+
+				<dialogueID>DIALOGUE_FIRSTMEETING_FRIENDLYGREETING_RETURNGREETING</dialogueID>
+
+				<interactionTagIDs>
+					<interactionTagID>INTERACTIONTAG_NEUTRAL</interactionTagID>
+				</interactionTagIDs>
+
+				<effects>
+					<reputation>0</reputation>
+					<influence>0</influence>
+					<relationshipLevel>0</relationshipLevel>
+				</effects>
+
+			</response>
+
+			<!-- 回应：赠送财宝 -->
+			<response>
+				<ID>RESPONSE_FIRSTMEETING_FRIENDLYGREETING_GIVEGIFT_TREASURE</ID>
+				<name>TEXT.Name.FirstMeeting.FriendlyGreeting.GiveGift.Treasure</name>
+				<description>TEXT.Description.FirstMeeting.FriendlyGreeting.GiveGift.Treasure</description>
+
+				<dialogueID>DIALOGUE_FIRSTMEETING_FRIENDLYGREETING_GIVEGIFT</dialogueID>
+
+				<interactionTagIDs>
+					<interactionTagID>INTERACTIONTAG_GENEROUS</interactionTagID>
+				</interactionTagIDs>
+
+				<transactionItems>
+					<transactionItem>
+						<fromSender>true</fromSender>
+						<typeID>TRANSACTIONTYPE_RESOURCE</typeID>
+						<itemConfigID>RESOURCE_TREASURE</itemConfigID>
+						<quantity>50</quantity>
+					</transactionItem>
+				</transactionItems>
+
+				<effects>
+					<reputation>0</reputation>
+					<influence>1</influence>
+					<relationshipLevel>1</relationshipLevel>
+
+					<effect_LeaderTrait>
+						<leaderTraitID>LEADERTRAIT_SENSITIVE</leaderTraitID>
+						<influence>1</influence>
+						<relationshipLevel>1</relationshipLevel>
+					</effect_LeaderTrait>
+				</effects>
+			</response>
+
+			<!-- 回应：赠送食物 -->
+			<response>
+				<ID>RESPONSE_FIRSTMEETING_FRIENDLYGREETING_GIVEGIFT_FOOD</ID>
+				<name>TEXT.Name.FirstMeeting.FriendlyGreeting.GiveGift.Food</name>
+				<description>TEXT.Description.FirstMeeting.FriendlyGreeting.GiveGift.Food</description>
+
+				<dialogueID>DIALOGUE_FIRSTMEETING_FRIENDLYGREETING_GIVEGIFT</dialogueID>
+
+				<interactionTagIDs>
+					<interactionTagID>INTERACTIONTAG_GENEROUS</interactionTagID>
+				</interactionTagIDs>
+
+				<transactionItems>
+					<transactionItem>
+						<fromSender>true</fromSender>
+						<typeID>TRANSACTIONTYPE_RESOURCE</typeID>
+						<itemConfigID>RESOURCE_FOOD</itemConfigID>
+						<quantity>10</quantity>
+					</transactionItem>
+				</transactionItems>
+
+				<effects>
+					<reputation>0</reputation>
+					<influence>1</influence>
+					<relationshipLevel>1</relationshipLevel>
+
+					<effect_LeaderTrait>
+						<leaderTraitID>LEADERTRAIT_SENSITIVE</leaderTraitID>
+						<influence>1</influence>
+						<relationshipLevel>1</relationshipLevel>
+					</effect_LeaderTrait>
+				</effects>
+			</response>
+			
+		</responses>
+		
+	</firstMeeting>
+
+
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                           赠送礼物                             -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<firstMeeting>
+		<ID>FIRSTMEETING_OFFERGIFT</ID>
+		<name>TEXT.Name.FirstMeeting.OfferGift</name>
+		<description>TEXT.Description.FirstMeeting.OfferGift</description>
+
+		<dialogueID>DIALOGUE_FIRSTMEETING_OFFERGIFT</dialogueID>
+		
+		<interactionTagIDs>
+			<interactionTagID>INTERACTIONTAG_GENEROUS</interactionTagID>
+		</interactionTagIDs>
+
+		
+		<weights>
+						
+			<defaultWeight>0</defaultWeight>
+			
+						
+			<weight_Approach>
+				<approachID>APPROACH_DECEIVE</approachID>
+				<value>50</value>
+			</weight_Approach>
+
+			<weight_Approach>
+				<approachID>APPROACH_APPEASE</approachID>
+				<value>50</value>
+			</weight_Approach>
+
+			<weight_Approach>
+				<approachID>APPROACH_PARTNER</approachID>
+				<value>20</value>
+			</weight_Approach>
+
+			<weight_Approach>
+				<approachID>APPROACH_SUPPORT</approachID>
+				<value>50</value>
+			</weight_Approach>
+
+			<weight_Approach>
+				<approachID>APPROACH_FRIEND</approachID>
+				<value>50</value>
+			</weight_Approach>
+
+<!--			
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_ERRATIC</leaderTraitID>
+				<value>10</value>
+			</weight_LeaderTrait>
+			
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_HELPFUL</leaderTraitID>
+				<value>20</value>
+			</weight_LeaderTrait>
+			
+			
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_AGREEABLE</leaderTraitID>
+				<mod>25</mod>
+			</weight_LeaderTrait>
+-->
+			
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_CRUEL</leaderTraitID>
+				<DISABLED>true</DISABLED>
+			</weight_LeaderTrait>
+			
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_CYNICAL</leaderTraitID>
+				<DISABLED>true</DISABLED>
+			</weight_LeaderTrait>
+			
+			<weight_LeaderTrait>
+				<leaderTraitID>LEADERTRAIT_SUSPICIOUS</leaderTraitID>
+				<DISABLED>true</DISABLED>
+			</weight_LeaderTrait>
+						
+		</weights>
+
+		
+		<responses>
+
+			<!-- 回应：接受礼物 -->
+			<response>
+				<ID>RESPONSE_FIRSTMEETING_OFFERGIFT_ACCEPT</ID>
+				<name>TEXT.Name.FirstMeeting.OfferGift.Accept</name>
+				<description>TEXT.Description.FirstMeeting.OfferGift.Accept</description>
+
+				<dialogueID>DIALOGUE_FIRSTMEETING_OFFERGIFT_ACCEPT</dialogueID>
+
+				<interactionTagIDs>
+					<interactionTagID>INTERACTIONTAG_RUDE</interactionTagID>
+				</interactionTagIDs>
+
+				<transactionItems>
+					<transactionItem>
+						<fromSender>false</fromSender>
+						<typeID>TRANSACTIONTYPE_RESOURCE</typeID>
+						<itemConfigID>RESOURCE_TREASURE</itemConfigID>
+						<quantity>10</quantity>
+					</transactionItem>
+				</transactionItems>
+
+				<effects>
+					<reputation>0</reputation>
+					<influence>-1</influence>
+					<relationshipLevel>-1</relationshipLevel>
+
+					<effect_LeaderTrait>
+						<leaderTraitID>LEADERTRAIT_SENSITIVE</leaderTraitID>
+						<influence>-1</influence>
+						<relationshipLevel>-1</relationshipLevel>
+					</effect_LeaderTrait>
+				</effects>
+			</response>
+
+			<!-- 回应：回赠财宝 -->
+			<response>
+				<ID>RESPONSE_FIRSTMEETING_OFFERGIFT_RECIPROCATE_TREASURE</ID>
+				<name>TEXT.Name.FirstMeeting.OfferGift.Reciprocate.Treasure</name>
+				<description>TEXT.Description.FirstMeeting.OfferGift.Reciprocate.Treasure</description>
+
+				<dialogueID>DIALOGUE_FIRSTMEETING_OFFERGIFT_RECIPROCATE</dialogueID>
+
+				<interactionTagIDs>
+					<interactionTagID>INTERACTIONTAG_GENEROUS</interactionTagID>
+				</interactionTagIDs>
+
+				<transactionItems>
+					<transactionItem>
+						<fromSender>false</fromSender>
+						<typeID>TRANSACTIONTYPE_RESOURCE</typeID>
+						<itemConfigID>RESOURCE_TREASURE</itemConfigID>
+						<quantity>50</quantity>
+					</transactionItem>
+					<transactionItem>
+						<fromSender>true</fromSender>
+						<typeID>TRANSACTIONTYPE_RESOURCE</typeID>
+						<itemConfigID>RESOURCE_TREASURE</itemConfigID>
+						<quantity>50</quantity>
+					</transactionItem>
+				</transactionItems>
+
+				<effects>
+					<reputation>0</reputation>
+					<influence>1</influence>
+					<relationshipLevel>1</relationshipLevel>
+
+					<effect_LeaderTrait>
+						<leaderTraitID>LEADERTRAIT_SENSITIVE</leaderTraitID>
+						<influence>1</influence>
+						<relationshipLevel>1</relationshipLevel>
+					</effect_LeaderTrait>
+				</effects>
+			</response>
+
+			<!-- 回应：回赠食物 -->
+			<response>
+				<ID>RESPONSE_FIRSTMEETING_OFFERGIFT_RECIPROCATE_FOOD</ID>
+				<name>TEXT.Name.FirstMeeting.OfferGift.Reciprocate.Food</name>
+				<description>TEXT.Description.FirstMeeting.OfferGift.Reciprocate.Food</description>
+
+				<dialogueID>DIALOGUE_FIRSTMEETING_OFFERGIFT_RECIPROCATE</dialogueID>
+
+				<interactionTagIDs>
+					<interactionTagID>INTERACTIONTAG_GENEROUS</interactionTagID>
+				</interactionTagIDs>
+
+				<transactionItems>
+					<transactionItem>
+						<fromSender>false</fromSender>
+						<typeID>TRANSACTIONTYPE_RESOURCE</typeID>
+						<itemConfigID>RESOURCE_TREASURE</itemConfigID>
+						<quantity>50</quantity>
+					</transactionItem>
+					<transactionItem>
+						<fromSender>true</fromSender>
+						<typeID>TRANSACTIONTYPE_RESOURCE</typeID>
+						<itemConfigID>RESOURCE_FOOD</itemConfigID>
+						<quantity>10</quantity>
+					</transactionItem>
+				</transactionItems>
+
+				<effects>
+					<reputation>0</reputation>
+					<influence>1</influence>
+					<relationshipLevel>1</relationshipLevel>
+
+					<effect_LeaderTrait>
+						<leaderTraitID>LEADERTRAIT_SENSITIVE</leaderTraitID>
+						<influence>1</influence>
+						<relationshipLevel>1</relationshipLevel>
+					</effect_LeaderTrait>
+				</effects>
+			</response>
+
+			<!-- 回应：拒收礼物 -->
+			<response>
+				<ID>RESPONSE_FIRSTMEETING_OFFERGIFT_REFUSE</ID>
+				<name>TEXT.Name.FirstMeeting.OfferGift.Refuse</name>
+				<description>TEXT.Description.FirstMeeting.OfferGift.Refuse</description>
+
+				<dialogueID>DIALOGUE_FIRSTMEETING_OFFERGIFT_REFUSE</dialogueID>
+
+				<interactionTagIDs>
+					<interactionTagID>INTERACTIONTAG_RUDE</interactionTagID>
+					<interactionTagID>INTERACTIONTAG_HOSTILE</interactionTagID>
+				</interactionTagIDs>
+
+				<effects>
+					<reputation>1</reputation>
+					<influence>-3</influence>
+					<relationshipLevel>-3</relationshipLevel>
+
+					<effect_LeaderTrait>
+						<leaderTraitID>LEADERTRAIT_VINDICTIVE</leaderTraitID>
+						<influence>-2</influence>
+						<relationshipLevel>-2</relationshipLevel>
+					</effect_LeaderTrait>
+
+					<effect_LeaderTrait>
+						<leaderTraitID>LEADERTRAIT_SENSITIVE</leaderTraitID>
+						<influence>-3</influence>
+						<relationshipLevel>-3</relationshipLevel>
+					</effect_LeaderTrait>
+				</effects>
+			</response>
+			
+		</responses>
+		
+	</firstMeeting>
+
+	
+
+	
+
+</firstMeetings>
+
+
+
+
+
+<!--
+
+
+****************************************************************************************************************
+*****************************************                            *******************************************
+*****************************************       设计笔记
+
+另请参阅 DiploApproaches.xml 与 ProactiveInteractions.xml 中的设计笔记。
+
+领袖选择初次会面选项时，要有多大随机性？我打算先完全不加，看看实际感觉如何。最后大概不会维持原样，但先试过再说。
+
+实现指引
+区段按以下顺序排列：
+1）dialogueID（对话标识）、interactionTagIDs（互动标签标识）、transactionItems（交易项目），三项都属于 InteractionConfig。
+2）isInvalidFromHuman（不能由玩家发起）、isInvalidAgainstHuman（不能以玩家为对象）。
+3）effects（效果）、weights（权重），两项都属于 外交选项配置。
+4）responses（回应），属于 InteractionConfig。
+
+选项清单
+提出要求、友好问候、赠送礼物。
+			
+			
+-->
+
+
+
+
+
+
+
+
+

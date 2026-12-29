@@ -1,0 +1,1279 @@
+
+
+<!-- 注意：默认权重为10。 -->
+
+
+<dialogues>
+	
+	
+	
+	<!--<dialogues_Approaches>-->
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                      外交策略：不予理会                         -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<dialogue>
+		<ID>DIALOGUE_APPROACH_IGNORE</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_APPROACH_IGNORE_1</ID>
+				<text>TEXT.Dialogue.Approach.Ignore.G.1</text>
+				
+				<weight>10</weight>
+				
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_APPROACH_IGNORE_2</ID>
+				<text>TEXT.Dialogue.Approach.Ignore.G.2</text>
+				
+				<weight>10</weight>
+				
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                  外交策略：正在恫吓                   -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<dialogue>
+		<ID>DIALOGUE_APPROACH_BULLY_ACTIVE</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_APPROACH_BULLY_ACTIVE_1</ID>
+				<text>TEXT.Dialogue.Approach.Bully.Active.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_APPROACH_BULLY_ACTIVE_2</ID>
+				<text>TEXT.Dialogue.Approach.Bully.Active.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                 外交策略：未实施恫吓                  -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<dialogue>
+		<ID>DIALOGUE_APPROACH_BULLY_INACTIVE</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_APPROACH_BULLY_INACTIVE_1</ID>
+				<text>TEXT.Dialogue.Approach.Bully.Inactive.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_APPROACH_BULLY_INACTIVE_2</ID>
+				<text>TEXT.Dialogue.Approach.Bully.Inactive.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                      外交策略：视为对手                      -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<dialogue>
+		<ID>DIALOGUE_APPROACH_ADVERSARY</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_APPROACH_ADVERSARY_1</ID>
+				<text>TEXT.Dialogue.Approach.Adversary.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_APPROACH_ADVERSARY_2</ID>
+				<text>TEXT.Dialogue.Approach.Adversary.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                        外交策略：视为敌人                        -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<dialogue>
+		<ID>DIALOGUE_APPROACH_ENEMY</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_APPROACH_ENEMY_1</ID>
+				<text>TEXT.Dialogue.Approach.Enemy.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_APPROACH_ENEMY_2</ID>
+				<text>TEXT.Dialogue.Approach.Enemy.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                       外交策略：安抚                       -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<dialogue>
+		<ID>DIALOGUE_APPROACH_APPEASE</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_APPROACH_APPEASE_1</ID>
+				<text>TEXT.Dialogue.Approach.Appease.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_APPROACH_APPEASE_2</ID>
+				<text>TEXT.Dialogue.Approach.Appease.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                       外交策略：寻求合作                       -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<dialogue>
+		<ID>DIALOGUE_APPROACH_PARTNER</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_APPROACH_PARTNER_1</ID>
+				<text>TEXT.Dialogue.Approach.Partner.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_APPROACH_PARTNER_2</ID>
+				<text>TEXT.Dialogue.Approach.Partner.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                       外交策略：给予支持                       -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<dialogue>
+		<ID>DIALOGUE_APPROACH_SUPPORT</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_APPROACH_SUPPORT_1</ID>
+				<text>TEXT.Dialogue.Approach.Support.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_APPROACH_SUPPORT_2</ID>
+				<text>TEXT.Dialogue.Approach.Support.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                       外交策略：友好往来                        -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<dialogue>
+		<ID>DIALOGUE_APPROACH_FRIEND</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_APPROACH_FRIEND_1</ID>
+				<text>TEXT.Dialogue.Approach.Friend.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_APPROACH_FRIEND_2</ID>
+				<text>TEXT.Dialogue.Approach.Friend.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                      外交策略：欺骗                        -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+	<dialogue>
+		<ID>DIALOGUE_APPROACH_DECEIVE</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_APPROACH_DECEIVE_1</ID>
+				<text>TEXT.Dialogue.Approach.Deceive.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_APPROACH_DECEIVE_2</ID>
+				<text>TEXT.Dialogue.Approach.Deceive.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>-->
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                  外交策略：筹划战争                   -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+	<dialogue>
+		<ID>DIALOGUE_APPROACH_WAR_PLANNING</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_APPROACH_WAR_PLANNING_1</ID>
+				<text>TEXT.Dialogue.Approach.War.Planning.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_APPROACH_WAR_PLANNING_2</ID>
+				<text>TEXT.Dialogue.Approach.War.Planning.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>-->
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                   外交策略：正在交战                    -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<dialogue>
+		<ID>DIALOGUE_APPROACH_WAR_ACTIVE</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_APPROACH_WAR_ACTIVE_1</ID>
+				<text>TEXT.Dialogue.Approach.War.Active.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_APPROACH_WAR_ACTIVE_2</ID>
+				<text>TEXT.Dialogue.Approach.War.Active.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+
+	<!--</dialogues_Approaches>-->
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+
+	
+	
+	
+	
+
+	
+	<!--<dialogues_FirstMeetings>-->
+	
+			
+			
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                    初次会面：提出要求                      -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<dialogue>
+		<ID>DIALOGUE_FIRSTMEETING_DEMAND</ID>
+		
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_FIRSTMEETING_DEMAND_G_1</ID>
+				<text>TEXT.Dialogue.FirstMeeting.Demand.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_FIRSTMEETING_DEMAND_G_2</ID>
+				<text>TEXT.Dialogue.FirstMeeting.Demand.G.2</text>
+			</dialogueOption>
+		</generic>
+
+		<forLeader>
+			<leaderID>LEADER_ATTILA</leaderID>
+			<dialogueOption>
+				<ID>DIALOGUE_FIRSTMEETING_DEMAND_ATTILA_1</ID>
+				<text>TEXT.Dialogue.FirstMeeting.Demand.Attila.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_FIRSTMEETING_DEMAND_ATTILA_2</ID>
+				<text>TEXT.Dialogue.FirstMeeting.Demand.Attila.2</text>
+			</dialogueOption>
+		</forLeader>
+	</dialogue>
+	
+	
+	<dialogue>
+		<ID>DIALOGUE_FIRSTMEETING_DEMAND_ACCEPT</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_FIRSTMEETING_DEMAND_ACCEPT_G_1</ID>
+				<text>TEXT.Dialogue.FirstMeeting.Demand.Accept.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_FIRSTMEETING_DEMAND_ACCEPT_G_2</ID>
+				<text>TEXT.Dialogue.FirstMeeting.Demand.Accept.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+	
+	
+	<dialogue>
+		<ID>DIALOGUE_FIRSTMEETING_DEMAND_REFUSE_WEAK</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_FIRSTMEETING_DEMAND_REFUSE_WEAK_G_1</ID>
+				<text>TEXT.Dialogue.FirstMeeting.Demand.Refuse.Weak.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_FIRSTMEETING_DEMAND_REFUSE_WEAK_G_2</ID>
+				<text>TEXT.Dialogue.FirstMeeting.Demand.Refuse.Weak.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+	<dialogue>
+		<ID>DIALOGUE_FIRSTMEETING_DEMAND_REFUSE_STRONG</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_FIRSTMEETING_DEMAND_REFUSE_STRONG_G_1</ID>
+				<text>TEXT.Dialogue.FirstMeeting.Demand.Refuse.Strong.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_FIRSTMEETING_DEMAND_REFUSE_STRONG_G_2</ID>
+				<text>TEXT.Dialogue.FirstMeeting.Demand.Refuse.Strong.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--               初次会面：友好问候                -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<dialogue>
+		<ID>DIALOGUE_FIRSTMEETING_FRIENDLYGREETING</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_FIRSTMEETING_FRIENDLYGREETING_1</ID>
+				<text>TEXT.Dialogue.FirstMeeting.FriendlyGreeting.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_FIRSTMEETING_FRIENDLYGREETING_2</ID>
+				<text>TEXT.Dialogue.FirstMeeting.FriendlyGreeting.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+	<dialogue>
+		<ID>DIALOGUE_FIRSTMEETING_FRIENDLYGREETING_RETURNGREETING</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_FIRSTMEETING_FRIENDLYGREETING_RETURNGREETING_G_1</ID>
+				<text>TEXT.Dialogue.FirstMeeting.FriendlyGreeting.ReturnGreeting.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_FIRSTMEETING_FRIENDLYGREETING_RETURNGREETING_G_2</ID>
+				<text>TEXT.Dialogue.FirstMeeting.FriendlyGreeting.ReturnGreeting.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+	<dialogue>
+		<ID>DIALOGUE_FIRSTMEETING_FRIENDLYGREETING_GIVEGIFT</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_FIRSTMEETING_FRIENDLYGREETING_GIVEGIFT_G_1</ID>
+				<text>TEXT.Dialogue.FirstMeeting.FriendlyGreeting.GiveGift.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_FIRSTMEETING_FRIENDLYGREETING_GIVEGIFT_G_2</ID>
+				<text>TEXT.Dialogue.FirstMeeting.FriendlyGreeting.GiveGift.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                  初次会面：赠送礼物                    -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<dialogue>
+		<ID>DIALOGUE_FIRSTMEETING_OFFERGIFT</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_FIRSTMEETING_OFFERGIFT_1</ID>
+				<text>TEXT.Dialogue.FirstMeeting.OfferGift.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_FIRSTMEETING_OFFERGIFT_2</ID>
+				<text>TEXT.Dialogue.FirstMeeting.OfferGift.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+	<dialogue>
+		<ID>DIALOGUE_FIRSTMEETING_OFFERGIFT_ACCEPT</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_FIRSTMEETING_OFFERGIFT_ACCEPT_1</ID>
+				<text>TEXT.Dialogue.FirstMeeting.OfferGift.Accept.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_FIRSTMEETING_OFFERGIFT_ACCEPT_2</ID>
+				<text>TEXT.Dialogue.FirstMeeting.OfferGift.Accept.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+	
+	
+	<dialogue>
+		<ID>DIALOGUE_FIRSTMEETING_OFFERGIFT_RECIPROCATE</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_FIRSTMEETING_OFFERGIFT_RECIPROCATE_1</ID>
+				<text>TEXT.Dialogue.FirstMeeting.OfferGift.Reciprocate.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_FIRSTMEETING_OFFERGIFT_RECIPROCATE_2</ID>
+				<text>TEXT.Dialogue.FirstMeeting.OfferGift.Reciprocate.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+	
+	
+	<dialogue>
+		<ID>DIALOGUE_FIRSTMEETING_OFFERGIFT_REFUSE</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_FIRSTMEETING_OFFERGIFT_REFUSE_1</ID>
+				<text>TEXT.Dialogue.FirstMeeting.OfferGift.Refuse.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_FIRSTMEETING_OFFERGIFT_REFUSE_2</ID>
+				<text>TEXT.Dialogue.FirstMeeting.OfferGift.Refuse.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+		
+		
+		
+	<!--</dialogues_FirstMeetings>-->
+	
+	
+	
+	
+	
+	
+	
+	
+
+	
+	
+	
+	
+	
+	
+	
+	
+	
+
+	
+	<!--<dialogues_Interactions>-->
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                   外交互动：赠送礼物                     -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<dialogue>
+		<ID>DIALOGUE_INTERACTION_OFFERGIFT</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_INTERACTION_OFFERGIFT_1</ID>
+				<text>TEXT.Dialogue.Interaction.OfferGift.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_INTERACTION_OFFERGIFT_2</ID>
+				<text>TEXT.Dialogue.Interaction.OfferGift.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+	<dialogue>
+		<ID>DIALOGUE_INTERACTION_OFFERGIFT_ACCEPT</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_INTERACTION_OFFERGIFT_ACCEPT_1</ID>
+				<text>TEXT.Dialogue.Interaction.OfferGift.Accept.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_INTERACTION_OFFERGIFT_ACCEPT_2</ID>
+				<text>TEXT.Dialogue.Interaction.OfferGift.Accept.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+	<dialogue>
+		<ID>DIALOGUE_INTERACTION_OFFERGIFT_REFUSE_WEAK</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_INTERACTION_OFFERGIFT_REFUSE_WEAK_1</ID>
+				<text>TEXT.Dialogue.Interaction.OfferGift.Refuse.Weak.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_INTERACTION_OFFERGIFT_REFUSE_WEAK_2</ID>
+				<text>TEXT.Dialogue.Interaction.OfferGift.Refuse.Weak.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+	<dialogue>
+		<ID>DIALOGUE_INTERACTION_OFFERGIFT_REFUSE_STRONG</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_INTERACTION_OFFERGIFT_REFUSE_STRONG_1</ID>
+				<text>TEXT.Dialogue.Interaction.OfferGift.Refuse.Strong.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_INTERACTION_OFFERGIFT_REFUSE_STRONG_2</ID>
+				<text>TEXT.Dialogue.Interaction.OfferGift.Refuse.Strong.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--         外交互动：要求进贡财宝          -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<dialogue>
+		<ID>DIALOGUE_INTERACTION_DEMAND_TRIBUTE_TREASURE</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_INTERACTION_DEMAND_TRIBUTE_TREASURE_1</ID>
+				<text>TEXT.Dialogue.Interaction.Demand.Tribute.Treasure.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_INTERACTION_DEMAND_TRIBUTE_TREASURE_2</ID>
+				<text>TEXT.Dialogue.Interaction.Demand.Tribute.Treasure.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+	<dialogue>
+		<ID>DIALOGUE_INTERACTION_DEMAND_TRIBUTE_TREASURE_ACCEPT</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_INTERACTION_DEMAND_TRIBUTE_TREASURE_ACCEPT_1</ID>
+				<text>TEXT.Dialogue.Interaction.Demand.Tribute.Accept.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_INTERACTION_DEMAND_TRIBUTE_TREASURE_ACCEPT_2</ID>
+				<text>TEXT.Dialogue.Interaction.Demand.Tribute.Accept.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+	<dialogue>
+		<ID>DIALOGUE_INTERACTION_DEMAND_TRIBUTE_TREASURE_REFUSE_WEAK</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_INTERACTION_DEMAND_TRIBUTE_TREASURE_REFUSE_WEAK_1</ID>
+				<text>TEXT.Dialogue.Interaction.Demand.Tribute.Refuse.Weak.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_INTERACTION_DEMAND_TRIBUTE_TREASURE_REFUSE_WEAK_2</ID>
+				<text>TEXT.Dialogue.Interaction.Demand.Tribute.Refuse.Weak.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+	<dialogue>
+		<ID>DIALOGUE_INTERACTION_DEMAND_TRIBUTE_TREASURE_REFUSE_STRONG</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_INTERACTION_DEMAND_TRIBUTE_TREASURE_REFUSE_STRONG_1</ID>
+				<text>TEXT.Dialogue.Interaction.Demand.Tribute.Refuse.Strong.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_INTERACTION_DEMAND_TRIBUTE_TREASURE_REFUSE_STRONG_2</ID>
+				<text>TEXT.Dialogue.Interaction.Demand.Tribute.Refuse.Strong.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--            外交互动：要求改宗            -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<dialogue>
+		<ID>DIALOGUE_INTERACTION_DEMAND_SWITCHRELIGION</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_INTERACTION_DEMAND_SWITCHRELIGION_1</ID>
+				<text>TEXT.Dialogue.Interaction.Demand.SwitchReligion.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_INTERACTION_DEMAND_SWITCHRELIGION_2</ID>
+				<text>TEXT.Dialogue.Interaction.Demand.SwitchReligion.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+	<dialogue>
+		<ID>DIALOGUE_INTERACTION_DEMAND_SWITCHRELIGION_ACCEPT</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_INTERACTION_DEMAND_SWITCHRELIGION_ACCEPT_1</ID>
+				<text>TEXT.Dialogue.Interaction.Demand.SwitchReligion.Accept.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_INTERACTION_DEMAND_SWITCHRELIGION_ACCEPT_2</ID>
+				<text>TEXT.Dialogue.Interaction.Demand.SwitchReligion.Accept.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+	<dialogue>
+		<ID>DIALOGUE_INTERACTION_DEMAND_SWITCHRELIGION_REFUSE_WEAK</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_INTERACTION_DEMAND_SWITCHRELIGION_REFUSE_WEAK_1</ID>
+				<text>TEXT.Dialogue.Interaction.Demand.SwitchReligion.Refuse.Weak.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_INTERACTION_DEMAND_SWITCHRELIGION_REFUSE_WEAK_2</ID>
+				<text>TEXT.Dialogue.Interaction.Demand.SwitchReligion.Refuse.Weak.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+	<dialogue>
+		<ID>DIALOGUE_INTERACTION_DEMAND_SWITCHRELIGION_REFUSE_STRONG</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_INTERACTION_DEMAND_SWITCHRELIGION_REFUSE_STRONG_1</ID>
+				<text>TEXT.Dialogue.Interaction.Demand.SwitchReligion.Refuse.Strong.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_INTERACTION_DEMAND_SWITCHRELIGION_REFUSE_STRONG_2</ID>
+				<text>TEXT.Dialogue.Interaction.Demand.SwitchReligion.Refuse.Strong.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                     外交互动：谴责                     -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<dialogue>
+		<ID>DIALOGUE_INTERACTION_DENOUNCE</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_INTERACTION_DENOUNCE_1</ID>
+				<text>TEXT.Dialogue.Interaction.Denounce.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_INTERACTION_DENOUNCE_2</ID>
+				<text>TEXT.Dialogue.Interaction.Denounce.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                      外交互动：称赞                      -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<dialogue>
+		<ID>DIALOGUE_INTERACTION_PRAISE</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_INTERACTION_PRAISE_1</ID>
+				<text>TEXT.Dialogue.Interaction.Praise.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_INTERACTION_PRAISE_2</ID>
+				<text>TEXT.Dialogue.Interaction.Praise.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+	
+	
+	
+	<!--</dialogues_Interactions>-->
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                  请求：摧毁强盗营地                   -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<dialogue>
+		<ID>DIALOGUE_REQUEST_DESTROY_BANDIT_CAMP</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_DESTROY_BANDIT_CAMP_1</ID>
+				<text>TEXT.Dialogue.Request.DestroyBanditCamp.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_DESTROY_BANDIT_CAMP_2</ID>
+				<text>TEXT.Dialogue.Request.DestroyBanditCamp.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+	<dialogue>
+		<ID>DIALOGUE_REQUEST_DESTROY_BANDIT_CAMP_OK</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_DESTROY_BANDIT_CAMP_OK_1</ID>
+				<text>TEXT.Dialogue.Request.DestroyBanditCamp.OK.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_DESTROY_BANDIT_CAMP_OK_2</ID>
+				<text>TEXT.Dialogue.Request.DestroyBanditCamp.OK.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+	<dialogue>
+		<ID>DIALOGUE_REQUEST_DESTROY_BANDIT_CAMP_REFUSE_IMMEDIATE_WEAK</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_DESTROY_BANDIT_CAMP_REFUSE_IMMEDIATE_WEAK_1</ID>
+				<text>TEXT.Dialogue.Request.DestroyBanditCamp.Refuse.Immediate.Weak.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_DESTROY_BANDIT_CAMP_REFUSE_IMMEDIATE_WEAK_2</ID>
+				<text>TEXT.Dialogue.Request.DestroyBanditCamp.Refuse.Immediate.Weak.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+	<dialogue>
+		<ID>DIALOGUE_REQUEST_DESTROY_BANDIT_CAMP_REFUSE_IMMEDIATE_STRONG</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_DESTROY_BANDIT_CAMP_REFUSE_IMMEDIATE_STRONG_1</ID>
+				<text>TEXT.Dialogue.Request.DestroyBanditCamp.Refuse.Immediate.Strong.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_DESTROY_BANDIT_CAMP_REFUSE_IMMEDIATE_STRONG_2</ID>
+				<text>TEXT.Dialogue.Request.DestroyBanditCamp.Refuse.Immediate.Strong.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+	
+	
+
+	<dialogue>
+		<ID>DIALOGUE_REQUEST_DESTROY_BANDIT_CAMP_FOLLOWUP</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_DESTROY_BANDIT_CAMP_FOLLOWUP_1</ID>
+				<text>TEXT.Dialogue.Request.DestroyBanditCamp.FollowUp.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_DESTROY_BANDIT_CAMP_FOLLOWUP_2</ID>
+				<text>TEXT.Dialogue.Request.DestroyBanditCamp.FollowUp.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+	<dialogue>
+		<ID>DIALOGUE_REQUEST_DESTROY_BANDIT_CAMP_ACCEPT</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_DESTROY_BANDIT_CAMP_ACCEPT_1</ID>
+				<text>TEXT.Dialogue.Request.DestroyBanditCamp.Accept.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_DESTROY_BANDIT_CAMP_ACCEPT_2</ID>
+				<text>TEXT.Dialogue.Request.DestroyBanditCamp.Accept.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+	<dialogue>
+		<ID>DIALOGUE_REQUEST_DESTROY_BANDIT_CAMP_REFUSE_DELAYED_WEAK</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_DESTROY_BANDIT_CAMP_REFUSE_DELAYED_WEAK_1</ID>
+				<text>TEXT.Dialogue.Request.DestroyBanditCamp.Refuse.Delayed.Weak.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_DESTROY_BANDIT_CAMP_REFUSE_DELAYED_WEAK_2</ID>
+				<text>TEXT.Dialogue.Request.DestroyBanditCamp.Refuse.Delayed.Weak.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+	<dialogue>
+		<ID>DIALOGUE_REQUEST_DESTROY_BANDIT_CAMP_REFUSE_DELAYED_STRONG</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_DESTROY_BANDIT_CAMP_REFUSE_DELAYED_STRONG_1</ID>
+				<text>TEXT.Dialogue.Request.DestroyBanditCamp.Refuse.Delayed.Strong.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_DESTROY_BANDIT_CAMP_REFUSE_DELAYED_STRONG_2</ID>
+				<text>TEXT.Dialogue.Request.DestroyBanditCamp.Refuse.Delayed.Strong.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                  请求：进贡财宝                    -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<dialogue>
+		<ID>DIALOGUE_REQUEST_TRIBUTE_TREASURE</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_TRIBUTE_TREASURE_1</ID>
+				<text>TEXT.Dialogue.Request.TributeTreasure.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_TRIBUTE_TREASURE_2</ID>
+				<text>TEXT.Dialogue.Request.TributeTreasure.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+	<dialogue>
+		<ID>DIALOGUE_REQUEST_TRIBUTE_TREASURE_OK</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_TRIBUTE_TREASURE_OK_1</ID>
+				<text>TEXT.Dialogue.Request.TributeTreasure.OK.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_TRIBUTE_TREASURE_OK_2</ID>
+				<text>TEXT.Dialogue.Request.TributeTreasure.OK.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+	<dialogue>
+		<ID>DIALOGUE_REQUEST_TRIBUTE_TREASURE_REFUSE_IMMEDIATE_WEAK</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_TRIBUTE_TREASURE_REFUSE_IMMEDIATE_WEAK_1</ID>
+				<text>TEXT.Dialogue.Request.TributeTreasure.Refuse.Immediate.Weak.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_TRIBUTE_TREASURE_REFUSE_IMMEDIATE_WEAK_2</ID>
+				<text>TEXT.Dialogue.Request.TributeTreasure.Refuse.Immediate.Weak.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+	<dialogue>
+		<ID>DIALOGUE_REQUEST_TRIBUTE_TREASURE_REFUSE_IMMEDIATE_STRONG</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_TRIBUTE_TREASURE_REFUSE_IMMEDIATE_STRONG_1</ID>
+				<text>TEXT.Dialogue.Request.TributeTreasure.Refuse.Immediate.Strong.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_TRIBUTE_TREASURE_REFUSE_IMMEDIATE_STRONG_2</ID>
+				<text>TEXT.Dialogue.Request.TributeTreasure.Refuse.Immediate.Strong.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+
+
+	<dialogue>
+		<ID>DIALOGUE_REQUEST_TRIBUTE_TREASURE_FOLLOWUP</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_TRIBUTE_TREASURE_FOLLOWUP_1</ID>
+				<text>TEXT.Dialogue.Request.TributeTreasure.FollowUp.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_TRIBUTE_TREASURE_FOLLOWUP_2</ID>
+				<text>TEXT.Dialogue.Request.TributeTreasure.FollowUp.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+	<dialogue>
+		<ID>DIALOGUE_REQUEST_TRIBUTE_TREASURE_ACCEPT</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_TRIBUTE_TREASURE_ACCEPT_1</ID>
+				<text>TEXT.Dialogue.Request.TributeTreasure.Accept.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_TRIBUTE_TREASURE_ACCEPT_2</ID>
+				<text>TEXT.Dialogue.Request.TributeTreasure.Accept.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+	<dialogue>
+		<ID>DIALOGUE_REQUEST_TRIBUTE_TREASURE_REFUSE_DELAYED_WEAK</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_TRIBUTE_TREASURE_REFUSE_DELAYED_WEAK_1</ID>
+				<text>TEXT.Dialogue.Request.TributeTreasure.Refuse.Delayed.Weak.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_TRIBUTE_TREASURE_REFUSE_DELAYED_WEAK_2</ID>
+				<text>TEXT.Dialogue.Request.TributeTreasure.Refuse.Delayed.Weak.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+	<dialogue>
+		<ID>DIALOGUE_REQUEST_TRIBUTE_TREASURE_REFUSE_DELAYED_STRONG</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_TRIBUTE_TREASURE_REFUSE_DELAYED_STRONG_1</ID>
+				<text>TEXT.Dialogue.Request.TributeTreasure.Refuse.Delayed.Strong.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_TRIBUTE_TREASURE_REFUSE_DELAYED_STRONG_2</ID>
+				<text>TEXT.Dialogue.Request.TributeTreasure.Refuse.Delayed.Strong.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                    请求：进贡食物                      -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<dialogue>
+		<ID>DIALOGUE_REQUEST_TRIBUTE_FOOD</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_TRIBUTE_FOOD_1</ID>
+				<text>TEXT.Dialogue.Request.TributeFood.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_TRIBUTE_FOOD_2</ID>
+				<text>TEXT.Dialogue.Request.TributeFood.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+	<dialogue>
+		<ID>DIALOGUE_REQUEST_TRIBUTE_FOOD_OK</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_TRIBUTE_FOOD_OK_1</ID>
+				<text>TEXT.Dialogue.Request.TributeFood.OK.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_TRIBUTE_FOOD_OK_2</ID>
+				<text>TEXT.Dialogue.Request.TributeFood.OK.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+	<dialogue>
+		<ID>DIALOGUE_REQUEST_TRIBUTE_FOOD_REFUSE_IMMEDIATE_WEAK</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_TRIBUTE_FOOD_REFUSE_IMMEDIATE_WEAK_1</ID>
+				<text>TEXT.Dialogue.Request.TributeFood.Refuse.Immediate.Weak.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_TRIBUTE_FOOD_REFUSE_IMMEDIATE_WEAK_2</ID>
+				<text>TEXT.Dialogue.Request.TributeFood.Refuse.Immediate.Weak.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+	<dialogue>
+		<ID>DIALOGUE_REQUEST_TRIBUTE_FOOD_REFUSE_IMMEDIATE_STRONG</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_TRIBUTE_FOOD_REFUSE_IMMEDIATE_STRONG_1</ID>
+				<text>TEXT.Dialogue.Request.TributeFood.Refuse.Immediate.Strong.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_TRIBUTE_FOOD_REFUSE_IMMEDIATE_STRONG_2</ID>
+				<text>TEXT.Dialogue.Request.TributeFood.Refuse.Immediate.Strong.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+
+
+	<dialogue>
+		<ID>DIALOGUE_REQUEST_TRIBUTE_FOOD_FOLLOWUP</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_TRIBUTE_FOOD_FOLLOWUP_1</ID>
+				<text>TEXT.Dialogue.Request.TributeFood.FollowUp.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_TRIBUTE_FOOD_FOLLOWUP_2</ID>
+				<text>TEXT.Dialogue.Request.TributeFood.FollowUp.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+	<dialogue>
+		<ID>DIALOGUE_REQUEST_TRIBUTE_FOOD_ACCEPT</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_TRIBUTE_FOOD_ACCEPT_1</ID>
+				<text>TEXT.Dialogue.Request.TributeFood.Accept.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_TRIBUTE_FOOD_ACCEPT_2</ID>
+				<text>TEXT.Dialogue.Request.TributeFood.Accept.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+	<dialogue>
+		<ID>DIALOGUE_REQUEST_TRIBUTE_FOOD_REFUSE_DELAYED_WEAK</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_TRIBUTE_FOOD_REFUSE_DELAYED_WEAK_1</ID>
+				<text>TEXT.Dialogue.Request.TributeFood.Refuse.Delayed.Weak.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_TRIBUTE_FOOD_REFUSE_DELAYED_WEAK_2</ID>
+				<text>TEXT.Dialogue.Request.TributeFood.Refuse.Delayed.Weak.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+	<dialogue>
+		<ID>DIALOGUE_REQUEST_TRIBUTE_FOOD_REFUSE_DELAYED_STRONG</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_TRIBUTE_FOOD_REFUSE_DELAYED_STRONG_1</ID>
+				<text>TEXT.Dialogue.Request.TributeFood.Refuse.Delayed.Strong.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_REQUEST_TRIBUTE_FOOD_REFUSE_DELAYED_STRONG_2</ID>
+				<text>TEXT.Dialogue.Request.TributeFood.Refuse.Delayed.Strong.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                    越界警告                      -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<dialogue>
+		<ID>DIALOGUE_INTERACTION_BORDERINTRUSIONWARNING</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_INTERACTION_BORDERINTRUSIONWARNING_1</ID>
+				<text>TEXT.Dialogue.Interaction.BorderIntrusionWarning.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_INTERACTION_BORDERINTRUSIONWARNING_2</ID>
+				<text>TEXT.Dialogue.Interaction.BorderIntrusionWarning.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                       距离过近警告                          -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<dialogue>
+		<ID>DIALOGUE_INTERACTION_TOOCLOSEWARNING</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_INTERACTION_TOOCLOSEWARNING_1</ID>
+				<text>TEXT.Dialogue.Interaction.TooCloseWarning.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_INTERACTION_TOOCLOSEWARNING_2</ID>
+				<text>TEXT.Dialogue.Interaction.TooCloseWarning.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+	
+
+	<dialogue>
+		<ID>DIALOGUE_INTERACTION_TOOCLOSEWARNING_ACCEPT</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_INTERACTION_TOOCLOSEWARNING_ACCEPT_1</ID>
+				<text>TEXT.Dialogue.Interaction.TooCloseWarning.Accept.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_INTERACTION_TOOCLOSEWARNING_ACCEPT_2</ID>
+				<text>TEXT.Dialogue.Interaction.TooCloseWarning.Accept.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+	
+	<dialogue>
+		<ID>DIALOGUE_INTERACTION_TOOCLOSEWARNING_REFUSEWEAK</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_INTERACTION_TOOCLOSEWARNING_REFUSEWEAK_1</ID>
+				<text>TEXT.Dialogue.Interaction.TooCloseWarning.RefuseWeak.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_INTERACTION_TOOCLOSEWARNING_REFUSEWEAK_2</ID>
+				<text>TEXT.Dialogue.Interaction.TooCloseWarning.RefuseWeak.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+	
+	<dialogue>
+		<ID>DIALOGUE_INTERACTION_TOOCLOSEWARNING_REFUSESTRONG</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_INTERACTION_TOOCLOSEWARNING_REFUSESTRONG_1</ID>
+				<text>TEXT.Dialogue.Interaction.TooCloseWarning.RefuseStrong.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_INTERACTION_TOOCLOSEWARNING_REFUSESTRONG_2</ID>
+				<text>TEXT.Dialogue.Interaction.TooCloseWarning.RefuseStrong.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                                                                  -->
+	<!--                    违背保持距离的承诺                      -->
+	<!--                                                                  -->
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+	<dialogue>
+		<ID>DIALOGUE_INTERACTION_STAYAWAYPROMISEBROKEN</ID>
+		<generic>
+			<dialogueOption>
+				<ID>DIALOGUE_INTERACTION_STAYAWAYPROMISEBROKEN_1</ID>
+				<text>TEXT.Dialogue.Interaction.StayAwayPromiseBroken.G.1</text>
+			</dialogueOption>
+			<dialogueOption>
+				<ID>DIALOGUE_INTERACTION_STAYAWAYPROMISEBROKEN_2</ID>
+				<text>TEXT.Dialogue.Interaction.StayAwayPromiseBroken.G.2</text>
+			</dialogueOption>
+		</generic>
+	</dialogue>
+
+
+
+</dialogues>

@@ -1,0 +1,81 @@
+<relationshipLevels>
+  <!-- 已弃用 -->
+  <!-- 已弃用 -->
+  <!-- 已弃用 -->
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*               信任                *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <relationshipLevel>
+    <ID>RELATIONSHIP_LEVEL_TRUSTING</ID>
+    <name>信任</name>
+    <description>这位领袖完全信任你，绝不会偷袭你。向他提出请求时，所需财宝减少50%。</description>
+    <minimumRelations>20</minimumRelations>
+  </relationshipLevel>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*               友好                *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <relationshipLevel>
+    <ID>RELATIONSHIP_LEVEL_FRIENDLY</ID>
+    <name>友好</name>
+    <description>这位领袖视你为朋友。除非他生性“奸诈”，否则绝不会偷袭你。向他提出请求时，所需财宝减少25%。</description>
+    <minimumRelations>10</minimumRelations>
+  </relationshipLevel>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*                满意                *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <relationshipLevel>
+    <ID>RELATIONSHIP_LEVEL_PLEASED</ID>
+    <name>满意</name>
+    <description>这位领袖对你颇有好感。向他提出请求时，所需财宝减少10%。</description>
+    <minimumRelations>3</minimumRelations>
+  </relationshipLevel>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*              态度矛盾               *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <relationshipLevel>
+    <ID>RELATIONSHIP_LEVEL_AMBIVALENT</ID>
+    <name>中立</name>
+    <description>这位领袖对你并无好恶。你会改变他的看法吗？</description>
+    <minimumRelations>-2</minimumRelations>
+  </relationshipLevel>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*              不悦               *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <relationshipLevel>
+    <ID>RELATIONSHIP_LEVEL_DISPLEASED</ID>
+    <name>不满</name>
+    <description>这位领袖对你不满，向他提出请求需多花费25%的财宝。</description>
+    <minimumRelations>-9</minimumRelations>
+  </relationshipLevel>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*                 愤怒                 *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <relationshipLevel>
+    <ID>RELATIONSHIP_LEVEL_ANGRY</ID>
+    <name>愤怒</name>
+    <description>这位领袖很不喜欢你。向他提出请求，所需财宝是平时的两倍。</description>
+    <minimumRelations>-19</minimumRelations>
+  </relationshipLevel>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*               厌恶               *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <relationshipLevel>
+    <ID>RELATIONSHIP_LEVEL_DISGUSTED</ID>
+    <name>深恶痛绝</name>
+    <description>这位领袖视你为不共戴天的仇敌，绝不会同你达成任何交易。</description>
+  </relationshipLevel>
+</relationshipLevels>

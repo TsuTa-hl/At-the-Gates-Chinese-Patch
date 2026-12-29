@@ -1,0 +1,32 @@
+<mercCamps>
+  
+  
+  
+  <!-- 目前未使用，功能仍然有效 -->
+
+  
+  
+	<!--<mercCamp>
+		<ID>MERC_CAMP_SARMATIANS</ID>
+    <name>萨尔马提亚人</name>
+    <description>待补充</description>
+
+    <structureID>STRUCTURE_MERCENARY_CAMP</structureID>
+		<unitID>UNIT_SLAVE_INFANTRY</unitID>
+		<unitID>UNIT_SLAVE_INFANTRY</unitID>
+	</mercCamp>
+
+
+
+	<mercCamp>
+		<ID>MERC_CAMP_ALEMANNI</ID>
+    <name>阿勒曼尼人</name>
+    <description>待补充</description>
+
+    <structureID>STRUCTURE_MERCENARY_CAMP</structureID>
+		<unitID>UNIT_SLAVE_INFANTRY</unitID>
+	</mercCamp>-->
+
+  
+  
+</mercCamps>

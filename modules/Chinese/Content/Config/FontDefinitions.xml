@@ -1,0 +1,788 @@
+<fontDefinitions>
+
+  <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+  <icons>
+    <basePath>../Images/Interface/Icons</basePath>
+
+    <icon0>TEMP</icon0>
+
+    <icon1>Misc/Bullet</icon1>
+    <icon2>Misc/Divider_Thick</icon2>
+    <icon3>Misc/Divider_Thin</icon3>
+
+    <icon4>Concepts/Clan</icon4>
+    <icon5>ThinSpace</icon5>
+    <icon6>Concepts/Family</icon6>
+    <icon7>Concepts/Settled</icon7>
+    <icon8>Concepts/Active</icon8>
+
+    <icon9>Concepts/Movement</icon9>
+    <icon10>Concepts/Power</icon10>
+    <icon11>Concepts/Power_Attack</icon11>
+    <icon12>Concepts/Power_Defense</icon12>
+    <icon13>Concepts/Supply</icon13>
+
+    <!-- 资源 -->
+    <icon14>Resources/Small/Fame</icon14>
+    <icon15>Resources/Small/Knowledge</icon15>
+    <icon16>Resources/Small/Food</icon16>
+    <icon17>Resources/Small/Cheese</icon17>
+    <icon18>Resources/Small/Wheat</icon18>
+    <icon19>Resources/Small/Fish</icon19>
+    <icon20>Resources/Small/Meat</icon20>
+    <icon21>Resources/Small/Fruit</icon21>
+    <icon22>Resources/Small/Treasure</icon22>
+    <icon23>Resources/Small/Warhorses</icon23>
+    <icon24>Resources/Small/Horses</icon24>
+    <icon25>Resources/Small/Sheep</icon25>
+    <icon26>Resources/Small/Cattle</icon26>
+    <icon27>Resources/Small/Pigs</icon27>
+    <icon28>Resources/Small/Deer</icon28>
+    <icon29>Resources/Small/SteelArmor</icon29>
+    <icon30>Resources/Small/SteelWeapons</icon30>
+    <icon31>Resources/Small/SteelTools</icon31>
+    <icon32>Resources/Small/Steel</icon32>
+    <icon33>Resources/Small/Armor</icon33>
+    <icon34>Resources/Small/Weapons</icon34>
+    <icon35>Resources/Small/Tools</icon35>
+    <icon36>Resources/Small/Iron</icon36>
+    <icon37>Resources/Small/Coal</icon37>
+    <icon38>Resources/Small/StoneBlocks</icon38>
+    <icon39>Resources/Small/Stone</icon39>
+    <icon40>Resources/Small/Boards</icon40>
+    <icon41>Resources/Small/Timber</icon41>
+    <icon42>Resources/Small/Parchment</icon42>
+    <icon43>Resources/Small/FineCloth</icon43>
+    <icon44>Resources/Small/Cloth</icon44>
+    <icon45>Resources/Small/Wool</icon45>
+    <icon46>Resources/Small/Flax</icon46>
+    <icon47>Resources/Small/Oil</icon47>
+    <icon48>Resources/Small/Olives</icon48>
+    <icon49>Resources/Small/Alcohol</icon49>
+    <icon50>Resources/Small/Grapes</icon50>
+    <icon51>Resources/Small/Honey</icon51>
+    <icon52>Resources/Small/Barley</icon52>
+    <icon53>Resources/Small/Salt</icon53>
+
+    <!-- 学科 -->
+    <icon54>Concepts/Discipline</icon54>
+
+    <icon55>Disciplines/Honor</icon55>
+    <icon56>Disciplines/Agriculture</icon56>
+    <icon57>Disciplines/Livestock</icon57>
+    <icon58>Disciplines/Metalworking</icon58>
+    <icon59>Disciplines/Crafting</icon59>
+    <icon60>Disciplines/Discovery</icon60>
+
+    <!-- ... -->
+    <icon61>Concepts/Animal</icon61>
+
+    <icon62>Concepts/Turn</icon62>
+    <icon63>Concepts/Learn</icon63>
+    <icon64>Concepts/Offline</icon64>
+
+    <icon65>Concepts/Forage</icon65>
+    <icon66>Concepts/Noble</icon66>
+    <icon67>Concepts/Social_And_Noble</icon67>
+
+    <!-- 待售 -->
+    <icon68>TEMP</icon68>
+    <icon69>TEMP</icon69>
+    <icon70>TEMP</icon70>
+    <icon71>TEMP</icon71>
+    <icon72>TEMP</icon72>
+    <icon73>TEMP</icon73>
+    <icon74>TEMP</icon74>
+    <icon75>TEMP</icon75>
+    <icon76>TEMP</icon76>
+    <icon77>TEMP</icon77>
+    <icon78>TEMP</icon78>
+    <icon79>TEMP</icon79>
+    <icon80>TEMP</icon80>
+    <icon81>TEMP</icon81>
+    <icon82>TEMP</icon82>
+    <icon83>TEMP</icon83>
+    <icon84>TEMP</icon84>
+    <icon85>TEMP</icon85>
+    <icon86>TEMP</icon86>
+    <icon87>TEMP</icon87>
+    <icon88>TEMP</icon88>
+    <icon89>TEMP</icon89>
+    <icon90>TEMP</icon90>
+    <icon91>TEMP</icon91>
+    <icon92>TEMP</icon92>
+
+    <!-- ... -->
+    <icon93>Concepts/Tile</icon93>
+    <icon94>Concepts/Terrain</icon94>
+    <icon95>Concepts/Structure</icon95>
+    <icon96>Concepts/DesertedLocation</icon96>
+    <icon97>Concepts/Army</icon97>
+    <icon98>Concepts/Profession</icon98>
+    <icon99>Concepts/Control</icon99>
+
+    <icon100>Concepts/Damage</icon100>
+    <icon101>Concepts/Morale</icon101>
+    <icon102>Concepts/Vision</icon102>
+    <icon103>Concepts/Level</icon103>
+
+    <icon104>Concepts/Warrior</icon104>
+    <icon105>Concepts/Civilian</icon105>
+
+    <icon106>Concepts/Deposit</icon106>
+
+    <icon107>Concepts/Degrade</icon107>
+
+    <!-- 地形 -->
+    <icon108>Terrain/Water_Deep</icon108>
+    <icon109>Terrain/Water_Shallow</icon109>
+    <icon110>Terrain/Mountain</icon110>
+    <icon111>Terrain/Hill</icon111>
+    <icon112>Terrain/Fertile</icon112>
+    <icon113>Terrain/Dry</icon113>
+    <icon114>Terrain/Desert</icon114>
+    <icon115>Terrain/Marsh</icon115>
+    <icon116>Terrain/Barren</icon116>
+    <icon117>Terrain/Forest</icon117>
+    <icon118>Terrain/Brush</icon118>
+    <icon119>Concepts/Cold</icon119>
+    <icon120>Terrain/Snow</icon120>
+    <icon121>Terrain/Blizzard</icon121>
+    <icon122>Terrain/Scorched</icon122>
+    <icon123>Terrain/Rain</icon123>
+    <icon124>Terrain/Flood</icon124>
+    <icon125>Terrain/Ice</icon125>
+
+    <!-- ... -->
+    <icon126>Concepts/Weather</icon126>
+
+    <icon127>Concepts/Experience</icon127>
+
+    <icon128>Concepts/Siege</icon128>
+    <icon129>Concepts/Train</icon129>
+    <icon130>Concepts/Study</icon130>
+
+    <icon131>Concepts/UnidentifiedDeposit</icon131>
+
+    <icon132>Concepts/Produce</icon132>
+    <icon133>Concepts/Consume</icon133>
+    <icon134>Concepts/Spoil</icon134>
+
+    <icon135>Terrain/River_Small</icon135>
+    <icon136>Terrain/River_Large</icon136>
+    <icon137>Concepts/Road</icon137>
+
+    <icon138>Concepts/Encamp</icon138>
+
+    <icon139>Concepts/Infantry</icon139>
+    <icon140>Concepts/Cavalry</icon140>
+    <icon141>Concepts/Apprentice</icon141>
+
+    <icon142>Concepts/StoredTurn</icon142>
+
+    <icon143>Concepts/Upgrade</icon143>
+    <icon144>Concepts/Build</icon144>
+    <icon145>Resources/Small/Score</icon145>
+
+    <icon146>Concepts/Mood</icon146>
+    <icon147>Concepts/Crime</icon147>
+    <icon148>Concepts/Desire</icon148>
+    <icon149>Concepts/Feud</icon149>
+    <icon150>Concepts/Social</icon150>
+    
+    <icon151>Concepts/DigIn</icon151>
+
+    <!-- 氏族特性 -->
+    <icon152>ClanTraits/Adaptable</icon152>
+    <icon153>ClanTraits/Adventurous</icon153>
+    <icon154>ClanTraits/Afraid_of_Animals</icon154>
+    <icon155>ClanTraits/Afraid_of_Fire</icon155>
+    <icon156>ClanTraits/Afraid_of_Water</icon156>
+    <icon157>ClanTraits/Aggressive</icon157>
+    <icon158>ClanTraits/All_Thumbs</icon158>
+    <icon159>ClanTraits/Apathetic</icon159>
+    <icon160>ClanTraits/Archers</icon160>
+    <icon161>ClanTraits/Ascetic</icon161>
+    <icon162>ClanTraits/Attentive</icon162>
+    <icon163>ClanTraits/Boisterous</icon163>
+    <icon164>ClanTraits/Bow_Legged</icon164>
+    <icon165>ClanTraits/Brown_Thumb</icon165>
+    <icon166>ClanTraits/Calm</icon166>
+    <icon167>ClanTraits/Charismatic</icon167>
+    <icon168>ClanTraits/Competitive</icon168>
+    <icon169>ClanTraits/Confident</icon169>
+    <icon170>ClanTraits/Corrupt</icon170>
+    <icon171>ClanTraits/Craven</icon171>
+    <icon172>ClanTraits/Creative</icon172>
+    <icon173>ClanTraits/Curious</icon173>
+    <icon174>ClanTraits/Dabbler</icon174>
+    <icon175>ClanTraits/Demanding</icon175>
+    <icon176>ClanTraits/Diggers</icon176>
+    <icon177>ClanTraits/Disfigured</icon177>
+    <icon178>ClanTraits/Disgraced</icon178>
+    <icon179>ClanTraits/Dramatic</icon179>
+    <icon180>ClanTraits/Dutiful</icon180>
+    <icon181>ClanTraits/Eager</icon181>
+    <icon182>ClanTraits/Efficient</icon182>
+    <icon183>ClanTraits/Eloquent</icon183>
+    <icon184>ClanTraits/Epicure</icon184>
+    <icon185>ClanTraits/Esteemed</icon185>
+    <icon186>ClanTraits/Farmers</icon186>
+    <icon187>ClanTraits/Fast_Learner</icon187>
+    <icon188>ClanTraits/Fastidious</icon188>
+    <icon189>ClanTraits/Fecund</icon189>
+    <icon190>ClanTraits/Frail</icon190>
+    <icon191>ClanTraits/Gatherers</icon191>
+    <icon192>ClanTraits/Gentle</icon192>
+    <icon193>ClanTraits/Gluttonous</icon193>
+    <icon194>ClanTraits/Greedy</icon194>
+    <icon195>ClanTraits/Green_Thumb</icon195>
+    <icon196>ClanTraits/Gregarious</icon196>
+    <icon197>ClanTraits/Haggler</icon197>
+    <icon198>ClanTraits/Handy</icon198>
+    <icon199>ClanTraits/Herder</icon199>
+    <icon200>ClanTraits/Hillmen</icon200>
+    <icon201>ClanTraits/Hoarder</icon201>
+    <icon202>ClanTraits/Hunters</icon202>
+    <icon203>ClanTraits/Imaginative</icon203>
+    <icon204>ClanTraits/Impatient</icon204>
+    <icon205>ClanTraits/Impulsive</icon205>
+    <icon206>ClanTraits/Independent</icon206>
+    <icon207>ClanTraits/Intimidating</icon207>
+    <icon208>ClanTraits/Envious</icon208>
+    <icon209>ClanTraits/Lazy</icon209>
+    <icon210>ClanTraits/Leperous</icon210>
+    <icon211>ClanTraits/Local</icon211>
+    <icon212>ClanTraits/Loggers</icon212>
+    <icon213>ClanTraits/Low_Fertility</icon213>
+    <icon214>ClanTraits/Loyal</icon214>
+    <icon215>ClanTraits/Marshmen</icon215>
+    <icon216>ClanTraits/Meek</icon216>
+    <icon217>ClanTraits/Miners</icon217>
+    <icon218>ClanTraits/Miserable</icon218>
+    <icon219>ClanTraits/Nervous</icon219>
+    <icon220>ClanTraits/Nomadic</icon220>
+    <icon221>ClanTraits/Northmen</icon221>
+    <icon222>ClanTraits/Obedient</icon222>
+    <icon223>ClanTraits/Obsessive</icon223>
+    <icon224>ClanTraits/Obstinate</icon224>
+    <icon225>ClanTraits/Paranoid</icon225>
+    <icon226>ClanTraits/Passionate</icon226>
+    <icon227>ClanTraits/Peddlers</icon227>
+    <icon228>ClanTraits/Perceptive</icon228>
+    <icon229>ClanTraits/Petty</icon229>
+    <icon230>ClanTraits/Ranchers</icon230>
+    <icon231>ClanTraits/Reapers</icon231>
+    <icon232>ClanTraits/Reclusive</icon232>
+    <icon233>ClanTraits/Reserved</icon233>
+    <icon234>ClanTraits/Resourceful</icon234>
+    <icon235>ClanTraits/Rivermen</icon235>
+    <icon236>ClanTraits/Rowdy</icon236>
+    <icon237>ClanTraits/Rustic</icon237>
+    <icon238>ClanTraits/Explorers</icon238>
+    <icon239>ClanTraits/Sensitive</icon239>
+    <icon240>ClanTraits/Filthy</icon240>
+    <icon241>ClanTraits/Smithing_Lineage</icon241>
+    <icon242>ClanTraits/Squeamish</icon242>
+    <icon243>ClanTraits/Stoic</icon243>
+    <icon244>ClanTraits/Strong</icon244>
+    <icon245>ClanTraits/Stubborn</icon245>
+    <icon246>ClanTraits/Sullen</icon246>
+    <icon247>ClanTraits/Surveyors</icon247>
+    <icon248>ClanTraits/Thorough</icon248>
+    <icon249>ClanTraits/Tough</icon249>
+    <icon250>ClanTraits/Trappers</icon250>
+    <icon251>ClanTraits/Vigorous</icon251>
+    <icon252>ClanTraits/Violent</icon252>
+    <icon253>ClanTraits/Wasteful</icon253>
+    <icon254>ClanTraits/Wild</icon254>
+    <icon255>ClanTraits/Wood_Collectors</icon255>
+    <icon256>ClanTraits/Woodsmen</icon256>
+		<icon257>ClanTraits/Easily_Cold</icon257>
+		<!--<icon258>ClanTraits/XXXXXXXXXXXXXXXXXXXXXXX</icon258>
+    <icon259>ClanTraits/XXXXXXXXXXXXXXXXXXXXXXX</icon259>
+    <icon260>ClanTraits/XXXXXXXXXXXXXXXXXXXXXXX</icon260>
+    <icon261>ClanTraits/XXXXXXXXXXXXXXXXXXXXXXX</icon261>
+    <icon262>ClanTraits/XXXXXXXXXXXXXXXXXXXXXXX</icon262>
+    <icon263>ClanTraits/XXXXXXXXXXXXXXXXXXXXXXX</icon263>
+    <icon264>ClanTraits/XXXXXXXXXXXXXXXXXXXXXXX</icon264>
+    <icon265>ClanTraits/XXXXXXXXXXXXXXXXXXXXXXX</icon265>
+    <icon266>ClanTraits/XXXXXXXXXXXXXXXXXXXXXXX</icon266>
+    <icon267>ClanTraits/XXXXXXXXXXXXXXXXXXXXXXX</icon267>
+    <icon268>ClanTraits/XXXXXXXXXXXXXXXXXXXXXXX</icon268>
+    <icon269>ClanTraits/XXXXXXXXXXXXXXXXXXXXXXX</icon269>
+    <icon270>ClanTraits/XXXXXXXXXXXXXXXXXXXXXXX</icon270>
+    <icon271>ClanTraits/XXXXXXXXXXXXXXXXXXXXXXX</icon271>
+    <icon272>ClanTraits/XXXXXXXXXXXXXXXXXXXXXXX</icon272>
+    <icon273>ClanTraits/XXXXXXXXXXXXXXXXXXXXXXX</icon273>
+    <icon274>ClanTraits/XXXXXXXXXXXXXXXXXXXXXXX</icon274>
+    <icon275>ClanTraits/XXXXXXXXXXXXXXXXXXXXXXX</icon275>
+    <icon276>ClanTraits/XXXXXXXXXXXXXXXXXXXXXXX</icon276>
+    <icon277>ClanTraits/XXXXXXXXXXXXXXXXXXXXXXX</icon277>
+    <icon278>ClanTraits/XXXXXXXXXXXXXXXXXXXXXXX</icon278>
+    <icon279>ClanTraits/XXXXXXXXXXXXXXXXXXXXXXX</icon279>
+    <icon280>ClanTraits/XXXXXXXXXXXXXXXXXXXXXXX</icon280>
+    <icon281>ClanTraits/XXXXXXXXXXXXXXXXXXXXXXX</icon281>
+    <icon282>ClanTraits/XXXXXXXXXXXXXXXXXXXXXXX</icon282>
+    <icon283>ClanTraits/XXXXXXXXXXXXXXXXXXXXXXX</icon283>
+    <icon284>ClanTraits/XXXXXXXXXXXXXXXXXXXXXXX</icon284>
+    <icon285>ClanTraits/XXXXXXXXXXXXXXXXXXXXXXX</icon285>
+    <icon286>ClanTraits/XXXXXXXXXXXXXXXXXXXXXXX</icon286>
+    <icon287>ClanTraits/XXXXXXXXXXXXXXXXXXXXXXX</icon287>
+    <icon288>ClanTraits/XXXXXXXXXXXXXXXXXXXXXXX</icon288>
+    <icon289>ClanTraits/XXXXXXXXXXXXXXXXXXXXXXX</icon289>
+    <icon290>ClanTraits/XXXXXXXXXXXXXXXXXXXXXXX</icon290>
+    <icon291>ClanTraits/XXXXXXXXXXXXXXXXXXXXXXX</icon291>
+    <icon292>ClanTraits/XXXXXXXXXXXXXXXXXXXXXXX</icon292>
+    <icon293>ClanTraits/XXXXXXXXXXXXXXXXXXXXXXX</icon293>
+    <icon294>ClanTraits/XXXXXXXXXXXXXXXXXXXXXXX</icon294>
+    <icon295>ClanTraits/XXXXXXXXXXXXXXXXXXXXXXX</icon295>
+    <icon296>ClanTraits/XXXXXXXXXXXXXXXXXXXXXXX</icon296>
+    <icon297>ClanTraits/XXXXXXXXXXXXXXXXXXXXXXX</icon297>
+    <icon298>ClanTraits/XXXXXXXXXXXXXXXXXXXXXXX</icon298>
+    <icon299>ClanTraits/XXXXXXXXXXXXXXXXXXXXXXX</icon299>
+    <icon300>ClanTraits/XXXXXXXXXXXXXXXXXXXXXXX</icon300>-->
+  </icons>
+
+  <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+  <fonts>
+
+		
+		<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+		<!--                               -->
+		<!--       Nyala（风格化系列）        -->
+		<!--                               -->
+		<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+		
+    <!--      11               -->
+    <font>
+      <outputFileName>../Images/Interface/Components/Fonts/Nyala_11</outputFileName>
+      <fontName>Narkisim</fontName>
+      <size>11</size>
+      <charRightPadding>-1</charRightPadding>
+			<charTopPadding>1</charTopPadding>
+			<charBottomPadding>-3</charBottomPadding>
+		</font>
+
+    <!--      11 *        -->
+    <font>
+			<outputFileName>../Images/Interface/Components/Fonts/Nyala_11_Bold</outputFileName>
+      <fontName>Narkisim</fontName>
+      <size>11</size>
+      <style>Bold</style>
+      <charRightPadding>-1</charRightPadding>
+			<charTopPadding>1</charTopPadding>
+			<charBottomPadding>-3</charBottomPadding>
+		</font>
+
+    <!--      14               -->
+    <font>
+      <outputFileName>../Images/Interface/Components/Fonts/Nyala_14</outputFileName>
+      <fontName>Narkisim</fontName>
+      <size>14</size>
+      <charRightPadding>-1</charRightPadding>
+			<charTopPadding>2</charTopPadding>
+			<charBottomPadding>-3</charBottomPadding>
+		</font>
+
+    <!--      14 *        -->
+    <font>
+      <outputFileName>../Images/Interface/Components/Fonts/Nyala_14_Bold</outputFileName>
+      <fontName>Narkisim</fontName>
+      <size>14</size>
+      <style>Bold</style>
+      <charRightPadding>-1</charRightPadding>
+			<charTopPadding>2</charTopPadding>
+			<charBottomPadding>-3</charBottomPadding>
+		</font>
+
+    <!--      18               -->
+    <font>
+      <outputFileName>../Images/Interface/Components/Fonts/Nyala_18</outputFileName>
+      <fontName>Narkisim</fontName>
+      <size>18</size>
+      <charRightPadding>-1</charRightPadding>
+			<charTopPadding>3</charTopPadding>
+			<charBottomPadding>-4</charBottomPadding>
+		</font>
+
+    <!--      18 *        -->
+    <font>
+      <outputFileName>../Images/Interface/Components/Fonts/Nyala_18_Bold</outputFileName>
+      <fontName>Narkisim</fontName>
+      <size>18</size>
+      <style>Bold</style>
+      <charRightPadding>-1</charRightPadding>
+			<charTopPadding>3</charTopPadding>
+			<charBottomPadding>-4</charBottomPadding>
+		</font>
+
+    <!--      20 *        -->
+    <font>
+      <outputFileName>../Images/Interface/Components/Fonts/Nyala_20_Bold</outputFileName>
+      <fontName>Andalus</fontName>
+      <size>20</size>
+      <style>Bold</style>
+      <charRightPadding>-1</charRightPadding>
+			<charTopPadding>-4</charTopPadding>
+			<charBottomPadding>-11</charBottomPadding>
+		</font>
+
+    <!--      26 *        -->
+    <font>
+      <outputFileName>../Images/Interface/Components/Fonts/Nyala_26_Bold</outputFileName>
+      <fontName>Andalus</fontName>
+      <size>26</size>
+      <style>Bold</style>
+      <charRightPadding>-1</charRightPadding>
+			<charTopPadding>-7</charTopPadding>
+			<charBottomPadding>-14</charBottomPadding>
+		</font>
+
+    <!--      36 *        -->
+    <font>
+      <outputFileName>../Images/Interface/Components/Fonts/Nyala_36_Bold</outputFileName>
+      <fontName>Andalus</fontName>
+      <size>36</size>
+      <style>Bold</style>
+      <charRightPadding>-1</charRightPadding>
+			<charTopPadding>-13</charTopPadding>
+			<charBottomPadding>-20</charBottomPadding>
+		</font>
+
+
+
+		<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+		<!--                               -->
+		<!--      发言                   -->
+		<!--                               -->
+		<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+		<font>
+			<outputFileName>../Images/Interface/Components/Fonts/Leelawalee_10</outputFileName>
+			<fontName>Segoe UI</fontName>
+			<size>10</size>
+			<charRightPadding>-1</charRightPadding>
+			<charTopPadding>-3</charTopPadding>
+			<charBottomPadding>-3</charBottomPadding>
+		</font>
+
+
+
+		<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+		<!--                               -->
+		<!--       Segoe UI（简洁系列）        -->
+		<!--                               -->
+		<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+
+		<!--      7 *（极微小）       -->
+		<!-- 
+		
+		注意：这套字体经过了大量手工修改，重新导出已没有意义。
+		
+		
+		<font>
+			<outputFileName>../Images/Interface/Components/Fonts/SegoeUI_UltraTiny</outputFileName>
+			<fontName>Verdana</fontName>
+			<size>6</size>
+			<charLeftPadding>-1</charLeftPadding>
+			<charRightPadding>-1</charRightPadding>
+			<charTopPadding>-1</charTopPadding>
+			<charBottomPadding>-1</charBottomPadding>
+		</font>-->
+
+		<!--      9  （微小）       -->
+		<font>
+			<outputFileName>../Images/Interface/Components/Fonts/SegoeUI_9</outputFileName>
+			<fontName>Segoe UI</fontName>
+			<size>9</size>
+			<charRightPadding>-1</charRightPadding>
+		</font>
+
+		<!--      9 *（微小粗体）     -->
+		<font>
+			<outputFileName>../Images/Interface/Components/Fonts/SegoeUI_9_Bold</outputFileName>
+			<fontName>Segoe UI</fontName>
+			<size>9</size>
+			<style>Bold</style>
+			<charRightPadding>-1</charRightPadding>
+		</font>
+
+		<!--      11  （小号）       -->
+		<font>
+			<outputFileName>../Images/Interface/Components/Fonts/SegoeUI_11</outputFileName>
+			<fontName>Calibri</fontName>
+			<size>11</size>
+			<charRightPadding>-1</charRightPadding>
+		</font>
+
+		<!--      11 *（小号粗体）     -->
+		<font>
+			<outputFileName>../Images/Interface/Components/Fonts/SegoeUI_11_Bold</outputFileName>
+			<fontName>Calibri</fontName>
+			<size>11</size>
+			<style>Bold</style>
+			<charRightPadding>-1</charRightPadding>
+		</font>
+
+		<!--      13  （默认）      -->
+    <font>
+      <outputFileName>../Images/Interface/Components/Fonts/SegoeUI_13</outputFileName>
+			<fontName>Segoe UI</fontName>
+			<size>13</size>
+			<charRightPadding>-1</charRightPadding>
+		  <charTopPadding>-1</charTopPadding>
+		  <charBottomPadding>-1</charBottomPadding>
+		</font>
+
+    <!--      13 *（默认粗体）   -->
+    <font>
+      <outputFileName>../Images/Interface/Components/Fonts/SegoeUI_13_Bold</outputFileName>
+      <fontName>Segoe UI Semibold</fontName>
+      <size>13</size>
+      <!--<style>Bold</style>-->
+      <charRightPadding>-1</charRightPadding>
+			<charTopPadding>-1</charTopPadding>
+			<charBottomPadding>-1</charBottomPadding>
+    </font>
+
+		<!--      15  （大号）      -->
+		<font>
+			<outputFileName>../Images/Interface/Components/Fonts/SegoeUI_15</outputFileName>
+			<fontName>Segoe UI</fontName>
+			<size>15</size>
+			<charRightPadding>-1</charRightPadding>
+		    <charTopPadding>-1</charTopPadding>
+		    <charBottomPadding>-1</charBottomPadding>
+		</font>
+
+		<!--      15 *（大号粗体）   -->
+		<font>
+			<outputFileName>../Images/Interface/Components/Fonts/SegoeUI_15_Bold</outputFileName>
+			<fontName>Segoe UI</fontName>
+			<size>15</size>
+			<style>Bold</style>
+			<charRightPadding>-1</charRightPadding>
+		    <charTopPadding>-1</charTopPadding>
+		    <charBottomPadding>-1</charBottomPadding>
+		</font>
+
+		<!--      16  （大号）      -->
+		<font>
+			<outputFileName>../Images/Interface/Components/Fonts/SegoeUI_16</outputFileName>
+			<fontName>Segoe UI</fontName>
+			<size>16</size>
+			<charRightPadding>-1</charRightPadding>
+		    <charTopPadding>-1</charTopPadding>
+		    <charBottomPadding>-1</charBottomPadding>
+		</font>
+
+		<!--      16 *（大号粗体）   -->
+		<font>
+			<outputFileName>../Images/Interface/Components/Fonts/SegoeUI_16_Bold</outputFileName>
+			<fontName>Segoe UI</fontName>
+			<size>16</size>
+			<style>Bold</style>
+			<charRightPadding>-1</charRightPadding>
+		    <charTopPadding>-1</charTopPadding>
+		    <charBottomPadding>-1</charBottomPadding>
+		</font>
+
+		<!--      18  （特大号）      -->
+		<font>
+			<outputFileName>../Images/Interface/Components/Fonts/SegoeUI_18</outputFileName>
+			<fontName>Segoe UI</fontName>
+			<size>18</size>
+			<charRightPadding>-1</charRightPadding>
+		    <charTopPadding>-1</charTopPadding>
+		    <charBottomPadding>-1</charBottomPadding>
+		</font>
+
+		<!--      18 *（特大号粗体）   -->
+		<font>
+			<outputFileName>../Images/Interface/Components/Fonts/SegoeUI_18_Bold</outputFileName>
+			<fontName>Segoe UI</fontName>
+			<size>18</size>
+			<style>Bold</style>
+			<charRightPadding>-1</charRightPadding>
+		    <charTopPadding>-1</charTopPadding>
+		    <charBottomPadding>-1</charBottomPadding>
+		</font>
+
+		<!--      20  （特大号）      -->
+		<font>
+			<outputFileName>../Images/Interface/Components/Fonts/SegoeUI_20</outputFileName>
+			<fontName>Segoe UI</fontName>
+			<size>20</size>
+			<charRightPadding>-1</charRightPadding>
+		    <charTopPadding>-1</charTopPadding>
+		    <charBottomPadding>-1</charBottomPadding>
+		</font>
+
+		<!--      20 *（特大号粗体）   -->
+		<font>
+			<outputFileName>../Images/Interface/Components/Fonts/SegoeUI_20_Bold</outputFileName>
+			<fontName>Segoe UI</fontName>
+			<size>20</size>
+			<style>Bold</style>
+			<charRightPadding>-1</charRightPadding>
+		    <charTopPadding>-1</charTopPadding>
+		    <charBottomPadding>-1</charBottomPadding>
+		</font>
+
+		<!--      22  （特大号）      -->
+		<font>
+			<outputFileName>../Images/Interface/Components/Fonts/SegoeUI_22</outputFileName>
+			<fontName>Segoe UI</fontName>
+			<size>22</size>
+			<charRightPadding>-1</charRightPadding>
+		    <charTopPadding>-1</charTopPadding>
+		    <charBottomPadding>-1</charBottomPadding>
+		</font>
+
+		<!--      22 *（特大号粗体）   -->
+		<font>
+			<outputFileName>../Images/Interface/Components/Fonts/SegoeUI_22_Bold</outputFileName>
+			<fontName>Segoe UI</fontName>
+			<size>22</size>
+			<style>Bold</style>
+			<charRightPadding>-1</charRightPadding>
+		    <charTopPadding>-1</charTopPadding>
+		    <charBottomPadding>-1</charBottomPadding>
+		</font>
+
+		<!--      24  （超大号）      -->
+		<font>
+			<outputFileName>../Images/Interface/Components/Fonts/SegoeUI_24</outputFileName>
+			<fontName>Segoe UI</fontName>
+			<size>24</size>
+			<charRightPadding>-1</charRightPadding>
+		    <charTopPadding>-1</charTopPadding>
+		    <charBottomPadding>-1</charBottomPadding>
+		</font>
+
+		<!--      24 *（超大号粗体）   -->
+		<font>
+			<outputFileName>../Images/Interface/Components/Fonts/SegoeUI_24_Bold</outputFileName>
+			<fontName>Segoe UI</fontName>
+			<size>24</size>
+			<style>Bold</style>
+			<charRightPadding>-1</charRightPadding>
+		    <charTopPadding>-1</charTopPadding>
+		    <charBottomPadding>-1</charBottomPadding>
+		</font>
+
+		<!--      28  （超大号）      -->
+		<font>
+			<outputFileName>../Images/Interface/Components/Fonts/SegoeUI_28</outputFileName>
+			<fontName>Segoe UI</fontName>
+			<size>28</size>
+			<charRightPadding>-1</charRightPadding>
+		    <charTopPadding>-1</charTopPadding>
+		    <charBottomPadding>-1</charBottomPadding>
+		</font>
+
+		<!--      28 *（超大号粗体）   -->
+		<font>
+			<outputFileName>../Images/Interface/Components/Fonts/SegoeUI_28_Bold</outputFileName>
+			<fontName>Segoe UI</fontName>
+			<size>28</size>
+			<style>Bold</style>
+			<charRightPadding>-1</charRightPadding>
+		    <charTopPadding>-1</charTopPadding>
+		    <charBottomPadding>-1</charBottomPadding>
+		</font>
+
+		<!--      32  （超大号）      -->
+		<font>
+			<outputFileName>../Images/Interface/Components/Fonts/SegoeUI_32</outputFileName>
+			<fontName>Segoe UI</fontName>
+			<size>32</size>
+			<charRightPadding>-1</charRightPadding>
+		    <charTopPadding>-1</charTopPadding>
+		    <charBottomPadding>-1</charBottomPadding>
+		</font>
+
+		<!--      32 *（超大号粗体）   -->
+		<font>
+			<outputFileName>../Images/Interface/Components/Fonts/SegoeUI_32_Bold</outputFileName>
+			<fontName>Segoe UI</fontName>
+			<size>32</size>
+			<style>Bold</style>
+			<charRightPadding>-1</charRightPadding>
+		    <charTopPadding>-1</charTopPadding>
+		    <charBottomPadding>-1</charBottomPadding>
+		</font>
+
+		<!--      36  （超大号）      -->
+		<font>
+			<outputFileName>../Images/Interface/Components/Fonts/SegoeUI_36</outputFileName>
+			<fontName>Segoe UI</fontName>
+			<size>36</size>
+			<charRightPadding>-1</charRightPadding>
+		    <charTopPadding>-1</charTopPadding>
+		    <charBottomPadding>-1</charBottomPadding>
+		</font>
+
+		<!--      36 *（超大号粗体）   -->
+		<font>
+			<outputFileName>../Images/Interface/Components/Fonts/SegoeUI_36_Bold</outputFileName>
+			<fontName>Segoe UI</fontName>
+			<size>36</size>
+			<style>Bold</style>
+			<charRightPadding>-1</charRightPadding>
+		    <charTopPadding>-1</charTopPadding>
+		    <charBottomPadding>-1</charBottomPadding>
+		</font>
+
+		<!--      40  （超大号）      -->
+		<font>
+			<outputFileName>../Images/Interface/Components/Fonts/SegoeUI_40</outputFileName>
+			<fontName>Segoe UI</fontName>
+			<size>40</size>
+			<charRightPadding>-1</charRightPadding>
+		    <charTopPadding>-1</charTopPadding>
+		    <charBottomPadding>-1</charBottomPadding>
+		</font>
+
+		<!--      40 *（超大号粗体）   -->
+		<font>
+			<outputFileName>../Images/Interface/Components/Fonts/SegoeUI_40_Bold</outputFileName>
+			<fontName>Segoe UI</fontName>
+			<size>40</size>
+			<style>Bold</style>
+			<charRightPadding>-1</charRightPadding>
+		    <charTopPadding>-1</charTopPadding>
+		    <charBottomPadding>-1</charBottomPadding>
+		</font>
+
+
+
+		<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+		<!--                                     -->
+		<!--    Lucida Console（等宽字体）    -->
+		<!--                                     -->
+		<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+
+		
+		<!--      10      -->
+		<font>
+		  <outputFileName>../Images/Interface/Components/Fonts/LucidaConsole_10_AtG</outputFileName>
+		  <fontName>Lucida Console</fontName>
+		  <size>10</size>
+		  <!--<style>Bold</style>
+		  <style>Italic</style>
+		  <style>Bold, Italic</style>-->
+		  <charLeftPadding>0</charLeftPadding>
+		  <charRightPadding>0</charRightPadding>
+		  <charTopPadding>0</charTopPadding>
+		  <charBottomPadding>0</charBottomPadding>
+		  <iconVerticalShift>0</iconVerticalShift>
+		</font>
+
+  </fonts>
+  
+</fontDefinitions>

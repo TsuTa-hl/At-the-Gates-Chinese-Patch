@@ -1,0 +1,672 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>NVorbis</name>
+    </assembly>
+    <members>
+        <member name="T:NVorbis.Ogg.ContainerReader">
+            <summary>
+            为基本 Ogg 文件实现 <see cref="T:NVorbis.IContainerReader"/> 接口。
+            </summary>
+        </member>
+        <member name="T:NVorbis.IContainerReader">
+            <summary>
+            定义 Vorbis 逻辑流容器的接口。
+            </summary>
+        </member>
+        <member name="M:NVorbis.IContainerReader.Init">
+            <summary>
+            初始化容器并查找第一个流。
+            </summary>
+            <returns>找到有效逻辑流时为 <c>True</c>，否则为 <c>False</c>。</returns>
+        </member>
+        <member name="M:NVorbis.IContainerReader.FindNextStream">
+            <summary>
+            在容器中查找下一个新流。
+            </summary>
+            <returns>找到新流时为 <c>True</c>，否则为 <c>False</c>。</returns>
+            <exception cref="T:System.InvalidOperationException"><see cref="P:NVorbis.IContainerReader.CanSeek"/> 为 <c>False</c>。</exception>
+        </member>
+        <member name="M:NVorbis.IContainerReader.GetTotalPageCount">
+            <summary>
+            获取容器的总页数。
+            </summary>
+            <returns>总页数。</returns>
+            <exception cref="T:System.InvalidOperationException"><see cref="P:NVorbis.IContainerReader.CanSeek"/> 为 <c>False</c>。</exception>
+        </member>
+        <member name="P:NVorbis.IContainerReader.StreamSerials">
+            <summary>
+            获取容器中目前已发现的流序列号列表。
+            </summary>
+        </member>
+        <member name="P:NVorbis.IContainerReader.CanSeek">
+            <summary>
+            获取容器是否支持定位。
+            </summary>
+        </member>
+        <member name="P:NVorbis.IContainerReader.WasteBits">
+            <summary>
+            获取容器中未关联任何逻辑流的位数。
+            </summary>
+        </member>
+        <member name="P:NVorbis.IContainerReader.PagesRead">
+            <summary>
+            获取容器中已读取的页数。
+            </summary>
+        </member>
+        <member name="E:NVorbis.IContainerReader.NewStream">
+            <summary>
+            在容器中发现新逻辑流时触发此事件。
+            </summary>
+        </member>
+        <member name="M:NVorbis.Ogg.ContainerReader.#ctor(System.String)">
+            <summary>
+            用指定文件创建新实例。
+            </summary>
+            <param name="path">文件的完整路径。</param>
+        </member>
+        <member name="M:NVorbis.Ogg.ContainerReader.#ctor(System.IO.Stream,System.Boolean)">
+            <summary>
+            用指定流创建新实例；可选择在释放实例时关闭流。
+            </summary>
+            <param name="stream">要读取的流。</param>
+            <param name="closeOnDispose">取 <c>True</c> 时，调用 <see cref="M:NVorbis.Ogg.ContainerReader.Dispose"/> 会关闭流；否则取 <c>False</c>。</param>
+        </member>
+        <member name="M:NVorbis.Ogg.ContainerReader.Init">
+            <summary>
+            初始化容器并查找第一个流。
+            </summary>
+            <returns>找到有效逻辑流时为 <c>True</c>，否则为 <c>False</c>。</returns>
+        </member>
+        <member name="M:NVorbis.Ogg.ContainerReader.Dispose">
+            <summary>
+            释放此实例。
+            </summary>
+        </member>
+        <member name="M:NVorbis.Ogg.ContainerReader.GetStream(System.Int32)">
+            <summary>
+            获取指定流序列号对应的 <see cref="T:NVorbis.IPacketProvider"/> 实例。
+            </summary>
+            <param name="streamSerial">要查找的流序列号。</param>
+            <returns>一个 <see cref="T:NVorbis.IPacketProvider"/> 实例。</returns>
+            <exception cref="T:System.ArgumentOutOfRangeException">找不到指定序列号对应的流。</exception>
+        </member>
+        <member name="M:NVorbis.Ogg.ContainerReader.FindNextStream">
+            <summary>
+            在容器中查找下一个新流。
+            </summary>
+            <returns>找到新流时为 <c>True</c>，否则为 <c>False</c>。</returns>
+            <exception cref="T:System.InvalidOperationException"><see cref="P:NVorbis.Ogg.ContainerReader.CanSeek"/> 为 <c>False</c>。</exception>
+        </member>
+        <member name="M:NVorbis.Ogg.ContainerReader.GetTotalPageCount">
+            <summary>
+            获取容器的总页数。
+            </summary>
+            <returns>总页数。</returns>
+            <exception cref="T:System.InvalidOperationException"><see cref="P:NVorbis.Ogg.ContainerReader.CanSeek"/> 为 <c>False</c>。</exception>
+        </member>
+        <member name="P:NVorbis.Ogg.ContainerReader.StreamSerials">
+            <summary>
+            获取容器中目前已发现的流序列号列表。
+            </summary>
+        </member>
+        <member name="E:NVorbis.Ogg.ContainerReader.NewStream">
+            <summary>
+            在容器中发现新逻辑流时触发此事件。
+            </summary>
+        </member>
+        <member name="P:NVorbis.Ogg.ContainerReader.PagesRead">
+            <summary>
+            获取容器中已读取的页数。
+            </summary>
+        </member>
+        <member name="P:NVorbis.Ogg.ContainerReader.CanSeek">
+            <summary>
+            获取容器是否支持定位。
+            </summary>
+        </member>
+        <member name="P:NVorbis.Ogg.ContainerReader.WasteBits">
+            <summary>
+            获取容器中未关联任何逻辑流的位数。
+            </summary>
+        </member>
+        <member name="T:NVorbis.BufferedReadStream">
+            <summary>
+            提供缓冲功能的线程安全只读流包装器。
+            </summary>
+        </member>
+        <member name="M:NVorbis.IVorbisStreamStatus.ResetStats">
+            <summary>
+            获取延迟及比特率计算所用计数器，以及总位数统计。
+            </summary>
+        </member>
+        <member name="P:NVorbis.IVorbisStreamStatus.EffectiveBitRate">
+            <summary>
+            获取根据截至目前已解码的全部音频流数据计算的比特率。
+            </summary>
+        </member>
+        <member name="P:NVorbis.IVorbisStreamStatus.InstantBitRate">
+            <summary>
+            获取根据最近约一秒音频计算的比特率。
+            </summary>
+        </member>
+        <member name="P:NVorbis.IVorbisStreamStatus.PageLatency">
+            <summary>
+            获取计算所得的每页延迟。
+            </summary>
+        </member>
+        <member name="P:NVorbis.IVorbisStreamStatus.PacketLatency">
+            <summary>
+            获取计算所得的每包延迟。
+            </summary>
+        </member>
+        <member name="P:NVorbis.IVorbisStreamStatus.SecondLatency">
+            <summary>
+            获取每秒输出对应的计算延迟。
+            </summary>
+        </member>
+        <member name="P:NVorbis.IVorbisStreamStatus.OverheadBits">
+            <summary>
+            获取所读数据中未用于输出音频的位数。
+            </summary>
+        </member>
+        <member name="P:NVorbis.IVorbisStreamStatus.AudioBits">
+            <summary>
+            获取所读数据中用于输出音频的位数。
+            </summary>
+        </member>
+        <member name="P:NVorbis.IVorbisStreamStatus.PagesRead">
+            <summary>
+            获取当前流中迄今已读取的页数。
+            </summary>
+        </member>
+        <member name="P:NVorbis.IVorbisStreamStatus.TotalPages">
+            <summary>
+            获取当前流的总页数。
+            </summary>
+        </member>
+        <member name="P:NVorbis.IVorbisStreamStatus.Clipped">
+            <summary>
+            获取自上次重置以来流是否发生过削波。
+            </summary>
+        </member>
+        <member name="T:NVorbis.IPacketProvider">
+            <summary>
+            按需向 Vorbis 流解码器提供数据包。
+            </summary>
+        </member>
+        <member name="M:NVorbis.IPacketProvider.GetTotalPageCount">
+            <summary>
+            获取此流使用的总页数（或帧数）。
+            </summary>
+            <returns>页数。</returns>
+            <exception cref="T:System.InvalidOperationException"><see cref="P:NVorbis.IPacketProvider.CanSeek"/> 为 <c>False</c>。</exception>
+        </member>
+        <member name="M:NVorbis.IPacketProvider.GetNextPacket">
+            <summary>
+            读取流中的下一个包。
+            </summary>
+            <returns>流中的下一个数据包；没有更多包时为 <c>null</c>。</returns>
+        </member>
+        <member name="M:NVorbis.IPacketProvider.PeekNextPacket">
+            <summary>
+            读取流中的下一个包，读取位置停留在该包。
+            </summary>
+            <returns>流中的下一个数据包；没有更多包时为 <c>null</c>。</returns>
+        </member>
+        <member name="M:NVorbis.IPacketProvider.GetPacket(System.Int32)">
+            <summary>
+            从流中获取指定的数据包。
+            </summary>
+            <param name="packetIndex">要获取的数据包索引。</param>
+            <returns>指定的数据包。</returns>
+            <exception cref="T:System.ArgumentOutOfRangeException"><paramref name="packetIndex"/> 小于 0，或超出流的末尾。</exception>
+            <exception cref="T:System.InvalidOperationException"><see cref="P:NVorbis.IPacketProvider.CanSeek"/> 为 <c>False</c>。</exception>
+        </member>
+        <member name="M:NVorbis.IPacketProvider.GetGranuleCount">
+            <summary>
+            获取此 Vorbis 流中的粒度总数。
+            </summary>
+            <returns>采样数。</returns>
+            <exception cref="T:System.InvalidOperationException"><see cref="P:NVorbis.IPacketProvider.CanSeek"/> 为 <c>False</c>。</exception>
+        </member>
+        <member name="M:NVorbis.IPacketProvider.FindPacket(System.Int64,System.Func{NVorbis.DataPacket,NVorbis.DataPacket,System.Int32})">
+            <summary>
+            查找当前流中包含指定粒度位置的数据包索引。
+            </summary>
+            <param name="granulePos">要定位到的粒度位置。</param>
+            <param name="packetGranuleCountCallback">接收当前包和前一个包，返回当前包粒度数的回调方法。</param>
+            <returns>包含指定粒度位置的数据包索引；找不到时为 -1。</returns>
+            <exception cref="T:System.ArgumentOutOfRangeException"><paramref name="granulePos"/> 小于 0，或超出最后一个粒度位置。</exception>
+        </member>
+        <member name="M:NVorbis.IPacketProvider.SeekToPacket(NVorbis.DataPacket,System.Int32)">
+            <summary>
+            设置接下来要返回的数据包，必要时先返回预读包。
+            </summary>
+            <param name="packet">用作定位基准的数据包。</param>
+            <param name="preRoll">在指定包之前需要先返回的数据包数量。</param>
+        </member>
+        <member name="P:NVorbis.IPacketProvider.StreamSerial">
+            <summary>
+            获取此流的序列号。
+            </summary>
+        </member>
+        <member name="P:NVorbis.IPacketProvider.CanSeek">
+            <summary>
+            获取此流是否支持定位。
+            </summary>
+        </member>
+        <member name="P:NVorbis.IPacketProvider.ContainerBits">
+            <summary>
+            获取此流所在容器的额外开销位数。
+            </summary>
+        </member>
+        <member name="E:NVorbis.IPacketProvider.ParameterChange">
+            <summary>
+            在流即将变更参数时触发。
+            </summary>
+        </member>
+        <member name="T:NVorbis.DataPacket">
+            <summary>
+            逻辑 Vorbis 流中的单个数据包。
+            </summary>
+        </member>
+        <member name="M:NVorbis.DataPacket.GetFlag(NVorbis.DataPacket.PacketFlags)">
+            <summary>
+            获取指定标志的值。
+            </summary>
+        </member>
+        <member name="M:NVorbis.DataPacket.SetFlag(NVorbis.DataPacket.PacketFlags,System.Boolean)">
+            <summary>
+            设置指定标志的值。
+            </summary>
+        </member>
+        <member name="M:NVorbis.DataPacket.#ctor(System.Int32)">
+            <summary>
+            用指定长度创建新实例。
+            </summary>
+            <param name="length">数据包长度。</param>
+        </member>
+        <member name="M:NVorbis.DataPacket.ReadNextByte">
+            <summary>
+            读取包中的下一个字节。
+            </summary>
+            <returns>有数据时返回下一个字节，否则返回 -1。</returns>
+        </member>
+        <member name="M:NVorbis.DataPacket.Done">
+            <summary>
+            表示数据包已被读取，其数据可以释放。
+            </summary>
+        </member>
+        <member name="M:NVorbis.DataPacket.TryPeekBits(System.Int32,System.Int32@)">
+            <summary>
+            尝试从包中读取指定位数，实际读到的位数可能更少。位置计数器保持原位。
+            </summary>
+            <param name="count">尝试读取的位数。</param>
+            <param name="bitsRead">实际读取的位数。</param>
+            <returns>所读各位组成的值。</returns>
+            <exception cref="T:System.ArgumentOutOfRangeException"><paramref name="count"/> 不在 0 到 64 的范围内。</exception>
+        </member>
+        <member name="M:NVorbis.DataPacket.SkipBits(System.Int32)">
+            <summary>
+            将位置计数器向前移动指定位数。
+            </summary>
+            <param name="count">要前进的位数。</param>
+        </member>
+        <member name="M:NVorbis.DataPacket.ResetBitReader">
+            <summary>
+            重置位读取器。
+            </summary>
+        </member>
+        <member name="M:NVorbis.DataPacket.ReadBits(System.Int32)">
+            <summary>
+            从包中读取指定位数，并推进位置计数器。
+            </summary>
+            <param name="count">要读取的位数。</param>
+            <returns>所读各位组成的值。</returns>
+            <exception cref="T:System.ArgumentOutOfRangeException">指定的位数不在 0 到 64 的范围内。</exception>
+        </member>
+        <member name="M:NVorbis.DataPacket.PeekByte">
+            <summary>
+            读取包中的下一个字节，位置计数器保持原位。
+            </summary>
+            <returns>从数据包读出的字节。</returns>
+        </member>
+        <member name="M:NVorbis.DataPacket.ReadByte">
+            <summary>
+            读取包中的下一个字节，并推进位置计数器。
+            </summary>
+            <returns>从数据包读出的字节。</returns>
+        </member>
+        <member name="M:NVorbis.DataPacket.ReadBytes(System.Int32)">
+            <summary>
+            从包中读取指定数量的字节，并推进位置计数器。
+            </summary>
+            <param name="count">要读取的字节数。</param>
+            <returns>包含所读数据的字节数组。</returns>
+        </member>
+        <member name="M:NVorbis.DataPacket.Read(System.Byte[],System.Int32,System.Int32)">
+            <summary>
+            从包中将指定数量的字节读入给定缓冲区，并推进位置计数器。
+            </summary>
+            <param name="buffer">接收所读数据的缓冲区。</param>
+            <param name="index">在缓冲区中存放所读数据的起始索引。</param>
+            <param name="count">要读取的字节数。</param>
+            <returns>已读取的字节数。</returns>
+            <exception cref="T:System.ArgumentOutOfRangeException"><paramref name="index"/> 小于 0，或者 <paramref name="index"/> 与 <paramref name="count"/> 之和超出 <paramref name="buffer"/> 的末尾。</exception>
+        </member>
+        <member name="M:NVorbis.DataPacket.ReadBit">
+            <summary>
+            读取包中的下一位，并推进位置计数器。
+            </summary>
+            <returns>所读单个位的值。</returns>
+        </member>
+        <member name="M:NVorbis.DataPacket.ReadInt16">
+            <summary>
+            从包中读取接下来 16 位，按 <see cref="T:System.Int16"/> 返回，并推进位置计数器。
+            </summary>
+            <returns>接下来 16 位的值。</returns>
+        </member>
+        <member name="M:NVorbis.DataPacket.ReadInt32">
+            <summary>
+            从包中读取接下来 32 位，按 <see cref="T:System.Int32"/> 返回，并推进位置计数器。
+            </summary>
+            <returns>接下来 32 位的值。</returns>
+        </member>
+        <member name="M:NVorbis.DataPacket.ReadInt64">
+            <summary>
+            从包中读取接下来 64 位，按 <see cref="T:System.Int64"/> 返回，并推进位置计数器。
+            </summary>
+            <returns>接下来 64 位的值。</returns>
+        </member>
+        <member name="M:NVorbis.DataPacket.ReadUInt16">
+            <summary>
+            从包中读取接下来 16 位，按 <see cref="T:System.UInt16"/> 返回，并推进位置计数器。
+            </summary>
+            <returns>接下来 16 位的值。</returns>
+        </member>
+        <member name="M:NVorbis.DataPacket.ReadUInt32">
+            <summary>
+            从包中读取接下来 32 位，按 <see cref="T:System.UInt32"/> 返回，并推进位置计数器。
+            </summary>
+            <returns>接下来 32 位的值。</returns>
+        </member>
+        <member name="M:NVorbis.DataPacket.ReadUInt64">
+            <summary>
+            从包中读取接下来 64 位，按 <see cref="T:System.UInt64"/> 返回，并推进位置计数器。
+            </summary>
+            <returns>接下来 64 位的值。</returns>
+        </member>
+        <member name="M:NVorbis.DataPacket.SkipBytes(System.Int32)">
+            <summary>
+            将位置计数器向前移动指定字节数。
+            </summary>
+            <param name="count">要前进的字节数。</param>
+        </member>
+        <member name="P:NVorbis.DataPacket.IsResync">
+            <summary>
+            获取当前包是否在流重新同步后找到。
+            </summary>
+        </member>
+        <member name="P:NVorbis.DataPacket.GranulePosition">
+            <summary>
+            获取包中最后一个粒度的位置。
+            </summary>
+        </member>
+        <member name="P:NVorbis.DataPacket.PageGranulePosition">
+            <summary>
+            获取该包所在页中最后一个粒度的位置。
+            </summary>
+        </member>
+        <member name="P:NVorbis.DataPacket.Length">
+            <summary>
+            获取数据包的长度。
+            </summary>
+        </member>
+        <member name="P:NVorbis.DataPacket.IsEndOfStream">
+            <summary>
+            获取当前包是否为该逻辑流的最后一个包。
+            </summary>
+        </member>
+        <member name="P:NVorbis.DataPacket.BitsRead">
+            <summary>
+            获取已从数据包读取的位数。
+            </summary>
+        </member>
+        <member name="P:NVorbis.DataPacket.GranuleCount">
+            <summary>
+            获取数据包中的粒度数；值为 <c>null</c> 时表示尚未解码该包。
+            </summary>
+        </member>
+        <member name="T:NVorbis.DataPacket.PacketFlags">
+            <summary>
+            定义适用于当前数据包的标志。
+            </summary>
+        </member>
+        <member name="F:NVorbis.DataPacket.PacketFlags.IsResync">
+            <summary>
+            此包是读取器与流重新同步后的第一个包。
+            </summary>
+        </member>
+        <member name="F:NVorbis.DataPacket.PacketFlags.IsEndOfStream">
+            <summary>
+            此包是逻辑流中的最后一个包。
+            </summary>
+        </member>
+        <member name="F:NVorbis.DataPacket.PacketFlags.IsShort">
+            <summary>
+            此包的数据尚不完整。
+            </summary>
+        </member>
+        <member name="F:NVorbis.DataPacket.PacketFlags.HasGranuleCount">
+            <summary>
+            此包已定义粒度数。
+            </summary>
+        </member>
+        <member name="F:NVorbis.DataPacket.PacketFlags.User1">
+            <summary>
+            供派生类型使用的标志。
+            </summary>
+        </member>
+        <member name="F:NVorbis.DataPacket.PacketFlags.User2">
+            <summary>
+            供派生类型使用的标志。
+            </summary>
+        </member>
+        <member name="F:NVorbis.DataPacket.PacketFlags.User3">
+            <summary>
+            供派生类型使用的标志。
+            </summary>
+        </member>
+        <member name="F:NVorbis.DataPacket.PacketFlags.User4">
+            <summary>
+            供派生类型使用的标志。
+            </summary>
+        </member>
+        <member name="M:NVorbis.VorbisReader.ReadSamples(System.Single[],System.Int32,System.Int32)">
+            <summary>
+            从当前逻辑流读取已解码的采样。
+            </summary>
+            <param name="buffer">接收采样数据的缓冲区。</param>
+            <param name="offset">在缓冲区中开始写入采样数据的偏移量。</param>
+            <param name="count">要写入的采样数。</param>
+            <returns>写入的采样数。</returns>
+        </member>
+        <member name="M:NVorbis.VorbisReader.ClearParameterChange">
+            <summary>
+            清除参数变更标志，以便继续请求采样。
+            </summary>
+        </member>
+        <member name="M:NVorbis.VorbisReader.FindNextStream">
+            <summary>
+            在串接文件中查找下一个流。
+            </summary>
+            <returns>找到新流时为 <c>True</c>，否则为 <c>false</c>。</returns>
+        </member>
+        <member name="M:NVorbis.VorbisReader.SwitchStreams(System.Int32)">
+            <summary>
+            切换到另一个逻辑流。
+            </summary>
+            <param name="index">要切换到的逻辑流索引。</param>
+            <returns>当前逻辑流与此前解码的逻辑流属性不同时为 <c>True</c>，否则为 <c>False</c>。</returns>
+        </member>
+        <member name="P:NVorbis.VorbisReader.Channels">
+            <summary>
+            获取当前选定 Vorbis 流的声道数。
+            </summary>
+        </member>
+        <member name="P:NVorbis.VorbisReader.SampleRate">
+            <summary>
+            获取当前选定 Vorbis 流的采样率。
+            </summary>
+        </member>
+        <member name="P:NVorbis.VorbisReader.UpperBitrate">
+            <summary>
+            获取当前选定 Vorbis 流的编码器比特率上限。
+            </summary>
+        </member>
+        <member name="P:NVorbis.VorbisReader.NominalBitrate">
+            <summary>
+            获取当前选定 Vorbis 流的编码器标称比特率。
+            </summary>
+        </member>
+        <member name="P:NVorbis.VorbisReader.LowerBitrate">
+            <summary>
+            获取当前选定 Vorbis 流的编码器比特率下限。
+            </summary>
+        </member>
+        <member name="P:NVorbis.VorbisReader.Vendor">
+            <summary>
+            获取当前选定 Vorbis 流的编码器厂商标识字符串。
+            </summary>
+        </member>
+        <member name="P:NVorbis.VorbisReader.Comments">
+            <summary>
+            获取当前选定 Vorbis 流的注释。
+            </summary>
+        </member>
+        <member name="P:NVorbis.VorbisReader.IsParameterChange">
+            <summary>
+            获取上次返回的采样数不足是否由流参数变更引起。
+            </summary>
+        </member>
+        <member name="P:NVorbis.VorbisReader.ContainerOverheadBits">
+            <summary>
+            获取已读取且仅用于成帧和传输的位数。
+            </summary>
+        </member>
+        <member name="P:NVorbis.VorbisReader.ClipSamples">
+            <summary>
+            获取或设置是否自动对 <see cref="M:NVorbis.VorbisReader.ReadSamples(System.Single[],System.Int32,System.Int32)"/> 返回的采样进行限幅。
+            </summary>
+        </member>
+        <member name="P:NVorbis.VorbisReader.Stats">
+            <summary>
+            获取各个可用解码流的统计信息。
+            </summary>
+        </member>
+        <member name="P:NVorbis.VorbisReader.StreamIndex">
+            <summary>
+            获取当前选中流的索引。
+            </summary>
+        </member>
+        <member name="P:NVorbis.VorbisReader.StreamCount">
+            <summary>
+            返回物理容器中目前已发现的逻辑流数量。
+            </summary>
+        </member>
+        <member name="P:NVorbis.VorbisReader.DecodedTime">
+            <summary>
+            获取或设置解码器的当前时间戳，即解码下一个采样之前的时间戳。
+            </summary>
+        </member>
+        <member name="P:NVorbis.VorbisReader.DecodedPosition">
+            <summary>
+            获取或设置下一个待解码采样的位置。
+            </summary>
+        </member>
+        <member name="P:NVorbis.VorbisReader.TotalTime">
+            <summary>
+            获取当前逻辑流的总长度。
+            </summary>
+        </member>
+        <member name="T:NVorbis.NewStreamEventArgs">
+            <summary>
+            容器中发现新逻辑流时的事件数据。
+            </summary>
+        </member>
+        <member name="M:NVorbis.NewStreamEventArgs.#ctor(NVorbis.IPacketProvider)">
+            <summary>
+            创建 <see cref="T:NVorbis.NewStreamEventArgs"/> 的新实例，并传入指定的 <see cref="T:NVorbis.IPacketProvider"/>。
+            </summary>
+            <param name="packetProvider">一个 <see cref="T:NVorbis.IPacketProvider"/> 实例。</param>
+        </member>
+        <member name="P:NVorbis.NewStreamEventArgs.PacketProvider">
+            <summary>
+            获取新的 <see cref="T:NVorbis.IPacketProvider"/> 实例。
+            </summary>
+        </member>
+        <member name="P:NVorbis.NewStreamEventArgs.IgnoreStream">
+            <summary>
+            获取或设置是否忽略与此数据包提供程序关联的逻辑流。
+            </summary>
+        </member>
+        <member name="M:NVorbis.StreamReadBuffer.Read(System.Int64,System.Byte[],System.Int32,System.Int32)">
+            <summary>
+            从指定偏移量开始，将指定数量的字节读入给定缓冲区。
+            </summary>
+            <param name="offset">开始读取时在流中的偏移量。</param>
+            <param name="buffer">接收所读数据的缓冲区。</param>
+            <param name="index">在缓冲区中开始写入的索引。</param>
+            <param name="count">要读取的字节数。</param>
+            <returns>已读取的字节数。</returns>
+        </member>
+        <member name="M:NVorbis.StreamReadBuffer.DiscardThrough(System.Int64)">
+            <summary>
+            通知缓冲区可以丢弃指定偏移量之前的所有字节。
+            </summary>
+            <param name="offset">指示丢弃范围终点的偏移量。</param>
+        </member>
+        <member name="P:NVorbis.StreamReadBuffer.MinimalRead">
+            <summary>
+            获取或设置是否将每次读取限制在尽可能小的范围内。
+            </summary>
+        </member>
+        <member name="P:NVorbis.StreamReadBuffer.MaxSize">
+            <summary>
+            获取或设置缓冲区大小上限；实际大小可能超过此值。
+            </summary>
+        </member>
+        <member name="P:NVorbis.StreamReadBuffer.BaseOffset">
+            <summary>
+            获取已缓冲数据的起始偏移量。读取更早位置的数据通常需要重新定位。
+            </summary>
+        </member>
+        <member name="P:NVorbis.StreamReadBuffer.BytesFilled">
+            <summary>
+            获取当前已缓冲的字节数。
+            </summary>
+        </member>
+        <member name="P:NVorbis.StreamReadBuffer.Length">
+            <summary>
+            获取缓冲区能够容纳的字节数。
+            </summary>
+        </member>
+        <member name="T:NVorbis.ParameterChangeEventArgs">
+            <summary>
+            逻辑流参数发生变化时的事件数据。
+            </summary>
+        </member>
+        <member name="M:NVorbis.ParameterChangeEventArgs.#ctor(NVorbis.DataPacket)">
+            <summary>
+            创建 <see cref="T:NVorbis.ParameterChangeEventArgs"/> 的新实例。
+            </summary>
+            <param name="firstPacket">参数变更后的第一个数据包。</param>
+        </member>
+        <member name="P:NVorbis.ParameterChangeEventArgs.FirstPacket">
+            <summary>
+            获取参数变更后的第一个数据包，通常是参数包。
+            </summary>
+        </member>
+    </members>
+</doc>

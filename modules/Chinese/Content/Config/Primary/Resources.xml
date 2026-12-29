@@ -1,0 +1,868 @@
+
+
+<!-- 短缺条件按下列顺序检查。较重的惩罚（对应较低的门槛）应排在较轻的惩罚之前。 -->
+
+
+<resources>
+	
+		
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      得分                    -->
+	<!--                               -->
+	<resource>
+		<ID>RESOURCE_SCORE</ID>
+		<name>TEXT.Name.Resource.Score</name>
+		<description>TEXT.Description.Resource.Score</description>
+		<fontIcon>145</fontIcon>
+		<iconPath>Images/Interface/Icons/Resources/Small/Score</iconPath>
+		<portraitPath>Images/Interface/Icons/Resources/Score</portraitPath>
+
+	<!--<lostIfBankruptInResourceID>RESOURCE_FOOD</lostIfBankruptInResourceID>-->
+	<!--<amountLostIfBankruptInResource>-5</amountLostIfBankruptInResource>-->
+
+		<forEachUnit>3</forEachUnit>
+		<forEachStructure>2</forEachStructure>
+		<forEachKill>1</forEachKill>
+	</resource>
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      声望                     -->
+	<!--                               -->
+	<resource>
+		<ID>RESOURCE_FAME</ID>
+		<name>TEXT.Name.Resource.Fame</name>
+		<description>TEXT.Description.Resource.Fame</description>
+		<fontIcon>14</fontIcon>
+		<iconPath>Images/Interface/Icons/Resources/Small/Fame</iconPath>
+		<portraitPath>Images/Interface/Icons/Resources/Fame</portraitPath>
+
+		<hide>true</hide>
+
+		<settlementSkipTurnNumProducedPerSettledClan100>100</settlementSkipTurnNumProducedPerSettledClan100>
+
+		<!--<noProductionIfBankruptInResourceID>RESOURCE_FOOD</noProductionIfBankruptInResourceID>-->
+	</resource>
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      威望                 -->
+	<!--                               -->
+	<resource>
+		<ID>RESOURCE_PRESTIGE</ID>
+		<name>TEXT.Name.Resource.Prestige</name>
+		<description>TEXT.Description.Resource.Prestige</description>
+		<fontIcon>168</fontIcon>
+		<iconPath>Images/Interface/Icons/ClanTraits/Competitive</iconPath>
+		<portraitPath>Images/Interface/Icons/ClanTraits/Competitive</portraitPath>
+
+		<separateFromOtherResources>true</separateFromOtherResources>
+	</resource>
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      知识                -->
+	<!--                               -->
+	<resource>
+		<ID>RESOURCE_KNOWLEDGE</ID>
+		<name>TEXT.Name.Resource.Knowledge</name>
+		<description>TEXT.Description.Resource.Knowledge</description>
+		<fontIcon>15</fontIcon>
+		<iconPath>Images/Interface/Icons/Resources/Small/Knowledge</iconPath>
+		<portraitPath>Images/Interface/Icons/Resources/Knowledge</portraitPath>
+
+		<hide>true</hide>
+
+	<!--<noProductionIfBankruptInResourceID>RESOURCE_FOOD</noProductionIfBankruptInResourceID>-->
+
+	<!--<numPerUnit>100</numPerUnit>-->
+		
+	</resource>
+
+
+
+
+	
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      财宝                 -->
+	<!--                               -->
+	<resource>
+		<ID>RESOURCE_TREASURE</ID>
+		<name>TEXT.Name.Resource.Treasure</name>
+		<description>TEXT.Description.Resource.Treasure</description>
+		<fontIcon>22</fontIcon>
+		<iconPath>Images/Interface/Icons/Resources/Small/Treasure</iconPath>
+		<portraitPath>Images/Interface/Icons/Resources/Treasure</portraitPath>
+		
+		<separateFromOtherResources>true</separateFromOtherResources>
+		
+	<!--<settlementSkipTurnNumProduced100>500</settlementSkipTurnNumProduced100>-->
+		<settlementSkipTurnNumProducedPerSettledClan100>100</settlementSkipTurnNumProducedPerSettledClan100>
+
+		<deficiency>
+			<threshold>-5</threshold>
+			<!-- ************** -->
+			<moraleMod>-75</moraleMod>
+			<moveMod>-50</moveMod>
+			<noSpecialCommands>true</noSpecialCommands>
+		</deficiency>
+
+		<deficiency>
+			<threshold>-0.01</threshold>
+			<!-- ************** -->
+			<moraleMod>-50</moraleMod>
+			<moveMod>-50</moveMod>
+			<noSpecialCommands>true</noSpecialCommands>
+		</deficiency>
+	</resource>
+
+	
+	
+	
+	
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      食物                     -->
+	<!--                               -->
+	<resource>
+		<ID>RESOURCE_FOOD</ID>
+		<name>TEXT.Name.Resource.Food</name>
+		<description>TEXT.Description.Resource.Food</description>
+		<fontIcon>16</fontIcon>
+		<iconPath>Images/Interface/Icons/Resources/Small/Food</iconPath>
+		<portraitPath>Images/Interface/Icons/Resources/Food</portraitPath>
+
+		<separateFromOtherResources>true</separateFromOtherResources>
+
+		<showStockpileTurnsLeft>true</showStockpileTurnsLeft>
+			
+		<numPerFamily>-0.2</numPerFamily>
+
+		<!-- 这里的顺序决定消耗顺序：先使用新产出的资源，再使用已有库存。 -->
+		<substitutes>
+			<!--<resourceID>RESOURCE_PRESERVES</resourceID>-->
+			<resourceID>RESOURCE_OLIVES</resourceID>
+			<resourceID>RESOURCE_GRAPES</resourceID>
+			<resourceID>RESOURCE_HONEY</resourceID>
+			<resourceID>RESOURCE_BARLEY</resourceID>
+
+			<resourceID>RESOURCE_DEER</resourceID>
+			<resourceID>RESOURCE_PIGS</resourceID>
+			<resourceID>RESOURCE_CATTLE</resourceID>
+			<resourceID>RESOURCE_SHEEP</resourceID>
+			<resourceID>RESOURCE_HORSES</resourceID>
+		
+			<resourceID>RESOURCE_OIL</resourceID>
+			
+			<resourceID>RESOURCE_WARHORSES</resourceID>
+		</substitutes>
+	</resource>
+		
+		
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      小麦                    -->
+	<!--                               -->
+	<resource>
+		<ID>RESOURCE_WHEAT</ID>
+		<name>TEXT.Name.Resource.Wheat</name>
+		<description>TEXT.Description.Resource.Wheat</description>
+		<fontIcon>18</fontIcon>
+		<iconPath>Images/Interface/Icons/Resources/Small/Wheat</iconPath>
+		<portraitPath>Images/Interface/Icons/Resources/Wheat</portraitPath>
+
+		<hide>true</hide>
+
+		<caravanPrice>4</caravanPrice>
+
+		<surplusBecomesResourceID>RESOURCE_FOOD</surplusBecomesResourceID>
+	</resource>
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      水果                    -->
+	<!--                               -->
+	<resource>
+		<ID>RESOURCE_FRUIT</ID>
+		<name>TEXT.Name.Resource.Fruit</name>
+		<description>TEXT.Description.Resource.Fruit</description>
+		<fontIcon>21</fontIcon>
+		<iconPath>Images/Interface/Icons/Resources/Small/Fruit</iconPath>
+		<portraitPath>Images/Interface/Icons/Resources/Fruit</portraitPath>
+
+		<hide>true</hide>
+
+		<caravanPrice>4</caravanPrice>
+
+		<surplusBecomesResourceID>RESOURCE_FOOD</surplusBecomesResourceID>
+	</resource>
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      葡萄                   -->
+	<!--                               -->
+	<resource>
+		<ID>RESOURCE_GRAPES</ID>
+		<name>TEXT.Name.Resource.Grapes</name>
+		<description>TEXT.Description.Resource.Grapes</description>
+		<fontIcon>50</fontIcon>
+		<iconPath>Images/Interface/Icons/Resources/Small/Grapes</iconPath>
+		<portraitPath>Images/Interface/Icons/Resources/Grapes</portraitPath>
+
+		<caravanPrice>4</caravanPrice>
+
+		<surplusBecomesResourceID>RESOURCE_FOOD</surplusBecomesResourceID>
+		<!--
+		<substitutePercent>400</substitutePercent>
+		<surplusPercentSpoiled>0</surplusPercentSpoiled>-->
+	</resource>
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      橄榄                   -->
+	<!--                               -->
+	<resource>
+		<ID>RESOURCE_OLIVES</ID>
+		<name>TEXT.Name.Resource.Olives</name>
+		<description>TEXT.Description.Resource.Olives</description>
+		<fontIcon>48</fontIcon>
+		<iconPath>Images/Interface/Icons/Resources/Small/Olives</iconPath>
+		<portraitPath>Images/Interface/Icons/Resources/Olives</portraitPath>
+
+		<caravanPrice>4</caravanPrice>
+
+		<surplusBecomesResourceID>RESOURCE_FOOD</surplusBecomesResourceID>
+		<!--
+		<substitutePercent>400</substitutePercent>
+		<surplusPercentSpoiled>0</surplusPercentSpoiled>-->
+	</resource>
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      大麦                   -->
+	<!--                               -->
+	<resource>
+		<ID>RESOURCE_BARLEY</ID>
+		<name>TEXT.Name.Resource.Barley</name>
+		<description>TEXT.Description.Resource.Barley</description>
+		<fontIcon>52</fontIcon>
+		<iconPath>Images/Interface/Icons/Resources/Small/Barley</iconPath>
+		<portraitPath>Images/Interface/Icons/Resources/Barley</portraitPath>
+
+		<caravanPrice>4</caravanPrice>
+
+		<surplusBecomesResourceID>RESOURCE_FOOD</surplusBecomesResourceID>
+		<!--
+		<substitutePercent>300</substitutePercent>
+		<surplusPercentSpoiled>0</surplusPercentSpoiled>-->
+	</resource>
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      蜂蜜                    -->
+	<!--                               -->
+	<resource>
+		<ID>RESOURCE_HONEY</ID>
+		<name>TEXT.Name.Resource.Honey</name>
+		<description>TEXT.Description.Resource.Honey</description>
+		<fontIcon>51</fontIcon>
+		<iconPath>Images/Interface/Icons/Resources/Small/Honey</iconPath>
+		<portraitPath>Images/Interface/Icons/Resources/Honey</portraitPath>
+
+		<caravanPrice>4</caravanPrice>
+
+		<surplusBecomesResourceID>RESOURCE_FOOD</surplusBecomesResourceID>
+		<!--
+		<substitutePercent>300</substitutePercent>
+		<surplusPercentSpoiled>0</surplusPercentSpoiled>-->
+	</resource>
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      鱼                     -->
+	<!--                               -->
+	<resource>
+		<ID>RESOURCE_FISH</ID>
+		<name>TEXT.Name.Resource.Fish</name>
+		<description>TEXT.Description.Resource.Fish</description>
+		<fontIcon>19</fontIcon>
+		<iconPath>Images/Interface/Icons/Resources/Small/Cattle</iconPath>
+		<portraitPath>Images/Interface/Icons/Resources/Cattle</portraitPath>
+
+		<hide>true</hide>
+
+		<caravanPrice>4</caravanPrice>
+
+		<surplusBecomesResourceID>RESOURCE_FOOD</surplusBecomesResourceID>
+	</resource>
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      肉                     -->
+	<!--                               -->
+	<resource>
+		<ID>RESOURCE_MEAT</ID>
+		<name>TEXT.Name.Resource.Meat</name>
+		<description>TEXT.Description.Resource.Meat</description>
+		<fontIcon>20</fontIcon>
+		<iconPath>Images/Interface/Icons/Resources/Small/Meat</iconPath>
+		<portraitPath>Images/Interface/Icons/Resources/Meat</portraitPath>
+
+		<hide>true</hide>
+
+		<caravanPrice>4</caravanPrice>
+
+		<surplusBecomesResourceID>RESOURCE_FOOD</surplusBecomesResourceID>
+
+		<!-- 允许猎人采集以下资源。 -->
+		<forageAs>
+			<resourceID>RESOURCE_DEER</resourceID>
+			<resourceID>RESOURCE_PIGS</resourceID>
+			<resourceID>RESOURCE_CATTLE</resourceID>
+			<resourceID>RESOURCE_SHEEP</resourceID>
+			<resourceID>RESOURCE_HORSES</resourceID>
+		</forageAs>
+	</resource>
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      奶酪                   -->
+	<!--                               -->
+	<resource>
+		<ID>RESOURCE_CHEESE</ID>
+		<name>TEXT.Name.Resource.Cheese</name>
+		<description>TEXT.Description.Resource.Cheese</description>
+		<fontIcon>17</fontIcon>
+		<iconPath>Images/Interface/Icons/Resources/Small/Cheese</iconPath>
+		<portraitPath>Images/Interface/Icons/Resources/Cheese</portraitPath>
+
+		<hide>true</hide>
+
+		<caravanPrice>4</caravanPrice>
+
+		<surplusBecomesResourceID>RESOURCE_FOOD</surplusBecomesResourceID>
+	</resource>
+	
+	
+	
+	
+	
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      马匹                   -->
+	<!--                               -->
+	<resource>
+		<ID>RESOURCE_HORSES</ID>
+		<name>TEXT.Name.Resource.Horse</name>
+		<description>TEXT.Description.Resource.Horse</description>
+		<fontIcon>24</fontIcon>
+		<iconPath>Images/Interface/Icons/Resources/Small/Horses</iconPath>
+		<portraitPath>Images/Interface/Icons/Resources/Horses</portraitPath>
+
+		<caravanPrice>12</caravanPrice>
+
+		<substitutePercent>400</substitutePercent>
+	</resource>
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      羊群                    -->
+	<!--                               -->
+	<resource>
+		<ID>RESOURCE_SHEEP</ID>
+		<name>TEXT.Name.Resource.Sheep</name>
+		<description>TEXT.Description.Resource.Sheep</description>
+		<fontIcon>25</fontIcon>
+		<iconPath>Images/Interface/Icons/Resources/Small/Sheep</iconPath>
+		<portraitPath>Images/Interface/Icons/Resources/Sheep</portraitPath>
+
+		<caravanPrice>12</caravanPrice>
+
+		<substitutePercent>300</substitutePercent>
+	</resource>
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      牛群                   -->
+	<!--                               -->
+	<resource>
+		<ID>RESOURCE_CATTLE</ID>
+		<name>TEXT.Name.Resource.Cattle</name>
+		<description>TEXT.Description.Resource.Cattle</description>
+		<fontIcon>26</fontIcon>
+		<iconPath>Images/Interface/Icons/Resources/Small/Cattle</iconPath>
+		<portraitPath>Images/Interface/Icons/Resources/Cattle</portraitPath>
+
+		<caravanPrice>12</caravanPrice>
+
+		<substitutePercent>400</substitutePercent>
+	</resource>
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      猪                     -->
+	<!--                               -->
+	<resource>
+		<ID>RESOURCE_PIGS</ID>
+		<name>TEXT.Name.Resource.Pig</name>
+		<description>TEXT.Description.Resource.Pig</description>
+		<fontIcon>27</fontIcon>
+		<iconPath>Images/Interface/Icons/Resources/Small/Pigs</iconPath>
+		<portraitPath>Images/Interface/Icons/Resources/Pigs</portraitPath>
+
+		<caravanPrice>12</caravanPrice>
+
+		<substitutePercent>300</substitutePercent>
+	</resource>
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      鹿群                     -->
+	<!--                               -->
+	<resource>
+		<ID>RESOURCE_DEER</ID>
+		<name>TEXT.Name.Resource.Deer</name>
+		<description>TEXT.Description.Resource.Deer</description>
+		<fontIcon>28</fontIcon>
+		<iconPath>Images/Interface/Icons/Resources/Small/Deer</iconPath>
+		<portraitPath>Images/Interface/Icons/Resources/Deer</portraitPath>
+
+		<substitutePercent>300</substitutePercent>
+	</resource>
+	
+	
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      武器                  -->
+	<!--                               -->
+	<resource>
+		<ID>RESOURCE_WEAPONS</ID>
+		<name>TEXT.Name.Resource.Weapon</name>
+		<description>TEXT.Description.Resource.Weapons</description>
+		<fontIcon>34</fontIcon>
+		<iconPath>Images/Interface/Icons/Resources/Small/Weapons</iconPath>
+		<portraitPath>Images/Interface/Icons/Resources/Weapons</portraitPath>
+
+		<caravanPrice>8</caravanPrice>
+	</resource>
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      工具                    -->
+	<!--                               -->
+	<resource>
+		<ID>RESOURCE_TOOLS</ID>
+		<name>TEXT.Name.Resource.Tool</name>
+		<description>TEXT.Description.Resource.Tool</description>
+		<fontIcon>35</fontIcon>
+		<iconPath>Images/Interface/Icons/Resources/Small/Tools</iconPath>
+		<portraitPath>Images/Interface/Icons/Resources/Tools</portraitPath>
+
+		<caravanPrice>7</caravanPrice>
+	</resource>
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      木材                   -->
+	<!--                               -->
+	<resource>
+		<ID>RESOURCE_TIMBER</ID>
+		<name>TEXT.Name.Resource.Timber</name>
+		<description>TEXT.Description.Resource.Timber</description>
+		<fontIcon>41</fontIcon>
+		<iconPath>Images/Interface/Icons/Resources/Small/Timber</iconPath>
+		<portraitPath>Images/Interface/Icons/Resources/Timber</portraitPath>
+
+		<caravanPrice>2</caravanPrice>
+
+		<amountRequiredInCapitalZone>100</amountRequiredInCapitalZone>
+		<!-- 每格24份，乘以5格 -->
+		<zoneRingsToSearch>2</zoneRingsToSearch>
+	</resource>
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      布料                    -->
+	<!--                               -->
+	<resource>
+		<ID>RESOURCE_CLOTH</ID>
+		<name>TEXT.Name.Resource.Cloth</name>
+		<description>TEXT.Description.Resource.Cloth</description>
+		<fontIcon>44</fontIcon>
+		<iconPath>Images/Interface/Icons/Resources/Small/Cloth</iconPath>
+		<portraitPath>Images/Interface/Icons/Resources/Cloth</portraitPath>
+
+		<caravanPrice>15</caravanPrice>
+
+		<costToHeal>5</costToHeal>
+
+		<!-- 按动物资源采集（捕兽者可产出皮革） -->
+		<forageAs>
+			<resourceID>RESOURCE_DEER</resourceID>
+			<resourceID>RESOURCE_PIGS</resourceID>
+			<resourceID>RESOURCE_CATTLE</resourceID>
+			<resourceID>RESOURCE_SHEEP</resourceID>
+			<resourceID>RESOURCE_HORSES</resourceID>
+		</forageAs>
+
+	</resource>
+
+
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      亚麻                     -->
+	<!--                               -->
+	<resource>
+		<ID>RESOURCE_FLAX</ID>
+		<name>TEXT.Name.Resource.Flax</name>
+		<description>TEXT.Description.Resource.Flax</description>
+		<fontIcon>46</fontIcon>
+		<iconPath>Images/Interface/Icons/Resources/Small/Flax</iconPath>
+		<portraitPath>Images/Interface/Icons/Resources/Flax</portraitPath>
+
+		<caravanPrice>4</caravanPrice>
+	</resource>
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      羊毛                     -->
+	<!--                               -->
+	<resource>
+		<ID>RESOURCE_WOOL</ID>
+		<name>TEXT.Name.Resource.Wool</name>
+		<description>TEXT.Description.Resource.Wool</description>
+		<fontIcon>45</fontIcon>
+		<iconPath>Images/Interface/Icons/Resources/Small/Wool</iconPath>
+		<portraitPath>Images/Interface/Icons/Resources/Wool</portraitPath>
+
+		<caravanPrice>4</caravanPrice>
+	</resource>
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      铁                     -->
+	<!--                               -->
+	<resource>
+		<ID>RESOURCE_IRON</ID>
+		<name>TEXT.Name.Resource.Iron</name>
+		<description>TEXT.Description.Resource.Iron</description>
+		<fontIcon>36</fontIcon>
+		<iconPath>Images/Interface/Icons/Resources/Small/Iron</iconPath>
+		<portraitPath>Images/Interface/Icons/Resources/Iron</portraitPath>
+
+		<caravanPrice>3</caravanPrice>
+	</resource>
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      煤                     -->
+	<!--                               -->
+	<resource>
+		<ID>RESOURCE_COAL</ID>
+		<name>TEXT.Name.Resource.Coal</name>
+		<description>TEXT.Description.Resource.Coal</description>
+		<fontIcon>37</fontIcon>
+		<iconPath>Images/Interface/Icons/Resources/Small/Coal</iconPath>
+		<portraitPath>Images/Interface/Icons/Resources/Coal</portraitPath>
+
+		<caravanPrice>4</caravanPrice>
+	</resource>
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      石料                    -->
+	<!--                               -->
+	<resource>
+		<ID>RESOURCE_STONE</ID>
+		<name>TEXT.Name.Resource.Stone</name>
+		<description>TEXT.Description.Resource.Stone</description>
+		<fontIcon>39</fontIcon>
+		<iconPath>Images/Interface/Icons/Resources/Small/Stone</iconPath>
+		<portraitPath>Images/Interface/Icons/Resources/Stone</portraitPath>
+
+		<caravanPrice>4</caravanPrice>
+	</resource>
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      木板                   -->
+	<!--                               -->
+	<resource>
+		<ID>RESOURCE_BOARDS</ID>
+		<name>TEXT.Name.Resource.Board</name>
+		<description>TEXT.Description.Resource.Board</description>
+		<fontIcon>40</fontIcon>
+		<iconPath>Images/Interface/Icons/Resources/Small/Boards</iconPath>
+		<portraitPath>Images/Interface/Icons/Resources/Boards</portraitPath>
+
+		<caravanPrice>10</caravanPrice>
+	</resource>
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      酒                  -->
+	<!--                               -->
+	<resource>
+		<ID>RESOURCE_ALCOHOL</ID>
+		<name>TEXT.Name.Resource.Alcohol</name>
+		<description>TEXT.Description.Resource.Alcohol</description>
+		<fontIcon>49</fontIcon>
+		<iconPath>Images/Interface/Icons/Resources/Small/Alcohol</iconPath>
+		<portraitPath>Images/Interface/Icons/Resources/Alcohol</portraitPath>
+
+		<caravanPrice>20</caravanPrice>
+
+		<improveMoodNumTurns>24</improveMoodNumTurns>
+
+		<costsToImproveMood>
+			<costToImproveMood>5</costToImproveMood>
+			<costToImproveMood>10</costToImproveMood>
+			<costToImproveMood>20</costToImproveMood>
+			<costToImproveMood>40</costToImproveMood>
+			<costToImproveMood>80</costToImproveMood>
+		</costsToImproveMood>
+	</resource>
+
+
+	
+	
+	
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      油                      -->
+	<!--                               -->
+	<resource>
+		<ID>RESOURCE_OIL</ID>
+		<name>TEXT.Name.Resource.Oil</name>
+		<description>TEXT.Description.Resource.Oil</description>
+		<fontIcon>47</fontIcon>
+		<iconPath>Images/Interface/Icons/Resources/Small/Oil</iconPath>
+		<portraitPath>Images/Interface/Icons/Resources/Oil</portraitPath>
+
+		<caravanPrice>20</caravanPrice>
+
+		<substitutePercent>400</substitutePercent>
+
+		<costToHeal>5</costToHeal>
+	</resource>
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      羊皮纸                -->
+	<!--                               -->
+	<resource>
+		<ID>RESOURCE_PARCHMENT</ID>
+		<name>TEXT.Name.Resource.Parchment</name>
+		<description>TEXT.Description.Resource.Parchment</description>
+		<fontIcon>42</fontIcon>
+		<iconPath>Images/Interface/Icons/Resources/Small/Parchment</iconPath>
+		<portraitPath>Images/Interface/Icons/Resources/Parchment</portraitPath>
+
+		<costToRemoveClanTrait100>5000</costToRemoveClanTrait100>
+		<costToRemoveClanCrimes100>5000</costToRemoveClanCrimes100>
+
+		<caravanPrice>20</caravanPrice>
+
+		<!-- 采集类别 -->
+		<forageAs>
+			<resourceID>RESOURCE_DEER</resourceID>
+			<resourceID>RESOURCE_PIGS</resourceID>
+			<resourceID>RESOURCE_CATTLE</resourceID>
+			<resourceID>RESOURCE_SHEEP</resourceID>
+			<resourceID>RESOURCE_HORSES</resourceID>
+		</forageAs>
+
+	</resource>
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      战马                -->
+	<!--                               -->
+	<resource>
+		<ID>RESOURCE_WARHORSES</ID>
+		<name>TEXT.Name.Resource.Warhorse</name>
+		<description>TEXT.Description.Resource.Warhorse</description>
+		<fontIcon>23</fontIcon>
+		<iconPath>Images/Interface/Icons/Resources/Small/Warhorses</iconPath>
+		<portraitPath>Images/Interface/Icons/Resources/Warhorses</portraitPath>
+
+		<caravanPrice>30</caravanPrice>
+
+		<substitutePercent>400</substitutePercent>
+	</resource>
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      石块             -->
+	<!--                               -->
+	<resource>
+		<ID>RESOURCE_STONE_BLOCKS</ID>
+		<name>TEXT.Name.Resource.StoneBlock</name>
+		<description>TEXT.Description.Resource.StoneBlock</description>
+		<fontIcon>38</fontIcon>
+		<iconPath>Images/Interface/Icons/Resources/Small/StoneBlocks</iconPath>
+		<portraitPath>Images/Interface/Icons/Resources/StoneBlocks</portraitPath>
+
+		<caravanPrice>20</caravanPrice>
+	</resource>
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      护甲                    -->
+	<!--                               -->
+	<resource>
+		<ID>RESOURCE_ARMOR</ID>
+		<name>TEXT.Name.Resource.Armor</name>
+		<description>TEXT.Description.Resource.Armor</description>
+		<fontIcon>33</fontIcon>
+		<iconPath>Images/Interface/Icons/Resources/Small/Armor</iconPath>
+		<portraitPath>Images/Interface/Icons/Resources/Armor</portraitPath>
+
+		<caravanPrice>22</caravanPrice>
+
+		<costToEnnoble>10</costToEnnoble>
+	</resource>
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      钢                    -->
+	<!--                               -->
+	<resource>
+		<ID>RESOURCE_STEEL</ID>
+		<name>TEXT.Name.Resource.Steel</name>
+		<description>TEXT.Description.Resource.Steel</description>
+		<fontIcon>32</fontIcon>
+		<iconPath>Images/Interface/Icons/Resources/Small/Steel</iconPath>
+		<portraitPath>Images/Interface/Icons/Resources/Steel</portraitPath>
+
+		<caravanPrice>30</caravanPrice>
+	</resource>
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      盐                     -->
+	<!--                               -->
+	<resource>
+		<ID>RESOURCE_SALT</ID>
+		<name>TEXT.Name.Resource.Salt</name>
+		<description>TEXT.Description.Resource.Salt</description>
+		<fontIcon>53</fontIcon>
+		<iconPath>Images/Interface/Icons/Resources/Small/Salt</iconPath>
+		<portraitPath>Images/Interface/Icons/Resources/Salt</portraitPath>
+
+		<caravanPrice>6</caravanPrice>
+	</resource>
+	
+	
+
+	
+	
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      精布               -->
+	<!--                               -->
+	<resource>
+		<ID>RESOURCE_FINE_CLOTH</ID>
+		<name>TEXT.Name.Resource.FineCloth</name>
+		<description>TEXT.Description.Resource.FineCloth</description>
+		<fontIcon>43</fontIcon>
+		<iconPath>Images/Interface/Icons/Resources/Small/FineCloth</iconPath>
+		<portraitPath>Images/Interface/Icons/Resources/FineCloth</portraitPath>
+
+		<caravanPrice>60</caravanPrice>
+
+		<costToEnnoble>10</costToEnnoble>
+	</resource>
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      钢制工具              -->
+	<!--                               -->
+	<resource>
+		<ID>RESOURCE_STEEL_TOOLS</ID>
+		<name>TEXT.Name.Resource.SteelTool</name>
+		<description>TEXT.Description.Resource.SteelTool</description>
+		<fontIcon>31</fontIcon>
+		<iconPath>Images/Interface/Icons/Resources/Small/SteelTools</iconPath>
+		<portraitPath>Images/Interface/Icons/Resources/SteelTools</portraitPath>
+
+		<caravanPrice>120</caravanPrice>
+	</resource>
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      钢制武器            -->
+	<!--                               -->
+	<resource>
+		<ID>RESOURCE_STEEL_WEAPONS</ID>
+		<name>TEXT.Name.Resource.SteelWeapon</name>
+		<description>TEXT.Description.Resource.SteelWeapon</description>
+		<fontIcon>30</fontIcon>
+		<iconPath>Images/Interface/Icons/Resources/Small/SteelWeapons</iconPath>
+		<portraitPath>Images/Interface/Icons/Resources/SteelWeapons</portraitPath>
+
+		<caravanPrice>150</caravanPrice>
+	</resource>
+	
+	
+	
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      钢甲              -->
+	<!--                               -->
+	<resource>
+		<ID>RESOURCE_STEEL_ARMOR</ID>
+		<name>TEXT.Name.Resource.SteelArmor</name>
+		<description>TEXT.Description.Resource.SteelArmor</description>
+		<fontIcon>29</fontIcon>
+		<iconPath>Images/Interface/Icons/Resources/Small/SteelArmor</iconPath>
+		<portraitPath>Images/Interface/Icons/Resources/SteelArmor</portraitPath>
+
+		<caravanPrice>400</caravanPrice>
+	</resource>
+
+
+
+</resources>

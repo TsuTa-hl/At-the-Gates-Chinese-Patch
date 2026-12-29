@@ -1,0 +1,569 @@
+<roads>
+
+  <!-- 更改图层后，也要更新 MapConstants.xml。 -->
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      道路：罗马道路               -->
+	<!--                               -->
+	<tile>
+		<ID>ROAD_ROMAN</ID>
+		<name>TEXT.Name.Road.Roman</name>
+		<description>TEXT.Description.Road.Roman</description>
+		<fontIcon>137</fontIcon>
+
+		<moveCost60>20</moveCost60>
+
+		<layer>10</layer>
+    
+		<textureSets>
+			<default>
+
+        <!-- 分岔图块 -->
+        <conditional>
+          <path>SpriteSheets/RoadsSpriteSheet|Roman_Fork_N-NE-S</path>
+          <north>ROAD_ROMAN</north>
+          <northeast>ROAD_ROMAN</northeast>
+          <south>ROAD_ROMAN</south>
+        </conditional>
+        <conditional>
+          <path flip="vertical">SpriteSheets/RoadsSpriteSheet|Roman_Fork_N-NE-S</path>
+          <south>ROAD_ROMAN</south>
+          <southeast>ROAD_ROMAN</southeast>
+          <north>ROAD_ROMAN</north>
+        </conditional>
+        <conditional>
+          <path flip="horizontal">SpriteSheets/RoadsSpriteSheet|Roman_Fork_N-NE-S</path>
+          <north>ROAD_ROMAN</north>
+          <northwest>ROAD_ROMAN</northwest>
+          <south>ROAD_ROMAN</south>
+        </conditional>
+        <conditional>
+          <path flip="both">SpriteSheets/RoadsSpriteSheet|Roman_Fork_N-NE-S</path>
+          <south>ROAD_ROMAN</south>
+          <southwest>ROAD_ROMAN</southwest>
+          <north>ROAD_ROMAN</north>
+        </conditional>
+
+        <conditional>
+          <path>SpriteSheets/RoadsSpriteSheet|Roman_Fork_N-NE-SE</path>
+          <north>ROAD_ROMAN</north>
+          <northeast>ROAD_ROMAN</northeast>
+          <southeast>ROAD_ROMAN</southeast>
+        </conditional>
+        <conditional>
+          <path flip="vertical">SpriteSheets/RoadsSpriteSheet|Roman_Fork_N-NE-SE</path>
+          <south>ROAD_ROMAN</south>
+          <southeast>ROAD_ROMAN</southeast>
+          <northeast>ROAD_ROMAN</northeast>
+        </conditional>
+        <conditional>
+          <path flip="horizontal">SpriteSheets/RoadsSpriteSheet|Roman_Fork_N-NE-SE</path>
+          <north>ROAD_ROMAN</north>
+          <northwest>ROAD_ROMAN</northwest>
+          <southwest>ROAD_ROMAN</southwest>
+        </conditional>
+        <conditional>
+          <path flip="both">SpriteSheets/RoadsSpriteSheet|Roman_Fork_N-NE-SE</path>
+          <south>ROAD_ROMAN</south>
+          <southwest>ROAD_ROMAN</southwest>
+          <northwest>ROAD_ROMAN</northwest>
+        </conditional>
+
+        <conditional>
+          <path>SpriteSheets/RoadsSpriteSheet|Roman_Fork_N-NE-SW</path>
+          <north>ROAD_ROMAN</north>
+          <northeast>ROAD_ROMAN</northeast>
+          <southwest>ROAD_ROMAN</southwest>
+        </conditional>
+        <conditional>
+          <path flip="vertical">SpriteSheets/RoadsSpriteSheet|Roman_Fork_N-NE-SW</path>
+          <south>ROAD_ROMAN</south>
+          <southeast>ROAD_ROMAN</southeast>
+          <northwest>ROAD_ROMAN</northwest>
+        </conditional>
+        <conditional>
+          <path flip="horizontal">SpriteSheets/RoadsSpriteSheet|Roman_Fork_N-NE-SW</path>
+          <north>ROAD_ROMAN</north>
+          <northwest>ROAD_ROMAN</northwest>
+          <southeast>ROAD_ROMAN</southeast>
+        </conditional>
+        <conditional>
+          <path flip="both">SpriteSheets/RoadsSpriteSheet|Roman_Fork_N-NE-SW</path>
+          <south>ROAD_ROMAN</south>
+          <southwest>ROAD_ROMAN</southwest>
+          <northeast>ROAD_ROMAN</northeast>
+        </conditional>
+
+        <conditional>
+          <path>SpriteSheets/RoadsSpriteSheet|Roman_Fork_N-SE-SW</path>
+          <north>ROAD_ROMAN</north>
+          <southeast>ROAD_ROMAN</southeast>
+          <southwest>ROAD_ROMAN</southwest>
+        </conditional>
+        <conditional>
+          <path flip="vertical">SpriteSheets/RoadsSpriteSheet|Roman_Fork_N-SE-SW</path>
+          <south>ROAD_ROMAN</south>
+          <northeast>ROAD_ROMAN</northeast>
+          <northwest>ROAD_ROMAN</northwest>
+        </conditional>
+        <conditional>
+          <path flip="horizontal">SpriteSheets/RoadsSpriteSheet|Roman_Fork_N-SE-SW</path>
+          <north>ROAD_ROMAN</north>
+          <southwest>ROAD_ROMAN</southwest>
+          <southeast>ROAD_ROMAN</southeast>
+        </conditional>
+        <conditional>
+          <path flip="both">SpriteSheets/RoadsSpriteSheet|Roman_Fork_N-SE-SW</path>
+          <south>ROAD_ROMAN</south>
+          <northwest>ROAD_ROMAN</northwest>
+          <northeast>ROAD_ROMAN</northeast>
+        </conditional>
+
+        <conditional>
+          <path>SpriteSheets/RoadsSpriteSheet|Roman_Fork_NW-N-NE</path>
+          <northwest>ROAD_ROMAN</northwest>
+          <north>ROAD_ROMAN</north>
+          <northeast>ROAD_ROMAN</northeast>
+        </conditional>
+        <conditional>
+          <path flip="vertical">SpriteSheets/RoadsSpriteSheet|Roman_Fork_NW-N-NE</path>
+          <southwest>ROAD_ROMAN</southwest>
+          <south>ROAD_ROMAN</south>
+          <southeast>ROAD_ROMAN</southeast>
+        </conditional>
+        <conditional>
+          <path flip="horizontal">SpriteSheets/RoadsSpriteSheet|Roman_Fork_NW-N-NE</path>
+          <northeast>ROAD_ROMAN</northeast>
+          <north>ROAD_ROMAN</north>
+          <northwest>ROAD_ROMAN</northwest>
+        </conditional>
+        <conditional>
+          <path flip="both">SpriteSheets/RoadsSpriteSheet|Roman_Fork_NW-N-NE</path>
+          <southeast>ROAD_ROMAN</southeast>
+          <south>ROAD_ROMAN</south>
+          <southwest>ROAD_ROMAN</southwest>
+        </conditional>
+
+        <conditional>
+          <path>SpriteSheets/RoadsSpriteSheet|Roman_Fork_NW-NE-SE</path>
+          <northwest>ROAD_ROMAN</northwest>
+          <northeast>ROAD_ROMAN</northeast>
+          <southeast>ROAD_ROMAN</southeast>
+        </conditional>
+        <conditional>
+          <path flip="vertical">SpriteSheets/RoadsSpriteSheet|Roman_Fork_NW-NE-SE</path>
+          <southwest>ROAD_ROMAN</southwest>
+          <southeast>ROAD_ROMAN</southeast>
+          <northeast>ROAD_ROMAN</northeast>
+        </conditional>
+        <conditional>
+          <path flip="horizontal">SpriteSheets/RoadsSpriteSheet|Roman_Fork_NW-NE-SE</path>
+          <northeast>ROAD_ROMAN</northeast>
+          <northwest>ROAD_ROMAN</northwest>
+          <southwest>ROAD_ROMAN</southwest>
+        </conditional>
+        <conditional>
+          <path flip="both">SpriteSheets/RoadsSpriteSheet|Roman_Fork_NW-NE-SE</path>
+          <southeast>ROAD_ROMAN</southeast>
+          <southwest>ROAD_ROMAN</southwest>
+          <northwest>ROAD_ROMAN</northwest>
+        </conditional>
+
+				
+        <!-- 内部图块 -->
+				<conditional>
+					<path>SpriteSheets/RoadsSpriteSheet|Roman_N-S</path>
+					<path flip="vertical">SpriteSheets/RoadsSpriteSheet|Roman_N-S</path>
+					<path>SpriteSheets/RoadsSpriteSheet|Roman_N-S_v2</path>
+					<path flip="vertical">SpriteSheets/RoadsSpriteSheet|Roman_N-S_v2</path>
+					<north>ROAD_ROMAN</north>
+					<south>ROAD_ROMAN</south>
+				</conditional>
+				<conditional>
+					<path>SpriteSheets/RoadsSpriteSheet|Roman_NE-S</path>
+					<northeast>ROAD_ROMAN</northeast>
+					<south>ROAD_ROMAN</south>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RoadsSpriteSheet|Roman_SW-S</path>
+					<southeast>ROAD_ROMAN</southeast>
+					<south>ROAD_ROMAN</south>
+				</conditional>
+				<conditional>
+					<path>SpriteSheets/RoadsSpriteSheet|Roman_SW-S</path>
+					<southwest>ROAD_ROMAN</southwest>
+					<south>ROAD_ROMAN</south>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RoadsSpriteSheet|Roman_NE-S</path>
+					<northwest>ROAD_ROMAN</northwest>
+					<south>ROAD_ROMAN</south>
+				</conditional>
+
+				<conditional>
+					<path flip="both">SpriteSheets/RoadsSpriteSheet|Roman_SW-S</path>
+					<north>ROAD_ROMAN</north>
+					<northeast>ROAD_ROMAN</northeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RoadsSpriteSheet|Roman_NE-S</path>
+					<north>ROAD_ROMAN</north>
+					<southeast>ROAD_ROMAN</southeast>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RoadsSpriteSheet|Roman_NE-S</path>
+					<north>ROAD_ROMAN</north>
+					<southwest>ROAD_ROMAN</southwest>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RoadsSpriteSheet|Roman_SW-S</path>
+					<north>ROAD_ROMAN</north>
+					<northwest>ROAD_ROMAN</northwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RoadsSpriteSheet|Roman_SW-SE</path>
+					<southwest>ROAD_ROMAN</southwest>
+					<southeast>ROAD_ROMAN</southeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RoadsSpriteSheet|Roman_SW-SE</path>
+					<northwest>ROAD_ROMAN</northwest>
+					<northeast>ROAD_ROMAN</northeast>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RoadsSpriteSheet|Roman_SW-NE</path>
+					<southwest>ROAD_ROMAN</southwest>
+					<northeast>ROAD_ROMAN</northeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RoadsSpriteSheet|Roman_SW-NE</path>
+					<southeast>ROAD_ROMAN</southeast>
+					<northwest>ROAD_ROMAN</northwest>
+				</conditional>
+
+				
+				<!-- 起始图块 -->
+				<conditional>
+					<path>SpriteSheets/RoadsSpriteSheet|Roman_Start_Vertical</path>
+					<south>ROAD_ROMAN</south>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RoadsSpriteSheet|Roman_Start_Vertical</path>
+					<north>ROAD_ROMAN</north>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RoadsSpriteSheet|Roman_Start_Diagonal</path>
+					<northeast>ROAD_ROMAN</northeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RoadsSpriteSheet|Roman_Start_Diagonal</path>
+					<southeast>ROAD_ROMAN</southeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RoadsSpriteSheet|Roman_Start_Diagonal</path>
+					<northwest>ROAD_ROMAN</northwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RoadsSpriteSheet|Roman_Start_Diagonal</path>
+					<southwest>ROAD_ROMAN</southwest>
+				</conditional>
+
+				
+				<!-- 无连接，正常情况下不应使用！ -->
+				<conditional>
+					<path>Images/Interface/OnMap/HexOverlays/HexFill_Red</path>
+				</conditional>
+			</default>
+		</textureSets>
+	</tile>
+
+
+
+	<!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+	<!--                               -->
+	<!--      道路：小径                -->
+	<!--                               -->
+	<tile>
+		<ID>ROAD_PATH</ID>
+		<name>TEXT.Name.Road.Path</name>
+		<description>TEXT.Description.Road.Path</description>
+		<fontIcon>137</fontIcon>
+		
+		<moveCost60>20</moveCost60>
+
+		<turnsToConstruct>1</turnsToConstruct>
+
+		
+		<layer>10</layer>
+
+		<textureSets>
+			<default>
+
+				<!-- 分岔图块 -->
+				<conditional>
+					<path>SpriteSheets/RoadsSpriteSheet|Fork_N-NE-S</path>
+					<north>ROAD_PATH</north>
+					<northeast>ROAD_PATH</northeast>
+					<south>ROAD_PATH</south>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RoadsSpriteSheet|Fork_N-NE-S</path>
+					<south>ROAD_PATH</south>
+					<southeast>ROAD_PATH</southeast>
+					<north>ROAD_PATH</north>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RoadsSpriteSheet|Fork_N-NE-S</path>
+					<north>ROAD_PATH</north>
+					<northwest>ROAD_PATH</northwest>
+					<south>ROAD_PATH</south>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RoadsSpriteSheet|Fork_N-NE-S</path>
+					<south>ROAD_PATH</south>
+					<southwest>ROAD_PATH</southwest>
+					<north>ROAD_PATH</north>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RoadsSpriteSheet|Fork_N-NE-SE</path>
+					<north>ROAD_PATH</north>
+					<northeast>ROAD_PATH</northeast>
+					<southeast>ROAD_PATH</southeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RoadsSpriteSheet|Fork_N-NE-SE</path>
+					<south>ROAD_PATH</south>
+					<southeast>ROAD_PATH</southeast>
+					<northeast>ROAD_PATH</northeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RoadsSpriteSheet|Fork_N-NE-SE</path>
+					<north>ROAD_PATH</north>
+					<northwest>ROAD_PATH</northwest>
+					<southwest>ROAD_PATH</southwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RoadsSpriteSheet|Fork_N-NE-SE</path>
+					<south>ROAD_PATH</south>
+					<southwest>ROAD_PATH</southwest>
+					<northwest>ROAD_PATH</northwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RoadsSpriteSheet|Fork_N-NE-SW</path>
+					<north>ROAD_PATH</north>
+					<northeast>ROAD_PATH</northeast>
+					<southwest>ROAD_PATH</southwest>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RoadsSpriteSheet|Fork_N-NE-SW</path>
+					<south>ROAD_PATH</south>
+					<southeast>ROAD_PATH</southeast>
+					<northwest>ROAD_PATH</northwest>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RoadsSpriteSheet|Fork_N-NE-SW</path>
+					<north>ROAD_PATH</north>
+					<northwest>ROAD_PATH</northwest>
+					<southeast>ROAD_PATH</southeast>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RoadsSpriteSheet|Fork_N-NE-SW</path>
+					<south>ROAD_PATH</south>
+					<southwest>ROAD_PATH</southwest>
+					<northeast>ROAD_PATH</northeast>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RoadsSpriteSheet|Fork_N-SE-SW</path>
+					<north>ROAD_PATH</north>
+					<southeast>ROAD_PATH</southeast>
+					<southwest>ROAD_PATH</southwest>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RoadsSpriteSheet|Fork_N-SE-SW</path>
+					<south>ROAD_PATH</south>
+					<northeast>ROAD_PATH</northeast>
+					<northwest>ROAD_PATH</northwest>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RoadsSpriteSheet|Fork_N-SE-SW</path>
+					<north>ROAD_PATH</north>
+					<southwest>ROAD_PATH</southwest>
+					<southeast>ROAD_PATH</southeast>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RoadsSpriteSheet|Fork_N-SE-SW</path>
+					<south>ROAD_PATH</south>
+					<northwest>ROAD_PATH</northwest>
+					<northeast>ROAD_PATH</northeast>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RoadsSpriteSheet|Fork_NW-N-NE</path>
+					<northwest>ROAD_PATH</northwest>
+					<north>ROAD_PATH</north>
+					<northeast>ROAD_PATH</northeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RoadsSpriteSheet|Fork_NW-N-NE</path>
+					<southwest>ROAD_PATH</southwest>
+					<south>ROAD_PATH</south>
+					<southeast>ROAD_PATH</southeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RoadsSpriteSheet|Fork_NW-N-NE</path>
+					<northeast>ROAD_PATH</northeast>
+					<north>ROAD_PATH</north>
+					<northwest>ROAD_PATH</northwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RoadsSpriteSheet|Fork_NW-N-NE</path>
+					<southeast>ROAD_PATH</southeast>
+					<south>ROAD_PATH</south>
+					<southwest>ROAD_PATH</southwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RoadsSpriteSheet|Fork_NW-NE-SE</path>
+					<northwest>ROAD_PATH</northwest>
+					<northeast>ROAD_PATH</northeast>
+					<southeast>ROAD_PATH</southeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RoadsSpriteSheet|Fork_NW-NE-SE</path>
+					<southwest>ROAD_PATH</southwest>
+					<southeast>ROAD_PATH</southeast>
+					<northeast>ROAD_PATH</northeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RoadsSpriteSheet|Fork_NW-NE-SE</path>
+					<northeast>ROAD_PATH</northeast>
+					<northwest>ROAD_PATH</northwest>
+					<southwest>ROAD_PATH</southwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RoadsSpriteSheet|Fork_NW-NE-SE</path>
+					<southeast>ROAD_PATH</southeast>
+					<southwest>ROAD_PATH</southwest>
+					<northwest>ROAD_PATH</northwest>
+				</conditional>
+
+
+				<!-- 内部图块 -->
+				<conditional>
+					<path>SpriteSheets/RoadsSpriteSheet|N-S</path>
+					<path flip="vertical">SpriteSheets/RoadsSpriteSheet|N-S</path>
+					<path>SpriteSheets/RoadsSpriteSheet|N-S_v2</path>
+					<path flip="vertical">SpriteSheets/RoadsSpriteSheet|N-S_v2</path>
+					<north>ROAD_PATH</north>
+					<south>ROAD_PATH</south>
+				</conditional>
+				<conditional>
+					<path>SpriteSheets/RoadsSpriteSheet|NE-S</path>
+					<northeast>ROAD_PATH</northeast>
+					<south>ROAD_PATH</south>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RoadsSpriteSheet|SW-S</path>
+					<southeast>ROAD_PATH</southeast>
+					<south>ROAD_PATH</south>
+				</conditional>
+				<conditional>
+					<path>SpriteSheets/RoadsSpriteSheet|SW-S</path>
+					<southwest>ROAD_PATH</southwest>
+					<south>ROAD_PATH</south>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RoadsSpriteSheet|NE-S</path>
+					<northwest>ROAD_PATH</northwest>
+					<south>ROAD_PATH</south>
+				</conditional>
+
+				<conditional>
+					<path flip="both">SpriteSheets/RoadsSpriteSheet|SW-S</path>
+					<north>ROAD_PATH</north>
+					<northeast>ROAD_PATH</northeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RoadsSpriteSheet|NE-S</path>
+					<north>ROAD_PATH</north>
+					<southeast>ROAD_PATH</southeast>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RoadsSpriteSheet|NE-S</path>
+					<north>ROAD_PATH</north>
+					<southwest>ROAD_PATH</southwest>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RoadsSpriteSheet|SW-S</path>
+					<north>ROAD_PATH</north>
+					<northwest>ROAD_PATH</northwest>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RoadsSpriteSheet|SW-SE</path>
+					<southwest>ROAD_PATH</southwest>
+					<southeast>ROAD_PATH</southeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RoadsSpriteSheet|SW-SE</path>
+					<northwest>ROAD_PATH</northwest>
+					<northeast>ROAD_PATH</northeast>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RoadsSpriteSheet|SW-NE</path>
+					<southwest>ROAD_PATH</southwest>
+					<northeast>ROAD_PATH</northeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RoadsSpriteSheet|SW-NE</path>
+					<southeast>ROAD_PATH</southeast>
+					<northwest>ROAD_PATH</northwest>
+				</conditional>
+
+
+				<!-- 起始图块 -->
+				<conditional>
+					<path>SpriteSheets/RoadsSpriteSheet|Start_Vertical</path>
+					<south>ROAD_PATH</south>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RoadsSpriteSheet|Start_Vertical</path>
+					<north>ROAD_PATH</north>
+				</conditional>
+
+				<conditional>
+					<path>SpriteSheets/RoadsSpriteSheet|Start_Diagonal</path>
+					<northeast>ROAD_PATH</northeast>
+				</conditional>
+				<conditional>
+					<path flip="vertical">SpriteSheets/RoadsSpriteSheet|Start_Diagonal</path>
+					<southeast>ROAD_PATH</southeast>
+				</conditional>
+				<conditional>
+					<path flip="horizontal">SpriteSheets/RoadsSpriteSheet|Start_Diagonal</path>
+					<northwest>ROAD_PATH</northwest>
+				</conditional>
+				<conditional>
+					<path flip="both">SpriteSheets/RoadsSpriteSheet|Start_Diagonal</path>
+					<southwest>ROAD_PATH</southwest>
+				</conditional>
+
+
+				<!-- 无连接 -->
+				<conditional>
+					<path>SpriteSheets/RoadsSpriteSheet|Fork_N-SE-SW</path>
+				</conditional>
+			</default>
+		</textureSets>
+	</tile>
+
+</roads>

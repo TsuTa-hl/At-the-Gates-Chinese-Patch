@@ -1,0 +1,568 @@
+<factionTraits>
+  <!-- 
+	
+   weight 为必填项，用于打破平局。
+
+categoryID 可以自定。对于使用同一 categoryID 的条目，一个玩家最多只能分配到其中一项。
+
+可以设置多个 categoryLevelChange 条目。
+
+注意：这些效果从不应用于人类玩家。
+	
+-->
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*                  匈人                 *-->
+  <!--*                                       *-->
+  <!--*****************************************
+	
+	<factionTrait>
+		
+		<ID>FACTIONTRAIT_HUNS</ID>
+		
+		<name>匈人</name>
+		<shortName>匈人</shortName>
+		<description>待补充</description>
+
+		<unitSlotCounts>
+			<unitSlotCount>
+				<ID>UNIT_SLOT_WEAK_CAVALRY</ID>
+				<count>1</count>
+				<weight>1</weight>
+			</unitSlotCount>
+		</unitSlotCounts>
+		
+		<weight>0</weight>
+		
+	</factionTrait>-->
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*                撒克逊人                 *-->
+  <!--*                                       *-->
+  <!--*****************************************
+	
+	<factionTrait>
+
+		<ID>FACTIONTRAIT_SAXONS</ID>
+
+		<name>撒克逊人</name>
+		<shortName>撒克逊</shortName>
+		<description>待补充</description>
+
+		<isMaritime>true</isMaritime>
+
+		<unitSlotCounts>
+			<unitSlotCount>
+				<ID>UNIT_SLOT_SHIP</ID>
+				<count>1</count>
+				<weight>1</weight>
+			</unitSlotCount>
+		</unitSlotCounts>
+
+		<weight>0</weight>
+
+	</factionTrait>-->
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                                                  -->
+  <!--                                                                  -->
+  <!--                              次要阵营                               -->
+  <!--                                                                  -->
+  <!--                                                                  -->
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <factionTrait>
+    <ID>FACTIONTRAIT_MINOR</ID>
+    <name>TEXT.Name.FactionTrait.Minor</name>
+    <shortName>罗马</shortName>
+    <description>TEXT.Description.Minor</description>
+    <defaultDevLevelID>DEVLEVEL_VERYADVANCED</defaultDevLevelID>
+    <unitSlotCounts>
+      <unitSlotCount>
+        <ID>UNIT_SLOT_WEAK_WARRIOR</ID>
+        <count>1</count>
+        <weight>1</weight>
+      </unitSlotCount>
+    </unitSlotCounts>
+    <weight>0</weight>
+  </factionTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                                                  -->
+  <!--                                                                  -->
+  <!--                              罗马                               -->
+  <!--                                                                  -->
+  <!--                                                                  -->
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <factionTrait>
+    <ID>FACTIONTRAIT_ROMAN</ID>
+    <name>TEXT.Name.FactionTrait.Roman</name>
+    <shortName>罗马</shortName>
+    <description>TEXT.Description.Roman</description>
+    <isRoman>true</isRoman>
+    <defaultDevLevelID>DEVLEVEL_VERYADVANCED</defaultDevLevelID>
+    <!--	<categoryLevelChange>
+                    <categoryID>OUTPOSTS</categoryID>
+                    <levelChange>10</levelChange>
+                </categoryLevelChange>-->
+    <unitSlotDefinitions>
+      <unitSlotDefinition>
+        <slotID>UNIT_SLOT_WEAK_WARRIOR</slotID>
+        <unitID>UNIT_SPEARMAN</unitID>
+        <weight>6</weight>
+      </unitSlotDefinition>
+      <unitSlotDefinition>
+        <slotID>UNIT_SLOT_STRONG_WARRIOR</slotID>
+        <unitID>UNIT_ROMAN_LEGION</unitID>
+        <weight>6</weight>
+      </unitSlotDefinition>
+      <unitSlotDefinition>
+        <slotID>UNIT_SLOT_WEAK_CAVALRY</slotID>
+        <unitID>UNIT_ROMAN_LIGHT_CAVALRY</unitID>
+        <weight>6</weight>
+      </unitSlotDefinition>
+      <unitSlotDefinition>
+        <slotID>UNIT_SLOT_STRONG_CAVALRY</slotID>
+        <unitID>UNIT_ROMAN_HEAVY_CAVALRY</unitID>
+        <weight>6</weight>
+      </unitSlotDefinition>
+    </unitSlotDefinitions>
+    <weight>0</weight>
+  </factionTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                                                  -->
+  <!--                                                                  -->
+  <!--                             骑兵                             -->
+  <!--                                                                  -->
+  <!--                                                                  -->
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <factionTrait>
+    <ID>FACTIONTRAIT_HORSEMEN</ID>
+    <name>TEXT.Name.FactionTrait.Horsemen</name>
+    <shortName>骑马</shortName>
+    <description>TEXT.Description.Horsemen</description>
+    <isHorsemen>true</isHorsemen>
+    <unitSlotDefinitions>
+      <unitSlotDefinition>
+        <slotID>UNIT_SLOT_WEAK_WARRIOR</slotID>
+        <unitID>UNIT_HORSE_ARCHER</unitID>
+        <weight>6</weight>
+      </unitSlotDefinition>
+      <unitSlotDefinition>
+        <slotID>UNIT_SLOT_STRONG_WARRIOR</slotID>
+        <unitID>UNIT_HORSE_ARCHER</unitID>
+        <weight>6</weight>
+      </unitSlotDefinition>
+      <unitSlotDefinition>
+        <slotID>UNIT_SLOT_WEAK_CAVALRY</slotID>
+        <unitID>UNIT_HORSE_ARCHER</unitID>
+        <weight>6</weight>
+      </unitSlotDefinition>
+      <unitSlotDefinition>
+        <slotID>UNIT_SLOT_STRONG_CAVALRY</slotID>
+        <unitID>UNIT_HORSE_ARCHER</unitID>
+        <weight>6</weight>
+      </unitSlotDefinition>
+    </unitSlotDefinitions>
+    <weight>0</weight>
+  </factionTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                                                  -->
+  <!--                                                                  -->
+  <!--                             海洋                             -->
+  <!--                                                                  -->
+  <!--                                                                  -->
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <factionTrait>
+    <ID>FACTIONTRAIT_MARITIME</ID>
+    <name>TEXT.Name.FactionTrait.Maritime</name>
+    <shortName>海洋</shortName>
+    <description>TEXT.Description.Maritime</description>
+    <isMaritime>true</isMaritime>
+    <unitSlotCounts>
+      <unitSlotCount>
+        <ID>UNIT_SLOT_SHIP</ID>
+        <requiredDevCategoryLevelID>DEVCATEGORYLEVEL_MILITARY_1</requiredDevCategoryLevelID>
+        <count>1</count>
+        <weight>1</weight>
+      </unitSlotCount>
+      <unitSlotCount>
+        <ID>UNIT_SLOT_SHIP</ID>
+        <requiredDevCategoryLevelID>DEVCATEGORYLEVEL_MILITARY_2</requiredDevCategoryLevelID>
+        <count>1</count>
+        <weight>2</weight>
+      </unitSlotCount>
+      <unitSlotCount>
+        <ID>UNIT_SLOT_SHIP</ID>
+        <requiredDevCategoryLevelID>DEVCATEGORYLEVEL_MILITARY_3</requiredDevCategoryLevelID>
+        <count>1</count>
+        <count>1</count>
+        <count>2</count>
+        <weight>3</weight>
+      </unitSlotCount>
+      <unitSlotCount>
+        <ID>UNIT_SLOT_SHIP</ID>
+        <requiredDevCategoryLevelID>DEVCATEGORYLEVEL_MILITARY_4</requiredDevCategoryLevelID>
+        <count>2</count>
+        <count>2</count>
+        <count>3</count>
+        <weight>4</weight>
+      </unitSlotCount>
+      <unitSlotCount>
+        <ID>UNIT_SLOT_SHIP</ID>
+        <requiredDevCategoryLevelID>DEVCATEGORYLEVEL_MILITARY_5</requiredDevCategoryLevelID>
+        <count>3</count>
+        <count>4</count>
+        <count>4</count>
+        <count>5</count>
+        <weight>5</weight>
+      </unitSlotCount>
+    </unitSlotCounts>
+    <weight>0</weight>
+  </factionTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                                                  -->
+  <!--                                                                  -->
+  <!--                            知识                             -->
+  <!--                                                                  -->
+  <!--                                                                  -->
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <factionTrait>
+    <ID>FACTIONTRAIT_KNOWLEDGE_LARGEPENALTY</ID>
+    <name>TEXT.Name.FactionTrait.Knowledge.LargePenalty</name>
+    <shortName>知识-2</shortName>
+    <description>TEXT.Description.Knowledge.LargePenalty</description>
+    <categoryID>KNOWLEDGE</categoryID>
+    <categoryLevelChange>
+      <categoryID>KNOWLEDGE</categoryID>
+      <levelChange>-2</levelChange>
+    </categoryLevelChange>
+    <weight>1</weight>
+  </factionTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <factionTrait>
+    <ID>FACTIONTRAIT_KNOWLEDGE_PENALTY</ID>
+    <name>TEXT.Name.FactionTrait.Knowledge.Penalty</name>
+    <shortName>知识-1</shortName>
+    <description>TEXT.Description.Knowledge.Penalty</description>
+    <categoryID>KNOWLEDGE</categoryID>
+    <categoryLevelChange>
+      <categoryID>KNOWLEDGE</categoryID>
+      <levelChange>-1</levelChange>
+    </categoryLevelChange>
+    <weight>8</weight>
+  </factionTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <factionTrait>
+    <ID>FACTIONTRAIT_KNOWLEDGE_BONUS</ID>
+    <name>TEXT.Name.FactionTrait.Knowledge.Bonus</name>
+    <shortName>知识+1</shortName>
+    <description>TEXT.Description.Knowledge.Bonus</description>
+    <categoryID>KNOWLEDGE</categoryID>
+    <categoryLevelChange>
+      <categoryID>KNOWLEDGE</categoryID>
+      <levelChange>1</levelChange>
+    </categoryLevelChange>
+    <weight>8</weight>
+  </factionTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <factionTrait>
+    <ID>FACTIONTRAIT_KNOWLEDGE_LARGEBONUS</ID>
+    <name>TEXT.Name.FactionTrait.Knowledge.LargeBonus</name>
+    <shortName>知识+2</shortName>
+    <description>TEXT.Description.Knowledge.LargeBonus</description>
+    <categoryID>KNOWLEDGE</categoryID>
+    <categoryLevelChange>
+      <categoryID>KNOWLEDGE</categoryID>
+      <levelChange>2</levelChange>
+    </categoryLevelChange>
+    <weight>1</weight>
+  </factionTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                                                  -->
+  <!--                                                                  -->
+  <!--                             经济                              -->
+  <!--                                                                  -->
+  <!--                                                                  -->
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <factionTrait>
+    <ID>FACTIONTRAIT_ECONOMY_LARGEPENALTY</ID>
+    <name>TEXT.Name.FactionTrait.Economy.LargePenalty</name>
+    <shortName>经济-2</shortName>
+    <description>TEXT.Description.Economy.LargePenalty</description>
+    <categoryID>ECONOMY</categoryID>
+    <categoryLevelChange>
+      <categoryID>ECONOMY</categoryID>
+      <levelChange>-2</levelChange>
+    </categoryLevelChange>
+    <weight>1</weight>
+  </factionTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <factionTrait>
+    <ID>FACTIONTRAIT_ECONOMY_PENALTY</ID>
+    <name>TEXT.Name.FactionTrait.Economy.Penalty</name>
+    <shortName>经济-1</shortName>
+    <description>TEXT.Description.Economy.Penalty</description>
+    <categoryID>ECONOMY</categoryID>
+    <categoryLevelChange>
+      <categoryID>ECONOMY</categoryID>
+      <levelChange>-1</levelChange>
+    </categoryLevelChange>
+    <weight>8</weight>
+  </factionTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <factionTrait>
+    <ID>FACTIONTRAIT_ECONOMY_BONUS</ID>
+    <name>TEXT.Name.FactionTrait.Economy.Bonus</name>
+    <shortName>经济+1</shortName>
+    <description>TEXT.Description.Economy.Bonus</description>
+    <categoryID>ECONOMY</categoryID>
+    <categoryLevelChange>
+      <categoryID>ECONOMY</categoryID>
+      <levelChange>1</levelChange>
+    </categoryLevelChange>
+    <weight>8</weight>
+  </factionTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <factionTrait>
+    <ID>FACTIONTRAIT_ECONOMY_LARGEBONUS</ID>
+    <name>TEXT.Name.FactionTrait.Economy.LargeBonus</name>
+    <shortName>经济+2</shortName>
+    <description>TEXT.Description.Economy.LargeBonus</description>
+    <categoryID>ECONOMY</categoryID>
+    <categoryLevelChange>
+      <categoryID>ECONOMY</categoryID>
+      <levelChange>2</levelChange>
+    </categoryLevelChange>
+    <weight>1</weight>
+  </factionTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                                                  -->
+  <!--                                                                  -->
+  <!--                            前哨                              -->
+  <!--                                                                  -->
+  <!--                                                                  -->
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <factionTrait>
+    <ID>FACTIONTRAIT_OUTPOSTS_LARGEPENALTY</ID>
+    <name>TEXT.Name.FactionTrait.Outposts.LargePenalty</name>
+    <shortName>哨站-2</shortName>
+    <description>TEXT.Description.Outposts.LargePenalty</description>
+    <categoryID>OUTPOSTS</categoryID>
+    <categoryLevelChange>
+      <categoryID>OUTPOSTS</categoryID>
+      <levelChange>-2</levelChange>
+    </categoryLevelChange>
+    <weight>1</weight>
+  </factionTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <factionTrait>
+    <ID>FACTIONTRAIT_OUTPOSTS_PENALTY</ID>
+    <name>TEXT.Name.FactionTrait.Outposts.Penalty</name>
+    <shortName>哨站-1</shortName>
+    <description>TEXT.Description.Outposts.Penalty</description>
+    <categoryID>OUTPOSTS</categoryID>
+    <categoryLevelChange>
+      <categoryID>OUTPOSTS</categoryID>
+      <levelChange>-1</levelChange>
+    </categoryLevelChange>
+    <weight>8</weight>
+  </factionTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <factionTrait>
+    <ID>FACTIONTRAIT_OUTPOSTS_BONUS</ID>
+    <name>TEXT.Name.FactionTrait.Outposts.Bonus</name>
+    <shortName>哨站+1</shortName>
+    <description>TEXT.Description.Outposts.Bonus</description>
+    <categoryID>OUTPOSTS</categoryID>
+    <categoryLevelChange>
+      <categoryID>OUTPOSTS</categoryID>
+      <levelChange>1</levelChange>
+    </categoryLevelChange>
+    <weight>8</weight>
+  </factionTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <factionTrait>
+    <ID>FACTIONTRAIT_OUTPOSTS_LARGEBONUS</ID>
+    <name>TEXT.Name.FactionTrait.Outposts.LargeBonus</name>
+    <shortName>哨站+2</shortName>
+    <description>TEXT.Description.Outposts.LargeBonus</description>
+    <categoryID>OUTPOSTS</categoryID>
+    <categoryLevelChange>
+      <categoryID>OUTPOSTS</categoryID>
+      <levelChange>2</levelChange>
+    </categoryLevelChange>
+    <weight>1</weight>
+  </factionTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                                                  -->
+  <!--                                                                  -->
+  <!--                             军事                             -->
+  <!--                                                                  -->
+  <!--                                                                  -->
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <factionTrait>
+    <ID>FACTIONTRAIT_MILITARY_LARGEPENALTY</ID>
+    <name>TEXT.Name.FactionTrait.Military.LargePenalty</name>
+    <shortName>军事-2</shortName>
+    <description>TEXT.Description.Military.LargePenalty</description>
+    <categoryID>MILITARY</categoryID>
+    <categoryLevelChange>
+      <categoryID>MILITARY</categoryID>
+      <levelChange>-2</levelChange>
+    </categoryLevelChange>
+    <weight>1</weight>
+  </factionTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <factionTrait>
+    <ID>FACTIONTRAIT_MILITARY_PENALTY</ID>
+    <name>TEXT.Name.FactionTrait.Military.Penalty</name>
+    <shortName>军事-1</shortName>
+    <description>TEXT.Description.Military.Penalty</description>
+    <categoryID>MILITARY</categoryID>
+    <categoryLevelChange>
+      <categoryID>MILITARY</categoryID>
+      <levelChange>-1</levelChange>
+    </categoryLevelChange>
+    <weight>8</weight>
+  </factionTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <factionTrait>
+    <ID>FACTIONTRAIT_MILITARY_BONUS</ID>
+    <name>TEXT.Name.FactionTrait.Military.Bonus</name>
+    <shortName>军事+1</shortName>
+    <description>TEXT.Description.Military.Bonus</description>
+    <categoryID>MILITARY</categoryID>
+    <categoryLevelChange>
+      <categoryID>MILITARY</categoryID>
+      <levelChange>1</levelChange>
+    </categoryLevelChange>
+    <weight>8</weight>
+  </factionTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <factionTrait>
+    <ID>FACTIONTRAIT_MILITARY_LARGEBONUS</ID>
+    <name>TEXT.Name.FactionTrait.Military.LargeBonus</name>
+    <shortName>军事+2</shortName>
+    <description>TEXT.Description.Military.LargeBonus</description>
+    <categoryID>MILITARY</categoryID>
+    <categoryLevelChange>
+      <categoryID>MILITARY</categoryID>
+      <levelChange>2</levelChange>
+    </categoryLevelChange>
+    <weight>1</weight>
+  </factionTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                                                  -->
+  <!--                                                                  -->
+  <!--                            人口                            -->
+  <!--                                                                  -->
+  <!--                                                                  -->
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <factionTrait>
+    <ID>FACTIONTRAIT_POPULATION_LARGEPENALTY</ID>
+    <name>TEXT.Name.FactionTrait.Population.LargePenalty</name>
+    <shortName>人口-2</shortName>
+    <description>TEXT.Description.Population.LargePenalty</description>
+    <categoryID>POPULATION</categoryID>
+    <categoryLevelChange>
+      <categoryID>POPULATION</categoryID>
+      <levelChange>-2</levelChange>
+    </categoryLevelChange>
+    <weight>1</weight>
+  </factionTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <factionTrait>
+    <ID>FACTIONTRAIT_POPULATION_PENALTY</ID>
+    <name>TEXT.Name.FactionTrait.Population.Penalty</name>
+    <shortName>人口-1</shortName>
+    <description>TEXT.Description.Population.Penalty</description>
+    <categoryID>POPULATION</categoryID>
+    <categoryLevelChange>
+      <categoryID>POPULATION</categoryID>
+      <levelChange>-1</levelChange>
+    </categoryLevelChange>
+    <weight>8</weight>
+  </factionTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <factionTrait>
+    <ID>FACTIONTRAIT_POPULATION_BONUS</ID>
+    <name>TEXT.Name.FactionTrait.Population.Bonus</name>
+    <shortName>人口+1</shortName>
+    <description>TEXT.Description.Population.Bonus</description>
+    <categoryID>POPULATION</categoryID>
+    <categoryLevelChange>
+      <categoryID>POPULATION</categoryID>
+      <levelChange>1</levelChange>
+    </categoryLevelChange>
+    <weight>8</weight>
+  </factionTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <factionTrait>
+    <ID>FACTIONTRAIT_POPULATION_LARGEBONUS</ID>
+    <name>TEXT.Name.FactionTrait.Population.LargeBonus</name>
+    <shortName>人口+2</shortName>
+    <description>TEXT.Description.Population.LargeBonus</description>
+    <categoryID>POPULATION</categoryID>
+    <categoryLevelChange>
+      <categoryID>POPULATION</categoryID>
+      <levelChange>2</levelChange>
+    </categoryLevelChange>
+    <weight>1</weight>
+  </factionTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                                                  -->
+  <!--                                                                  -->
+  <!--                       资源库存                         -->
+  <!--                                                                  -->
+  <!--                                                                  -->
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <factionTrait>
+    <ID>FACTIONTRAIT_STOCKPILE_LARGEPENALTY</ID>
+    <name>TEXT.Name.FactionTrait.Stockpile.LargePenalty</name>
+    <shortName>库存-2</shortName>
+    <description>TEXT.Description.Stockpile.LargePenalty</description>
+    <categoryID>STOCKPILE</categoryID>
+    <categoryLevelChange>
+      <categoryID>STOCKPILE</categoryID>
+      <levelChange>-2</levelChange>
+    </categoryLevelChange>
+    <weight>1</weight>
+  </factionTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <factionTrait>
+    <ID>FACTIONTRAIT_STOCKPILE_PENALTY</ID>
+    <name>TEXT.Name.FactionTrait.Stockpile.Penalty</name>
+    <shortName>库存-1</shortName>
+    <description>TEXT.Description.Stockpile.Penalty</description>
+    <categoryID>STOCKPILE</categoryID>
+    <categoryLevelChange>
+      <categoryID>STOCKPILE</categoryID>
+      <levelChange>-1</levelChange>
+    </categoryLevelChange>
+    <weight>8</weight>
+  </factionTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <factionTrait>
+    <ID>FACTIONTRAIT_STOCKPILE_BONUS</ID>
+    <name>TEXT.Name.FactionTrait.Stockpile.Bonus</name>
+    <shortName>库存+1</shortName>
+    <description>TEXT.Description.Stockpile.Bonus</description>
+    <categoryID>STOCKPILE</categoryID>
+    <categoryLevelChange>
+      <categoryID>STOCKPILE</categoryID>
+      <levelChange>1</levelChange>
+    </categoryLevelChange>
+    <weight>8</weight>
+  </factionTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <factionTrait>
+    <ID>FACTIONTRAIT_STOCKPILE_LARGEBONUS</ID>
+    <name>TEXT.Name.FactionTrait.Stockpile.LargeBonus</name>
+    <shortName>库存+2</shortName>
+    <description>TEXT.Description.Stockpile.LargeBonus</description>
+    <categoryID>STOCKPILE</categoryID>
+    <categoryLevelChange>
+      <categoryID>STOCKPILE</categoryID>
+      <levelChange>2</levelChange>
+    </categoryLevelChange>
+    <weight>1</weight>
+  </factionTrait>
+</factionTraits>

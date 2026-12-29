@@ -1,0 +1,51 @@
+<stabilityLevels>
+  <!-- 已弃用 -->
+  <!-- 已弃用 -->
+  <!-- 已弃用 -->
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*                普通                 *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <stabilityLevel>
+    <ID>STABILITY_LEVEL_NORMAL</ID>
+    <name>政局稳定</name>
+    <description>政局稳定。你在过去6回合内没有重新分配罗马科技。</description>
+    <downgradesIntoID>STABILITY_LEVEL_UNSTABLE</downgradesIntoID>
+  </stabilityLevel>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*               不稳定                *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <stabilityLevel>
+    <ID>STABILITY_LEVEL_UNSTABLE</ID>
+    <name>政局不稳</name>
+    <description>政局不稳，税收减少25%。你在过去6回合内重新分配了1次罗马科技。</description>
+    <taxesMod>-25</taxesMod>
+    <downgradesIntoID>STABILITY_LEVEL_VERY_UNSTABLE</downgradesIntoID>
+  </stabilityLevel>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*             极不稳定             *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <stabilityLevel>
+    <ID>STABILITY_LEVEL_VERY_UNSTABLE</ID>
+    <name>政局动荡</name>
+    <description>政局动荡，税收减少50%。你在过去6回合内重新分配了2次罗马科技。</description>
+    <taxesMod>-50</taxesMod>
+    <downgradesIntoID>STABILITY_LEVEL_ANARCHY</downgradesIntoID>
+  </stabilityLevel>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*               无政府状态                 *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <stabilityLevel>
+    <ID>STABILITY_LEVEL_ANARCHY</ID>
+    <name>无政府状态！</name>
+    <description>政局已陷入无政府状态，税收减少75%！你在过去6回合内至少重新分配了3次罗马科技。</description>
+    <taxesMod>-75</taxesMod>
+  </stabilityLevel>
+</stabilityLevels>

@@ -1,0 +1,319 @@
+
+
+
+<!-- 注意：这里的许多条目已废弃！ -->
+
+
+
+<constants>
+
+
+
+    <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+    <!--                               -->
+    <!--      水彩外观          -->
+    <!--                               -->
+
+    <watercolorDarkenEdgeIntensity>1.2</watercolorDarkenEdgeIntensity> <!-- color -= delta * darkenEdgeIntensity; -->
+
+    <watercolorPigmentDispersionIntensity>1.0</watercolorPigmentDispersionIntensity> <!-- 取值为1.0时没有效果。越接近零，颜色越暗，红、绿、蓝通道的噪点也越明显。计算式：color *= sqrt(sqrt(dispersion + pigmentDispersionIntensity)); -->
+
+    <watercolorPaperTextureIntensity>1.5</watercolorPaperTextureIntensity> <!-- 0 表示禁用。在地图上有水彩笔触的部分，0.50 表示施加正常强度的 50%，1.0 表示正常的完整强度。更大的值也有效，不过要是超过 5.0，你多半会后悔！ -->
+    <watercolorPaperTextureIntensityOverFog>0.0</watercolorPaperTextureIntensityOverFog> <!-- 0 表示禁用。在地图上有水彩笔触的部分，0.50 表示施加正常强度的 50%，1.0 表示正常的完整强度。更大的值也有效，不过要是超过 5.0，你多半会后悔！ -->
+    <watercolorPaperTextureIntensityBrightnessMod>1.0</watercolorPaperTextureIntensityBrightnessMod> <!-- color *= sqrt(paper + paperTextureIntensityBrightnessMod) -->
+
+
+
+    <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                               -->
+  <!--      杂项                     -->
+  <!--                               -->
+
+  <oceanMinTiles>10</oceanMinTiles>
+	<objectAreaMinTiles>4</objectAreaMinTiles>
+  <drawBordersAlongCoast>true</drawBordersAlongCoast>
+	
+	<controlRangeWaterCost>2</controlRangeWaterCost>  <!-- 取负值时无法控制水域 -->
+	
+
+  
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                               -->
+  <!--      地块图层              -->
+  <!--                               -->
+
+  <layerCount>14</layerCount>
+
+  <fillWaterLayer>0</fillWaterLayer>
+  <fillLandLayer>2</fillLandLayer>
+  <riverLayer>8</riverLayer>
+  <roadLayer>10</roadLayer>
+
+  <drawBeachesAfterLayer>7</drawBeachesAfterLayer>
+  <drawBordersAfterLayer>11</drawBordersAfterLayer>
+
+
+  
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                               -->
+  <!--      地图生成           -->
+  <!--                               -->
+
+  <largestAreaMinLandPercent>70</largestAreaMinLandPercent>
+  
+	<smallLakeFillThreshold>4</smallLakeFillThreshold>
+	<smallLakeFillPercent>90</smallLakeFillPercent>
+  <smallLakeFillMaxLatitude>80</smallLakeFillMaxLatitude>
+	
+  <nexusEdgeBufferPercent>10</nexusEdgeBufferPercent>
+
+
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                               -->
+  <!--      季节                  -->
+  <!--                               -->
+
+  <floodTerrainID>TERRAIN_FLOODED</floodTerrainID>
+  <iceTerrainID>TERRAIN_ICE</iceTerrainID>
+
+  <maxLatitudeWinterTemp>0</maxLatitudeWinterTemp>
+  <maxLatitudeSummerTemp>50</maxLatitudeSummerTemp>
+  <minLatitudeWinterTemp>30</minLatitudeWinterTemp>
+  <minLatitudeSummerTemp>110</minLatitudeSummerTemp>
+
+  <possibleTemperatureChange>-10</possibleTemperatureChange>
+  <possibleTemperatureChange>-9</possibleTemperatureChange>
+  <possibleTemperatureChange>-8</possibleTemperatureChange>
+  <possibleTemperatureChange>-7</possibleTemperatureChange>
+  <possibleTemperatureChange>-6</possibleTemperatureChange>
+  <possibleTemperatureChange>-5</possibleTemperatureChange>
+  <possibleTemperatureChange>-4</possibleTemperatureChange>
+  <possibleTemperatureChange>-3</possibleTemperatureChange>
+  <possibleTemperatureChange>-2</possibleTemperatureChange>
+  <possibleTemperatureChange>-2</possibleTemperatureChange>
+  <possibleTemperatureChange>-2</possibleTemperatureChange>
+  <possibleTemperatureChange>-1</possibleTemperatureChange>
+  <possibleTemperatureChange>-1</possibleTemperatureChange>
+  <possibleTemperatureChange>-1</possibleTemperatureChange>
+  <possibleTemperatureChange>-1</possibleTemperatureChange>
+  <possibleTemperatureChange>0</possibleTemperatureChange>
+  <possibleTemperatureChange>0</possibleTemperatureChange>
+  <possibleTemperatureChange>0</possibleTemperatureChange>
+  <possibleTemperatureChange>0</possibleTemperatureChange>
+  <possibleTemperatureChange>0</possibleTemperatureChange>
+  <possibleTemperatureChange>0</possibleTemperatureChange>
+  <possibleTemperatureChange>1</possibleTemperatureChange>
+  <possibleTemperatureChange>1</possibleTemperatureChange>
+  <possibleTemperatureChange>1</possibleTemperatureChange>
+  <possibleTemperatureChange>1</possibleTemperatureChange>
+  <possibleTemperatureChange>2</possibleTemperatureChange>
+  <possibleTemperatureChange>2</possibleTemperatureChange>
+  <possibleTemperatureChange>2</possibleTemperatureChange>
+  <possibleTemperatureChange>3</possibleTemperatureChange>
+  <possibleTemperatureChange>4</possibleTemperatureChange>
+  <possibleTemperatureChange>5</possibleTemperatureChange>
+  <possibleTemperatureChange>6</possibleTemperatureChange>
+  <possibleTemperatureChange>7</possibleTemperatureChange>
+  <possibleTemperatureChange>8</possibleTemperatureChange>
+  <possibleTemperatureChange>9</possibleTemperatureChange>
+  <possibleTemperatureChange>10</possibleTemperatureChange>
+
+  <drySummerPercent>15</drySummerPercent>
+  <wetSummerPercent>15</wetSummerPercent>
+  <veryDrySummerPercent>5</veryDrySummerPercent>
+  <veryWetSummerPercent>5</veryWetSummerPercent>
+
+  <dryWinterPercent>15</dryWinterPercent>
+  <wetWinterPercent>15</wetWinterPercent>
+  <veryDryWinterPercent>5</veryDryWinterPercent>
+  <veryWetWinterPercent>5</veryWetWinterPercent>
+
+  <elevationTemperaturePercent>-50</elevationTemperaturePercent>
+
+  <lakeWinterTemperatureChange>-10</lakeWinterTemperatureChange>
+
+  <startingWinterWarmthFromCurrent>25</startingWinterWarmthFromCurrent>
+  <maxPercentCurrentCanBeWeakened>100</maxPercentCurrentCanBeWeakened>
+
+  <currentWarmthLostCrossingMountain>100</currentWarmthLostCrossingMountain>
+  <currentRainfallLostCrossingMountain>100</currentRainfallLostCrossingMountain>
+  <currentWarmthLostCrossingHill>15</currentWarmthLostCrossingHill>
+  <currentRainfallLostCrossingHill>15</currentRainfallLostCrossingHill>
+  <currentWarmthLostCrossingFlat>3</currentWarmthLostCrossingFlat>
+  <currentRainfallLostCrossingFlat>5</currentRainfallLostCrossingFlat>
+
+  <currentRainfallReturnedCrossingFlat>3</currentRainfallReturnedCrossingFlat>
+  <currentRainfallMaxReturnedCrossingFlat>35</currentRainfallMaxReturnedCrossingFlat>
+  <currentRainfallReturnedCrossingWater>5</currentRainfallReturnedCrossingWater>
+  <currentRainfallMaxReturnedCrossingWater>75</currentRainfallMaxReturnedCrossingWater>
+
+  <idealMoistSummerTemperature>70</idealMoistSummerTemperature>
+  <percentBetweenMoistIdealAndCurrent>100</percentBetweenMoistIdealAndCurrent>
+  
+  <dryTemperaturesRainfallThreshold>35</dryTemperaturesRainfallThreshold>
+  <maxDryTemperaturesPercent>10</maxDryTemperaturesPercent>
+  <minTemperatureForDryToIncrease>60</minTemperatureForDryToIncrease>
+
+  
+
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                               -->
+  <!--      分散放置      -->
+  <!--                               -->
+
+  <startingLocMinDistanceBetweenPercent>10</startingLocMinDistanceBetweenPercent> <!-- 已废弃 -->
+    
+  <minDistanceBetweenRomanCapitals>50</minDistanceBetweenRomanCapitals>
+  <startingLocMinDistanceFromRomanCapital>0</startingLocMinDistanceFromRomanCapital>
+  <startingLocationAreaMapPercentRequired>10</startingLocationAreaMapPercentRequired>
+
+  <romanCapitalMinWinterTemperature>20</romanCapitalMinWinterTemperature>
+  <startingLocationMinWinterTemperature>6</startingLocationMinWinterTemperature>
+  <startingLocationMaxWinterTemperature>25</startingLocationMaxWinterTemperature>
+  <startingLocationMinRainfall>25</startingLocationMinRainfall>
+
+  <startingLocationMaxLatitudePercent>100</startingLocationMaxLatitudePercent>
+  <startingLocationMinLatitudePercent>5</startingLocationMinLatitudePercent>
+  <startingLocationMaxLongitudePercent>95</startingLocationMaxLongitudePercent>
+  <startingLocationMinLongitudePercent>5</startingLocationMinLongitudePercent>
+
+  <romanCapitalMaxLatitudePercent>75</romanCapitalMaxLatitudePercent>
+  <romanCapitalMinLatitudePercent>10</romanCapitalMinLatitudePercent>
+  <romanCapitalMaxLongitudePercent>92</romanCapitalMaxLongitudePercent>
+  <romanCapitalMinLongitudePercent>8</romanCapitalMinLongitudePercent>
+
+  <romanSatelliteMaxLatitudePercent>80</romanSatelliteMaxLatitudePercent>
+  <romanSatelliteMinLatitudePercent>0</romanSatelliteMinLatitudePercent>
+
+  <myCityMinDistanceBetween>5</myCityMinDistanceBetween>
+	<myCityMaxDistanceBetween>7</myCityMaxDistanceBetween>
+  <myCityMaxZonesBetween>3</myCityMaxZonesBetween>
+  <foreignCityMinDistanceBetween>4</foreignCityMinDistanceBetween> <!--区域内-->
+    
+    <numMinorsPlacedNearEachMajor>2</numMinorsPlacedNearEachMajor>
+    <minorsPlacedNearMajorMaxZoneDistance>3</minorsPlacedNearMajorMaxZoneDistance>
+    <minZonesBetweenMinors>1</minZonesBetweenMinors>
+
+  <factionStructureMinDistanceFromCity>1</factionStructureMinDistanceFromCity>
+	<factionStructureMaxDistanceFromCity>2</factionStructureMaxDistanceFromCity>
+
+	<nearbyStructureMinDistanceFromCity>7</nearbyStructureMinDistanceFromCity>
+	<nearbyStructureMaxDistanceFromCity>16</nearbyStructureMaxDistanceFromCity>
+
+	<scatteredStructureMinDistanceFromCity>4</scatteredStructureMinDistanceFromCity>
+	<scatteredStructureMinDistanceBetween>5</scatteredStructureMinDistanceBetween>
+	<scatteredStructureMaxPerRegion>2</scatteredStructureMaxPerRegion>
+	<scatteredStructureMaxPerSuperRegion>8</scatteredStructureMaxPerSuperRegion>
+
+	<resourceDepositMinDistanceFromCity>3</resourceDepositMinDistanceFromCity>
+	<localResourceDepositMaxDistanceFromCity>6</localResourceDepositMaxDistanceFromCity>
+	<nearbyResourceDepositMinDistanceFromCity>8</nearbyResourceDepositMinDistanceFromCity>
+	<nearbyResourceDepositMaxDistanceFromCity>12</nearbyResourceDepositMaxDistanceFromCity>
+
+	<resourceDepositMaxPerRegion>5</resourceDepositMaxPerRegion>
+	<resourceDepositMaxPerSuperRegion>20</resourceDepositMaxPerSuperRegion>
+
+	<goodyMinDistanceBetween>2</goodyMinDistanceBetween>
+	<goodyMinDistanceFromCity>4</goodyMinDistanceFromCity>
+	<goodyMaxPerRegion>4</goodyMaxPerRegion>
+	<goodyMaxPerSuperRegion>16</goodyMaxPerSuperRegion>
+
+	<hostileTribeMinDistanceFromCity>4</hostileTribeMinDistanceFromCity>
+	<hostileTribeMaxPerRegion>2</hostileTribeMaxPerRegion>
+	<hostileTribeMaxPerSuperRegion>5</hostileTribeMaxPerSuperRegion>
+
+	<mercenaryCampMinDistanceFromCity>4</mercenaryCampMinDistanceFromCity>
+	<mercenaryCampMaxPerRegion>2</mercenaryCampMaxPerRegion>
+	<mercenaryCampMaxPerSuperRegion>5</mercenaryCampMaxPerSuperRegion>
+
+  
+
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                               -->
+  <!--      蕴藏的可见性       -->
+  <!--                               -->
+
+  <hideDeposits>false</hideDeposits>
+  
+  <superRegionMinStartPercentToReveal>10</superRegionMinStartPercentToReveal>
+	<superRegionMaxStartPercentToReveal>20</superRegionMaxStartPercentToReveal>
+
+	<numResourceVisSnakesPerPlayer>2</numResourceVisSnakesPerPlayer>
+
+	<snakeMaxRegionsLength>4</snakeMaxRegionsLength>
+	<snakeMaxDistanceFromCities>40</snakeMaxDistanceFromCities>
+
+	<snakeMinDepositRevealTargetPercent>35</snakeMinDepositRevealTargetPercent>
+	<snakeMaxDepositRevealTargetPercent>85</snakeMaxDepositRevealTargetPercent>
+
+	<minTurnsBetweenResourceDiscoveries>2</minTurnsBetweenResourceDiscoveries>
+	<maxTurnsBetweenResourceDiscoveries>6</maxTurnsBetweenResourceDiscoveries>
+	<threeResourceDiscoveriesMinTurns>11</threeResourceDiscoveriesMinTurns>
+	<threeResourceDiscoveriesMaxTurns>13</threeResourceDiscoveriesMaxTurns>
+
+	<snakeRegionAppearanceChance>75</snakeRegionAppearanceChance>
+
+
+  
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                               -->
+  <!--      区域特性              -->
+  <!--                               -->
+
+  <maxMajorTraitsPerRegion>1</maxMajorTraitsPerRegion>
+	<maxMinorTraitsPerRegion>-1</maxMinorTraitsPerRegion>
+	<maxFlavorTraitsPerRegion>-1</maxFlavorTraitsPerRegion>
+
+	<minLandTilesForTraitCount>
+		<traitCount>2</traitCount>
+		<numTiles>3</numTiles>
+	</minLandTilesForTraitCount>
+	
+	<minLandTilesForTraitCount>
+		<traitCount>1</traitCount>
+		<numTiles>2</numTiles>
+	</minLandTilesForTraitCount>
+
+
+  
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                               -->
+  <!--      归一化            -->
+  <!--                               -->
+  <!--      （已废弃）             -->
+  <!--                               -->
+
+  <startingLocationRequiredNearbyTerrainID>TERRAIN_FERTILE</startingLocationRequiredNearbyTerrainID>
+  <startingLocationRequiredNearbyTerrainCount>1</startingLocationRequiredNearbyTerrainCount>
+  <startingLocationRequiredNearbyTerrainZoneDistance>0</startingLocationRequiredNearbyTerrainZoneDistance>
+
+
+    <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                               -->
+  <!--      雾效                      -->
+  <!--                               -->
+
+  <fogPaperTexture>Images/Tiles/Fog/FogPapertexture1</fogPaperTexture>
+  
+  <fogColor>143,123,95</fogColor>
+
+  <fogSpriteSheet>Images/Tiles/Fog/Fog</fogSpriteSheet>
+  
+  <fogTileWidth>145</fogTileWidth>
+  <fogTileHeight>115</fogTileHeight>
+  <fogVariationWidth>160</fogVariationWidth>
+  <fogVariationHeight>150</fogVariationHeight>
+  <fogVariationCount>4</fogVariationCount>
+
+  <mapEdgeFogMaskTexture>Images/Tiles/Fog/Mask_MapEdge</mapEdgeFogMaskTexture>
+  <greedyFogMaskTexture>Images/Tiles/Fog/Mask_Greedy</greedyFogMaskTexture>
+  <beachVisionMaskTexture>Images/Tiles/Fog/Mask_BeachVision</beachVisionMaskTexture>
+
+  <mapBorderHorizontal>Images/Tiles/Fog/PencilLine_Horizontal</mapBorderHorizontal>
+  <mapBorderVertical>Images/Tiles/Fog/PencilLine_Vertical</mapBorderVertical>
+  <mapBorderHorizontalInset>32</mapBorderHorizontalInset>
+  <mapBorderVerticalInset>47</mapBorderVerticalInset>
+
+
+
+</constants>

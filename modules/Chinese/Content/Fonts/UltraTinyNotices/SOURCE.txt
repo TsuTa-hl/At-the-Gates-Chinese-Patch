@@ -1,0 +1,10 @@
+﻿The 9-row raster samples in glyphs.csv are drawn from Fusion Pixel Font 10px Monospaced, Simplified Chinese, release 2026.11.10. Retain the accompanying OFL.txt and upstream license notices with redistributions.
+
+https://github.com/TakWolf/fusion-pixel-font/releases/tag/2026.11.10
+
+Distribution file: fusion-pixel-font-10px-monospaced-bdf-v2026.11.10.zip
+SHA-256: A6C58B0D23EB0E0DC011AB11C49974B9FCCD069F22A89A49E889D205DBD4A2F3
+Source member: fusion-pixel-10px-monospaced-zh_hans.bdf
+SHA-256: 6B74CDE56DD6BE78B6BBA67A4B839B5C5AFD10BB231D73158B49359389F57060
+
+Each bitmap consists of nine three-digit hexadecimal rows. The highest of the nine bits is the leftmost pixel. Only the samples used by the localized clan-trait artwork are included.

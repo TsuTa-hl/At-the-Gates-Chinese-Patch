@@ -1,0 +1,681 @@
+<leaderTraits>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                 -->
+  <!--             罗马               -->
+  <!--                                 -->
+  <leaderTrait>
+    <ID>LEADERTRAIT_ROMAN</ID>
+    <name>罗马人</name>
+    <description>罗马人</description>
+    <approachHeartbeatMinTurnChange>-100</approachHeartbeatMinTurnChange>
+    <!-- <0表示停用> -->
+    <approachHeartbeatMaxTurnChange>-100</approachHeartbeatMaxTurnChange>
+    <!--<approachHeartbeatMinTurnChange>-20</approachHeartbeatMinTurnChange> &lt;!&ndash; 将数值固定为2 &ndash;&gt;-->
+    <!--<approachHeartbeatMaxTurnChange>-24</approachHeartbeatMaxTurnChange>-->
+    <!--<approachHeartbeatMinTurnChange>-11</approachHeartbeatMinTurnChange> &lt;!&ndash; 将范围调整为11至13 &ndash;&gt;-->
+    <!--<approachHeartbeatMaxTurnChange>-13</approachHeartbeatMaxTurnChange>-->
+  </leaderTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                 -->
+  <!--             随和（领袖：盖塞里克）		-->
+  <!--                                 -->
+  <leaderTrait>
+    <ID>LEADERTRAIT_AGREEABLE</ID>
+    <name>TEXT.Name.LeaderTrait.Agreeable</name>
+    <description>TEXT.Description.LeaderTrait.Agreeable</description>
+    <leverageChange>1</leverageChange>
+  </leaderTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                 -->
+  <!--             野心勃勃（领袖：阿拉里克）		-->
+  <!--                                 -->
+  <leaderTrait>
+    <ID>LEADERTRAIT_AMBITIOUS</ID>
+    <name>TEXT.Name.LeaderTrait.Ambitious</name>
+    <description>TEXT.Description.LeaderTrait.Ambitious</description>
+  </leaderTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                 -->
+  <!--             苦行             -->
+  <!--                                 -->
+  <leaderTrait>
+    <ID>LEADERTRAIT_ASCETIC</ID>
+    <name>TEXT.Name.LeaderTrait.Ascetic</name>
+    <description>TEXT.Description.LeaderTrait.Ascetic</description>
+  </leaderTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                 -->
+  <!--             好战         -->
+  <!--                                 -->
+  <leaderTrait>
+    <ID>LEADERTRAIT_BELLIGERENT</ID>
+    <name>TEXT.Name.LeaderTrait.Belligerent</name>
+    <description>TEXT.Description.LeaderTrait.Belligerent</description>
+  </leaderTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                 -->
+  <!--             仁慈          -->
+  <!--                                 -->
+  <leaderTrait>
+    <ID>LEADERTRAIT_BENEVOLENT</ID>
+    <name>TEXT.Name.LeaderTrait.Benevolent</name>
+    <description>TEXT.Description.LeaderTrait.Benevolent</description>
+  </leaderTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                 -->
+  <!--             冷静（领袖：盖塞里克）		-->
+  <!--                                 -->
+  <leaderTrait>
+    <ID>LEADERTRAIT_CALM</ID>
+    <name>TEXT.Name.LeaderTrait.Calm</name>
+    <description>TEXT.Description.LeaderTrait.Calm</description>
+  </leaderTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                 -->
+  <!--             谨慎            -->
+  <!--                                 -->
+  <leaderTrait>
+    <ID>LEADERTRAIT_CAUTIOUS</ID>
+    <name>TEXT.Name.LeaderTrait.Cautious</name>
+    <description>TEXT.Description.LeaderTrait.Cautious</description>
+  </leaderTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                 -->
+  <!--             好胜（领袖：彻迪克）		-->
+  <!--                                 -->
+  <leaderTrait>
+    <ID>LEADERTRAIT_COMPETITIVE</ID>
+    <name>TEXT.Name.LeaderTrait.Competitive</name>
+    <description>TEXT.Description.LeaderTrait.Competitive</description>
+  </leaderTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                 -->
+  <!--             自信           -->
+  <!--                                 -->
+  <leaderTrait>
+    <ID>LEADERTRAIT_CONFIDENT</ID>
+    <name>TEXT.Name.LeaderTrait.Confident</name>
+    <description>TEXT.Description.LeaderTrait.Confident</description>
+  </leaderTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                 -->
+  <!--             残忍（领袖：克罗库斯）		-->
+  <!--                                 -->
+  <leaderTrait>
+    <ID>LEADERTRAIT_CRUEL</ID>
+    <name>TEXT.Name.LeaderTrait.Cruel</name>
+    <description>TEXT.Description.LeaderTrait.Cruel</description>
+  </leaderTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                 -->
+  <!--             愤世嫉俗（领袖：克罗库斯）		-->
+  <!--                                 -->
+  <leaderTrait>
+    <ID>LEADERTRAIT_CYNICAL</ID>
+    <name>TEXT.Name.LeaderTrait.Cynical</name>
+    <description>TEXT.Description.LeaderTrait.Cynical</description>
+  </leaderTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                 -->
+  <!--             大胆（领袖：彻迪克）		-->
+  <!--                                 -->
+  <leaderTrait>
+    <ID>LEADERTRAIT_DARING</ID>
+    <name>TEXT.Name.LeaderTrait.Daring</name>
+    <description>TEXT.Description.LeaderTrait.Daring</description>
+  </leaderTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                 -->
+  <!--             颓废            -->
+  <!--                                 -->
+  <leaderTrait>
+    <ID>LEADERTRAIT_DECADENT</ID>
+    <name>TEXT.Name.LeaderTrait.Decadent</name>
+    <description>TEXT.Description.LeaderTrait.Decadent</description>
+  </leaderTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                 -->
+  <!--             欺诈           -->
+  <!--                                 -->
+  <leaderTrait>
+    <ID>LEADERTRAIT_DECEITFUL</ID>
+    <name>TEXT.Name.LeaderTrait.Deceitful</name>
+    <description>TEXT.Description.LeaderTrait.Deceitful</description>
+  </leaderTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                 -->
+  <!--             反复无常（领袖：德雷斯特）		-->
+  <!--                                 -->
+  <leaderTrait>
+    <ID>LEADERTRAIT_ERRATIC</ID>
+    <name>TEXT.Name.LeaderTrait.Erratic</name>
+    <description>TEXT.Description.LeaderTrait.Erratic</description>
+    <approachHeartbeatMinTurnChange>-18</approachHeartbeatMinTurnChange>
+    <!-- 变化范围为4至12 -->
+    <approachHeartbeatMaxTurnChange>-14</approachHeartbeatMaxTurnChange>
+    <interactionHeartbeatMinTurnChange>-12</interactionHeartbeatMinTurnChange>
+    <!-- 变化范围为6至60 -->
+    <interactionHeartbeatMaxTurnChange>28</interactionHeartbeatMaxTurnChange>
+    <!--<proactiveInteractionWeightThresholdChange>-5</proactiveInteractionWeightThresholdChange>-->
+    <!--<proactiveInteractionWeightChange>10</proactiveInteractionWeightChange>-->
+  </leaderTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                 -->
+  <!--             无信           -->
+  <!--                                 -->
+  <leaderTrait>
+    <ID>LEADERTRAIT_FAITHLESS</ID>
+    <name>TEXT.Name.LeaderTrait.Faithless</name>
+    <description>TEXT.Description.LeaderTrait.Faithless</description>
+  </leaderTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                 -->
+  <!--             贪婪（领袖：阿尔博因）		-->
+  <!--                                 -->
+  <leaderTrait>
+    <ID>LEADERTRAIT_GREEDY</ID>
+    <name>TEXT.Name.LeaderTrait.Greedy</name>
+    <description>TEXT.Description.LeaderTrait.Greedy</description>
+  </leaderTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                 -->
+  <!--             傲慢（领袖：阿提拉）		-->
+  <!--                                 -->
+  <leaderTrait>
+    <ID>LEADERTRAIT_HAUGHTY</ID>
+    <name>TEXT.Name.LeaderTrait.Haughty</name>
+    <description>TEXT.Description.LeaderTrait.Haughty</description>
+  </leaderTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                 -->
+  <!--             乐于助人             -->
+  <!--                                 -->
+  <leaderTrait>
+    <ID>LEADERTRAIT_HELPFUL</ID>
+    <name>TEXT.Name.LeaderTrait.Helpful</name>
+    <description>TEXT.Description.LeaderTrait.Helpful</description>
+  </leaderTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                 -->
+  <!--             嫉妒             -->
+  <!--                                 -->
+  <leaderTrait>
+    <ID>LEADERTRAIT_JEALOUS</ID>
+    <name>TEXT.Name.LeaderTrait.Jealous</name>
+    <description>TEXT.Description.LeaderTrait.Jealous</description>
+  </leaderTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                 -->
+  <!--             理性             -->
+  <!--                                 -->
+  <leaderTrait>
+    <ID>LEADERTRAIT_LOGICAL</ID>
+    <name>TEXT.Name.LeaderTrait.Logical</name>
+    <description>TEXT.Description.LeaderTrait.Logical</description>
+  </leaderTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                 -->
+  <!--             温顺（领袖：阿尔博因）		-->
+  <!--                                 -->
+  <leaderTrait>
+    <ID>LEADERTRAIT_MEEK</ID>
+    <name>TEXT.Name.LeaderTrait.Meek</name>
+    <description>TEXT.Description.LeaderTrait.Meek</description>
+  </leaderTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                 -->
+  <!--             紧张（领袖：德雷斯特）		-->
+  <!--                                 -->
+  <leaderTrait>
+    <ID>LEADERTRAIT_NERVOUS</ID>
+    <name>TEXT.Name.LeaderTrait.Nervous</name>
+    <description>TEXT.Description.LeaderTrait.Nervous</description>
+  </leaderTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                 -->
+  <!--             虔诚（领袖：克洛维）		-->
+  <!--                                 -->
+  <leaderTrait>
+    <ID>LEADERTRAIT_PIOUS</ID>
+    <name>TEXT.Name.LeaderTrait.Pious</name>
+    <description>TEXT.Description.LeaderTrait.Pious</description>
+    <religionSharedRLChange>2</religionSharedRLChange>
+    <religionDiffersRLChange>-2</religionDiffersRLChange>
+    <religionAbandonedRLChange>-3</religionAbandonedRLChange>
+  </leaderTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                 -->
+  <!--             务实（领袖：萨莫）		-->
+  <!--                                 -->
+  <leaderTrait>
+    <ID>LEADERTRAIT_PRAGMATIC</ID>
+    <name>TEXT.Name.LeaderTrait.Pragmatic</name>
+    <description>TEXT.Description.LeaderTrait.Pragmatic</description>
+  </leaderTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                 -->
+  <!--             乐于保护          -->
+  <!--                                 -->
+  <leaderTrait>
+    <ID>LEADERTRAIT_PROTECTIVE</ID>
+    <name>TEXT.Name.LeaderTrait.Protective</name>
+    <description>TEXT.Description.LeaderTrait.Protective</description>
+  </leaderTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                 -->
+  <!--             寡言            -->
+  <!--                                 -->
+  <leaderTrait>
+    <ID>LEADERTRAIT_RESERVED</ID>
+    <name>TEXT.Name.LeaderTrait.Reserved</name>
+    <description>TEXT.Description.LeaderTrait.Reserved</description>
+  </leaderTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                 -->
+  <!--             敏感（领袖：阿拉里克）		-->
+  <!--                                 -->
+  <leaderTrait>
+    <ID>LEADERTRAIT_SENSITIVE</ID>
+    <name>TEXT.Name.LeaderTrait.Sensitive</name>
+    <description>TEXT.Description.LeaderTrait.Sensitive</description>
+  </leaderTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                 -->
+  <!--             好交际（领袖：巴彦）		-->
+  <!--                                 -->
+  <leaderTrait>
+    <ID>LEADERTRAIT_SOCIABLE</ID>
+    <name>TEXT.Name.LeaderTrait.Sociable</name>
+    <description>TEXT.Description.LeaderTrait.Sociable</description>
+  </leaderTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                 -->
+  <!--             坚忍（领袖：萨莫）		-->
+  <!--                                 -->
+  <leaderTrait>
+    <ID>LEADERTRAIT_STOIC</ID>
+    <name>TEXT.Name.LeaderTrait.Stoic</name>
+    <description>TEXT.Description.LeaderTrait.Stoic</description>
+  </leaderTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                 -->
+  <!--             固执（领袖：巴彦）		-->
+  <!--                                 -->
+  <leaderTrait>
+    <ID>LEADERTRAIT_STUBBORN</ID>
+    <name>TEXT.Name.LeaderTrait.Stubborn</name>
+    <description>TEXT.Description.LeaderTrait.Stubborn</description>
+  </leaderTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                 -->
+  <!--             多疑（领袖：克洛维）		-->
+  <!--                                 -->
+  <leaderTrait>
+    <ID>LEADERTRAIT_SUSPICIOUS</ID>
+    <name>TEXT.Name.LeaderTrait.Suspicious</name>
+    <description>TEXT.Description.LeaderTrait.Suspicious</description>
+    <leverageChange>-1</leverageChange>
+  </leaderTrait>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                 -->
+  <!--             记仇（领袖：阿提拉）		-->
+  <!--                                 -->
+  <leaderTrait>
+    <ID>LEADERTRAIT_VINDICTIVE</ID>
+    <name>TEXT.Name.LeaderTrait.Vindictive</name>
+    <description>TEXT.Description.LeaderTrait.Vindictive</description>
+  </leaderTrait>
+  <!-- 
+	
+	说明
+
+以下特性复制自已弃用的 EmperorTraits.xml。
+
+1）按特性的英文名称字母顺序排列。
+2）排列顺序决定判定优先级。例如，领袖可能获得“傀儡”特性，随后又随机通过“年幼”的判定。这在判定“无法生育”之前发生，会使后者失去资格。 
+	
+	-->
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*              好斗               *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <leaderTrait>
+    <ID>LEADERTRAIT_AGGRESSIVE</ID>
+    <name>好战</name>
+    <description>无论对内还是对外，好战的领袖总是急于开战。他们往往通过流血的继承斗争登上王位，其野心与自信也常让他们深得人心。</description>
+    <successionPercent>
+      <violent>50</violent>
+    </successionPercent>
+    <freeTrait>
+      <ID>LEADERTRAIT_POPULAR</ID>
+      <percent>33</percent>
+    </freeTrait>
+  </leaderTrait>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*                年幼                  *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <leaderTrait>
+    <ID>LEADERTRAIT_CHILD</ID>
+    <name>年幼</name>
+    <description>年幼的领袖通常势单力薄，难以维持帝国统一。如果能活到成年，他们的性情也可能随之改变。</description>
+    <politicalEventPercent>3</politicalEventPercent>
+    <successionPercent>
+      <peaceful>15</peaceful>
+      <violent>0</violent>
+    </successionPercent>
+    <freeTrait>
+      <ID>LEADERTRAIT_WEAK</ID>
+      <percent>80</percent>
+    </freeTrait>
+    <freeTrait>
+      <ID>LEADERTRAIT_PUPPET</ID>
+      <percent>50</percent>
+    </freeTrait>
+    <freeTrait>
+      <ID>LEADERTRAIT_SICK</ID>
+      <percent>20</percent>
+    </freeTrait>
+    <!--<transform>
+      <minTurns>70</minTurns>
+      <maxTurns>170</maxTurns>
+      <traitSwapChance>33</traitSwapChance>
+
+      <validSwapToTraitID>LEADERTRAIT_HERETIC</validSwapToTraitID>
+      <validSwapToTraitID>LEADERTRAIT_INFERTILE</validSwapToTraitID>
+      <validSwapToTraitID>LEADERTRAIT_INSANE</validSwapToTraitID>
+      <validSwapToTraitID>LEADERTRAIT_POPULAR</validSwapToTraitID>
+      <validSwapToTraitID>LEADERTRAIT_UNPOPULAR</validSwapToTraitID>
+      <validSwapToTraitID>LEADERTRAIT_AGGRESSIVE</validSwapToTraitID>
+      <validSwapToTraitID>LEADERTRAIT_COWARD</validSwapToTraitID>
+      <validSwapToTraitID>LEADERTRAIT_STRONG</validSwapToTraitID>
+    </transform>-->
+  </leaderTrait>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*                胆怯                 *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <leaderTrait>
+    <ID>LEADERTRAIT_COWARD</ID>
+    <name>怯懦</name>
+    <description>怯懦的领袖尽可能避免冲突，这会增加叛乱的风险，军团尤甚。他们缺乏自信和抱负，往往不得人心。</description>
+    <politicalEventPercent>2</politicalEventPercent>
+    <successionPercent>
+      <violent>0</violent>
+    </successionPercent>
+    <freeTrait>
+      <ID>LEADERTRAIT_UNPOPULAR</ID>
+      <percent>33</percent>
+    </freeTrait>
+  </leaderTrait>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*                异端                *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <leaderTrait>
+    <ID>LEADERTRAIT_HERETIC</ID>
+    <name>异端</name>
+    <description>信奉异端的领袖违背传统，强行改变帝国的宗教，引发剧烈动荡。他们往往不得人心，有时连统治的正当性也受到质疑。</description>
+    <politicalEventPercent>4</politicalEventPercent>
+    <successionPercent>
+      <previousLeaderTrait>
+        <traitID>LEADERTRAIT_HERETIC</traitID>
+        <peaceful>80</peaceful>
+      </previousLeaderTrait>
+    </successionPercent>
+    <freeTrait>
+      <ID>LEADERTRAIT_UNPOPULAR</ID>
+      <percent>67</percent>
+    </freeTrait>
+    <freeTrait>
+      <ID>LEADERTRAIT_ILLEGITIMATE</ID>
+      <percent>33</percent>
+    </freeTrait>
+    <switchToHereticalReligion>true</switchToHereticalReligion>
+  </leaderTrait>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*              非正统             *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <leaderTrait>
+    <ID>LEADERTRAIT_ILLEGITIMATE</ID>
+    <name>正统受疑</name>
+    <description>正统性受质疑的领袖有时不得人心，还会招致帝国另一半的敌意。他们常在无法生育的前任之后继位。</description>
+    <politicalEventPercent>3</politicalEventPercent>
+    <successionPercent>
+      <violent>0</violent>
+      <previousLeaderTrait>
+        <traitID>LEADERTRAIT_INFERTILE</traitID>
+        <peaceful>50</peaceful>
+      </previousLeaderTrait>
+    </successionPercent>
+    <freeTrait>
+      <ID>LEADERTRAIT_UNPOPULAR</ID>
+      <percent>25</percent>
+    </freeTrait>
+  </leaderTrait>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*               无法生育               *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <leaderTrait>
+    <ID>LEADERTRAIT_INFERTILE</ID>
+    <name>不育</name>
+    <description>领袖无法生育，往往会引发继承危机，动摇政局。不过，善于应对这种动荡并按才能选拔顾问的领袖，治理能力往往也更强。</description>
+    <freeTrait>
+      <ID>LEADERTRAIT_STRONG</ID>
+      <percent>25</percent>
+    </freeTrait>
+  </leaderTrait>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*                疯狂                 *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <leaderTrait>
+    <ID>LEADERTRAIT_INSANE</ID>
+    <name>癫狂</name>
+    <description>癫狂的领袖危险且难以预测。他们通常不得人心，也常常好战或多病。</description>
+    <politicalEventPercent>4</politicalEventPercent>
+    <freeTrait>
+      <ID>LEADERTRAIT_UNPOPULAR</ID>
+      <percent>85</percent>
+    </freeTrait>
+    <freeTrait>
+      <ID>LEADERTRAIT_AGGRESSIVE</ID>
+      <percent>40</percent>
+    </freeTrait>
+    <freeTrait>
+      <ID>LEADERTRAIT_SICK</ID>
+      <percent>33</percent>
+    </freeTrait>
+  </leaderTrait>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*                深受拥戴                *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <leaderTrait>
+    <ID>LEADERTRAIT_POPULAR</ID>
+    <name>深得人心</name>
+    <description>深得人心的领袖坐得稳王位，因此叛乱和其他动摇政局的事件较少发生。</description>
+    <politicalEventPercent>-4</politicalEventPercent>
+  </leaderTrait>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*                 傀儡                *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <leaderTrait>
+    <ID>LEADERTRAIT_PUPPET</ID>
+    <name>傀儡</name>
+    <description>傀儡领袖掩盖了幕后真正掌权的人。他们往往软弱，在位期间内战频发。</description>
+    <politicalEventPercent>2</politicalEventPercent>
+    <successionPercent>
+      <peaceful>0</peaceful>
+    </successionPercent>
+    <freeTrait>
+      <ID>LEADERTRAIT_WEAK</ID>
+      <percent>90</percent>
+    </freeTrait>
+    <freeTrait>
+      <ID>LEADERTRAIT_CHILD</ID>
+      <percent>50</percent>
+    </freeTrait>
+    <freeTrait>
+      <ID>LEADERTRAIT_INFERTILE</ID>
+      <percent>10</percent>
+      <invalidWithID>LEADERTRAIT_CHILD</invalidWithID>
+    </freeTrait>
+  </leaderTrait>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*                 患病                  *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <leaderTrait>
+    <ID>LEADERTRAIT_SICK</ID>
+    <name>多病</name>
+    <description>多病的领袖通常体弱短寿，随时都有猝死的微小风险。他们也常受不育、癫狂等其他病症困扰。</description>
+    <successionPercent>
+      <previousLeaderTrait>
+        <traitID>LEADERTRAIT_SICK</traitID>
+        <peaceful>25</peaceful>
+      </previousLeaderTrait>
+    </successionPercent>
+    <freeTrait>
+      <ID>LEADERTRAIT_WEAK</ID>
+      <percent>40</percent>
+    </freeTrait>
+    <freeTrait>
+      <ID>LEADERTRAIT_INFERTILE</ID>
+      <percent>25</percent>
+    </freeTrait>
+    <freeTrait>
+      <ID>LEADERTRAIT_INSANE</ID>
+      <percent>15</percent>
+    </freeTrait>
+    <lifespanMod>-50</lifespanMod>
+    <deathPercentEachTurn>3</deathPercentEachTurn>
+  </leaderTrait>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*                强壮                 *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <leaderTrait>
+    <ID>LEADERTRAIT_STRONG</ID>
+    <name>强势</name>
+    <description>强势的领袖牢牢掌控国家，大幅降低叛乱的风险。他们往往深得人心，也常常好战。</description>
+    <politicalEventPercent>-4</politicalEventPercent>
+    <freeTrait>
+      <ID>LEADERTRAIT_POPULAR</ID>
+      <percent>40</percent>
+    </freeTrait>
+    <freeTrait>
+      <ID>LEADERTRAIT_AGGRESSIVE</ID>
+      <percent>20</percent>
+    </freeTrait>
+  </leaderTrait>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*               不得民心               *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <leaderTrait>
+    <ID>LEADERTRAIT_UNPOPULAR</ID>
+    <name>不得人心</name>
+    <description>领袖不得人心会增加动乱的风险。</description>
+    <politicalEventPercent>2</politicalEventPercent>
+  </leaderTrait>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*                篡位者                *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <leaderTrait>
+    <ID>LEADERTRAIT_USURPER</ID>
+    <name>篡位者</name>
+    <description>篡位的领袖通常强势，却容易招致分裂，使帝国内部局势不稳。</description>
+    <politicalEventPercent>4</politicalEventPercent>
+    <successionPercent>
+      <violent>50</violent>
+    </successionPercent>
+    <freeTrait>
+      <ID>LEADERTRAIT_AGGRESSIVE</ID>
+      <percent>50</percent>
+    </freeTrait>
+    <freeTrait>
+      <ID>LEADERTRAIT_STRONG</ID>
+      <percent>40</percent>
+    </freeTrait>
+    <freeTrait>
+      <ID>LEADERTRAIT_HERETIC</ID>
+      <percent>15</percent>
+    </freeTrait>
+    <freeTrait>
+      <ID>LEADERTRAIT_POPULAR</ID>
+      <percent>15</percent>
+    </freeTrait>
+  </leaderTrait>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*                 虚弱                  *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <leaderTrait>
+    <ID>LEADERTRAIT_WEAK</ID>
+    <name>软弱</name>
+    <description>软弱的领袖王位不稳，在位期间始终面临叛乱或暗杀的威胁。</description>
+    <politicalEventPercent>3</politicalEventPercent>
+    <successionPercent>
+      <violent>0</violent>
+    </successionPercent>
+    <freeTrait>
+      <ID>LEADERTRAIT_COWARD</ID>
+      <percent>40</percent>
+    </freeTrait>
+  </leaderTrait>
+</leaderTraits>
+<!--
+
+
+****************************************************************************************************************
+*****************************************                            *******************************************
+*****************************************       设计笔记
+
+参考资料：http://ideonomy.mit.edu/essays/traits.html
+
+领袖特性只应做两件事：调整外交策略的权重或禁用策略，以及禁用互动。不要用领袖特性直接调整互动的权重；这种影响要通过策略系统间接实现。
+
+特性清单（沿用原文的正向、负向和特殊记号）
+随和 ＋ 盖塞里克；野心勃勃 ／ 阿拉里克；冷静 ＋ 盖塞里克；好胜 ／ 彻迪克。
+残忍 − 克罗库斯；愤世嫉俗 − 克罗库斯；大胆 ／ 彻迪克；反复无常 ／ 德雷斯特。
+贪婪 ／ 阿尔博因；傲慢 − 阿提拉；温顺 ／ 阿尔博因；紧张 ／ 德雷斯特。
+虔诚 ／ 克洛维；务实 ／ 萨莫；敏感 ／ 阿拉里克；好交际 ＋ 巴彦。
+坚忍 ＋ 萨莫；固执 − 巴彦；多疑 − 克洛维；记仇 − 阿提拉。
+
+目前未使用：苦行 ／、好战 −、仁慈 ＋、谨慎 ／、自信 ／、颓废 ／、欺诈 −、无信 ／、乐于助人 ＋、嫉妒 −、理性 ／、乐于保护 ／、寡言 ／。
+
+正向共6项、已用4项；负向共9项、已用6项；特殊共18项、已用10项。总计33项，已用20项。
+
+领袖
+阿提拉：记仇、傲慢
+盖塞里克：随和、冷静
+克罗库斯：残忍、愤世嫉俗
+德雷斯特：反复无常、紧张
+阿尔博因：温顺、贪婪
+阿拉里克：野心勃勃、敏感
+克洛维：虔诚、多疑
+萨莫：坚忍、务实
+彻迪克：大胆、好胜
+巴彦：固执、好交际
+	
+	
+-->

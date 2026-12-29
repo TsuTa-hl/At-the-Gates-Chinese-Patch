@@ -1,0 +1,314 @@
+<emperorTraits>
+  <!-- 说明： -->
+  <!-- 1）特性按照英文名称的字母顺序排列。 -->
+  <!-- 2）特性的排列顺序决定判定优先级。 -->
+  <!-- 例如，皇帝可以先获得“傀儡”特性，随后有机会随机获得“年幼”特性。 -->
+  <!-- 如果随机判定成功，由于“年幼”的判定排在“无法生育”之前，后者便不能再被选中。 -->
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*              好斗               *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <emperorTrait>
+    <ID>EMPERORTRAIT_AGGRESSIVE</ID>
+    <name>好战</name>
+    <description>无论对内还是对外，好战的皇帝总是急于开战。他们往往通过流血的继承斗争登上帝位，其野心与自信也常让他们深得人心。</description>
+    <successionPercent>
+      <violent>50</violent>
+    </successionPercent>
+    <freeTrait>
+      <ID>EMPERORTRAIT_POPULAR</ID>
+      <percent>33</percent>
+    </freeTrait>
+  </emperorTrait>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*                年幼                  *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <emperorTrait>
+    <ID>EMPERORTRAIT_CHILD</ID>
+    <name>年幼</name>
+    <description>年幼的皇帝通常势单力薄，难以维持帝国统一。如果能活到成年，他们的性情也可能随之改变。</description>
+    <politicalEventPercent>3</politicalEventPercent>
+    <successionPercent>
+      <peaceful>15</peaceful>
+      <violent>0</violent>
+    </successionPercent>
+    <freeTrait>
+      <ID>EMPERORTRAIT_WEAK</ID>
+      <percent>80</percent>
+    </freeTrait>
+    <freeTrait>
+      <ID>EMPERORTRAIT_PUPPET</ID>
+      <percent>50</percent>
+    </freeTrait>
+    <freeTrait>
+      <ID>EMPERORTRAIT_SICK</ID>
+      <percent>20</percent>
+    </freeTrait>
+    <!--<transform>
+      <minTurns>70</minTurns>
+      <maxTurns>170</maxTurns>
+      <traitSwapChance>33</traitSwapChance>
+
+      <validSwapToTraitID>EMPERORTRAIT_HERETIC</validSwapToTraitID>
+      <validSwapToTraitID>EMPERORTRAIT_INFERTILE</validSwapToTraitID>
+      <validSwapToTraitID>EMPERORTRAIT_INSANE</validSwapToTraitID>
+      <validSwapToTraitID>EMPERORTRAIT_POPULAR</validSwapToTraitID>
+      <validSwapToTraitID>EMPERORTRAIT_UNPOPULAR</validSwapToTraitID>
+      <validSwapToTraitID>EMPERORTRAIT_AGGRESSIVE</validSwapToTraitID>
+      <validSwapToTraitID>EMPERORTRAIT_COWARD</validSwapToTraitID>
+      <validSwapToTraitID>EMPERORTRAIT_STRONG</validSwapToTraitID>
+    </transform>-->
+  </emperorTrait>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*                胆怯                 *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <emperorTrait>
+    <ID>EMPERORTRAIT_COWARD</ID>
+    <name>怯懦</name>
+    <description>怯懦的皇帝尽可能避免冲突，这会增加叛乱的风险，军团尤甚。他们缺乏自信和抱负，往往不得人心。</description>
+    <politicalEventPercent>2</politicalEventPercent>
+    <successionPercent>
+      <violent>0</violent>
+    </successionPercent>
+    <freeTrait>
+      <ID>EMPERORTRAIT_UNPOPULAR</ID>
+      <percent>33</percent>
+    </freeTrait>
+  </emperorTrait>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*                异端                *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <emperorTrait>
+    <ID>EMPERORTRAIT_HERETIC</ID>
+    <name>异端</name>
+    <description>信奉异端的皇帝违背传统，强行改变帝国的宗教，引发剧烈动荡。他们往往不得人心，有时连统治的正当性也受到质疑。</description>
+    <politicalEventPercent>4</politicalEventPercent>
+    <successionPercent>
+      <previousEmperorTrait>
+        <traitID>EMPERORTRAIT_HERETIC</traitID>
+        <peaceful>80</peaceful>
+      </previousEmperorTrait>
+    </successionPercent>
+    <freeTrait>
+      <ID>EMPERORTRAIT_UNPOPULAR</ID>
+      <percent>67</percent>
+    </freeTrait>
+    <freeTrait>
+      <ID>EMPERORTRAIT_ILLEGITIMATE</ID>
+      <percent>33</percent>
+    </freeTrait>
+    <switchToHereticalReligion>true</switchToHereticalReligion>
+  </emperorTrait>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*              非正统             *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <emperorTrait>
+    <ID>EMPERORTRAIT_ILLEGITIMATE</ID>
+    <name>正统受疑</name>
+    <description>正统性受质疑的皇帝有时不得人心，还会招致帝国另一半的敌意。他们常在无法生育的前任之后继位。</description>
+    <politicalEventPercent>3</politicalEventPercent>
+    <successionPercent>
+      <violent>0</violent>
+      <previousEmperorTrait>
+        <traitID>EMPERORTRAIT_INFERTILE</traitID>
+        <peaceful>50</peaceful>
+      </previousEmperorTrait>
+    </successionPercent>
+    <freeTrait>
+      <ID>EMPERORTRAIT_UNPOPULAR</ID>
+      <percent>25</percent>
+    </freeTrait>
+  </emperorTrait>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*               无法生育               *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <emperorTrait>
+    <ID>EMPERORTRAIT_INFERTILE</ID>
+    <name>不育</name>
+    <description>皇帝无法生育，往往会引发继承危机，动摇政局。不过，善于应对这种动荡并按才能选拔顾问的皇帝，治理能力往往也更强。</description>
+    <freeTrait>
+      <ID>EMPERORTRAIT_STRONG</ID>
+      <percent>25</percent>
+    </freeTrait>
+  </emperorTrait>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*                疯狂                 *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <emperorTrait>
+    <ID>EMPERORTRAIT_INSANE</ID>
+    <name>癫狂</name>
+    <description>癫狂的皇帝危险且难以预测。他们通常不得人心，也常常好战或多病。</description>
+    <politicalEventPercent>4</politicalEventPercent>
+    <freeTrait>
+      <ID>EMPERORTRAIT_UNPOPULAR</ID>
+      <percent>85</percent>
+    </freeTrait>
+    <freeTrait>
+      <ID>EMPERORTRAIT_AGGRESSIVE</ID>
+      <percent>40</percent>
+    </freeTrait>
+    <freeTrait>
+      <ID>EMPERORTRAIT_SICK</ID>
+      <percent>33</percent>
+    </freeTrait>
+  </emperorTrait>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*                深受拥戴                *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <emperorTrait>
+    <ID>EMPERORTRAIT_POPULAR</ID>
+    <name>深得人心</name>
+    <description>深得人心的皇帝坐得稳帝位，因此叛乱和其他动摇政局的事件较少发生。</description>
+    <politicalEventPercent>-4</politicalEventPercent>
+  </emperorTrait>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*                 傀儡                *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <emperorTrait>
+    <ID>EMPERORTRAIT_PUPPET</ID>
+    <name>傀儡</name>
+    <description>傀儡皇帝掩盖了幕后真正掌权的人。他们往往软弱，在位期间内战频发。</description>
+    <politicalEventPercent>2</politicalEventPercent>
+    <successionPercent>
+      <peaceful>0</peaceful>
+    </successionPercent>
+    <freeTrait>
+      <ID>EMPERORTRAIT_WEAK</ID>
+      <percent>90</percent>
+    </freeTrait>
+    <freeTrait>
+      <ID>EMPERORTRAIT_CHILD</ID>
+      <percent>50</percent>
+    </freeTrait>
+    <freeTrait>
+      <ID>EMPERORTRAIT_INFERTILE</ID>
+      <percent>10</percent>
+      <invalidWithID>EMPERORTRAIT_CHILD</invalidWithID>
+    </freeTrait>
+  </emperorTrait>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*                 患病                  *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <emperorTrait>
+    <ID>EMPERORTRAIT_SICK</ID>
+    <name>多病</name>
+    <description>多病的皇帝通常体弱短寿，随时都有猝死的微小风险。他们也常受不育、癫狂等其他病症困扰。</description>
+    <successionPercent>
+      <previousEmperorTrait>
+        <traitID>EMPERORTRAIT_SICK</traitID>
+        <peaceful>25</peaceful>
+      </previousEmperorTrait>
+    </successionPercent>
+    <freeTrait>
+      <ID>EMPERORTRAIT_WEAK</ID>
+      <percent>40</percent>
+    </freeTrait>
+    <freeTrait>
+      <ID>EMPERORTRAIT_INFERTILE</ID>
+      <percent>25</percent>
+    </freeTrait>
+    <freeTrait>
+      <ID>EMPERORTRAIT_INSANE</ID>
+      <percent>15</percent>
+    </freeTrait>
+    <lifespanMod>-50</lifespanMod>
+    <deathPercentEachTurn>3</deathPercentEachTurn>
+  </emperorTrait>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*                强壮                 *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <emperorTrait>
+    <ID>EMPERORTRAIT_STRONG</ID>
+    <name>强势</name>
+    <description>强势的皇帝牢牢掌控国家，大幅降低叛乱的风险。他们往往深得人心，也常常好战。</description>
+    <politicalEventPercent>-4</politicalEventPercent>
+    <freeTrait>
+      <ID>EMPERORTRAIT_POPULAR</ID>
+      <percent>40</percent>
+    </freeTrait>
+    <freeTrait>
+      <ID>EMPERORTRAIT_AGGRESSIVE</ID>
+      <percent>20</percent>
+    </freeTrait>
+  </emperorTrait>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*               不得民心               *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <emperorTrait>
+    <ID>EMPERORTRAIT_UNPOPULAR</ID>
+    <name>不得人心</name>
+    <description>皇帝不得人心会增加动乱的风险。</description>
+    <politicalEventPercent>2</politicalEventPercent>
+  </emperorTrait>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*                篡位者                *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <emperorTrait>
+    <ID>EMPERORTRAIT_USURPER</ID>
+    <name>篡位者</name>
+    <description>篡位的皇帝通常强势，却容易招致分裂，使帝国内部局势不稳。</description>
+    <politicalEventPercent>4</politicalEventPercent>
+    <successionPercent>
+      <violent>50</violent>
+    </successionPercent>
+    <freeTrait>
+      <ID>EMPERORTRAIT_AGGRESSIVE</ID>
+      <percent>50</percent>
+    </freeTrait>
+    <freeTrait>
+      <ID>EMPERORTRAIT_STRONG</ID>
+      <percent>40</percent>
+    </freeTrait>
+    <freeTrait>
+      <ID>EMPERORTRAIT_HERETIC</ID>
+      <percent>15</percent>
+    </freeTrait>
+    <freeTrait>
+      <ID>EMPERORTRAIT_POPULAR</ID>
+      <percent>15</percent>
+    </freeTrait>
+  </emperorTrait>
+  <!--*****************************************-->
+  <!--*                                       *-->
+  <!--*                 虚弱                  *-->
+  <!--*                                       *-->
+  <!--*****************************************-->
+  <emperorTrait>
+    <ID>EMPERORTRAIT_WEAK</ID>
+    <name>软弱</name>
+    <description>软弱的皇帝帝位不稳，在位期间始终面临叛乱或暗杀的威胁。</description>
+    <politicalEventPercent>3</politicalEventPercent>
+    <successionPercent>
+      <violent>0</violent>
+    </successionPercent>
+    <freeTrait>
+      <ID>EMPERORTRAIT_COWARD</ID>
+      <percent>40</percent>
+    </freeTrait>
+  </emperorTrait>
+</emperorTraits>

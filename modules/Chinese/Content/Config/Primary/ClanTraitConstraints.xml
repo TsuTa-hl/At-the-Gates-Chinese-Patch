@@ -1,0 +1,658 @@
+
+
+<!-- 此文件规定哪些氏族特性不能同时存在，例如“好斗”与“温和”。 -->
+
+
+<invalidPairings>
+  
+
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                     -->
+  <!--      游戏机制冲突               -->
+  <!--                                     -->
+
+  <invalidTogether>
+    <masterID>TRAIT_Charismatic</masterID>
+    <ID>TRAIT_Passionate</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <masterID>TRAIT_Curious</masterID>
+    <ID>TRAIT_Fastidious</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <masterID>TRAIT_Creative</masterID>
+    <ID>TRAIT_Archers</ID>
+    <ID>TRAIT_Farmers</ID>
+    <ID>TRAIT_Gatherers</ID>
+    <ID>TRAIT_Hunters</ID>
+    <ID>TRAIT_Ranchers</ID>
+    <ID>TRAIT_Reapers</ID>
+    <ID>TRAIT_Trappers</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <masterID>TRAIT_Dramatic</masterID>
+    <ID>TRAIT_Eloquent</ID>
+  </invalidTogether>
+
+  
+
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                     -->
+  <!--      常识                   -->
+  <!--                                     -->
+
+  <invalidTogether>
+    <masterID>TRAIT_Afraid_of_Animals</masterID>
+    <ID>TRAIT_Herder</ID>
+    <ID>TRAIT_Hunters</ID>
+    <ID>TRAIT_Nomadic</ID>
+    <ID>TRAIT_Ranchers</ID>
+    <ID>TRAIT_Rustic</ID>
+    <ID>TRAIT_Trappers</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <masterID>TRAIT_Afraid_of_Fire</masterID>
+    <ID>TRAIT_Dabbler</ID>
+    <ID>TRAIT_Diggers</ID>
+    <ID>TRAIT_Miners</ID>
+    <ID>TRAIT_Smithing_Lineage</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <masterID>TRAIT_Afraid_of_Water</masterID>
+    <ID>TRAIT_Marshmen</ID>
+    <ID>TRAIT_Rivermen</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <masterID>TRAIT_All_Thumbs</masterID>
+    <ID>TRAIT_Creative</ID>
+    <ID>TRAIT_Handy</ID>
+    <ID>TRAIT_Loggers</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <masterID>TRAIT_Apathetic</masterID>
+    <ID>TRAIT_Competitive</ID>
+    <ID>TRAIT_Demanding</ID>
+    <ID>TRAIT_Dutiful</ID>
+    <ID>TRAIT_Eager</ID>
+    <ID>TRAIT_Fastidious</ID>
+    <ID>TRAIT_Handy</ID>
+    <ID>TRAIT_Passionate</ID>
+    <ID>TRAIT_Thorough</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <masterID>TRAIT_Ascetic</masterID>
+    <ID>TRAIT_Epicure</ID>
+    <ID>TRAIT_Fecund</ID>
+    <ID>TRAIT_Gluttonous</ID>
+    <ID>TRAIT_Greedy</ID>
+    <ID>TRAIT_Hoarder</ID>
+    <ID>TRAIT_Impulsive</ID>
+    <ID>TRAIT_Obsessive</ID>
+    <ID>TRAIT_Obstinate</ID>
+    <ID>TRAIT_Rowdy</ID>
+    <ID>TRAIT_Sullen</ID>
+    <ID>TRAIT_Vigorous</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <masterID>TRAIT_Brown_Thumb</masterID>
+    <ID>TRAIT_Farmers</ID>
+    <ID>TRAIT_Gatherers</ID>
+    <ID>TRAIT_Green_Thumb</ID>
+    <ID>TRAIT_Reapers</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <masterID>TRAIT_Calm</masterID>
+    <ID>TRAIT_Aggressive</ID>
+    <ID>TRAIT_Archers</ID>
+    <ID>TRAIT_Impulsive</ID>
+    <ID>TRAIT_Obstinate</ID>
+    <ID>TRAIT_Paranoid</ID>
+    <ID>TRAIT_Petty</ID>
+    <ID>TRAIT_Rowdy</ID>
+    <ID>TRAIT_Stubborn</ID>
+    <ID>TRAIT_Vigorous</ID>
+    <ID>TRAIT_Violent</ID>
+    <ID>TRAIT_Wild</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <masterID>TRAIT_Craven</masterID>
+    <ID>TRAIT_Aggressive</ID>
+    <ID>TRAIT_Adventurous</ID>
+    <ID>TRAIT_Confident</ID>
+    <ID>TRAIT_Demanding</ID>
+    <ID>TRAIT_Hunters</ID>
+    <ID>TRAIT_Intimidating</ID>
+    <ID>TRAIT_Stoic</ID>
+    <ID>TRAIT_Strong</ID>
+    <ID>TRAIT_Tough</ID>
+    <ID>TRAIT_Violent</ID>
+    <ID>TRAIT_Wild</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <masterID>TRAIT_Disgraced</masterID>
+    <ID>TRAIT_Esteemed</ID>
+    <ID>TRAIT_Haggler</ID>
+    <ID>TRAIT_Intimidating</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <masterID>TRAIT_Dramatic</masterID>
+    <ID>TRAIT_Gregarious</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <masterID>TRAIT_Dutiful</masterID>
+    <ID>TRAIT_Corrupt</ID>
+    <ID>TRAIT_Greedy</ID>
+    <ID>TRAIT_Lazy</ID>
+    <ID>TRAIT_Rowdy</ID>
+    <ID>TRAIT_Stubborn</ID>
+    <ID>TRAIT_Wild</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <masterID>TRAIT_Easily_Cold</masterID>
+    <ID>TRAIT_Adaptable</ID>
+    <ID>TRAIT_Explorers</ID>
+    <ID>TRAIT_Hillmen</ID>
+    <ID>TRAIT_Marshmen</ID>
+    <ID>TRAIT_Northmen</ID>
+    <ID>TRAIT_Strong</ID>
+    <ID>TRAIT_Surveyors</ID>
+    <ID>TRAIT_Tough</ID>
+    <ID>TRAIT_Trappers</ID>
+    <ID>TRAIT_Woodsmen</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <masterID>TRAIT_Efficient</masterID>
+    <ID>TRAIT_Corrupt</ID>
+    <ID>TRAIT_Gluttonous</ID>
+    <ID>TRAIT_Hoarder</ID>
+    <ID>TRAIT_Wasteful</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <masterID>TRAIT_Fastidious</masterID>
+    <ID>TRAIT_Filthy</ID>
+    <ID>TRAIT_Lazy</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <masterID>TRAIT_Frail</masterID>
+    <ID>TRAIT_Aggressive</ID>
+    <ID>TRAIT_Adventurous</ID>
+    <ID>TRAIT_Archers</ID>
+    <ID>TRAIT_Charismatic</ID>
+    <ID>TRAIT_Confident</ID>
+    <ID>TRAIT_Demanding</ID>
+    <ID>TRAIT_Haggler</ID>
+    <ID>TRAIT_Handy</ID>
+    <ID>TRAIT_Hunters</ID>
+    <ID>TRAIT_Independent</ID>
+    <ID>TRAIT_Intimidating</ID>
+    <ID>TRAIT_Obstinate</ID>
+    <ID>TRAIT_Rowdy</ID>
+    <ID>TRAIT_Strong</ID>
+    <ID>TRAIT_Surveyors</ID>
+    <ID>TRAIT_Tough</ID>
+    <ID>TRAIT_Vigorous</ID>
+    <ID>TRAIT_Violent</ID>
+    <ID>TRAIT_Wild</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <masterID>TRAIT_Gentle</masterID>
+    <ID>TRAIT_Aggressive</ID>
+    <ID>TRAIT_Archers</ID>
+    <ID>TRAIT_Demanding</ID>
+    <ID>TRAIT_Hunters</ID>
+    <ID>TRAIT_Obstinate</ID>
+    <ID>TRAIT_Petty</ID>
+    <ID>TRAIT_Rowdy</ID>
+    <ID>TRAIT_Stubborn</ID>
+    <ID>TRAIT_Trappers</ID>
+    <ID>TRAIT_Violent</ID>
+    <ID>TRAIT_Wild</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <masterID>TRAIT_Lazy</masterID>
+    <ID>TRAIT_Adventurous</ID>
+    <ID>TRAIT_Eager</ID>
+    <ID>TRAIT_Explorers</ID>
+    <ID>TRAIT_Intimidating</ID>
+    <ID>TRAIT_Nomadic</ID>
+    <ID>TRAIT_Passionate</ID>
+    <ID>TRAIT_Peddlers</ID>
+    <ID>TRAIT_Resourceful</ID>
+    <ID>TRAIT_Surveyors</ID>
+    <ID>TRAIT_Thorough</ID>
+    <ID>TRAIT_Tough</ID>
+    <ID>TRAIT_Vigorous</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <masterID>TRAIT_Leperous</masterID>
+    <ID>TRAIT_Charismatic</ID>
+    <ID>TRAIT_Esteemed</ID>
+    <ID>TRAIT_Gregarious</ID>
+    <ID>TRAIT_Peddlers</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <masterID>TRAIT_Low_Fertility</masterID>
+    <ID>TRAIT_Fecund</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <masterID>TRAIT_Meek</masterID>
+    <ID>TRAIT_Aggressive</ID>
+    <ID>TRAIT_Adventurous</ID>
+    <ID>TRAIT_Archers</ID>
+    <ID>TRAIT_Charismatic</ID>
+    <ID>TRAIT_Confident</ID>
+    <ID>TRAIT_Curious</ID>
+    <ID>TRAIT_Demanding</ID>
+    <ID>TRAIT_Eager</ID>
+    <ID>TRAIT_Gregarious</ID>
+    <ID>TRAIT_Haggler</ID>
+    <ID>TRAIT_Hunters</ID>
+    <ID>TRAIT_Independent</ID>
+    <ID>TRAIT_Intimidating</ID>
+    <ID>TRAIT_Obstinate</ID>
+    <ID>TRAIT_Passionate</ID>
+    <ID>TRAIT_Peddlers</ID>
+    <ID>TRAIT_Rowdy</ID>
+    <ID>TRAIT_Stoic</ID>
+    <ID>TRAIT_Strong</ID>
+    <ID>TRAIT_Stubborn</ID>
+    <ID>TRAIT_Tough</ID>
+    <ID>TRAIT_Vigorous</ID>
+    <ID>TRAIT_Violent</ID>
+    <ID>TRAIT_Wild</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <masterID>TRAIT_Miserable</masterID>
+    <ID>TRAIT_Aggressive</ID>
+    <ID>TRAIT_Apathetic</ID>
+    <ID>TRAIT_Archers</ID>
+    <ID>TRAIT_Ascetic</ID>
+    <ID>TRAIT_Adventurous</ID>
+    <ID>TRAIT_Charismatic</ID>
+    <ID>TRAIT_Calm</ID>
+    <ID>TRAIT_Confident</ID>
+    <ID>TRAIT_Craven</ID>
+    <ID>TRAIT_Curious</ID>
+    <ID>TRAIT_Demanding</ID>
+    <ID>TRAIT_Dramatic</ID>
+    <ID>TRAIT_Eager</ID>
+    <ID>TRAIT_Epicure</ID>
+    <ID>TRAIT_Filthy</ID> <!-- 游戏机制冲突 -->
+    <ID>TRAIT_Gregarious</ID>
+    <ID>TRAIT_Imaginative</ID>
+    <ID>TRAIT_Intimidating</ID>
+    <ID>TRAIT_Loyal</ID>
+    <ID>TRAIT_Obstinate</ID>
+    <ID>TRAIT_Passionate</ID>
+    <ID>TRAIT_Petty</ID>
+    <ID>TRAIT_Rowdy</ID>
+    <ID>TRAIT_Sullen</ID>
+    <ID>TRAIT_Sensitive</ID> <!-- 游戏机制冲突 -->
+    <ID>TRAIT_Stoic</ID>
+    <ID>TRAIT_Strong</ID>
+    <ID>TRAIT_Tough</ID>
+    <ID>TRAIT_Vigorous</ID>
+    <ID>TRAIT_Wild</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <masterID>TRAIT_Nervous</masterID>
+    <ID>TRAIT_Aggressive</ID>
+    <ID>TRAIT_Adventurous</ID>
+    <ID>TRAIT_Archers</ID>
+    <ID>TRAIT_Confident</ID>
+    <ID>TRAIT_Curious</ID>
+    <ID>TRAIT_Demanding</ID>
+    <ID>TRAIT_Eager</ID>
+    <ID>TRAIT_Gregarious</ID>
+    <ID>TRAIT_Haggler</ID>
+    <ID>TRAIT_Hunters</ID>
+    <ID>TRAIT_Intimidating</ID>
+    <ID>TRAIT_Peddlers</ID>
+    <ID>TRAIT_Rowdy</ID>
+    <ID>TRAIT_Stoic</ID>
+    <ID>TRAIT_Strong</ID>
+    <ID>TRAIT_Tough</ID>
+    <ID>TRAIT_Vigorous</ID>
+    <ID>TRAIT_Violent</ID>
+    <ID>TRAIT_Wild</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <masterID>TRAIT_Obedient</masterID>
+    <ID>TRAIT_Corrupt</ID>
+    <ID>TRAIT_Petty</ID>
+    <ID>TRAIT_Rowdy</ID>
+    <ID>TRAIT_Stubborn</ID>
+    <ID>TRAIT_Violent</ID>
+    <ID>TRAIT_Wild</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <masterID>TRAIT_Reclusive</masterID>
+    <ID>TRAIT_Dramatic</ID>
+    <ID>TRAIT_Gregarious</ID>
+    <ID>TRAIT_Rowdy</ID>
+    <ID>TRAIT_Vigorous</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <masterID>TRAIT_Reserved</masterID>
+    <ID>TRAIT_Charismatic</ID>
+    <ID>TRAIT_Dramatic</ID>
+    <ID>TRAIT_Gregarious</ID>
+    <ID>TRAIT_Rowdy</ID>
+    <ID>TRAIT_Stubborn</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <masterID>TRAIT_Rustic</masterID>
+    <ID>TRAIT_Explorers</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <masterID>TRAIT_Squeamish</masterID>
+    <ID>TRAIT_Aggressive</ID>
+    <ID>TRAIT_Adventurous</ID>
+    <ID>TRAIT_Archers</ID>
+    <ID>TRAIT_Confident</ID>
+    <ID>TRAIT_Curious</ID>
+    <ID>TRAIT_Demanding</ID>
+    <ID>TRAIT_Eager</ID>
+    <ID>TRAIT_Haggler</ID>
+    <ID>TRAIT_Impulsive</ID>
+    <ID>TRAIT_Intimidating</ID>
+    <ID>TRAIT_Peddlers</ID>
+    <ID>TRAIT_Rowdy</ID>
+    <ID>TRAIT_Stoic</ID>
+    <ID>TRAIT_Strong</ID>
+    <ID>TRAIT_Stubborn</ID>
+    <ID>TRAIT_Tough</ID>
+    <ID>TRAIT_Violent</ID>
+    <ID>TRAIT_Wild</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <masterID>TRAIT_Stoic</masterID>
+    <ID>TRAIT_Dramatic</ID>
+    <ID>TRAIT_Eager</ID>
+    <ID>TRAIT_Epicure</ID>
+    <ID>TRAIT_Fecund</ID>
+    <ID>TRAIT_Gluttonous</ID>
+    <ID>TRAIT_Greedy</ID>
+    <ID>TRAIT_Hoarder</ID>
+    <ID>TRAIT_Impulsive</ID>
+    <ID>TRAIT_Lazy</ID>
+    <ID>TRAIT_Obsessive</ID>
+    <ID>TRAIT_Obstinate</ID>
+    <ID>TRAIT_Paranoid</ID>
+    <ID>TRAIT_Passionate</ID>
+    <ID>TRAIT_Petty</ID>
+    <ID>TRAIT_Rowdy</ID>
+    <ID>TRAIT_Sensitive</ID>
+    <ID>TRAIT_Stubborn</ID>
+    <ID>TRAIT_Sullen</ID>
+    <ID>TRAIT_Vigorous</ID>
+    <ID>TRAIT_Violent</ID>
+    <ID>TRAIT_Wild</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <masterID>TRAIT_Sullen</masterID>
+    <ID>TRAIT_Adventurous</ID>
+    <ID>TRAIT_Aggressive</ID>
+    <ID>TRAIT_Charismatic</ID>
+    <ID>TRAIT_Confident</ID>
+    <ID>TRAIT_Curious</ID>
+    <ID>TRAIT_Eager</ID>
+    <ID>TRAIT_Gregarious</ID>
+    <ID>TRAIT_Intimidating</ID>
+    <ID>TRAIT_Passionate</ID>
+    <ID>TRAIT_Rowdy</ID>
+    <ID>TRAIT_Vigorous</ID>
+    <ID>TRAIT_Wild</ID>
+  </invalidTogether>
+
+		
+		
+  <!--<invalidTogether>
+    <ID>TRAIT_AGGRESSIVE</ID>
+    <ID>TRAIT_GENTLE</ID>
+  </invalidTogether>
+
+	<invalidTogether>
+    <ID>TRAIT_GENTLE</ID>
+    <ID>TRAIT_ROWDY</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <ID>TRAIT_ROWDY</ID>
+    <ID>TRAIT_LAZY</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <ID>TRAIT_MOUNTED</ID>
+    <ID>TRAIT_LAZY</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <ID>TRAIT_MOUNTED</ID>
+    <ID>TRAIT_BAD_IN_LVST</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <ID>TRAIT_PASTORAL</ID>
+    <ID>TRAIT_BAD_IN_LVST</ID>
+  </invalidTogether>-->
+
+
+
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                     -->
+  <!--      好斗与其他特性的组合                 -->
+  <!--                                     -->
+  
+  <!--<invalidTogether>
+    <ID>TRAIT_AGGRESSIVE</ID>
+    <ID>TRAIT_AGRI</ID>
+  </invalidTogether>
+  <invalidTogether>
+    <ID>TRAIT_AGGRESSIVE</ID>
+    <ID>TRAIT_GREAT_IN_AGRI</ID>
+  </invalidTogether>
+  <invalidTogether>
+    <ID>TRAIT_AGGRESSIVE</ID>
+    <ID>TRAIT_LVST</ID>
+  </invalidTogether>
+  <invalidTogether>
+    <ID>TRAIT_AGGRESSIVE</ID>
+    <ID>TRAIT_GREAT_IN_LVST</ID>
+  </invalidTogether>
+  <invalidTogether>
+    <ID>TRAIT_AGGRESSIVE</ID>
+    <ID>TRAIT_MTLW</ID>
+  </invalidTogether>
+  <invalidTogether>
+    <ID>TRAIT_AGGRESSIVE</ID>
+    <ID>TRAIT_GREAT_IN_MTLW</ID>
+  </invalidTogether>
+  <invalidTogether>
+    <ID>TRAIT_AGGRESSIVE</ID>
+    <ID>TRAIT_CRFT</ID>
+  </invalidTogether>
+  <invalidTogether>
+    <ID>TRAIT_AGGRESSIVE</ID>
+    <ID>TRAIT_GREAT_IN_CRFT</ID>
+  </invalidTogether>
+  <invalidTogether>
+    <ID>TRAIT_AGGRESSIVE</ID>
+    <ID>TRAIT_DSCV</ID>
+  </invalidTogether>
+  <invalidTogether>
+    <ID>TRAIT_AGGRESSIVE</ID>
+    <ID>TRAIT_GREAT_IN_DSCV</ID>
+  </invalidTogether>-->
+
+
+
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                     -->
+  <!--      学科组合            -->
+  <!--                                     -->
+
+  <!--<invalidTogether>
+    <ID>TRAIT_AGRI</ID>
+    <ID>TRAIT_LVST</ID>
+    <ID>TRAIT_MTLW</ID>
+    <ID>TRAIT_CRFT</ID>
+    <ID>TRAIT_HONOR</ID>
+    <ID>TRAIT_DSCV</ID>
+
+    <ID>TRAIT_GREAT_IN_AGRI</ID>
+    <ID>TRAIT_GREAT_IN_LVST</ID>
+    <ID>TRAIT_GREAT_IN_MTLW</ID>
+    <ID>TRAIT_GREAT_IN_CRFT</ID>
+    <ID>TRAIT_GREAT_IN_HONOR</ID>
+    <ID>TRAIT_GREAT_IN_DSCV</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <ID>TRAIT_AGRI</ID>
+    <ID>TRAIT_GREAT_IN_AGRI</ID>
+    <ID>TRAIT_BAD_IN_AGRI</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <ID>TRAIT_LVST</ID>
+    <ID>TRAIT_GREAT_IN_LVST</ID>
+    <ID>TRAIT_BAD_IN_LVST</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <ID>TRAIT_MTLW</ID>
+    <ID>TRAIT_GREAT_IN_MTLW</ID>
+    <ID>TRAIT_BAD_IN_MTLW</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <ID>TRAIT_CRFT</ID>
+    <ID>TRAIT_GREAT_IN_CRFT</ID>
+    <ID>TRAIT_BAD_IN_CRFT</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <ID>TRAIT_HONOR</ID>
+    <ID>TRAIT_GREAT_IN_HONOR</ID>
+    <ID>TRAIT_BAD_IN_HONOR</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <ID>TRAIT_DSCV</ID>
+    <ID>TRAIT_GREAT_IN_DSCV</ID>
+    <ID>TRAIT_BAD_IN_DSCV</ID>
+  </invalidTogether>-->
+
+
+
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                                     -->
+  <!--      一项特性与多项互斥          -->
+  <!--                                     -->
+
+  <!--<invalidTogether>
+    <masterID>TRAIT_BAD_IN_HONOR</masterID>
+    <ID>TRAIT_FASTER_TRAINING_HONOR</ID>
+    <ID>TRAIT_FASTER_TRAINING_MTLW</ID>
+    <ID>TRAIT_FASTER_TRAINING_DSCV</ID>
+    <ID>TRAIT_FASTER_TRAINING_CRFT</ID>
+    <ID>TRAIT_FASTER_TRAINING_AGRI</ID>
+    <ID>TRAIT_FASTER_TRAINING_LVST</ID>
+    <ID>TRAIT_FASTER_LEARNING_HONOR</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <masterID>TRAIT_BAD_IN_MTLW</masterID>
+    <ID>TRAIT_FASTER_TRAINING_MTLW</ID>
+    <ID>TRAIT_FASTER_LEARNING_MTLW</ID>
+    <ID>TRAIT_MORE_GOLD_AND_GEMS</ID>
+    <ID>TRAIT_WEAPONS_CONVERSION</ID>
+    <ID>TRAIT_STEEL_CONVERSION</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <masterID>TRAIT_BAD_IN_DSCV</masterID>
+    <ID>TRAIT_FASTER_TRAINING_DSCV</ID>
+    <ID>TRAIT_FASTER_LEARNING_HONOR</ID>
+    <ID>TRAIT_FASTER_LEARNING_MTLW</ID>
+    <ID>TRAIT_FASTER_LEARNING_DSCV</ID>
+    <ID>TRAIT_FASTER_LEARNING_CRFT</ID>
+    <ID>TRAIT_FASTER_LEARNING_AGRI</ID>
+    <ID>TRAIT_FASTER_LEARNING_LVST</ID>
+    <ID>TRAIT_INFANTRY_VISION</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <masterID>TRAIT_BAD_IN_CRFT</masterID>
+    <ID>TRAIT_FASTER_TRAINING_CRFT</ID>
+    <ID>TRAIT_FASTER_LEARNING_CRFT</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <masterID>TRAIT_BAD_IN_AGRI</masterID>
+    <ID>TRAIT_FASTER_TRAINING_AGRI</ID>
+    <ID>TRAIT_FASTER_LEARNING_AGRI</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <masterID>TRAIT_BAD_IN_LVST</masterID>
+    <ID>TRAIT_FASTER_TRAINING_LVST</ID>
+    <ID>TRAIT_FASTER_LEARNING_LVST</ID>
+    <ID>TRAIT_REDUCE_CAVALRY_WEAPONS_COST</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <masterID>TRAIT_ROWDY</masterID>
+    <ID>TRAIT_MORE_COUNCIL_MEMBERS</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <masterID>TRAIT_GENTLE</masterID>
+    <ID>TRAIT_BANDIT_PILLAGE_BONUS</ID>
+    <ID>TRAIT_FASTER_TRAINING_HONOR</ID>
+    <ID>TRAIT_FASTER_TRAINING_MTLW</ID>
+    <ID>TRAIT_FASTER_TRAINING_DSCV</ID>
+    <ID>TRAIT_FASTER_TRAINING_CRFT</ID>
+    <ID>TRAIT_FASTER_TRAINING_AGRI</ID>
+    <ID>TRAIT_FASTER_TRAINING_LVST</ID>
+  </invalidTogether>
+
+  <invalidTogether>
+    <masterID>TRAIT_GLUTTONOUS</masterID>
+    <ID>TRAIT_MORE_COUNCIL_MEMBERS</ID>
+  </invalidTogether>-->
+
+</invalidPairings>

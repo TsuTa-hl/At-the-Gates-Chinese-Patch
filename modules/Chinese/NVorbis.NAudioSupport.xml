@@ -1,0 +1,43 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>NVorbis.NAudioSupport</name>
+    </assembly>
+    <members>
+        <member name="P:NVorbis.NAudioSupport.VorbisFileReader.UpperBitrate">
+            <summary>
+            获取当前选定 Vorbis 流的编码器比特率上限。
+            </summary>
+        </member>
+        <member name="P:NVorbis.NAudioSupport.VorbisFileReader.NominalBitrate">
+            <summary>
+            获取当前选定 Vorbis 流的编码器标称比特率。
+            </summary>
+        </member>
+        <member name="P:NVorbis.NAudioSupport.VorbisFileReader.LowerBitrate">
+            <summary>
+            获取当前选定 Vorbis 流的编码器比特率下限。
+            </summary>
+        </member>
+        <member name="P:NVorbis.NAudioSupport.VorbisFileReader.Vendor">
+            <summary>
+            获取当前选定 Vorbis 流的编码器厂商标识字符串。
+            </summary>
+        </member>
+        <member name="P:NVorbis.NAudioSupport.VorbisFileReader.Comments">
+            <summary>
+            获取当前选定 Vorbis 流的注释。
+            </summary>
+        </member>
+        <member name="P:NVorbis.NAudioSupport.VorbisFileReader.ContainerOverheadBits">
+            <summary>
+            获取已读取且仅用于成帧和传输的位数。
+            </summary>
+        </member>
+        <member name="P:NVorbis.NAudioSupport.VorbisFileReader.Stats">
+            <summary>
+            获取各个可用解码流的统计信息。
+            </summary>
+        </member>
+    </members>
+</doc>

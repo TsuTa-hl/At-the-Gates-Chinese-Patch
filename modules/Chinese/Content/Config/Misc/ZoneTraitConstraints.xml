@@ -1,0 +1,219 @@
+<zoneTraitConstraints>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                               -->
+  <!--      必要食物           -->
+  <!--                               -->
+  <zoneTraitConstraint>
+    <ID>CONSTRAINT_ESSENTIAL_FOOD</ID>
+    <name>必需食物</name>
+    <description>待补充</description>
+    <limit>
+      <withinRings>0</withinRings>
+      <value>1</value>
+    </limit>
+    <limit>
+      <withinRings>1</withinRings>
+      <value>2</value>
+    </limit>
+    <!--<limit>
+      <withinRings>2</withinRings>
+      <value>5</value>
+    </limit>-->
+    <zoneTrait>
+      <ID>TRAIT_START_LOCATION_FOOD</ID>
+      <value>1</value>
+    </zoneTrait>
+    <zoneTrait>
+      <ID>TRAIT_STARTING_SEED_NEED_FOOD</ID>
+      <value>1</value>
+    </zoneTrait>
+    <zoneTrait>
+      <ID>TRAIT_WHEAT_FERTILE</ID>
+      <value>1</value>
+    </zoneTrait>
+    <zoneTrait>
+      <ID>TRAIT_WHEAT_DRY</ID>
+      <value>1</value>
+    </zoneTrait>
+    <zoneTrait>
+      <ID>TRAIT_BERRIES</ID>
+      <value>1</value>
+    </zoneTrait>
+    <zoneTrait>
+      <ID>TRAIT_BEEHIVE</ID>
+      <value>1</value>
+    </zoneTrait>
+  </zoneTraitConstraint>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                               -->
+  <!--      浆果                  -->
+  <!--                               -->
+  <!--<zoneTraitConstraint>
+    <ID>CONSTRAINT_BERRIES</ID>
+    <name>浆果</name>
+    <description>待补充</description>
+
+    <limit>
+      <withinRings>1</withinRings>
+      <value>1</value>
+    </limit>
+
+    <limit>
+      <withinRings>2</withinRings>
+      <value>2</value>
+    </limit>
+
+    <zoneTrait>
+      <ID>TRAIT_BERRIES</ID>
+      <value>1</value>
+    </zoneTrait>
+
+  </zoneTraitConstraint>-->
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                               -->
+  <!--      食物                     -->
+  <!--                               -->
+  <zoneTraitConstraint>
+    <ID>CONSTRAINT_FOOD</ID>
+    <name>食物</name>
+    <description>待补充</description>
+    <limit>
+      <withinRings>2</withinRings>
+      <value>8</value>
+    </limit>
+    <!--<zoneTrait>
+      <ID>TRAIT_START_LOCATION_FOOD</ID>
+      <value>1</value>
+    </zoneTrait>
+    <zoneTrait>
+      <ID>TRAIT_WHEAT_FERTILE</ID>
+      <value>1</value>
+    </zoneTrait>
+    <zoneTrait>
+      <ID>TRAIT_WHEAT_DRY</ID>
+      <value>1</value>
+    </zoneTrait>-->
+    <zoneTrait>
+      <ID>TRAIT_BARLEY</ID>
+      <value>2</value>
+    </zoneTrait>
+    <zoneTrait>
+      <ID>TRAIT_FRUIT_TREES</ID>
+      <value>4</value>
+    </zoneTrait>
+    <zoneTrait>
+      <ID>TRAIT_OLIVES</ID>
+      <value>4</value>
+    </zoneTrait>
+    <zoneTrait>
+      <ID>TRAIT_GRAPES</ID>
+      <value>4</value>
+    </zoneTrait>
+    <zoneTrait>
+      <ID>TRAIT_CATTLE_FERTILE</ID>
+      <value>4</value>
+    </zoneTrait>
+    <zoneTrait>
+      <ID>TRAIT_CATTLE_DRY</ID>
+      <value>4</value>
+    </zoneTrait>
+    <zoneTrait>
+      <ID>TRAIT_AUROCHS</ID>
+      <value>4</value>
+    </zoneTrait>
+    <zoneTrait>
+      <ID>TRAIT_SHEEP_FERTILE</ID>
+      <value>4</value>
+    </zoneTrait>
+    <zoneTrait>
+      <ID>TRAIT_SHEEP_DRY</ID>
+      <value>4</value>
+    </zoneTrait>
+    <zoneTrait>
+      <ID>TRAIT_HORSES</ID>
+      <value>4</value>
+    </zoneTrait>
+    <zoneTrait>
+      <ID>TRAIT_HORSES_CLUSTER</ID>
+      <value>6</value>
+    </zoneTrait>
+    <zoneTrait>
+      <ID>TRAIT_PIGS</ID>
+      <value>4</value>
+    </zoneTrait>
+    <zoneTrait>
+      <ID>TRAIT_DEER_COLD</ID>
+      <value>4</value>
+    </zoneTrait>
+    <zoneTrait>
+      <ID>TRAIT_DEER_WARM</ID>
+      <value>4</value>
+    </zoneTrait>
+  </zoneTraitConstraint>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                               -->
+  <!--      强盗                  -->
+  <!--                               -->
+  <zoneTraitConstraint>
+    <ID>CONSTRAINT_BANDITS</ID>
+    <name>强盗</name>
+    <description>待补充</description>
+    <limit>
+      <withinRings>2</withinRings>
+      <value>1</value>
+    </limit>
+    <limit>
+      <withinRings>5</withinRings>
+      <value>4</value>
+    </limit>
+    <!--<limit>
+      <withinRings>6</withinRings>
+      <value>8</value>
+    </limit>-->
+    <zoneTrait>
+      <ID>TRAIT_BANDIT_CAMP</ID>
+      <value>1</value>
+    </zoneTrait>
+    <zoneTrait>
+      <ID>TRAIT_BANDIT_CAMP_DESERT</ID>
+      <value>1</value>
+    </zoneTrait>
+    <zoneTrait>
+      <ID>TRAIT_BANDIT_CAMP_WARM</ID>
+      <value>1</value>
+    </zoneTrait>
+    <zoneTrait>
+      <ID>TRAIT_BANDIT_FORTRESS</ID>
+      <value>1</value>
+    </zoneTrait>
+    <zoneTrait>
+      <ID>TRAIT_SLAVE_CAMP</ID>
+      <value>1</value>
+    </zoneTrait>
+  </zoneTraitConstraint>
+  <!--~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~-->
+  <!--                               -->
+  <!--      中立建筑     -->
+  <!--                               -->
+  <zoneTraitConstraint>
+    <ID>CONSTRAINT_NEUTRAL_STRUCTURES</ID>
+    <name>中立建筑</name>
+    <description>待补充</description>
+    <limit>
+      <withinRings>3</withinRings>
+      <value>2</value>
+    </limit>
+    <zoneTrait>
+      <ID>TRAIT_COMMUNITY</ID>
+      <value>1</value>
+    </zoneTrait>
+    <zoneTrait>
+      <ID>TRAIT_COMMUNITY_CLUSTER</ID>
+      <value>2</value>
+    </zoneTrait>
+    <zoneTrait>
+      <ID>TRAIT_COMMUNITY_LOGGING_CLUSTER</ID>
+      <value>2</value>
+    </zoneTrait>
+  </zoneTraitConstraint>
+</zoneTraitConstraints>
