@@ -771,19 +771,20 @@ Mike Duncan 与《The History of Rome》播客
 [训练|TRAIN]他们需要[OIL]和[CLOTH]。</e>
     <e ntry="TEXT.Description.Profession.Cleric">教士会[产出|PRODUCE]巨量[KNOWLEDGE]，帮助你更快[学习|LEARN]新的[职业|PROFESSION]。
 
-[训练|TRAIN]他们需要[FINE-CLOTH]、[OIL]，且受训的[氏族|CLAN]必须已被[晋封贵族|NOBLE]。</e>
+[训练|TRAIN]需要[OIL]、[FINE-CLOTH]。受训[氏族|CLAN]须已获[册封|NOBLE]。</e>
     <e ntry="TEXT.Description.Profession.HonorGuard">荣誉卫士会[产出|PRODUCE]大量[FAME]。
 
 [训练|TRAIN]他们需要[ARMOR]和[WEAPONS]。</e>
     <e ntry="TEXT.Description.Profession.MasterOfCeremonies">典仪大师会[产出|PRODUCE]巨量[FAME]。
 
-[训练|TRAIN]他们需要[FINE-CLOTH]、[OIL]，且受训的[氏族|CLAN]必须已被[晋封贵族|NOBLE]。</e>
+[训练|TRAIN]需要[OIL]、[FINE-CLOTH]。受训[氏族|CLAN]须已获[册封|NOBLE]。</e>
     <e ntry="TEXT.Description.Profession.Guildmaster">行会会长会根据一个[氏族|CLAN]在[HONOR]中的[等级|LEVEL]数量[产出|PRODUCE][TREASURE]。他们也可以被[升级|UPGRADE]为产出[FAME]。
 
 [训练|TRAIN]他们需要[PARCHMENT]。</e>
-    <e ntry="TEXT.Description.Profession.Quartermaster">拥有军需官后，你可以花费 50 [WEAPONS]为[战士|WARRIOR][升级|UPGRADE]，使其[战力|POWER]提高 5。
+    <e ntry="TEXT.Description.Profession.Quartermaster.Reward">[战士|WARRIOR]花费 50 [WEAPONS][升级|UPGRADE]后，[战力|POWER]提高 5。</e>
+    <e ntry="TEXT.Description.Profession.Quartermaster">军需官能让[战士|WARRIOR]接受装备[升级|UPGRADE]。
 
-[训练|TRAIN]他们需要[PARCHMENT]，且受训的[氏族|CLAN]必须已被[晋封贵族|NOBLE]。</e>
+[训练|TRAIN]需要[PARCHMENT]。</e>
     <e ntry="TEXT.Description.Profession.TariffCollector">关税官会显著提高你的[TRADING-POST-1:S][产出|PRODUCE][TREASURE]的数量。
 
 [训练|TRAIN]他们需要[PARCHMENT]。</e>
@@ -1013,15 +1014,15 @@ Mike Duncan 与《The History of Rome》播客
     <e ntry="TEXT.Description.Profession.Tailor">裁缝会用[WOOL]或[FLAX][产出|PRODUCE]大量[CLOTH]。
 
 [训练|TRAIN]他们需要[TOOLS]。</e>
-    <e ntry="TEXT.Description.Profession.Couturier">高级裁缝会用[CLOTH][产出|PRODUCE]巨量[FINE-CLOTH]。
+    <e ntry="TEXT.Description.Profession.Couturier">高级裁缝能将[CLOTH]加工成大量[FINE-CLOTH]。
 
-[训练|TRAIN]他们需要[STEEL-TOOLS]，且受训的[氏族|CLAN]必须已被[晋封贵族|NOBLE]。</e>
+[训练|TRAIN]需要[STEEL-TOOLS]。</e>
     <e ntry="TEXT.Description.Profession.Stonecarver">石雕师会用[STONE][产出|PRODUCE][FAME]。
 
 [训练|TRAIN]他们需要[TOOLS]。</e>
-    <e ntry="TEXT.Description.Profession.Sculptor">雕塑家会用[STONE-BLOCKS][产出|PRODUCE]巨量[FAME]。
+    <e ntry="TEXT.Description.Profession.Sculptor">雕塑家用[STONE-BLOCKS]创作雕塑，为部族带来大量[FAME]。
 
-[训练|TRAIN]他们需要[STEEL-TOOLS]，且受训的[氏族|CLAN]必须已被[晋封贵族|NOBLE]。</e>
+[训练|TRAIN]需要[STEEL-TOOLS]。</e>
     <e ntry="TEXT.Description.Profession.Engineer">工程师能提高[矿井|MINE]和采石场的[产出|PRODUCE]。</e>
     <e ntry="TEXT.Description.Profession.Architect">建筑师会提高所有用[STONE-BLOCKS]建成的高级[建筑|STRUCTURE]的[产出|PRODUCE]。</e>
     <!--                                                                  -->
@@ -1050,10 +1051,10 @@ Mike Duncan 与《The History of Rome》播客
     <e ntry="TEXT.Description.Profession.Lorekeeper">传承守护者会[产出|PRODUCE][KNOWLEDGE]。</e>
     <e ntry="TEXT.Description.Profession.Scribe">书记员会[产出|PRODUCE]大量[KNOWLEDGE]。
 
-[训练|TRAIN]他们需要[PARCHMENT]。</e>
-    <e ntry="TEXT.Description.Profession.Scholar">学者会[产出|PRODUCE]巨量[KNOWLEDGE]。
+[训练|TRAIN]需要[PARCHMENT]。受训[氏族|CLAN]须已获[册封|NOBLE]。</e>
+    <e ntry="TEXT.Description.Profession.Scholar">学者会[产出|PRODUCE]大量[KNOWLEDGE]。
 
-[训练|TRAIN]他们需要[PARCHMENT]。</e>
+[训练|TRAIN]需要[PARCHMENT]。受训[氏族|CLAN]须已获[册封|NOBLE]。</e>
     <e ntry="TEXT.Description.Profession.Tinkerer">修补匠会[产出|PRODUCE]大量[KNOWLEDGE]。
 
 [训练|TRAIN]他们需要[TOOLS]。</e>
@@ -1065,12 +1066,12 @@ Mike Duncan 与《The History of Rome》播客
 [训练|TRAIN]教官无需消耗物资。</e>
     <e ntry="TEXT.Description.Profession.SupplyWagon">补给车无法战斗，可能被敌军俘获。移动时请避开敌军。</e>
     <!--补给车可以使用[TIMBER][建造|CONSTRUCT][SUPPLY-DEPOT:S]，为[控制范围|CONTROL]以外的军队提供[补给|SUPPLY]。如果打算在冬季远离本土作战，这些补给站必不可少。-->
-    <e ntry="TEXT.Description.Profession.Patron">赞助人会[产出|PRODUCE]极大量[FAME]。
+    <e ntry="TEXT.Description.Profession.Patron">赞助人能为部族带来大量[FAME]。
 
-[训练|TRAIN]他们需要[TREASURE]。</e>
-    <e ntry="TEXT.Description.Profession.Inventor">发明家会[产出|PRODUCE]巨量[KNOWLEDGE]。
+[训练|TRAIN]需要[TREASURE]。受训[氏族|CLAN]须已获[册封|NOBLE]。</e>
+    <e ntry="TEXT.Description.Profession.Inventor">发明家会[产出|PRODUCE]大量[KNOWLEDGE]。
 
-[训练|TRAIN]他们需要[STEEL-TOOLS]。</e>
+[训练|TRAIN]需要[STEEL-TOOLS]。受训[氏族|CLAN]须已获[册封|NOBLE]。</e>
     <e ntry="TEXT.Description.Profession.Merchant">大商人会大幅提高你的[CLOTH]、[ALCOHOL]和[OIL][产出|PRODUCE]。
 
 [训练|TRAIN]他们需要[PARCHMENT]。</e>
@@ -1095,7 +1096,7 @@ Mike Duncan 与《The History of Rome》播客
 [训练|TRAIN]他们需要[WARHORSES]和[WEAPONS]。</e>
     <e ntry="TEXT.Description.Profession.HeavyCavalry">这种早期形态的骑士在罗马帝国仍苟延残喘时开始出现。他们在战场上无可匹敌，但[训练|TRAIN]极其昂贵，并且因为[补给|SUPPLY]消耗较高，在崎岖[地形|TERRAIN]中效果较差。他们身穿厚重铠甲，速度并不比[步兵|INFANTRY]快多少；但任何胆敢正面迎战的敌人都要遭殃！
 
-[训练|TRAIN]他们需要[STEEL-WEAPONS]、[STEEL-ARMOR]、[WARHORSES]，且受训的[氏族|CLAN]必须已被[晋封贵族|NOBLE]。</e>
+[训练|TRAIN]需要[STEEL-ARMOR]、[STEEL-WEAPONS]、[WARHORSES]。受训[氏族|CLAN]须已获[册封|NOBLE]。</e>
     <e ntry="TEXT.Description.Profession.HorseArcher">骑射手机动灵活且致命。他们比重骑兵快得多，也比其他轻骑兵更难被缠住。骑射手唯一的弱点是在崎岖[地形|TERRAIN]中表现不佳。只有游牧的匈人与阿瓦尔人能够[训练|TRAIN]他们。
 
 [训练|TRAIN]他们需要[WARHORSES]和[WEAPONS]。</e>
@@ -1221,7 +1222,7 @@ Mike Duncan 与《The History of Rome》播客
 [*]用于部分[职业|PROFESSION]的[升级|UPGRADE]。
 [*]用于[宣布你的王国|DECLARE-KINGDOM]。
 [*]移除氏族的[特质|CLAN-TRAIT]或[罪行|CRIME]（需要[INSTRUCTOR]）。</e>
-    <e ntry="TEXT.Description.Resource.FineCloth">精布是一种高级[资源|RESOURCE]，主要用于[晋封|NOBLE][氏族|CLAN]，也用于[训练|TRAIN]他们成为少数后期[平民|CIVILIAN][职业|PROFESSION]（例如[CLERIC]）。
+    <e ntry="TEXT.Description.Resource.FineCloth">精布是一种高级[资源|RESOURCE]，主要用于[册封|NOBLE][氏族|CLAN]，也用于[训练|TRAIN]他们成为少数后期[平民|CIVILIAN][职业|PROFESSION]（例如[CLERIC]）。
 
 精布由[COUTURIER]使用普通[CLOTH]制造。</e>
     <e ntry="TEXT.Description.Resource.Cloth">布料由[TRAPPER:S]从[动物|ANIMAL]中[采收|HARVEST]（作为皮革），或由[WEAVER:S]用[WOOL]或[FLAX][产出|PRODUCE]，用途很多：
@@ -1269,7 +1270,7 @@ Mike Duncan 与《The History of Rome》播客
     <e ntry="TEXT.Description.Tech.Upgrade.1">升级 #1</e>
     <e ntry="TEXT.Description.Tech.Upgrade.2">升级 #2</e>
     <e ntry="TEXT.Description.Tech.MilitiaTraining">学会民兵训练后，战士的士气提高25%。</e>
-    <e ntry="TEXT.Description.Tech.CeremonialRites">学会仪式礼法后，将氏族晋封为贵族的费用降低25%。</e>
+    <e ntry="TEXT.Description.Tech.CeremonialRites">学会仪式礼法后，册封氏族的费用降低 25%。</e>
   </techs>
   <factions>
     <!--		
